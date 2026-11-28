@@ -1,0 +1,248 @@
+{
+  "rounds": [
+    9,
+    9
+  ],
+  "elim_label": "Elimination Round",
+  "playoff_label": "Final Four",
+  "sources": [
+    "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments"
+  ],
+  "playoffs": {
+    "final": "f",
+    "rounds": [
+      {
+        "name": "Semifinals",
+        "note": "Top two seeds are twice-to-beat",
+        "series": [
+          {
+            "id": "sf1",
+            "teams": [
+              "MU",
+              "LPU"
+            ],
+            "seeds": [
+              "1",
+              "4"
+            ],
+            "rule": "ttb"
+          },
+          {
+            "id": "sf2",
+            "teams": [
+              "CSB",
+              "SBU"
+            ],
+            "seeds": [
+              "2",
+              "3"
+            ],
+            "rule": "ttb"
+          }
+        ]
+      },
+      {
+        "name": "Third place",
+        "note": "Semifinal losers · one game",
+        "series": [
+          {
+            "id": "third",
+            "teams": [
+              "L:sf1",
+              "L:sf2"
+            ],
+            "rule": "single",
+            "note": "Cancelled (logistical issues)"
+          }
+        ]
+      },
+      {
+        "name": "Finals",
+        "note": "Best-of-three",
+        "series": [
+          {
+            "id": "f",
+            "teams": [
+              "W:sf1",
+              "W:sf2"
+            ],
+            "rule": "bo3"
+          }
+        ]
+      }
+    ]
+  },
+  "awards": {
+    "mvp": {
+      "full_name": "Allen Liwag",
+      "team": "CSB"
+    },
+    "roy": {
+      "full_name": "Chris Hubilla",
+      "team": "MU"
+    },
+    "foy": {
+      "full_name": "Chris Hubilla",
+      "team": "MU"
+    },
+    "finals_mvp": {
+      "full_name": "Clint Escamis",
+      "team": "MU"
+    },
+    "dpoy": {
+      "full_name": "Allen Liwag",
+      "team": "CSB"
+    },
+    "mip": {
+      "full_name": "Lorenz Capulong",
+      "team": "AU"
+    },
+    "mythical": [
+      {
+        "full_name": "Allen Liwag",
+        "team": "CSB"
+      },
+      {
+        "full_name": "Clint Escamis",
+        "team": "MU"
+      },
+      {
+        "full_name": "John Barba",
+        "team": "LPU"
+      },
+      {
+        "full_name": "Tony Ynot",
+        "team": "CSB"
+      },
+      {
+        "full_name": "Tristan Felebrico",
+        "team": "SSCR"
+      }
+    ],
+    "all_defensive": [
+      {
+        "full_name": "Allen Liwag",
+        "team": "CSB"
+      },
+      {
+        "full_name": "Tristan Felebrico",
+        "team": "SSCR"
+      },
+      {
+        "full_name": "Kevin Santos",
+        "team": "CSJL"
+      },
+      {
+        "full_name": "Lorenz Capulong",
+        "team": "AU"
+      },
+      {
+        "full_name": "Wilmar Oftana",
+        "team": "EAC"
+      }
+    ]
+  },
+  "sp_leaders": [
+    {
+      "full_name": "Allen Liwag",
+      "team": "CSB",
+      "value": 52.38
+    },
+    {
+      "full_name": "Clint Escamis",
+      "team": "MU",
+      "value": 41.44
+    },
+    {
+      "full_name": "John Barba",
+      "team": "LPU",
+      "value": 40.83
+    },
+    {
+      "full_name": "Tony Ynot",
+      "team": "CSB",
+      "value": 39.64
+    },
+    {
+      "full_name": "Tristan Felebrico",
+      "team": "SSCR",
+      "value": 39.5
+    }
+  ],
+  "sp_leaders_note": "Official elimination-round PAVs of the MVP and Mythical Five, as reported by GMA News",
+  "player_of_the_week_source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Player_of_the_Week",
+  "player_of_the_week": [
+    {
+      "week": "Week 1",
+      "dates": "September 7–15",
+      "start": "2024-09-07",
+      "end": "2024-09-15",
+      "full_name": "Allen Liwag",
+      "team": "CSB"
+    },
+    {
+      "week": "Week 2",
+      "dates": "September 17–22",
+      "start": "2024-09-17",
+      "end": "2024-09-22",
+      "full_name": "Pao Javillonar",
+      "team": "CSJL"
+    },
+    {
+      "week": "Week 3",
+      "dates": "September 24–29",
+      "start": "2024-09-24",
+      "end": "2024-09-29",
+      "full_name": "Kevin Santos",
+      "team": "CSJL"
+    },
+    {
+      "week": "Week 4",
+      "dates": "October 1–5",
+      "start": "2024-10-01",
+      "end": "2024-10-05",
+      "full_name": "Jomel Puno",
+      "team": "SBU"
+    },
+    {
+      "week": "Week 5",
+      "dates": "October 8–13",
+      "start": "2024-10-08",
+      "end": "2024-10-13",
+      "full_name": "King Gurtiza",
+      "team": "EAC"
+    },
+    {
+      "week": "Week 6",
+      "dates": "October 15–20",
+      "start": "2024-10-15",
+      "end": "2024-10-20",
+      "full_name": "Chris Hubilla",
+      "team": "MU"
+    },
+    {
+      "week": "Week 7",
+      "dates": "October 22–30",
+      "start": "2024-10-22",
+      "end": "2024-10-30",
+      "full_name": "Lawrence Mangubat",
+      "team": "MU"
+    },
+    {
+      "week": "Week 8",
+      "dates": "November 5–10",
+      "start": "2024-11-05",
+      "end": "2024-11-10",
+      "full_name": "Clint Escamis",
+      "team": "MU"
+    },
+    {
+      "week": "Week 9",
+      "dates": "November 12–16",
+      "start": "2024-11-12",
+      "end": "2024-11-16",
+      "full_name": "John Barba",
+      "team": "LPU"
+    }
+  ]
+}

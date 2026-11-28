@@ -1,0 +1,239 @@
+{
+  "rounds": [
+    13
+  ],
+  "elim_label": "Group Stage",
+  "playoff_label": "Playoffs",
+  "sources": [
+    "https://en.wikipedia.org/wiki/NCAA_Season_101_basketball_tournaments"
+  ],
+  "groups": {
+    "A": [
+      "MU",
+      "AU",
+      "UPHSD",
+      "LPU",
+      "SSCR"
+    ],
+    "B": [
+      "EAC",
+      "CSJL",
+      "CSB",
+      "SBU",
+      "JRU"
+    ]
+  },
+  "playoffs": {
+    "final": "f",
+    "rounds": [
+      {
+        "name": "Play-in",
+        "note": "Nos. 4 and 5 in each group · one game",
+        "series": [
+          {
+            "id": "pa",
+            "teams": [
+              "LPU",
+              "SSCR"
+            ],
+            "seeds": [
+              "A4",
+              "A5"
+            ],
+            "rule": "single"
+          },
+          {
+            "id": "pb",
+            "teams": [
+              "SBU",
+              "JRU"
+            ],
+            "seeds": [
+              "B4",
+              "B5"
+            ],
+            "rule": "single"
+          }
+        ]
+      },
+      {
+        "name": "Quarterfinals",
+        "note": "Top two in each group are twice-to-beat",
+        "series": [
+          {
+            "id": "q1",
+            "teams": [
+              "MU",
+              "W:pb"
+            ],
+            "seeds": [
+              "A1",
+              "B4"
+            ],
+            "rule": "ttb"
+          },
+          {
+            "id": "q2",
+            "teams": [
+              "EAC",
+              "W:pa"
+            ],
+            "seeds": [
+              "B1",
+              "A4"
+            ],
+            "rule": "ttb"
+          },
+          {
+            "id": "q3",
+            "teams": [
+              "AU",
+              "CSB"
+            ],
+            "seeds": [
+              "A2",
+              "B3"
+            ],
+            "rule": "ttb"
+          },
+          {
+            "id": "q4",
+            "teams": [
+              "CSJL",
+              "UPHSD"
+            ],
+            "seeds": [
+              "B2",
+              "A3"
+            ],
+            "rule": "ttb"
+          }
+        ]
+      },
+      {
+        "name": "Semifinals",
+        "note": "Best-of-three",
+        "series": [
+          {
+            "id": "s1",
+            "teams": [
+              "W:q1",
+              "W:q3"
+            ],
+            "rule": "bo3"
+          },
+          {
+            "id": "s2",
+            "teams": [
+              "W:q2",
+              "W:q4"
+            ],
+            "rule": "bo3"
+          }
+        ]
+      },
+      {
+        "name": "Third place",
+        "note": "Semifinal losers · one game",
+        "series": [
+          {
+            "id": "third",
+            "teams": [
+              "L:s1",
+              "L:s2"
+            ],
+            "rule": "single"
+          }
+        ]
+      },
+      {
+        "name": "Finals",
+        "note": "Best-of-three",
+        "series": [
+          {
+            "id": "f",
+            "teams": [
+              "W:s1",
+              "W:s2"
+            ],
+            "rule": "bo3"
+          }
+        ]
+      }
+    ]
+  },
+  "awards": {
+    "mvp": {
+      "full_name": "Sean Franco",
+      "team": "AU"
+    },
+    "roy": {
+      "full_name": "Josef Calo-oy",
+      "team": "CSB"
+    },
+    "finals_mvp": {
+      "full_name": "Justin Cargo",
+      "team": "CSJL"
+    },
+    "dpoy": {
+      "full_name": "Sean Franco",
+      "team": "AU"
+    },
+    "mip": {
+      "full_name": "Laurence Pillas",
+      "team": "AU"
+    },
+    "mythical": [
+      {
+        "full_name": "Sean Franco",
+        "team": "AU"
+      },
+      {
+        "full_name": "Josef Calo-oy",
+        "team": "CSB"
+      },
+      {
+        "full_name": "Patrick Pasinos",
+        "team": "CSB"
+      },
+      {
+        "full_name": "Kelly Coronel",
+        "team": "EAC"
+      },
+      {
+        "full_name": "Jhillian Palis",
+        "team": "MU"
+      },
+      {
+        "full_name": "Ray Ladica",
+        "team": "AU"
+      }
+    ],
+    "all_defensive": [
+      {
+        "full_name": "Sean Franco",
+        "team": "AU"
+      },
+      {
+        "full_name": "Patrick Pasinos",
+        "team": "CSB"
+      },
+      {
+        "full_name": "MJ Bernabe",
+        "team": "MU"
+      },
+      {
+        "full_name": "John Bagro",
+        "team": "MU"
+      },
+      {
+        "full_name": "Kelly Coronel",
+        "team": "EAC"
+      },
+      {
+        "full_name": "Browyn Tepan",
+        "team": "SSCR"
+      }
+    ]
+  }
+}

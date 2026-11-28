@@ -1,0 +1,250 @@
+{
+  "player_aliases": {
+    "SBU|S. Torculas": "A. Torculas"
+  },
+  "rookie_candidates": {
+    "SBU|A. Torculas": {"name": "Aldous Torculas", "source": "https://all-starmagazine.com/featured-stories/ncaa-season-102-mvp-rookie-of-the-year-race-mangubat-torculas/"},
+    "CSJL|D. Walker": {"name": "Denzil Sison-Walker", "source": "https://all-starmagazine.com/featured-stories/torculas-walker-ncaa-rookie-of-the-year-race/"},
+    "CSJL|J. Cargo": {"name": "Justin Cargo", "source": "https://www.abs-cbn.com/sports/basketball/2026/11/17/ncaa-letran-ousts-mapua-arranges-final-four-clash-against-jru-1747"},
+    "SBU|A. Ugaddan": {"name": "Andrei Ugaddan", "source": "https://tiebreakertimes.com.ph/tbt/rookie-ugaddan-brings-rodman-like-grit-to-san-beda/385758"},
+    "CSB|M. Jucom": {"name": "Matt Jucom", "source": "https://1xplay.ph/ncaa-season-102-opens-with-stunners-as-new-era-begins/"}
+  },
+  "rounds": [
+    13
+  ],
+  "elim_label": "Group Stage",
+  "playoff_label": "Playoffs",
+  "sources": [
+    "https://en.wikipedia.org/wiki/NCAA_Season_102_basketball_tournaments"
+  ],
+  "groups": {
+    "A": [
+      "SBU",
+      "JRU",
+      "CSB",
+      "MU",
+      "LPU"
+    ],
+    "B": [
+      "CSJL",
+      "EAC",
+      "AU",
+      "UPHSD",
+      "SSCR"
+    ]
+  },
+  "playoffs": {
+    "final": "f",
+    "rounds": [
+      {
+        "name": "Play-in",
+        "note": "Nos. 4 and 5 in each group · No. 4 is twice-to-beat",
+        "series": [
+          {
+            "id": "pa",
+            "teams": [
+              "MU",
+              "LPU"
+            ],
+            "seeds": [
+              "A4",
+              "A5"
+            ],
+            "rule": "ttb"
+          },
+          {
+            "id": "pb",
+            "teams": [
+              "UPHSD",
+              "SSCR"
+            ],
+            "seeds": [
+              "B4",
+              "B5"
+            ],
+            "rule": "ttb"
+          }
+        ]
+      },
+      {
+        "name": "Quarterfinals",
+        "note": "Top two in each group are twice-to-beat",
+        "series": [
+          {
+            "id": "q1",
+            "teams": [
+              "SBU",
+              "W:pb"
+            ],
+            "seeds": [
+              "A1",
+              "B4"
+            ],
+            "rule": "ttb"
+          },
+          {
+            "id": "q2",
+            "teams": [
+              "CSJL",
+              "W:pa"
+            ],
+            "seeds": [
+              "B1",
+              "A4"
+            ],
+            "rule": "ttb"
+          },
+          {
+            "id": "q3",
+            "teams": [
+              "JRU",
+              "AU"
+            ],
+            "seeds": [
+              "A2",
+              "B3"
+            ],
+            "rule": "ttb"
+          },
+          {
+            "id": "q4",
+            "teams": [
+              "EAC",
+              "CSB"
+            ],
+            "seeds": [
+              "B2",
+              "A3"
+            ],
+            "rule": "ttb"
+          }
+        ]
+      },
+      {
+        "name": "Semifinals",
+        "note": "Best-of-three",
+        "series": [
+          {
+            "id": "s1",
+            "teams": [
+              "W:q1",
+              "W:q4"
+            ],
+            "rule": "bo3"
+          },
+          {
+            "id": "s2",
+            "teams": [
+              "W:q2",
+              "W:q3"
+            ],
+            "rule": "bo3"
+          }
+        ]
+      },
+      {
+        "name": "Third place",
+        "note": "Semifinal losers · one game",
+        "series": [
+          {
+            "id": "third",
+            "teams": [
+              "L:s1",
+              "L:s2"
+            ],
+            "rule": "single"
+          }
+        ]
+      },
+      {
+        "name": "Finals",
+        "note": "Best-of-three",
+        "series": [
+          {
+            "id": "f",
+            "teams": [
+              "W:s1",
+              "W:s2"
+            ],
+            "rule": "bo3"
+          }
+        ]
+      }
+    ]
+  },
+  "player_of_the_week_source": "https://en.wikipedia.org/wiki/NCAA_Season_102_basketball_tournaments#Players_of_the_Week",
+  "player_of_the_week": [
+    {
+      "week": "Week 1",
+      "dates": "September 13–18",
+      "start": "2026-09-13",
+      "end": "2026-09-18",
+      "full_name": "Denzil Sison-Walker",
+      "team": "CSJL"
+    },
+    {
+      "week": "Week 2",
+      "dates": "September 21–26",
+      "start": "2026-09-21",
+      "end": "2026-09-26",
+      "full_name": "T-Mc Ongotan",
+      "team": "AU"
+    },
+    {
+      "week": "Week 3",
+      "dates": "September 28–October 2",
+      "start": "2026-09-28",
+      "end": "2026-10-02",
+      "full_name": "Yam Concepcion",
+      "team": "MU"
+    },
+    {
+      "week": "Week 4",
+      "dates": "October 5–9",
+      "start": "2026-10-05",
+      "end": "2026-10-09",
+      "full_name": "Justine Sanchez",
+      "team": "CSB"
+    },
+    {
+      "week": "Week 5",
+      "dates": "October 12–16",
+      "start": "2026-10-12",
+      "end": "2026-10-16",
+      "full_name": "Cyrus Cuenco",
+      "team": "MU"
+    },
+    {
+      "week": "Week 6",
+      "dates": "October 19–23",
+      "start": "2026-10-19",
+      "end": "2026-10-23",
+      "full_name": "Aldous Torculas",
+      "team": "SBU"
+    },
+    {
+      "week": "Week 7",
+      "dates": "October 26–30",
+      "start": "2026-10-26",
+      "end": "2026-10-30",
+      "full_name": "Jimboy Estrada",
+      "team": "CSJL"
+    },
+    {
+      "week": "Week 8",
+      "dates": "November 3–6",
+      "start": "2026-11-03",
+      "end": "2026-11-06",
+      "full_name": "Lawrence Mangubat",
+      "team": "JRU"
+    },
+    {
+      "week": "Week 9",
+      "dates": "November 9–12",
+      "start": "2026-11-09",
+      "end": "2026-11-12",
+      "full_name": "EJ Castillo",
+      "team": "EAC"
+    }
+  ]
+}

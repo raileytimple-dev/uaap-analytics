@@ -1,0 +1,220 @@
+{
+  "complete": true,
+  "limited": true,
+  "sources": [
+    "https://en.wikipedia.org/wiki/UAAP_Season_86_basketball_tournaments",
+    "https://pbaannual1998.neocities.org/uaap/seniors/season/2023/2023season86"
+  ],
+  "fsa": [
+    {
+      "full_name": "Mudiaga Ojarikre",
+      "team": "ADU",
+      "fsa": true
+    },
+    {
+      "full_name": "Joseph Obasa",
+      "team": "ADMU",
+      "fsa": true
+    },
+    {
+      "full_name": "Bright Nwankwo",
+      "team": "DLSU",
+      "fsa": true
+    },
+    {
+      "full_name": "Mo Faty",
+      "team": "FEU",
+      "fsa": true
+    },
+    {
+      "full_name": "Omar John",
+      "team": "NU",
+      "fsa": true
+    },
+    {
+      "full_name": "Precious Momowei",
+      "team": "UE",
+      "fsa": true
+    },
+    {
+      "full_name": "Malick Diouf",
+      "team": "UP",
+      "fsa": true
+    },
+    {
+      "full_name": "Adama Faye",
+      "team": "UST",
+      "fsa": true
+    }
+  ],
+  "awards": {
+    "mvp": {
+      "full_name": "Kevin Quiambao",
+      "team": "DLSU"
+    },
+    "roy": {
+      "full_name": "Francis Lopez",
+      "team": "UP"
+    },
+    "finals_mvp": {
+      "full_name": "Kevin Quiambao",
+      "team": "DLSU"
+    },
+    "mythical": [
+      {
+        "full_name": "Kevin Quiambao",
+        "team": "DLSU"
+      },
+      {
+        "full_name": "Rey Remogat",
+        "team": "UE"
+      },
+      {
+        "full_name": "Evan Nelle",
+        "team": "DLSU"
+      },
+      {
+        "full_name": "Malick Diouf",
+        "team": "UP",
+        "fsa": true
+      },
+      {
+        "full_name": "LJ Gonzales",
+        "team": "FEU"
+      }
+    ]
+  },
+  "player_of_the_week_source": "https://en.wikipedia.org/wiki/UAAP_Season_86_basketball_tournaments",
+  "player_of_the_week": [
+    {
+      "week": "Week 1",
+      "full_name": "Malick Diouf",
+      "team": "UP",
+      "fsa": true
+    },
+    {
+      "week": "Week 2",
+      "full_name": "Jake Figueroa",
+      "team": "NU"
+    },
+    {
+      "week": "Week 3",
+      "full_name": "Mason Amos",
+      "team": "ADMU"
+    },
+    {
+      "week": "Week 4",
+      "full_name": "Kevin Quiambao",
+      "team": "DLSU"
+    },
+    {
+      "week": "Week 5",
+      "full_name": null,
+      "team": null
+    },
+    {
+      "week": "Week 6",
+      "full_name": "Kevin Quiambao",
+      "team": "DLSU"
+    },
+    {
+      "week": "Week 7",
+      "full_name": "Mathew Montebon",
+      "team": "ADU"
+    }
+  ],
+  "sp_leaders_note": "Final elimination-round Statistical Points",
+  "sp_leaders": [
+    {
+      "cat": "SP",
+      "full_name": "Kevin Quiambao",
+      "team": "DLSU",
+      "value": 97.0
+    },
+    {
+      "cat": "SP",
+      "full_name": "Rey Remogat",
+      "team": "UE",
+      "value": 85.929
+    },
+    {
+      "cat": "SP",
+      "full_name": "Evan Nelle",
+      "team": "DLSU",
+      "value": 77.536
+    },
+    {
+      "cat": "SP",
+      "full_name": "Malick Diouf",
+      "team": "UP",
+      "value": 74.769,
+      "fsa": true
+    },
+    {
+      "cat": "SP",
+      "full_name": "LJ Gonzales",
+      "team": "FEU",
+      "value": 66.857
+    }
+  ],
+  "stat_leaders_note": "Elimination-round averages",
+  "stat_leaders": [
+    {
+      "cat": "Points per game",
+      "full_name": "Nic Cabanero",
+      "team": "UST",
+      "value": 16.79
+    },
+    {
+      "cat": "Rebounds per game",
+      "full_name": "Precious Momowei",
+      "team": "UE",
+      "value": 13.92,
+      "fsa": true
+    },
+    {
+      "cat": "Assists per game",
+      "full_name": "Rey Remogat",
+      "team": "UE",
+      "value": 7.86
+    },
+    {
+      "cat": "Steals per game",
+      "full_name": "Evan Nelle",
+      "team": "DLSU",
+      "value": 2.0
+    },
+    {
+      "cat": "Blocks per game",
+      "full_name": "Joseph Obasa",
+      "team": "ADMU",
+      "value": 3.21,
+      "fsa": true
+    },
+    {
+      "cat": "FG%",
+      "full_name": "Malick Diouf",
+      "team": "UP",
+      "value": 58.72,
+      "fsa": true
+    },
+    {
+      "cat": "3P%",
+      "full_name": "Raven Cortez",
+      "team": "DLSU",
+      "value": 66.0
+    },
+    {
+      "cat": "FT%",
+      "full_name": "Rey Remogat",
+      "team": "UE",
+      "value": 88.0
+    },
+    {
+      "cat": "Turnovers per game",
+      "full_name": "Rey Remogat",
+      "team": "UE",
+      "value": 3.93
+    }
+  ]
+}

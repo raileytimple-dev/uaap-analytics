@@ -1,0 +1,959 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UAAP Season 89 MVP Race</title>
+  <style>
+:root {
+  --bg: #f5f4f0;
+  --card: #ffffff;
+  --text: #182331;
+  --muted: #526071;
+  --line: #dedfdc;
+  --navy: #131d2a;
+  --navy-soft: #253448;
+  --accent: #a74117;
+  --accent-soft: #ffede1;
+  --win: #15803d;
+  --loss: #b91c1c;
+  --team-highlight: var(--accent);
+  --team-ink: var(--accent);
+  --team-tint: var(--accent-soft);
+  --orange: #f97316;
+  --control: #eeeee9;
+  --shadow-sm: 0 1px 2px rgb(23 35 56 / 6%), 0 1px 1px rgb(23 35 56 / 4%);
+  --shadow-md: 0 6px 18px rgb(23 35 56 / 9%), 0 2px 4px rgb(23 35 56 / 5%);
+  --radius: 15px;
+  --ease: cubic-bezier(.2, .7, .3, 1);
+}
+
+* { box-sizing: border-box; }
+html { scroll-padding-top: 80px; -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 16px;
+  line-height: 1.5;
+  display: flex; flex-direction: column; min-height: 100vh;
+}
+body > .wrap { flex: 1 0 auto; width: 100%; }
+
+a { color: var(--accent); text-decoration: none; text-underline-offset: 3px; }
+a:hover { text-decoration: underline; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+#app:focus { outline: none; }
+
+.wrap { max-width: 1200px; margin: 0 auto; padding: 0 16px; }
+.muted { color: var(--muted); }
+.small { font-size: 12px; }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+.wrap { padding-block: 24px; }
+h1 { margin: 0 0 16px; font-size: clamp(24px, 4vw, 34px); line-height: 1.2; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-sm); }
+.mvp-trend { margin: 0 0 16px; padding: clamp(12px, 2.5vw, 24px); }
+.mvp-trend-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; margin-bottom: 16px; }
+.mvp-trend h3 { margin: 0 0 4px; font-size: clamp(19px, 3vw, 25px); letter-spacing: -.025em; }
+.mvp-trend-header p { margin: 0; }
+.mvp-trend-plot {
+  position: relative;
+  height: clamp(230px, 32vw, 340px);
+  background: #fbfbf8;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+.mvp-trend-plot canvas { display: block; width: 100%; height: 100%; cursor: crosshair; }
+.mvp-trend-empty {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  margin: 0;
+  padding: 8px 12px;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  text-align: center;
+}
+.mvp-trend-controls {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  margin: 12px 0;
+}
+.mvp-trend-controls label { font-weight: 650; }
+.mvp-trend-controls output { font-variant-numeric: tabular-nums; }
+.mvp-trend-controls input { min-width: 0; width: 100%; margin: 0; accent-color: var(--accent); }
+.mvp-trend-controls button, .mvp-trend-legend button {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  color: var(--text);
+  cursor: pointer;
+  font: inherit;
+}
+.mvp-trend-controls button { padding: 5px 10px; }
+.mvp-trend-header button {
+  min-height: 38px; padding: 6px 12px; border: 1px solid var(--accent);
+  border-radius: 8px; color: var(--accent); background: var(--accent-soft); font: inherit; font-weight: 700; cursor: pointer;
+}
+.mvp-trend-header button:hover { background: var(--accent); color: #fff; }
+.mvp-trend-legend {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 186px), 1fr));
+  gap: 8px;
+}
+.mvp-trend-legend button {
+  display: grid;
+  grid-template-columns: 14px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 8px;
+  min-height: 48px;
+  padding: 6px 8px;
+  text-align: left;
+}
+.mvp-trend-controls button:hover, .mvp-trend-legend button:hover { border-color: var(--accent); }
+.mvp-trend-swatch { height: 3px; border-radius: 3px; background: var(--series-color); }
+.mvp-trend-legend strong { display: block; font-size: .875rem; line-height: 1.25; }
+.mvp-trend-legend small { color: var(--muted); }
+.mvp-trend-legend button[aria-pressed="false"] { background: var(--bg); color: var(--muted); }
+.mvp-trend-legend button[aria-pressed="false"] .mvp-trend-swatch { opacity: .25; }
+.mvp-trend-value { font-weight: 700; font-variant-numeric: tabular-nums; }
+.mvp-trend [data-trend-summary] { margin: 12px 0 0; }
+
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>UAAP Season 89</h1>
+    <section class="card mvp-trend" id="mvp-trend" aria-labelledby="mvp-trend-title">
+    <div class="mvp-trend-header">
+      <div>
+        <h3 id="mvp-trend-title">MVP race over time</h3>
+        <p class="muted">Running Statistical Points averages for the current top 10 after each team game.</p>
+      </div>
+      <button type="button" data-trend-compare>Compare top two</button>
+    </div>
+    <div class="mvp-trend-plot">
+      <canvas aria-hidden="true"></canvas>
+      <p class="mvp-trend-empty" hidden>Select a player to show their trend.</p>
+    </div>
+    <div class="mvp-trend-controls">
+      <label for="mvp-trend-game">Team game <output id="mvp-trend-game-number" for="mvp-trend-game">14</output></label>
+      <input id="mvp-trend-game" type="range" min="1" max="14" value="14">
+      <button type="button" data-trend-reset>Show all</button>
+    </div>
+    <div class="mvp-trend-legend" role="group" aria-label="Show or hide a player line">
+      <button type="button" data-trend-player="0" aria-pressed="true" style="--series-color:#a41646">
+        <span class="mvp-trend-swatch" aria-hidden="true"></span>
+        <span><strong>Reinhard Jumamoy</strong><small>NU</small></span>
+        <span class="mvp-trend-value"></span>
+      </button><button type="button" data-trend-player="1" aria-pressed="true" style="--series-color:#1763c7">
+        <span class="mvp-trend-swatch" aria-hidden="true"></span>
+        <span><strong>Veejay Pre</strong><small>UP</small></span>
+        <span class="mvp-trend-value"></span>
+      </button><button type="button" data-trend-player="2" aria-pressed="true" style="--series-color:#007b72">
+        <span class="mvp-trend-swatch" aria-hidden="true"></span>
+        <span><strong>Mark Llemit</strong><small>UST</small></span>
+        <span class="mvp-trend-value"></span>
+      </button><button type="button" data-trend-player="3" aria-pressed="true" style="--series-color:#7948ae">
+        <span class="mvp-trend-swatch" aria-hidden="true"></span>
+        <span><strong>Amiel Acido</strong><small>UST</small></span>
+        <span class="mvp-trend-value"></span>
+      </button><button type="button" data-trend-player="4" aria-pressed="true" style="--series-color:#a35706">
+        <span class="mvp-trend-swatch" aria-hidden="true"></span>
+        <span><strong>Kirby Mongcopa</strong><small>FEU</small></span>
+        <span class="mvp-trend-value"></span>
+      </button><button type="button" data-trend-player="5" aria-pressed="true" style="--series-color:#ce3551">
+        <span class="mvp-trend-swatch" aria-hidden="true"></span>
+        <span><strong>Kieffer Alas</strong><small>ADMU</small></span>
+        <span class="mvp-trend-value"></span>
+      </button><button type="button" data-trend-player="6" aria-pressed="true" style="--series-color:#4c6b24">
+        <span class="mvp-trend-swatch" aria-hidden="true"></span>
+        <span><strong>PJ Palacielo</strong><small>NU</small></span>
+        <span class="mvp-trend-value"></span>
+      </button><button type="button" data-trend-player="7" aria-pressed="true" style="--series-color:#4c627b">
+        <span class="mvp-trend-swatch" aria-hidden="true"></span>
+        <span><strong>Jared Bahay</strong><small>ADMU</small></span>
+        <span class="mvp-trend-value"></span>
+      </button><button type="button" data-trend-player="8" aria-pressed="true" style="--series-color:#6655c4">
+        <span class="mvp-trend-swatch" aria-hidden="true"></span>
+        <span><strong>Kristoper Lagat</strong><small>UE</small></span>
+        <span class="mvp-trend-value"></span>
+      </button><button type="button" data-trend-player="9" aria-pressed="true" style="--series-color:#8c3e21">
+        <span class="mvp-trend-swatch" aria-hidden="true"></span>
+        <span><strong>Joaquin Tovera</strong><small>DLSU</small></span>
+        <span class="mvp-trend-value"></span>
+      </button>
+    </div>
+    <p class="small muted" data-trend-summary aria-live="polite"></p>
+  </section>
+  </main>
+
+  <script>
+    const players = [
+  {
+    "name": "Reinhard Jumamoy",
+    "points": [
+      {
+        "average": 62,
+        "game_sp": 62
+      },
+      {
+        "average": 62.5,
+        "game_sp": 63
+      },
+      {
+        "average": 68.67,
+        "game_sp": 81
+      },
+      {
+        "average": 66.25,
+        "game_sp": 59
+      },
+      {
+        "average": 67.8,
+        "game_sp": 74
+      },
+      {
+        "average": 72,
+        "game_sp": 93
+      },
+      {
+        "average": 72.71,
+        "game_sp": 77
+      },
+      {
+        "average": 71.12,
+        "game_sp": 60
+      },
+      {
+        "average": 70.56,
+        "game_sp": 66
+      },
+      {
+        "average": 67.7,
+        "game_sp": 42
+      },
+      {
+        "average": 71.18,
+        "game_sp": 106
+      },
+      {
+        "average": 71.92,
+        "game_sp": 80
+      },
+      {
+        "average": 70,
+        "game_sp": 47
+      },
+      {
+        "average": 68.29,
+        "game_sp": 46
+      }
+    ]
+  },
+  {
+    "name": "Veejay Pre",
+    "points": [
+      {
+        "average": 57,
+        "game_sp": 57
+      },
+      {
+        "average": 63.5,
+        "game_sp": 70
+      },
+      {
+        "average": 54,
+        "game_sp": 35
+      },
+      {
+        "average": 51.5,
+        "game_sp": 44
+      },
+      {
+        "average": 58.6,
+        "game_sp": 87
+      },
+      {
+        "average": 58.33,
+        "game_sp": 57
+      },
+      {
+        "average": 60.14,
+        "game_sp": 71
+      },
+      {
+        "average": 69.38,
+        "game_sp": 134
+      },
+      {
+        "average": 69.89,
+        "game_sp": 74
+      },
+      {
+        "average": 67.9,
+        "game_sp": 50
+      },
+      {
+        "average": 68,
+        "game_sp": 69
+      },
+      {
+        "average": 65.5,
+        "game_sp": 38
+      },
+      {
+        "average": 66.08,
+        "game_sp": 73
+      },
+      {
+        "average": 67.07,
+        "game_sp": 80
+      }
+    ]
+  },
+  {
+    "name": "Mark Llemit",
+    "points": [
+      {
+        "average": 60,
+        "game_sp": 60
+      },
+      {
+        "average": 57,
+        "game_sp": 54
+      },
+      {
+        "average": 67.33,
+        "game_sp": 88
+      },
+      {
+        "average": 54.5,
+        "game_sp": 16
+      },
+      {
+        "average": 59,
+        "game_sp": 77
+      },
+      {
+        "average": 66,
+        "game_sp": 101
+      },
+      {
+        "average": 66,
+        "game_sp": 66
+      },
+      {
+        "average": 66.5,
+        "game_sp": 70
+      },
+      {
+        "average": 67.44,
+        "game_sp": 75
+      },
+      {
+        "average": 65.1,
+        "game_sp": 44
+      },
+      {
+        "average": 64.91,
+        "game_sp": 63
+      },
+      {
+        "average": 65.5,
+        "game_sp": 72
+      },
+      {
+        "average": 66.08,
+        "game_sp": 73
+      },
+      {
+        "average": 66.07,
+        "game_sp": 66
+      }
+    ]
+  },
+  {
+    "name": "Amiel Acido",
+    "points": [
+      {
+        "average": 58,
+        "game_sp": 58
+      },
+      {
+        "average": 78.5,
+        "game_sp": 99
+      },
+      {
+        "average": 79.67,
+        "game_sp": 82
+      },
+      {
+        "average": 69.25,
+        "game_sp": 38
+      },
+      {
+        "average": 71.6,
+        "game_sp": 81
+      },
+      {
+        "average": 67.67,
+        "game_sp": 48
+      },
+      {
+        "average": 68.71,
+        "game_sp": 75
+      },
+      {
+        "average": 64.75,
+        "game_sp": 37
+      },
+      {
+        "average": 64.44,
+        "game_sp": 62
+      },
+      {
+        "average": 62.7,
+        "game_sp": 47
+      },
+      {
+        "average": 63.82,
+        "game_sp": 75
+      },
+      {
+        "average": 66.83,
+        "game_sp": 100
+      },
+      {
+        "average": 68.54,
+        "game_sp": 89
+      },
+      {
+        "average": 66,
+        "game_sp": 33
+      }
+    ]
+  },
+  {
+    "name": "Kirby Mongcopa",
+    "points": [
+      {
+        "average": 28,
+        "game_sp": 28
+      },
+      {
+        "average": 61,
+        "game_sp": 94
+      },
+      {
+        "average": 66.33,
+        "game_sp": 77
+      },
+      {
+        "average": 71.25,
+        "game_sp": 86
+      },
+      {
+        "average": 76.8,
+        "game_sp": 99
+      },
+      {
+        "average": 70.17,
+        "game_sp": 37
+      },
+      {
+        "average": 65,
+        "game_sp": 34
+      },
+      {
+        "average": 63,
+        "game_sp": 49
+      },
+      {
+        "average": 64.22,
+        "game_sp": 74
+      },
+      {
+        "average": 63.8,
+        "game_sp": 60
+      },
+      {
+        "average": 62.27,
+        "game_sp": 47
+      },
+      {
+        "average": 63.33,
+        "game_sp": 75
+      },
+      {
+        "average": 63.77,
+        "game_sp": 69
+      },
+      {
+        "average": 63.36,
+        "game_sp": 58
+      }
+    ]
+  },
+  {
+    "name": "Kieffer Alas",
+    "points": [
+      {
+        "average": 74,
+        "game_sp": 74
+      },
+      {
+        "average": 55.5,
+        "game_sp": 37
+      },
+      {
+        "average": 55,
+        "game_sp": 54
+      },
+      {
+        "average": 63.25,
+        "game_sp": 88
+      },
+      {
+        "average": 56.2,
+        "game_sp": 28
+      },
+      {
+        "average": 58.17,
+        "game_sp": 68
+      },
+      {
+        "average": 59.14,
+        "game_sp": 65
+      },
+      {
+        "average": 60.5,
+        "game_sp": 70
+      },
+      {
+        "average": 62.89,
+        "game_sp": 82
+      },
+      {
+        "average": 62.7,
+        "game_sp": 61
+      },
+      {
+        "average": 61.55,
+        "game_sp": 50
+      },
+      {
+        "average": 60.5,
+        "game_sp": 49
+      },
+      {
+        "average": 60.5,
+        "game_sp": null
+      },
+      {
+        "average": 62.31,
+        "game_sp": 84
+      }
+    ]
+  },
+  {
+    "name": "PJ Palacielo",
+    "points": [
+      {
+        "average": 61,
+        "game_sp": 61
+      },
+      {
+        "average": 67.5,
+        "game_sp": 74
+      },
+      {
+        "average": 63.67,
+        "game_sp": 56
+      },
+      {
+        "average": 59.25,
+        "game_sp": 46
+      },
+      {
+        "average": 66,
+        "game_sp": 93
+      },
+      {
+        "average": 67,
+        "game_sp": 72
+      },
+      {
+        "average": 66.29,
+        "game_sp": 62
+      },
+      {
+        "average": 64.38,
+        "game_sp": 51
+      },
+      {
+        "average": 63.67,
+        "game_sp": 58
+      },
+      {
+        "average": 62.6,
+        "game_sp": 53
+      },
+      {
+        "average": 63.36,
+        "game_sp": 71
+      },
+      {
+        "average": 64.92,
+        "game_sp": 82
+      },
+      {
+        "average": 64.15,
+        "game_sp": 55
+      },
+      {
+        "average": 61.79,
+        "game_sp": 31
+      }
+    ]
+  },
+  {
+    "name": "Jared Bahay",
+    "points": [
+      {
+        "average": 64,
+        "game_sp": 64
+      },
+      {
+        "average": 59.5,
+        "game_sp": 55
+      },
+      {
+        "average": 66.33,
+        "game_sp": 80
+      },
+      {
+        "average": 65.25,
+        "game_sp": 62
+      },
+      {
+        "average": 62,
+        "game_sp": 49
+      },
+      {
+        "average": 63.33,
+        "game_sp": 70
+      },
+      {
+        "average": 58.14,
+        "game_sp": 27
+      },
+      {
+        "average": 58.88,
+        "game_sp": 64
+      },
+      {
+        "average": 59,
+        "game_sp": 60
+      },
+      {
+        "average": 61.1,
+        "game_sp": 80
+      },
+      {
+        "average": 60.73,
+        "game_sp": 57
+      },
+      {
+        "average": 58,
+        "game_sp": 28
+      },
+      {
+        "average": 59.85,
+        "game_sp": 82
+      },
+      {
+        "average": 59.64,
+        "game_sp": 57
+      }
+    ]
+  },
+  {
+    "name": "Kristoper Lagat",
+    "points": [
+      {
+        "average": 42,
+        "game_sp": 42
+      },
+      {
+        "average": 37.5,
+        "game_sp": 33
+      },
+      {
+        "average": 41.33,
+        "game_sp": 49
+      },
+      {
+        "average": 42,
+        "game_sp": 44
+      },
+      {
+        "average": 50,
+        "game_sp": 82
+      },
+      {
+        "average": 52,
+        "game_sp": 62
+      },
+      {
+        "average": 55.14,
+        "game_sp": 74
+      },
+      {
+        "average": 57.5,
+        "game_sp": 74
+      },
+      {
+        "average": 56.67,
+        "game_sp": 50
+      },
+      {
+        "average": 58.2,
+        "game_sp": 72
+      },
+      {
+        "average": 58.09,
+        "game_sp": 57
+      },
+      {
+        "average": 58.58,
+        "game_sp": 64
+      },
+      {
+        "average": 59,
+        "game_sp": 64
+      },
+      {
+        "average": 58.71,
+        "game_sp": 55
+      }
+    ]
+  },
+  {
+    "name": "Joaquin Tovera",
+    "points": [
+      {
+        "average": 76,
+        "game_sp": 76
+      },
+      {
+        "average": 49.5,
+        "game_sp": 23
+      },
+      {
+        "average": 42.67,
+        "game_sp": 29
+      },
+      {
+        "average": 43.75,
+        "game_sp": 47
+      },
+      {
+        "average": 48.4,
+        "game_sp": 67
+      },
+      {
+        "average": 44,
+        "game_sp": 22
+      },
+      {
+        "average": 40.43,
+        "game_sp": 19
+      },
+      {
+        "average": 44.5,
+        "game_sp": 73
+      },
+      {
+        "average": 51.22,
+        "game_sp": 105
+      },
+      {
+        "average": 55.6,
+        "game_sp": 95
+      },
+      {
+        "average": 53.55,
+        "game_sp": 33
+      },
+      {
+        "average": 53.42,
+        "game_sp": 52
+      },
+      {
+        "average": 54.08,
+        "game_sp": 62
+      },
+      {
+        "average": 56.21,
+        "game_sp": 84
+      }
+    ]
+  }
+];
+    const MVP_TREND_COLORS = ["#a41646","#1763c7","#007b72","#7948ae","#a35706","#ce3551","#4c6b24","#4c627b","#6655c4","#8c3e21"];
+
+function bindMvpTrend() {
+  const panel = document.getElementById("mvp-trend");
+  if (!panel) return;
+
+  const series = players.map((player) => player.points);
+  const visible = new Set(players.map((_, i) => i));
+  const plot = panel.querySelector(".mvp-trend-plot");
+  const canvas = plot.querySelector("canvas");
+  const ctx = canvas.getContext("2d");
+  const slider = panel.querySelector("input");
+  const output = panel.querySelector("output");
+  const summary = panel.querySelector("[data-trend-summary]");
+  const empty = panel.querySelector(".mvp-trend-empty");
+  const buttons = [...panel.querySelectorAll("[data-trend-player]")];
+  const latest = Number(slider.max);
+  const inset = { left: 46, right: 14, top: 14, bottom: 44 };
+  const values = series.flat().filter(Boolean).map((point) => point.average);
+  const step = Math.max(5, Math.ceil((Math.max(...values) - Math.min(...values)) / 30) * 5);
+  const low = Math.floor(Math.min(...values) / step) * step;
+  const high = Math.max(low + step, Math.ceil(Math.max(...values) / step) * step);
+  let selected = latest;
+
+  function draw() {
+    if (!ctx) return;
+    const { width, height } = canvas.getBoundingClientRect();
+    if (width <= inset.left + inset.right || height <= inset.top + inset.bottom) return;
+    const dpr = window.devicePixelRatio || 1;
+    canvas.width = Math.round(width * dpr);
+    canvas.height = Math.round(height * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    const w = width - inset.left - inset.right;
+    const h = height - inset.top - inset.bottom;
+    const x = (game) => inset.left + w * (latest === 1 ? 0.5 : (game - 1) / (latest - 1));
+    const y = (average) => inset.top + h * (high - average) / (high - low);
+    const theme = getComputedStyle(panel);
+    const grid = theme.getPropertyValue("--line").trim();
+    const muted = theme.getPropertyValue("--muted").trim();
+
+    ctx.font = "12px system-ui";
+    ctx.textAlign = "right";
+    ctx.textBaseline = "middle";
+    for (let tick = low; tick <= high; tick += step) {
+      const yy = y(tick);
+      ctx.fillStyle = muted;
+      ctx.fillText(tick, inset.left - 8, yy);
+      ctx.strokeStyle = grid;
+      ctx.beginPath();
+      ctx.moveTo(inset.left, yy);
+      ctx.lineTo(width - inset.right, yy);
+      ctx.stroke();
+    }
+    ctx.textAlign = "center";
+    ctx.fillStyle = muted;
+    const tickEvery = Math.max(1, Math.ceil((latest - 1) / Math.max(1, Math.floor(w / 30))));
+    for (let game = 1; game <= latest; game++) {
+      if (game === latest || ((game - 1) % tickEvery === 0 && latest - game >= tickEvery)) {
+        ctx.fillText(game, x(game), height - 30);
+      }
+    }
+    ctx.fillText("Team game", inset.left + w / 2, height - 10);
+    ctx.save();
+    ctx.translate(10, inset.top + h / 2);
+    ctx.rotate(-Math.PI / 2);
+    ctx.fillText("SP per game", 0, 0);
+    ctx.restore();
+
+    ctx.strokeStyle = muted;
+    ctx.setLineDash([3, 4]);
+    ctx.beginPath();
+    ctx.moveTo(x(selected), inset.top);
+    ctx.lineTo(x(selected), inset.top + h);
+    ctx.stroke();
+    ctx.setLineDash([]);
+
+    for (const [i, points] of series.entries()) {
+      if (!visible.has(i)) continue;
+      ctx.strokeStyle = ctx.fillStyle = MVP_TREND_COLORS[i];
+      ctx.lineWidth = i < 2 ? 2.6 : 1.8;
+      ctx.lineJoin = "round";
+      ctx.beginPath();
+      points.forEach((point, j) => {
+        if (!point) return;
+        ctx.lineTo(x(j + 1), y(point.average));
+      });
+      ctx.stroke();
+      const point = points[selected - 1];
+      if (point) {
+        ctx.beginPath();
+        ctx.arc(x(selected), y(point.average), 4, 0, 2 * Math.PI);
+        ctx.fill();
+      }
+    }
+  }
+
+  function selectGame(game) {
+    selected = game;
+    slider.value = output.value = String(game);
+    const points = series.map((track) => track[game - 1]);
+    buttons.forEach((button, i) => {
+      const point = points[i];
+      button.setAttribute("aria-pressed", String(visible.has(i)));
+      const label = button.querySelector(".mvp-trend-value");
+      label.textContent = point ? point.average.toFixed(2) : "—";
+      const detail = point ? (point.game_sp === null ? "Sat out" : `${point.game_sp} SP that game`) : "No average yet";
+      button.title = detail;
+      button.setAttribute("aria-label", `${players[i].name}, ${point ? `${label.textContent} SP per game, ` : ""}${detail}`);
+    });
+    const leader = [...visible].filter((i) => points[i])
+      .sort((a, b) => points[b].average - points[a].average)[0];
+    summary.textContent = leader === undefined ? "" :
+      `After team game ${game}, ${players[leader].name} leads the players shown at ${points[leader].average.toFixed(2)} SP per game.`;
+    empty.hidden = visible.size > 0;
+    draw();
+  }
+
+  slider.addEventListener("input", () => selectGame(Number(slider.value)));
+  canvas.addEventListener("pointerdown", (event) => {
+    const { left, width } = canvas.getBoundingClientRect();
+    const fraction = (event.clientX - left - inset.left) / (width - inset.left - inset.right);
+    selectGame(Math.max(1, Math.min(latest, 1 + Math.round(fraction * (latest - 1)))));
+  });
+  buttons.forEach((button, i) => button.addEventListener("click", () => {
+    if (visible.has(i)) visible.delete(i);
+    else visible.add(i);
+    selectGame(selected);
+  }));
+  panel.querySelector("[data-trend-reset]").addEventListener("click", () => {
+    players.forEach((_, i) => visible.add(i));
+    selectGame(selected);
+  });
+  panel.querySelector("[data-trend-compare]")?.addEventListener("click", () => {
+    visible.clear();
+    visible.add(0).add(1);
+    selectGame(selected);
+  });
+  const resize = new ResizeObserver(draw);
+  resize.observe(plot);
+  selectGame(latest);
+}
+
+    bindMvpTrend();
+  </script>
+</body>
+</html>

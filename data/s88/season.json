@@ -1,0 +1,87 @@
+{
+  "complete": true,
+  "awards": {
+    "mvp": {
+      "player": "J. Pasaol",
+      "team": "FEU",
+      "full_name": "Janrey Pasaol"
+    },
+    "roy": {
+      "player": "C. Akowe",
+      "team": "UST",
+      "full_name": "Collins Akowe"
+    },
+    "finals_mvp": {
+      "player": "M. Phillips",
+      "team": "DLSU",
+      "full_name": "Mike Phillips"
+    }
+  },
+  "player_of_the_week_source": "https://en.wikipedia.org/wiki/UAAP_Season_88_basketball_tournaments",
+  "player_of_the_week": [
+    {
+      "week": "Week 1",
+      "dates": "September 20–28",
+      "start": "2025-09-20",
+      "end": "2025-09-28",
+      "full_name": "Collins Akowe",
+      "team": "UST"
+    },
+    {
+      "week": "Week 2",
+      "dates": "October 1–5",
+      "start": "2025-10-01",
+      "end": "2025-10-05",
+      "full_name": "Mohamed Konateh",
+      "team": "FEU"
+    },
+    {
+      "week": "Week 3",
+      "dates": "October 8–12",
+      "start": "2025-10-08",
+      "end": "2025-10-12",
+      "full_name": "Gelo Crisostomo",
+      "team": "UST"
+    },
+    {
+      "week": "Week 4",
+      "dates": "October 15–19",
+      "start": "2025-10-15",
+      "end": "2025-10-19",
+      "full_name": "Jacob Cortez",
+      "team": "DLSU"
+    },
+    {
+      "week": "Week 5",
+      "dates": "October 22–26",
+      "start": "2025-10-22",
+      "end": "2025-10-26",
+      "full_name": "Jake Figueroa",
+      "team": "NU"
+    },
+    {
+      "week": "Week 6",
+      "dates": "October 29–November 2",
+      "start": "2025-10-29",
+      "end": "2025-11-02",
+      "full_name": "Kirby Mongcopa",
+      "team": "FEU"
+    },
+    {
+      "week": "Week 7",
+      "dates": "November 5–16",
+      "start": "2025-11-05",
+      "end": "2025-11-16",
+      "full_name": "Jake Figueroa",
+      "team": "NU"
+    },
+    {
+      "week": "Week 8",
+      "dates": "November 19–26",
+      "start": "2025-11-19",
+      "end": "2025-11-26",
+      "full_name": "Jacob Cortez",
+      "team": "DLSU"
+    }
+  ]
+}

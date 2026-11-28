@@ -1,0 +1,69 @@
+{
+  "player_of_the_week_source": "https://en.wikipedia.org/wiki/UAAP_Season_89_basketball_tournaments",
+  "player_of_the_week": [
+    {
+      "week": "Week 1",
+      "dates": "September 13–19",
+      "start": "2026-09-13",
+      "end": "2026-09-19",
+      "full_name": "Francis Nnoruka",
+      "team": "UP"
+    },
+    {
+      "week": "Week 2",
+      "dates": "September 26–October 4",
+      "start": "2026-09-26",
+      "end": "2026-10-04",
+      "full_name": "Kirby Mongcopa",
+      "team": "FEU"
+    },
+    {
+      "week": "Week 3",
+      "dates": "October 7–12",
+      "start": "2026-10-07",
+      "end": "2026-10-12",
+      "full_name": "Reinhard Jumamoy",
+      "team": "NU"
+    },
+    {
+      "week": "Week 4",
+      "dates": "October 14–18",
+      "start": "2026-10-14",
+      "end": "2026-10-18",
+      "full_name": "Mark Llemit",
+      "team": "UST"
+    },
+    {
+      "week": "Week 5",
+      "dates": "October 21–25",
+      "start": "2026-10-21",
+      "end": "2026-10-25",
+      "full_name": "JC Macalalag",
+      "team": "DLSU"
+    },
+    {
+      "week": "Week 6",
+      "dates": "October 28–31",
+      "start": "2026-10-28",
+      "end": "2026-10-31",
+      "full_name": "Joaquin Tovera",
+      "team": "DLSU"
+    },
+    {
+      "week": "Week 7",
+      "dates": "November 4–8",
+      "start": "2026-11-04",
+      "end": "2026-11-08",
+      "full_name": "Toper Lagat",
+      "team": "UE"
+    },
+    {
+      "week": "Week 8",
+      "dates": "November 11–15",
+      "start": "2026-11-11",
+      "end": "2026-11-15",
+      "full_name": "Amiel Acido",
+      "team": "UST"
+    }
+  ]
+}

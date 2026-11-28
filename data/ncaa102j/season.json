@@ -1,0 +1,165 @@
+{
+  "rounds": [
+    13
+  ],
+  "elim_label": "Group Stage",
+  "playoff_label": "Playoffs",
+  "sources": [
+    "https://en.wikipedia.org/wiki/NCAA_Season_102_basketball_tournaments"
+  ],
+  "groups": {
+    "A": [
+      "JRU",
+      "CSB",
+      "MU",
+      "SBU",
+      "LPU"
+    ],
+    "B": [
+      "UPHSD",
+      "EAC",
+      "CSJL",
+      "AU",
+      "SSCR"
+    ]
+  },
+  "playoffs": {
+    "final": "f",
+    "rounds": [
+      {
+        "name": "Play-in",
+        "note": "Nos. 4 and 5 in each group · No. 4 is twice-to-beat",
+        "series": [
+          {
+            "id": "pa",
+            "teams": [
+              "SBU",
+              "LPU"
+            ],
+            "seeds": [
+              "A4",
+              "A5"
+            ],
+            "rule": "ttb"
+          },
+          {
+            "id": "pb",
+            "teams": [
+              "AU",
+              "SSCR"
+            ],
+            "seeds": [
+              "B4",
+              "B5"
+            ],
+            "rule": "ttb"
+          }
+        ]
+      },
+      {
+        "name": "Quarterfinals",
+        "note": "Top two in each group are twice-to-beat",
+        "series": [
+          {
+            "id": "q1",
+            "teams": [
+              "JRU",
+              "W:pb"
+            ],
+            "seeds": [
+              "A1",
+              "B4"
+            ],
+            "rule": "ttb"
+          },
+          {
+            "id": "q2",
+            "teams": [
+              "UPHSD",
+              "W:pa"
+            ],
+            "seeds": [
+              "B1",
+              "A4"
+            ],
+            "rule": "ttb"
+          },
+          {
+            "id": "q3",
+            "teams": [
+              "CSB",
+              "CSJL"
+            ],
+            "seeds": [
+              "A2",
+              "B3"
+            ],
+            "rule": "ttb"
+          },
+          {
+            "id": "q4",
+            "teams": [
+              "EAC",
+              "MU"
+            ],
+            "seeds": [
+              "B2",
+              "A3"
+            ],
+            "rule": "ttb"
+          }
+        ]
+      },
+      {
+        "name": "Semifinals",
+        "note": "Best-of-three",
+        "series": [
+          {
+            "id": "s1",
+            "teams": [
+              "W:q1",
+              "W:q4"
+            ],
+            "rule": "bo3"
+          },
+          {
+            "id": "s2",
+            "teams": [
+              "W:q2",
+              "W:q3"
+            ],
+            "rule": "bo3"
+          }
+        ]
+      },
+      {
+        "name": "Third place",
+        "note": "Semifinal losers · one game",
+        "series": [
+          {
+            "id": "third",
+            "teams": [
+              "L:s1",
+              "L:s2"
+            ],
+            "rule": "single"
+          }
+        ]
+      },
+      {
+        "name": "Finals",
+        "note": "Best-of-three",
+        "series": [
+          {
+            "id": "f",
+            "teams": [
+              "W:s1",
+              "W:s2"
+            ],
+            "rule": "bo3"
+          }
+        ]
+      }
+    ]
+  }
+}

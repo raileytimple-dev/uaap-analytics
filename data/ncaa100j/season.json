@@ -1,0 +1,162 @@
+{
+  "rounds": [
+    9
+  ],
+  "elim_label": "Elimination Round",
+  "playoff_label": "Final Four",
+  "sources": [
+    "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments"
+  ],
+  "playoffs": {
+    "final": "f",
+    "rounds": [
+      {
+        "name": "Semifinals",
+        "note": "Top two seeds are twice-to-beat",
+        "series": [
+          {
+            "id": "sf1",
+            "teams": [
+              "UPHSD",
+              "SBU"
+            ],
+            "seeds": [
+              "1",
+              "4"
+            ],
+            "rule": "ttb"
+          },
+          {
+            "id": "sf2",
+            "teams": [
+              "CSJL",
+              "CSB"
+            ],
+            "seeds": [
+              "2",
+              "3"
+            ],
+            "rule": "ttb"
+          }
+        ]
+      },
+      {
+        "name": "Third place",
+        "note": "Semifinal losers · one game",
+        "series": [
+          {
+            "id": "third",
+            "teams": [
+              "L:sf1",
+              "L:sf2"
+            ],
+            "rule": "single"
+          }
+        ]
+      },
+      {
+        "name": "Finals",
+        "note": "Best-of-three",
+        "series": [
+          {
+            "id": "f",
+            "teams": [
+              "W:sf1",
+              "W:sf2"
+            ],
+            "rule": "bo3"
+          }
+        ]
+      }
+    ]
+  },
+  "awards": {
+    "mvp": {
+      "full_name": "Lebron Jhames Daep",
+      "team": "UPHSD"
+    },
+    "roy": {
+      "full_name": "Allan Laurenaria",
+      "team": "MU"
+    },
+    "finals_mvp": {
+      "full_name": "Lebron Jhames Daep",
+      "team": "UPHSD"
+    },
+    "dpoy": {
+      "full_name": "Sean Franco",
+      "team": "AU"
+    },
+    "mip": {
+      "full_name": "Jericho Cristino",
+      "team": "UPHSD"
+    },
+    "mythical": [
+      {
+        "full_name": "Lebron Jhames Daep",
+        "team": "UPHSD"
+      },
+      {
+        "full_name": "Jan Roluna",
+        "team": "UPHSD"
+      },
+      {
+        "full_name": "Jhuniel dela Rama",
+        "team": "CSJL"
+      },
+      {
+        "full_name": "EJ Castillo",
+        "team": "EAC"
+      },
+      {
+        "full_name": "Sanlea Penaverde",
+        "team": "SSCR"
+      }
+    ],
+    "all_defensive": [
+      {
+        "full_name": "Sean Franco",
+        "team": "AU"
+      },
+      {
+        "full_name": "Lebron Jhames Daep",
+        "team": "UPHSD"
+      },
+      {
+        "full_name": "Sanlea Penaverde",
+        "team": "SSCR"
+      },
+      {
+        "full_name": "Jhuniel dela Rama",
+        "team": "CSJL"
+      },
+      {
+        "full_name": "Allan Laurenaria",
+        "team": "MU"
+      }
+    ]
+  },
+  "sp_leaders": [
+    {
+      "full_name": "Lebron Jhames Daep",
+      "team": "UPHSD",
+      "value": 51.88
+    },
+    {
+      "full_name": "Sanlea Penaverde",
+      "team": "SSCR",
+      "value": 47.44
+    },
+    {
+      "full_name": "Jan Roluna",
+      "team": "UPHSD",
+      "value": 46.44
+    },
+    {
+      "full_name": "Jhuniel dela Rama",
+      "team": "CSJL",
+      "value": 45.44
+    }
+  ],
+  "sp_leaders_note": "Official elimination-round PAVs as reported by GMA News (EJ Castillo's wasn't published)"
+}

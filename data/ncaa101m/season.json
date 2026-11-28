@@ -1,0 +1,299 @@
+{
+  "rounds": [
+    13
+  ],
+  "elim_label": "Group Stage",
+  "playoff_label": "Playoffs",
+  "sources": [
+    "https://en.wikipedia.org/wiki/NCAA_Season_101_basketball_tournaments"
+  ],
+  "groups": {
+    "A": [
+      "UPHSD",
+      "AU",
+      "MU",
+      "LPU",
+      "SSCR"
+    ],
+    "B": [
+      "SBU",
+      "CSB",
+      "CSJL",
+      "JRU",
+      "EAC"
+    ]
+  },
+  "playoffs": {
+    "final": "f",
+    "rounds": [
+      {
+        "name": "Play-in",
+        "note": "Nos. 4 and 5 in each group · one game",
+        "series": [
+          {
+            "id": "pa",
+            "teams": [
+              "LPU",
+              "SSCR"
+            ],
+            "seeds": [
+              "A4",
+              "A5"
+            ],
+            "rule": "single"
+          },
+          {
+            "id": "pb",
+            "teams": [
+              "JRU",
+              "EAC"
+            ],
+            "seeds": [
+              "B4",
+              "B5"
+            ],
+            "rule": "single"
+          }
+        ]
+      },
+      {
+        "name": "Quarterfinals",
+        "note": "Top two in each group are twice-to-beat",
+        "series": [
+          {
+            "id": "q1",
+            "teams": [
+              "UPHSD",
+              "W:pb"
+            ],
+            "seeds": [
+              "A1",
+              "B4"
+            ],
+            "rule": "ttb"
+          },
+          {
+            "id": "q2",
+            "teams": [
+              "SBU",
+              "W:pa"
+            ],
+            "seeds": [
+              "B1",
+              "A4"
+            ],
+            "rule": "ttb"
+          },
+          {
+            "id": "q3",
+            "teams": [
+              "AU",
+              "CSJL"
+            ],
+            "seeds": [
+              "A2",
+              "B3"
+            ],
+            "rule": "ttb"
+          },
+          {
+            "id": "q4",
+            "teams": [
+              "CSB",
+              "MU"
+            ],
+            "seeds": [
+              "B2",
+              "A3"
+            ],
+            "rule": "ttb"
+          }
+        ]
+      },
+      {
+        "name": "Semifinals",
+        "note": "Best-of-three",
+        "series": [
+          {
+            "id": "s1",
+            "teams": [
+              "W:q1",
+              "W:q3"
+            ],
+            "rule": "bo3"
+          },
+          {
+            "id": "s2",
+            "teams": [
+              "W:q2",
+              "W:q4"
+            ],
+            "rule": "bo3"
+          }
+        ]
+      },
+      {
+        "name": "Third place",
+        "note": "Semifinal losers · one game",
+        "series": [
+          {
+            "id": "third",
+            "teams": [
+              "L:s1",
+              "L:s2"
+            ],
+            "rule": "single"
+          }
+        ]
+      },
+      {
+        "name": "Finals",
+        "note": "Best-of-three",
+        "series": [
+          {
+            "id": "f",
+            "teams": [
+              "W:s1",
+              "W:s2"
+            ],
+            "rule": "bo3"
+          }
+        ]
+      }
+    ]
+  },
+  "awards": {
+    "mvp": {
+      "full_name": "Allen Liwag",
+      "team": "CSB"
+    },
+    "roy": {
+      "full_name": "Jonathan Manalili",
+      "team": "CSJL"
+    },
+    "foy": {
+      "full_name": "Jonathan Manalili",
+      "team": "CSJL"
+    },
+    "finals_mvp": {
+      "full_name": "Bryan Sajonia",
+      "team": "SBU"
+    },
+    "dpoy": {
+      "full_name": "Jhuniel dela Rama",
+      "team": "SSCR"
+    },
+    "mip": {
+      "full_name": "Renzo Abiera",
+      "team": "AU"
+    },
+    "mythical": [
+      {
+        "full_name": "Allen Liwag",
+        "team": "CSB"
+      },
+      {
+        "full_name": "Kevin Santos",
+        "team": "CSJL"
+      },
+      {
+        "full_name": "Jonathan Manalili",
+        "team": "CSJL"
+      },
+      {
+        "full_name": "Agjanti Miller",
+        "team": "SBU"
+      },
+      {
+        "full_name": "Jhuniel dela Rama",
+        "team": "SSCR"
+      }
+    ],
+    "all_defensive": [
+      {
+        "full_name": "Jhuniel dela Rama",
+        "team": "SSCR"
+      },
+      {
+        "full_name": "Kevin Santos",
+        "team": "CSJL"
+      },
+      {
+        "full_name": "Cyrus Nitura",
+        "team": "MU"
+      },
+      {
+        "full_name": "Ivan Panapanaan",
+        "team": "JRU"
+      },
+      {
+        "full_name": "Allen Liwag",
+        "team": "CSB"
+      }
+    ]
+  },
+  "sp_leaders": [
+    {
+      "full_name": "Allen Liwag",
+      "team": "CSB",
+      "value": 49.0
+    },
+    {
+      "full_name": "Jonathan Manalili",
+      "team": "CSJL",
+      "value": 46.23
+    }
+  ],
+  "sp_leaders_note": "Official group-stage PAVs reported with the awards (the full ladder wasn't published)",
+  "player_of_the_week_source": "https://en.wikipedia.org/wiki/NCAA_Season_101_basketball_tournaments#Players_of_the_Week",
+  "player_of_the_week": [
+    {
+      "week": "Weeks 1–2",
+      "dates": "October 1–12",
+      "start": "2025-10-01",
+      "end": "2025-10-12",
+      "full_name": "Patrick Sleat",
+      "team": "UPHSD"
+    },
+    {
+      "week": "Week 3",
+      "dates": "October 14–19",
+      "start": "2025-10-14",
+      "end": "2025-10-19",
+      "full_name": "T-Mc Ongotan",
+      "team": "AU"
+    },
+    {
+      "week": "Week 4",
+      "dates": "October 21–26",
+      "start": "2025-10-21",
+      "end": "2025-10-26",
+      "full_name": "Jonathan Manalili",
+      "team": "CSJL"
+    },
+    {
+      "week": "Weeks 5–6",
+      "dates": "October 28–November 8",
+      "start": "2025-10-28",
+      "end": "2025-11-08",
+      "full_name": "Jhuniel dela Rama",
+      "team": "SSCR"
+    },
+    {
+      "week": "Week 7",
+      "dates": "November 12–16",
+      "start": "2025-11-12",
+      "end": "2025-11-16",
+      "full_name": "T-Mc Ongotan",
+      "team": "AU"
+    },
+    {
+      "week": "Week 8",
+      "dates": "November 18–23",
+      "start": "2025-11-18",
+      "end": "2025-11-23",
+      "full_name": "T-Mc Ongotan",
+      "team": "AU"
+    }
+  ]
+}

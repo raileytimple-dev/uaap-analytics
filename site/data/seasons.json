@@ -1,0 +1,134 @@
+[
+ {
+  "season": "89",
+  "number": 89,
+  "league": "UAAP",
+  "division": "Men's",
+  "label": "Season 89",
+  "file": "s89.json",
+  "complete": false,
+  "limited": false,
+  "champion": null
+ },
+ {
+  "season": "88",
+  "number": 88,
+  "league": "UAAP",
+  "division": "Men's",
+  "label": "Season 88",
+  "file": "s88.json",
+  "complete": true,
+  "limited": false,
+  "champion": "DLSU"
+ },
+ {
+  "season": "87",
+  "number": 87,
+  "league": "UAAP",
+  "division": "Men's",
+  "label": "Season 87",
+  "file": "s87.json",
+  "complete": true,
+  "limited": false,
+  "champion": "UP"
+ },
+ {
+  "season": "86",
+  "number": 86,
+  "league": "UAAP",
+  "division": "Men's",
+  "label": "Season 86",
+  "file": "s86.json",
+  "complete": true,
+  "limited": true,
+  "champion": "DLSU"
+ },
+ {
+  "season": "85",
+  "number": 85,
+  "league": "UAAP",
+  "division": "Men's",
+  "label": "Season 85",
+  "file": "s85.json",
+  "complete": true,
+  "limited": true,
+  "champion": "ADMU"
+ },
+ {
+  "season": "84",
+  "number": 84,
+  "league": "UAAP",
+  "division": "Men's",
+  "label": "Season 84",
+  "file": "s84.json",
+  "complete": true,
+  "limited": true,
+  "champion": "UP"
+ },
+ {
+  "season": "ncaa102m",
+  "number": 102,
+  "league": "NCAA",
+  "division": "Men's",
+  "label": "Season 102",
+  "file": "ncaa102m.json",
+  "complete": false,
+  "limited": false,
+  "champion": null
+ },
+ {
+  "season": "ncaa101m",
+  "number": 101,
+  "league": "NCAA",
+  "division": "Men's",
+  "label": "Season 101",
+  "file": "ncaa101m.json",
+  "complete": true,
+  "limited": false,
+  "champion": "SBU"
+ },
+ {
+  "season": "ncaa100m",
+  "number": 100,
+  "league": "NCAA",
+  "division": "Men's",
+  "label": "Season 100",
+  "file": "ncaa100m.json",
+  "complete": true,
+  "limited": false,
+  "champion": "MU"
+ },
+ {
+  "season": "ncaa102j",
+  "number": 102,
+  "league": "NCAA",
+  "division": "Juniors'",
+  "label": "Season 102",
+  "file": "ncaa102j.json",
+  "complete": false,
+  "limited": false,
+  "champion": null
+ },
+ {
+  "season": "ncaa101j",
+  "number": 101,
+  "league": "NCAA",
+  "division": "Juniors'",
+  "label": "Season 101",
+  "file": "ncaa101j.json",
+  "complete": true,
+  "limited": false,
+  "champion": "CSJL"
+ },
+ {
+  "season": "ncaa100j",
+  "number": 100,
+  "league": "NCAA",
+  "division": "Juniors'",
+  "label": "Season 100",
+  "file": "ncaa100j.json",
+  "complete": true,
+  "limited": false,
+  "champion": "UPHSD"
+ }
+]

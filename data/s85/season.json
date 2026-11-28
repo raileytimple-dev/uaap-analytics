@@ -1,0 +1,212 @@
+{
+  "complete": true,
+  "limited": true,
+  "sources": [
+    "https://en.wikipedia.org/wiki/UAAP_Season_85_basketball_tournaments",
+    "https://pbaannual1998.neocities.org/uaap/seniors/season/2022/2022season85"
+  ],
+  "note": "Game dates come from the team pages that exist (FEU, UE and UST); other elimination games show no date.",
+  "fsa": [
+    {
+      "full_name": "Lenda Douanga",
+      "team": "ADU",
+      "fsa": true
+    },
+    {
+      "full_name": "Bright Nwankwo",
+      "team": "DLSU",
+      "fsa": true
+    },
+    {
+      "full_name": "Patrick Tchuente",
+      "team": "FEU",
+      "fsa": true
+    },
+    {
+      "full_name": "Omar John",
+      "team": "NU",
+      "fsa": true
+    },
+    {
+      "full_name": "Malick Diouf",
+      "team": "UP",
+      "fsa": true
+    },
+    {
+      "full_name": "Adama Faye",
+      "team": "UST",
+      "fsa": true
+    }
+  ],
+  "fsa_note": "Ange Kouame (Ateneo) played as a naturalized Filipino.",
+  "awards": {
+    "mvp": {
+      "full_name": "Malick Diouf",
+      "team": "UP",
+      "fsa": true
+    },
+    "roy": {
+      "full_name": "Kevin Quiambao",
+      "team": "DLSU"
+    },
+    "finals_mvp": {
+      "full_name": "Ange Kouame",
+      "team": "ADMU"
+    },
+    "mythical": [
+      {
+        "full_name": "Malick Diouf",
+        "team": "UP",
+        "fsa": true
+      },
+      {
+        "full_name": "Carl Tamayo",
+        "team": "UP"
+      },
+      {
+        "full_name": "Rence Padrigao",
+        "team": "ADMU"
+      },
+      {
+        "full_name": "Dave Ildefonso",
+        "team": "ADMU"
+      },
+      {
+        "full_name": "Luis Villegas",
+        "team": "UE"
+      }
+    ]
+  },
+  "player_of_the_week_source": "https://en.wikipedia.org/wiki/UAAP_Season_85_basketball_tournaments",
+  "player_of_the_week": [
+    {
+      "week": "Week 1",
+      "full_name": "Terrence Fortea",
+      "team": "UP"
+    },
+    {
+      "week": "Week 2",
+      "full_name": "Luis Villegas",
+      "team": "UE"
+    },
+    {
+      "week": "Week 3",
+      "full_name": "John Bryan Sajonia",
+      "team": "FEU"
+    },
+    {
+      "week": "Week 4",
+      "full_name": "Malick Diouf",
+      "team": "UP",
+      "fsa": true
+    },
+    {
+      "week": "Week 5",
+      "full_name": "Kevin Quiambao",
+      "team": "DLSU"
+    },
+    {
+      "week": "Week 6",
+      "full_name": "Jerom Lastimosa",
+      "team": "ADU"
+    },
+    {
+      "week": "Week 7",
+      "full_name": "Jerom Lastimosa",
+      "team": "ADU"
+    }
+  ],
+  "sp_leaders_note": "Final elimination-round Statistical Points",
+  "sp_leaders": [
+    {
+      "cat": "SP",
+      "full_name": "Malick Diouf",
+      "team": "UP",
+      "value": 73.857,
+      "fsa": true
+    },
+    {
+      "cat": "SP",
+      "full_name": "Rence Padrigao",
+      "team": "ADMU",
+      "value": 71.571
+    },
+    {
+      "cat": "SP",
+      "full_name": "Ange Kouame",
+      "team": "ADMU",
+      "value": 70.786
+    },
+    {
+      "cat": "SP",
+      "full_name": "Luis Villegas",
+      "team": "UE",
+      "value": 69.857
+    },
+    {
+      "cat": "SP",
+      "full_name": "Evan Nelle",
+      "team": "DLSU",
+      "value": 68.091
+    }
+  ],
+  "stat_leaders_note": "Elimination-round averages",
+  "stat_leaders": [
+    {
+      "cat": "Points per game",
+      "full_name": "Nic Cabanero",
+      "team": "UST",
+      "value": 17.62
+    },
+    {
+      "cat": "Rebounds per game",
+      "full_name": "Adama Faye",
+      "team": "UST",
+      "value": 12.23,
+      "fsa": true
+    },
+    {
+      "cat": "Assists per game",
+      "full_name": "Evan Nelle",
+      "team": "DLSU",
+      "value": 5.91
+    },
+    {
+      "cat": "Steals per game",
+      "full_name": "Mark Nonoy",
+      "team": "DLSU",
+      "value": 2.36
+    },
+    {
+      "cat": "Blocks per game",
+      "full_name": "Ange Kouame",
+      "team": "ADMU",
+      "value": 4.43
+    },
+    {
+      "cat": "FG%",
+      "full_name": "Jalen Stevens",
+      "team": "UE",
+      "value": 61.22
+    },
+    {
+      "cat": "3P%",
+      "full_name": "Terrence Fortea",
+      "team": "UP",
+      "value": 41.27
+    },
+    {
+      "cat": "FT%",
+      "full_name": "Evan Nelle",
+      "team": "DLSU",
+      "value": 95.65
+    },
+    {
+      "cat": "Turnovers per game",
+      "full_name": "Adama Faye",
+      "team": "UST",
+      "value": 3.85,
+      "fsa": true
+    }
+  ]
+}

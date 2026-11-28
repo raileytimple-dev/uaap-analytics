@@ -1,0 +1,75 @@
+season,game_id,date,time,venue,team_a,score_a,team_b,score_b,winner
+ncaa102j,1,09/14/26,10:00 AM,FilOil EcoOil Centre,SSCR,77,AU,92,AU
+ncaa102j,2,09/14/26,12:00 PM,FilOil EcoOil Centre,MU,64,JRU,78,JRU
+ncaa102j,3,09/15/26,11:00 AM,FilOil EcoOil Centre,SBU,64,CSB,78,CSB
+ncaa102j,4,09/15/26,01:00 PM,FilOil EcoOil Centre,CSJL,82,UPHSD,81,CSJL
+ncaa102j,5,09/17/26,10:00 AM,FilOil EcoOil Centre,UPHSD,80,EAC,74,UPHSD
+ncaa102j,6,09/17/26,12:00 PM,FilOil EcoOil Centre,CSB,94,LPU,68,CSB
+ncaa102j,7,09/19/26,10:00 AM,FilOil EcoOil Centre,JRU,99,SBU,57,JRU
+ncaa102j,8,09/18/26,12:00 PM,FilOil EcoOil Centre,SSCR,58,CSJL,88,CSJL
+ncaa102j,9,09/21/26,10:00 AM,Philsports Arena,LPU,67,MU,102,MU
+ncaa102j,10,09/21/26,12:00 PM,Philsports Arena,UPHSD,120,SSCR,89,UPHSD
+ncaa102j,11,09/22/26,10:00 AM,FilOil EcoOil Centre,CSB,76,JRU,78,JRU
+ncaa102j,12,09/22/26,12:00 PM,FilOil EcoOil Centre,AU,80,EAC,98,EAC
+ncaa102j,13,09/24/26,10:00 AM,FilOil EcoOil Centre,LPU,72,SBU,75,SBU
+ncaa102j,14,09/24/26,12:00 PM,FilOil EcoOil Centre,EAC,70,CSJL,67,EAC
+ncaa102j,15,09/25/26,10:00 AM,Philsports Arena,AU,97,UPHSD,104,UPHSD
+ncaa102j,16,09/25/26,12:00 PM,Philsports Arena,MU,87,CSB,82,MU
+ncaa102j,17,09/28/26,10:00 AM,FilOil EcoOil Centre,SBU,60,MU,74,MU
+ncaa102j,18,09/28/26,12:00 PM,FilOil EcoOil Centre,CSJL,95,AU,82,CSJL
+ncaa102j,19,09/29/26,10:00 AM,FilOil EcoOil Centre,SSCR,103,EAC,104,EAC
+ncaa102j,20,09/29/26,12:00 PM,FilOil EcoOil Centre,JRU,79,LPU,69,JRU
+ncaa102j,21,10/01/26,10:00 AM,FilOil EcoOil Centre,MU,96,AU,83,MU
+ncaa102j,22,10/01/26,12:00 PM,FilOil EcoOil Centre,CSB,86,UPHSD,108,UPHSD
+ncaa102j,23,10/02/26,10:00 AM,FilOil EcoOil Centre,LPU,62,EAC,77,EAC
+ncaa102j,24,10/02/26,12:00 PM,FilOil EcoOil Centre,SBU,69,SSCR,75,SSCR
+ncaa102j,25,10/05/26,10:00 AM,FilOil EcoOil Centre,SSCR,69,CSB,98,CSB
+ncaa102j,26,10/05/26,12:00 PM,FilOil EcoOil Centre,SBU,67,CSJL,72,CSJL
+ncaa102j,27,10/06/26,10:00 AM,FilOil EcoOil Centre,AU,84,JRU,85,JRU
+ncaa102j,28,10/06/26,12:00 PM,FilOil EcoOil Centre,EAC,73,MU,71,EAC
+ncaa102j,29,10/08/26,10:00 AM,FilOil EcoOil Centre,CSJL,73,LPU,68,CSJL
+ncaa102j,30,10/08/26,12:00 PM,FilOil EcoOil Centre,UPHSD,72,SBU,60,UPHSD
+ncaa102j,31,10/09/26,10:00 AM,Philsports Arena,JRU,93,SSCR,68,JRU
+ncaa102j,32,10/09/26,12:00 PM,Philsports Arena,CSB,112,AU,101,CSB
+ncaa102j,33,10/12/26,10:00 AM,FilOil EcoOil Centre,MU,69,CSJL,74,CSJL
+ncaa102j,34,10/12/26,12:00 PM,FilOil EcoOil Centre,JRU,72,EAC,66,JRU
+ncaa102j,35,10/13/26,10:00 AM,FilOil EcoOil Centre,LPU,76,UPHSD,117,UPHSD
+ncaa102j,36,10/13/26,12:00 PM,FilOil EcoOil Centre,AU,70,SBU,69,AU
+ncaa102j,37,10/15/26,10:00 AM,FilOil EcoOil Centre,EAC,61,CSB,63,CSB
+ncaa102j,38,10/15/26,12:00 PM,FilOil EcoOil Centre,CSJL,61,JRU,62,JRU
+ncaa102j,39,10/16/26,10:00 AM,FilOil EcoOil Centre,MU,80,UPHSD,82,UPHSD
+ncaa102j,40,10/16/26,12:00 PM,FilOil EcoOil Centre,SSCR,75,LPU,61,SSCR
+ncaa102j,41,10/19/26,10:00 AM,FilOil EcoOil Centre,SBU,69,EAC,61,SBU
+ncaa102j,42,10/19/26,12:00 PM,FilOil EcoOil Centre,SSCR,69,MU,72,MU
+ncaa102j,43,10/20/26,10:00 AM,FilOil EcoOil Centre,CSJL,65,CSB,76,CSB
+ncaa102j,44,10/20/26,12:00 PM,FilOil EcoOil Centre,UPHSD,82,JRU,86,JRU
+ncaa102j,45,10/22/26,03:00 PM,FilOil EcoOil Centre,LPU,69,AU,83,AU
+ncaa102j,46,10/23/26,10:00 AM,FilOil EcoOil Centre,CSJL,76,SSCR,81,SSCR
+ncaa102j,47,10/23/26,12:00 PM,FilOil EcoOil Centre,SBU,65,JRU,55,SBU
+ncaa102j,48,10/26/26,10:00 AM,FilOil EcoOil Centre,CSB,75,MU,70,CSB
+ncaa102j,49,10/26/26,12:00 PM,FilOil EcoOil Centre,UPHSD,104,AU,97,UPHSD
+ncaa102j,50,10/27/26,10:00 AM,FilOil EcoOil Centre,JRU,58,LPU,38,JRU
+ncaa102j,51,10/27/26,12:00 PM,FilOil EcoOil Centre,SSCR,81,EAC,88,EAC
+ncaa102j,52,10/29/26,10:00 AM,FilOil EcoOil Centre,MU,73,SBU,71,MU
+ncaa102j,53,10/29/26,12:00 PM,FilOil EcoOil Centre,AU,84,CSJL,86,CSJL
+ncaa102j,54,10/30/26,10:00 AM,San Andres Gym,LPU,83,CSB,94,CSB
+ncaa102j,55,10/30/26,12:00 PM,San Andres Gym,EAC,82,UPHSD,80,EAC
+ncaa102j,56,11/03/26,10:00 AM,FilOil EcoOil Centre,SSCR,71,AU,90,AU
+ncaa102j,57,11/03/26,12:00 PM,FilOil EcoOil Centre,JRU,62,MU,70,MU
+ncaa102j,58,11/05/26,10:00 AM,FilOil EcoOil Centre,CSJL,72,EAC,82,EAC
+ncaa102j,59,11/05/26,12:00 PM,FilOil EcoOil Centre,SBU,72,LPU,41,SBU
+ncaa102j,60,11/06/26,10:00 AM,FilOil EcoOil Centre,UPHSD,99,SSCR,65,UPHSD
+ncaa102j,61,11/06/26,12:00 PM,FilOil EcoOil Centre,CSB,89,JRU,88,CSB
+ncaa102j,62,11/09/26,10:00 AM,Philsports Arena,LPU,70,MU,78,MU
+ncaa102j,63,11/09/26,12:00 PM,Philsports Arena,EAC,78,AU,86,AU
+ncaa102j,64,11/10/26,10:00 AM,FilOil EcoOil Centre,CSJL,71,UPHSD,104,UPHSD
+ncaa102j,65,11/10/26,12:00 PM,FilOil EcoOil Centre,SBU,78,CSB,75,SBU
+ncaa102j,66,11/12/26,10:00 AM,FilOil EcoOil Centre,SBU,67,LPU,68,LPU
+ncaa102j,67,11/12/26,12:00 PM,FilOil EcoOil Centre,AU,82,SSCR,77,AU
+ncaa102j,68,11/14/26,12:00 PM,FilOil EcoOil Centre,LPU,49,SBU,68,SBU
+ncaa102j,69,11/16/26,10:00 AM,FilOil EcoOil Centre,JRU,96,AU,93,JRU
+ncaa102j,70,11/16/26,12:00 PM,FilOil EcoOil Centre,CSB,93,CSJL,75,CSB
+ncaa102j,71,11/17/26,10:00 AM,FilOil EcoOil Centre,UPHSD,93,SBU,71,UPHSD
+ncaa102j,72,11/17/26,12:00 PM,FilOil EcoOil Centre,EAC,72,MU,66,EAC
+ncaa102j,73,11/24/26,11:00 AM,FilOil EcoOil Centre,JRU,80,EAC,87,EAC
+ncaa102j,74,11/24/26,01:00 PM,FilOil EcoOil Centre,UPHSD,105,CSB,93,UPHSD

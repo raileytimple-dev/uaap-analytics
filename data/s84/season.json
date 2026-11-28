@@ -1,0 +1,108 @@
+{
+  "complete": true,
+  "limited": true,
+  "sources": [
+    "https://en.wikipedia.org/wiki/UAAP_Season_84_men%27s_basketball_tournament",
+    "https://pbaannual1998.neocities.org/uaap/seniors/season/2022/2022season"
+  ],
+  "note": "Season 84 was played from March to May 2022 (moved from 2021). Game dates for the elimination round aren't available.",
+  "fsa": [
+    {
+      "full_name": "Lenda Douanga",
+      "team": "ADU",
+      "fsa": true
+    },
+    {
+      "full_name": "Bright Nwankwo",
+      "team": "DLSU",
+      "fsa": true
+    },
+    {
+      "full_name": "Emman Ojuola",
+      "team": "FEU",
+      "fsa": true
+    },
+    {
+      "full_name": "Issa Gaye",
+      "team": "NU",
+      "fsa": true
+    },
+    {
+      "full_name": "Malick Diouf",
+      "team": "UP",
+      "fsa": true
+    }
+  ],
+  "fsa_note": "Ange Kouame (Ateneo) was naturalized as a Filipino in 2021, so he played as a local.",
+  "awards": {
+    "mvp": {
+      "full_name": "Ange Kouame",
+      "team": "ADMU"
+    },
+    "roy": {
+      "full_name": "Carl Tamayo",
+      "team": "UP"
+    },
+    "finals_mvp": {
+      "full_name": "Malick Diouf",
+      "team": "UP",
+      "fsa": true
+    },
+    "mythical": [
+      {
+        "full_name": "Ange Kouame",
+        "team": "ADMU"
+      },
+      {
+        "full_name": "Justine Baltazar",
+        "team": "DLSU"
+      },
+      {
+        "full_name": "Mike Phillips",
+        "team": "DLSU"
+      },
+      {
+        "full_name": "Zavier Lucero",
+        "team": "UP"
+      },
+      {
+        "full_name": "Carl Tamayo",
+        "team": "UP"
+      }
+    ]
+  },
+  "stat_leaders_note": "Elimination-round averages",
+  "stat_leaders": [
+    {
+      "cat": "Points per game",
+      "full_name": "Jerom Lastimosa",
+      "team": "ADU",
+      "value": 14.71
+    },
+    {
+      "cat": "Rebounds per game",
+      "full_name": "Emman Ojuola",
+      "team": "FEU",
+      "value": 11.5,
+      "fsa": true
+    },
+    {
+      "cat": "Assists per game",
+      "full_name": "JD Cagulangan",
+      "team": "UP",
+      "value": 5.29
+    },
+    {
+      "cat": "Steals per game",
+      "full_name": "Clint Escamis",
+      "team": "UE",
+      "value": 2.14
+    },
+    {
+      "cat": "Blocks per game",
+      "full_name": "Ange Kouame",
+      "team": "ADMU",
+      "value": 2.07
+    }
+  ]
+}

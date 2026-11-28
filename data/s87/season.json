@@ -1,0 +1,79 @@
+{
+  "complete": true,
+  "awards": {
+    "mvp": {
+      "player": "K. Quiambao",
+      "team": "DLSU",
+      "full_name": "Kevin Quiambao"
+    },
+    "roy": {
+      "player": "V. Pre",
+      "team": "FEU",
+      "full_name": "Veejay Pre"
+    },
+    "finals_mvp": {
+      "player": "J. Cagulangan",
+      "team": "UP",
+      "full_name": "JD Cagulangan"
+    }
+  },
+  "player_of_the_week_source": "https://en.wikipedia.org/wiki/UAAP_Season_87_basketball_tournaments",
+  "player_of_the_week": [
+    {
+      "week": "Week 1",
+      "dates": "September 7–15",
+      "start": "2024-09-07",
+      "end": "2024-09-15",
+      "full_name": "Kevin Quiambao",
+      "team": "DLSU"
+    },
+    {
+      "week": "Week 2",
+      "dates": "September 18–22",
+      "start": "2024-09-18",
+      "end": "2024-09-22",
+      "full_name": "John Abate",
+      "team": "UE"
+    },
+    {
+      "week": "Week 3",
+      "dates": "September 25–29",
+      "start": "2024-09-25",
+      "end": "2024-09-29",
+      "full_name": "Mike Phillips",
+      "team": "DLSU"
+    },
+    {
+      "week": "Week 4",
+      "dates": "October 2–6",
+      "start": "2024-10-02",
+      "end": "2024-10-06",
+      "full_name": "Wello Lingolingo",
+      "team": "UE"
+    },
+    {
+      "week": "Week 5",
+      "dates": "October 12–19",
+      "start": "2024-10-12",
+      "end": "2024-10-19",
+      "full_name": "Jorick Bautista",
+      "team": "FEU"
+    },
+    {
+      "week": "Week 6",
+      "dates": "October 26–30",
+      "start": "2024-10-26",
+      "end": "2024-10-30",
+      "full_name": "Kevin Quiambao",
+      "team": "DLSU"
+    },
+    {
+      "week": "Week 7",
+      "dates": "November 13–23",
+      "start": "2024-11-13",
+      "end": "2024-11-23",
+      "full_name": "Amiel Acido",
+      "team": "UST"
+    }
+  ]
+}
