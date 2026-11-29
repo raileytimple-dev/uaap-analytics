@@ -1,4 +1,4 @@
-# UAAP and NCAA Basketball Stats (UAAP Seasons 84-89, NCAA Seasons 100-102)
+# UAAP and NCAA Basketball Stats Post Pandemic (UAAP Seasons 84-89, NCAA Seasons 100-102)
 
 Standings, box scores, league leaders, awards and Final Four brackets for UAAP men's basketball Seasons 84 to 89 (Seasons 84-86 without player box scores; see below). The official UAAP LiveStats site only shows one game at a time. Pick a season with the switcher in the site header.
 
