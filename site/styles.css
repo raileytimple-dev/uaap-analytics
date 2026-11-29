@@ -81,15 +81,19 @@ a:hover { text-decoration: underline; }
 .brand-mark .icon { width: 22px; height: 22px; stroke: #fff; stroke-width: 1.4; opacity: .95; }
 .brand:hover .brand-mark { transform: rotate(-35deg); }
 .brand-text span { font-weight: 400; opacity: .7; }
-.main-nav { display: flex; gap: 2px; flex-wrap: wrap; position: relative; }
+.main-nav {
+  display: flex; gap: 2px; min-width: 0; position: relative;
+  overflow-x: auto; scrollbar-width: none; padding-block: 4px;
+}
+.main-nav::-webkit-scrollbar { display: none; }
 .main-nav a {
-  display: inline-flex; align-items: center; gap: 7px;
-  color: #c9d5e6; padding: 8px 11px; border-radius: 8px; font-size: 14px; font-weight: 600;
+  display: inline-flex; flex: none; align-items: center; gap: 6px; white-space: nowrap;
+  color: #c9d5e6; padding: 8px 8px; border-radius: 8px; font-size: 14px; font-weight: 600;
   transition: background-color .15s, color .15s;
 }
 .main-nav a .icon { opacity: .8; }
 .main-nav a:hover { background: var(--navy-soft); color: #fff; text-decoration: none; }
-.main-nav a:focus-visible { outline-color: #a5c9ff; }
+.main-nav a:focus-visible { outline-color: #a5c9ff; outline-offset: -2px; }
 .main-nav a.active { background: #354050; color: #fff; box-shadow: inset 0 -2px #ff995f; }
 .main-nav a.active .icon { opacity: 1; color: #ffad7c; }
 
@@ -343,13 +347,23 @@ tbody tr.row-eliminated .team-label { opacity: .75; }
 }
 .team-heading { display: flex; align-items: center; gap: 12px; margin: 0 0 16px; }
 .team-heading h1 { margin: 0; }
-.team-coach { display: flex; align-items: center; gap: 6px; margin: 6px 0 0; }
-.team-coach .icon { opacity: .7; }
+.team-coach {
+  display: grid; grid-template-columns: auto minmax(0, 1fr);
+  align-items: baseline; gap: 6px; margin: 6px 0 0;
+}
+.team-coach .icon { align-self: start; margin-top: .2em; opacity: .7; }
+.coach-record { white-space: nowrap; font-variant-numeric: tabular-nums; }
 .team-coaches-grid {
-  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 225px), 1fr));
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 8px; padding: 0; margin: 0 0 16px; list-style: none;
 }
 .team-coach-card { padding: 12px; }
+@media (max-width: 970px) {
+  .team-coaches-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) {
+  .team-coaches-grid { grid-template-columns: minmax(0, 1fr); }
+}
 .team-heading .team-logo { width: 50px; height: 50px; padding: 5px; border-radius: 9px; }
 .team-stage-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 135px), 1fr)); gap: 8px; }
 .team-stage-record { padding: 10px 12px; }
@@ -425,14 +439,11 @@ tbody tr.row-eliminated .team-label { opacity: .75; }
 .site-footer p { margin: 0; }
 
 /* medium screens: nav becomes its own scrollable row */
-@media (max-width: 1080px) {
+@media (max-width: 1150px) {
   .header-inner { flex-direction: column; align-items: stretch; gap: 0; padding-top: 10px; }
   .main-nav {
-    flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none;
     margin: 0 -16px; padding: 8px 16px 10px; scroll-padding-inline: 16px;
   }
-  .main-nav::-webkit-scrollbar { display: none; }
-  .main-nav a { flex: none; }
 }
 
 @media (max-width: 640px) {
@@ -729,8 +740,11 @@ tbody tr.row-blocked > td { color: var(--muted); }
 }
 .season-picker select:focus { outline: none; }
 .season-picker option { color: var(--text); background: var(--card); }
-@media (max-width: 1080px) {
+@media (max-width: 1150px) {
   .brand-row { justify-content: space-between; }
+}
+@media (max-width: 640px) {
+  .brand-row { flex-wrap: wrap; gap: 4px 8px; }
 }
 
 /* completed bracket */

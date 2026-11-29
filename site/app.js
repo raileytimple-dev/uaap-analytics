@@ -1836,10 +1836,12 @@ function teamCoachLines(code) {
   const coach = DATA.meta.key === "89" ? TEAM_COACHES[code] : null;
   if (!coach) return "";
   const role = coach.interim ? "Interim head coach" : "Head coach";
-  const previous = coach.previous;
-  return `
-    ${previous ? `<p class="team-coach small muted">Head coach (first two games): <strong>${esc(previous.name)}</strong> (${esc(previous.record)})</p>` : ""}
-    <p class="team-coach small muted">${icon("clipboard")}${role}: <strong>${esc(coach.name)}</strong>${coach.record ? ` (${esc(coach.record)})` : ""}</p>`;
+  const line = (label, { name, record }) => `
+    <p class="team-coach small muted">
+      ${icon("clipboard")}
+      <span>${label}: <strong>${esc(name)}</strong>${record ? ` <span class="coach-record">(${esc(record)})</span>` : ""}</span>
+    </p>`;
+  return (coach.previous ? line("Head coach (first two games)", coach.previous) : "") + line(role, coach);
 }
 
 function pageTeams() {
