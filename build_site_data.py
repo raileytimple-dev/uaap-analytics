@@ -636,24 +636,30 @@ def game_logs(pgs, tg):
 
 
 def sp_trends(pgs, tg):
-    """Regular-season SP averages by team game number, with DNPs held flat."""
+    """Regular-season rating averages by team game number, with DNPs held flat."""
     season_games = stage_filter(tg, "season").groupby("team").size()
     played = stage_filter(pgs, "season")
     played = played[played["min"] > 0]
     trends = {}
     for (team, player), games in played.groupby(["team", "player"]):
-        by_number = {row["team_game_no"]: row for _, row in games.iterrows()}
+        by_number = games.groupby("team_game_no")
         total, appearances = 0, 0
         points = []
         for number in range(1, int(season_games[team]) + 1):
-            game = by_number.get(number)
             game_sp = None
-            if game is not None:
-                stats, turnovers, penalties, bonus = rating_parts(game, game["win"], game["penalty_fouls"])
+            if number in by_number.groups:
+                entries = by_number.get_group(number)
+                stats, turnovers, penalties, bonus = rating_parts(
+                    entries[COUNT_COLS].sum(), entries["win"].sum(), entries["penalty_fouls"].sum())
                 game_sp = int(stats - turnovers - penalties + bonus)
                 total += game_sp
-                appearances += 1
-            points.append({"average": round(total / appearances, 2), "game_sp": game_sp} if appearances else None)
+                appearances += len(entries)
+            point = None
+            if appearances:
+                average = total / appearances
+                average = math.floor(average * 100) / 100 if RATING == "pav" else round(average, 2)
+                point = {"average": average, "game_sp": game_sp}
+            points.append(point)
         trends[f"{team}|{player}"] = points
     return trends
 
@@ -1104,13 +1110,14 @@ def build_season(key):
         "playoffs": bracket,
         "awards": awards,
         "rookie_candidates": config.get("rookie_candidates", {}),
+        "freshman_candidates": config.get("freshman_candidates", {}),
         "player_of_the_week": weekly,
         "player_of_the_week_source": config.get("player_of_the_week_source"),
         "box_scores": {} if limited else box_scores(pgs),
         "logs": {} if limited else game_logs(pgs, tg),
     }
 
-    if not limited and not ncaa and season >= 89:
+    if not limited and (not ncaa or season == 102):
         out["sp_trends"] = sp_trends(pgs, tg)
 
     os.makedirs(SITE_DATA, exist_ok=True)

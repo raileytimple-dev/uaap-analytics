@@ -154,12 +154,21 @@ save("ncaa101j", {
 
 # ---------- Season 102 (in progress): same format; No. 4 is twice-to-beat in the play-in ----------
 save("ncaa102m", {
+    "player_aliases": {"SBU|S. Torculas": "A. Torculas"},
     "rounds": [13], "elim_label": "Group Stage", "playoff_label": "Playoffs",
     "sources": [SRC[102]],
     "groups": {"A": ["SBU", "JRU", "CSB", "MU", "LPU"], "B": ["CSJL", "EAC", "AU", "UPHSD", "SSCR"]},
     "playoffs": semis(groups_bracket(["MU", "LPU"], ["UPHSD", "SSCR"], ["SBU", "JRU", "CSB"], ["CSJL", "EAC", "AU"],
                                      pi_rule="ttb"),
                       ["W:q1", "W:q4"], ["W:q2", "W:q3"]),
+    "rookie_candidates": {
+        "SBU|A. Torculas": dict(name="Aldous Torculas", source="https://all-starmagazine.com/featured-stories/ncaa-season-102-mvp-rookie-of-the-year-race-mangubat-torculas/"),
+        "CSJL|D. Walker": dict(name="Denzil Sison-Walker", source="https://all-starmagazine.com/featured-stories/torculas-walker-ncaa-rookie-of-the-year-race/"),
+        "CSJL|J. Cargo": dict(name="Justin Cargo", source="https://www.abs-cbn.com/sports/basketball/2026/11/17/ncaa-letran-ousts-mapua-arranges-final-four-clash-against-jru-1747"),
+        "SBU|A. Ugaddan": dict(name="Andrei Ugaddan", source="https://tiebreakertimes.com.ph/tbt/rookie-ugaddan-brings-rodman-like-grit-to-san-beda/385758"),
+        "CSB|M. Jucom": dict(name="Matt Jucom", source="https://1xplay.ph/ncaa-season-102-opens-with-stunners-as-new-era-begins/")},
+    "freshman_candidates": {
+        "CSJL|J. Cargo": dict(name="Justin Cargo", source="https://all-starmagazine.com/news-and-updates/ncaa-season-102-final-four-preview/")},
     "player_of_the_week_source": SRC[102] + "#Players_of_the_Week",
     # Wikipedia gives week numbers only; each week is the game days since the previous announcement
     "player_of_the_week": [

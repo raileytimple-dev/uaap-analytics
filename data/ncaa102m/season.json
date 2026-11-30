@@ -9,6 +9,9 @@
     "SBU|A. Ugaddan": {"name": "Andrei Ugaddan", "source": "https://tiebreakertimes.com.ph/tbt/rookie-ugaddan-brings-rodman-like-grit-to-san-beda/385758"},
     "CSB|M. Jucom": {"name": "Matt Jucom", "source": "https://1xplay.ph/ncaa-season-102-opens-with-stunners-as-new-era-begins/"}
   },
+  "freshman_candidates": {
+    "CSJL|J. Cargo": {"name": "Justin Cargo", "source": "https://all-starmagazine.com/news-and-updates/ncaa-season-102-final-four-preview/"}
+  },
   "rounds": [
     13
   ],

@@ -598,7 +598,10 @@ function pagePredictor(top, qualified) {
 
 const ROOKIE_YEARS = ["1st year"]; // one-and-done players are not rookies
 const isRookie = (p) => ROOKIE_YEARS.includes(DATA.player_profiles?.[p.id]?.year);
-const fullName = (p) => DATA.player_profiles?.[p.id]?.full_name || p.player;
+const fullName = (p) => DATA.player_profiles?.[p.id]?.full_name
+  || DATA.rookie_candidates?.[p.id]?.name
+  || DATA.freshman_candidates?.[p.id]?.name
+  || p.player;
 
 // ---------- seasons without box scores (84-86) ----------
 // Only scores, the bracket and the official awards/leaders exist for these seasons.
@@ -647,10 +650,28 @@ const AWARDS = {
 // NCAA PAV race; the other awards have their own qualification and ranking methods.
 const NCAA_AWARDS = {
   mvp: { label: "MVP", title: "Most Valuable Player", race: "MVP race", pick: () => true, size: 1, who: "All players" },
+  rookie: { label: "Rookie", title: "Rookie of the Year", race: "Rookie of the Year race",
+    pick: (p) => Object.hasOwn(DATA.rookie_candidates || {}, p.id), size: 1,
+    who: "First season in the NCAA seniors division" },
+  freshman: { label: "Freshman", title: "Freshman of the Year", race: "Freshman of the Year race",
+    pick: (p) => Object.hasOwn(DATA.freshman_candidates || {}, p.id), size: 1,
+    who: "True first-year college players" },
   mythical: { label: "Mythical Five", title: "Mythical Five", race: "Mythical Five race", pick: () => true, size: 5,
     who: "All players · top 5" },
 };
-const awardSet = () => (isNcaa() ? NCAA_AWARDS : AWARDS);
+const isNcaa102 = () => isNcaa() && DATA.meta.season === 102;
+
+function awardSet() {
+  if (!isNcaa()) return AWARDS;
+  if (!isNcaa102()) return NCAA_AWARDS;
+  const round = DATA.playoffs?.rounds?.find((r) => r.name === "Semifinals");
+  const semifinalists = new Set((round?.series || []).flatMap((series) => series.teams || []).filter(Boolean));
+  return { ...NCAA_AWARDS, mvp: { ...NCAA_AWARDS.mvp,
+    who: "Semifinalists eligible to win",
+    canWin: (p) => semifinalists.has(p.team),
+    waiting: semifinalists.size < 4,
+  } };
+}
 
 let awardView = "mvp";
 
@@ -665,6 +686,7 @@ function spRanking(pick) {
 
 // Award winners in SP order, honouring the FSA cap (the Mythical Team allows one FSA).
 function awardWinners(award, ranked) {
+  if (award.waiting) return [];
   // Best FSA is only given when an FSA leads the whole SP race.
   if (award.mustLeadOverall) {
     const leader = spRanking(() => true)[0];
@@ -674,6 +696,7 @@ function awardWinners(award, ranked) {
   let fsaCount = 0;
   for (const p of ranked) {
     if (winners.length === award.size) break;
+    if (award.canWin && !award.canWin(p)) continue;
     if (p.fsa && award.maxFsa !== undefined) {
       if (fsaCount >= award.maxFsa) continue;
       fsaCount++;
@@ -709,11 +732,13 @@ function awardCard(key) {
     ? `<div class="award-winner"><strong class="muted">Not yet an award</strong>
         <span class="award-line">The UAAP first gave the Best FSA award in Season ${award.since}.
           ${pool[0] ? `Top FSA by SPs: ${esc(fullName(pool[0]))} (${esc(pool[0].team)}), ${num(pool[0].sp)} SPs.` : ""}</span></div>`
+    : award.waiting ? '<p class="muted small award-empty">Projected MVP appears once the semifinal field is set.</p>'
     : !winners.length ? (award.mustLeadOverall && pool.length ? notAwarded()
     : '<p class="muted small award-empty">No qualified players yet.</p>')
     : award.size === 1
       ? `${teamLogo(lead.team, "award-watermark")}
         <div class="award-winner">
+          ${award.canWin ? '<span class="award-line">Projected MVP</span>' : ""}
           <strong>${esc(fullName(lead))}</strong>
           <span class="award-team">${esc(teamName(lead.team))}</span>
           <span class="award-sp-big"><strong>${rtNum(lead.sp)}</strong> ${rtPlural()}</span>
@@ -1086,10 +1111,6 @@ function ncaaMipRows(players, previousPlayers) {
 
 function ncaaExtraAwards() {
   const players = DATA.stages.season.players.filter((p) => p.qualified);
-  const rookies = DATA.rookie_candidates || {};
-  const rookieRows = players.filter((p) => Object.hasOwn(rookies, p.id))
-    .map((p) => ({ ...p, player: rookies[p.id].name }))
-    .sort((a, b) => b.sp - a.sp);
   const defense = players.map((p) => ({ ...p,
     defense: Math.round((p.dreb + 2 * p.stl + 2 * p.blk) * 10) / 10,
   })).sort((a, b) => b.defense - a.defense || b.blk - a.blk || b.stl - a.stl);
@@ -1098,14 +1119,6 @@ function ncaaExtraAwards() {
   return `
     <h2>Other NCAA award races · ${esc(stageLabel("season"))}</h2>
     <p class="small muted">Site estimates use regular-season box scores and the site’s ${DATA.meta.rules.min_games_share * 100}% games-played minimum. Official awards appear above when available.</p>
-    <details class="card award-watch">
-      <summary><strong>Rookie of the Year</strong>${leader(rookieRows[0])}</summary>
-      <p class="small muted">Reported rookie shortlist ordered by estimated PAV per game.</p>
-      ${ncaaAwardTable("Rookie of the Year", rookieRows, [
-        stat("sp", "Est. PAV", 2), stat("pts", "PTS"), stat("reb", "REB"), stat("ast", "AST"),
-        { key: "source", label: "Eligibility", render: (p) => `<a href="${esc(rookies[p.id].source)}">Rookie report</a>` },
-      ], "No sourced rookie shortlist is available for this division and season.")}
-    </details>
     <details class="card award-watch">
       <summary><strong>Defensive Player of the Year</strong>${leader(defense[0])}</summary>
       <p class="small muted">Box-score estimate per game: defensive rebounds + 2 × steals + 2 × blocks. Off-ball defense is outside this measure.</p>
@@ -1153,26 +1166,36 @@ function bindNcaaMip() {
   });
 }
 
-const AWARD_TREND_COLORS = [
-  "#a41646", "#1763c7", "#007b72", "#7948ae", "#a35706",
-  "#ce3551", "#4c6b24", "#4c627b", "#6655c4", "#8c3e21",
+const AWARD_TREND_DASHES = [
+  [], [7, 4], [2, 4], [9, 3, 2, 3], [5, 3, 2, 3, 2, 3],
+  [10, 5], [4, 5], [8, 3, 5, 3], [12, 3, 2, 3], [4, 3, 4, 6],
 ];
 
 function awardTrendPlayers(ranked) {
   return ranked.filter((p) => DATA.sp_trends[p.id]?.length).slice(0, 10);
 }
 
+function awardTrendDashes(players) {
+  const teamCounts = new Map();
+  return players.map(({ team }) => {
+    const index = teamCounts.get(team) ?? 0;
+    teamCounts.set(team, index + 1);
+    return AWARD_TREND_DASHES[index];
+  });
+}
+
 function awardTrendChart(award, ranked) {
-  if (!["mvp", "rookie", "fsa"].includes(awardView) || current.stage !== "season" || !DATA.sp_trends) return "";
+  if (!["mvp", "rookie", "freshman", "fsa"].includes(awardView) || current.stage !== "season" || !DATA.sp_trends) return "";
   const players = awardTrendPlayers(ranked);
   if (!players.length) return "";
+  const dashes = awardTrendDashes(players);
   const latest = Math.max(...players.map((p) => DATA.sp_trends[p.id].length));
   const group = players.length === 10 ? "the current top 10" : "the qualified contenders";
   return `<section class="card mvp-trend" id="mvp-trend" aria-labelledby="mvp-trend-title">
     <div class="mvp-trend-header">
       <div>
         <h3 id="mvp-trend-title">${esc(award.race)} over time</h3>
-        <p class="muted">Running Statistical Points averages for ${group} after each team game.</p>
+        <p class="muted">Running ${esc(RT().label)} averages for ${group} after each team game.</p>
       </div>
       ${players.length > 2 ? '<button type="button" data-trend-compare>Compare top two</button>' : ""}
     </div>
@@ -1186,8 +1209,10 @@ function awardTrendChart(award, ranked) {
       <button type="button" data-trend-reset>Show all</button>
     </div>
     <div class="mvp-trend-legend" role="group" aria-label="Show or hide a player line">
-      ${players.map((p, i) => `<button type="button" data-trend-player="${i}" aria-pressed="true" style="--series-color:${AWARD_TREND_COLORS[i]}">
-        <span class="mvp-trend-swatch" aria-hidden="true"></span>
+      ${players.map((p, i) => `<button type="button" data-trend-player="${i}" data-team="${esc(p.team)}" aria-pressed="true">
+        <svg class="mvp-trend-swatch" viewBox="0 0 24 6" aria-hidden="true">
+          <line x1="0" y1="3" x2="24" y2="3" stroke-dasharray="${dashes[i].join(" ") || "none"}"/>
+        </svg>
         <span><strong>${esc(fullName(p))}</strong><small>${esc(p.team)}</small></span>
         <span class="mvp-trend-value"></span>
       </button>`).join("")}
@@ -1205,6 +1230,7 @@ function bindAwardTrend() {
   if (!panel) return;
 
   const players = awardTrendPlayers(spRanking(awardSet()[awardView].pick));
+  const ratingLabel = RT().label;
   const series = players.map((p) => DATA.sp_trends[p.id]);
   const visible = new Set(players.map((_, i) => i));
   const plot = panel.querySelector(".mvp-trend-plot");
@@ -1215,6 +1241,8 @@ function bindAwardTrend() {
   const summary = panel.querySelector("[data-trend-summary]");
   const empty = panel.querySelector(".mvp-trend-empty");
   const buttons = [...panel.querySelectorAll("[data-trend-player]")];
+  const colors = buttons.map((button) => getComputedStyle(button).getPropertyValue("--team-highlight").trim());
+  const dashes = awardTrendDashes(players);
   const latest = Number(slider.max);
   const inset = { left: 46, right: 14, top: 14, bottom: 44 };
   const values = series.flat().filter(Boolean).map((point) => point.average);
@@ -1264,7 +1292,7 @@ function bindAwardTrend() {
     ctx.save();
     ctx.translate(10, inset.top + h / 2);
     ctx.rotate(-Math.PI / 2);
-    ctx.fillText("SP per game", 0, 0);
+    ctx.fillText(`${ratingLabel} per game`, 0, 0);
     ctx.restore();
 
     ctx.strokeStyle = muted;
@@ -1277,15 +1305,17 @@ function bindAwardTrend() {
 
     for (const [i, points] of series.entries()) {
       if (!visible.has(i)) continue;
-      ctx.strokeStyle = ctx.fillStyle = AWARD_TREND_COLORS[i];
+      ctx.strokeStyle = ctx.fillStyle = colors[i];
       ctx.lineWidth = i < 2 ? 2.6 : 1.8;
       ctx.lineJoin = "round";
+      ctx.setLineDash(dashes[i]);
       ctx.beginPath();
       points.forEach((point, j) => {
         if (!point) return;
         ctx.lineTo(x(j + 1), y(point.average));
       });
       ctx.stroke();
+      ctx.setLineDash([]);
       const point = points[selected - 1];
       if (point) {
         ctx.beginPath();
@@ -1304,14 +1334,14 @@ function bindAwardTrend() {
       button.setAttribute("aria-pressed", String(visible.has(i)));
       const label = button.querySelector(".mvp-trend-value");
       label.textContent = point ? point.average.toFixed(2) : "—";
-      const detail = point ? (point.game_sp === null ? "Sat out" : `${point.game_sp} SP that game`) : "No average yet";
+      const detail = point ? (point.game_sp === null ? "Sat out" : `${point.game_sp} ${ratingLabel} that game`) : "No average yet";
       button.title = detail;
-      button.setAttribute("aria-label", `${fullName(players[i])}, ${point ? `${label.textContent} SP per game, ` : ""}${detail}`);
+      button.setAttribute("aria-label", `${fullName(players[i])}, ${point ? `${label.textContent} ${ratingLabel} per game, ` : ""}${detail}`);
     });
     const leader = [...visible].filter((i) => points[i])
       .sort((a, b) => points[b].average - points[a].average)[0];
     summary.textContent = leader === undefined ? "" :
-      `After team game ${game}, ${fullName(players[leader])} leads the players shown at ${points[leader].average.toFixed(2)} SP per game.`;
+      `After team game ${game}, ${fullName(players[leader])} leads the players shown at ${points[leader].average.toFixed(2)} ${ratingLabel} per game.`;
     empty.hidden = visible.size > 0;
     draw();
   }
@@ -1350,6 +1380,8 @@ function pageAwards() {
   const award = AW[awardView];
   const ranked = spRanking(award.pick);
   const rt = RT();
+  const stageComplete = current.stage === "season"
+    && DATA.stages.season.standings.every((team) => team.gp >= DATA.meta.elim_games);
 
   const toggle = `<div class="seg" role="group" aria-label="Award race">
     ${Object.entries(AW).map(([k, a]) =>
@@ -1360,6 +1392,8 @@ function pageAwards() {
     { key: "rank", label: "#", render: (p) => `<strong>${p.awardRank}</strong>` },
     { key: "player", label: "Player", left: true, sticky: true,
       render: (p) => playerLink(p) + (isRookie(p) && awardView !== "rookie" ? ' <span class="badge badge-rookie" title="Rookie">R</span>' : "")
+        + (inLine(p) && award.canWin ? ' <span class="status-tag">Projected MVP</span>' : "")
+        + (award.canWin && !award.waiting && !award.canWin(p) ? ' <span class="status-tag status-blocked" title="Team did not reach the semifinals">MVP ineligible</span>' : "")
         + (blocked(p) ? ' <span class="status-tag status-blocked" title="Only one FSA can make the Mythical Team">FSA limit</span>' : "") },
     { key: "team", label: "Team", left: true, render: (p) => teamLink(p.team) },
     { key: "gp", label: "GP" },
@@ -1389,8 +1423,8 @@ function pageAwards() {
   return `
     <h1>${seasonName()} Awards</h1>
     ${officialAwards()}
-    ${isNcaa() ? ncaaExtraAwards() : ""}
-    ${playersOfTheWeek()}
+    ${isNcaa() && !isNcaa102() ? ncaaExtraAwards() : ""}
+    ${isNcaa102() ? "" : playersOfTheWeek()}
     ${isNcaa() && DATA.official?.sp_leaders?.length ? `<h2>Official PAVs</h2>
       <p class="muted small">${esc(DATA.official.sp_leaders_note || "Official Player Average Values")}. The race below is this site's estimate from the LiveStats box scores.</p>
       ${officialLeaderTable("official-pav", DATA.official.sp_leaders, "PAV", { rank: true, decimals: 2 })}` : ""}
@@ -1398,15 +1432,15 @@ function pageAwards() {
     <p class="muted">${isNcaa()
       ? `The NCAA picks its MVP and Mythical Five by ${esc(rt.name)} (${rt.label}) per game. The PAVs here are estimates from the LiveStats box scores (see “How PAVs are counted”).`
       : "Every award is decided by UAAP Statistical Points (SPs) per game."} ${current.stage === "season"
-      ? (DATA.meta.complete ? `Final ${esc(stageLabel("season").toLowerCase())} numbers (${DATA.meta.elim_games || 14} games).` : `Projected from the ${esc(stageLabel("season").toLowerCase())} so far.`)
+      ? (DATA.meta.complete || stageComplete ? `Final ${esc(stageLabel("season").toLowerCase())} numbers (${DATA.meta.elim_games || 14} games).` : `Projected from the ${esc(stageLabel("season").toLowerCase())} so far.`)
       : current.stage === "playoffs" ? `${esc(playoffLabel())} games only.` : `${stageLabel(current.stage)} only.`}</p>
-    <div class="award-grid${isNcaa() ? " award-grid-2" : ""}">
+    <div class="award-grid${isNcaa() && !isNcaa102() ? " award-grid-2" : ""}">
       ${Object.keys(AW).map(awardCard).join("")}
     </div>
 
     <h2 id="award-race">${esc(award.race)} · ${stageLabel(current.stage)}</h2>
     <div class="filters">${toggle}
-      <span class="muted small">${esc(award.who)}${award.mustLeadOverall ? "" : ` · ${award.size === 1 ? "the leader wins" : `top ${award.size} make the team`}`}</span></div>
+      <span class="muted small">${award.canWin ? "All qualified players are ranked by estimated PAV. Only semifinalists can win MVP." : esc(award.who) + (award.mustLeadOverall ? "" : ` · ${award.size === 1 ? "the leader wins" : `top ${award.size} make the team`}`)}</span></div>
     ${awardTrendChart(award, ranked)}
     ${table("award-race", cols, ranked, { sortable: false, scrollLabel: award.race, empty: "No qualified players yet.",
       rowClass: (p) => (inLine(p) ? "row-award" : blocked(p) ? "row-blocked" : "") })}
@@ -1424,8 +1458,9 @@ function pageAwards() {
       <p class="small muted">Checked against the official Season 88 SP ladder: this formula reproduces every published value exactly.</p>`}
     </details>
     <p class="note">Players must appear in at least ${R.min_games_share * 100}% of their team’s games in the stage to qualify.
-      ${isNcaa() ? "" : `Rookies are players listed as 1st year; one-and-done players are not eligible. Technical and unsportsmanlike fouls come from the LiveStats play-by-play;
-      team and bench technicals aren’t charged to a player.`}</p>`;
+      ${isNcaa() ? `For NCAA Season 102 MVP, the player’s team must also have reached the semifinals. Rookie of the Year covers first-time NCAA seniors players; Freshman of the Year is limited to true first-year college players.` : `Rookies are players listed as 1st year; one-and-done players are not eligible. Technical and unsportsmanlike fouls come from the LiveStats play-by-play;
+      team and bench technicals aren’t charged to a player.`}</p>
+    ${isNcaa102() ? ncaaExtraAwards() + playersOfTheWeek() : ""}`;
 }
 
 function bindAwardToggle() {
