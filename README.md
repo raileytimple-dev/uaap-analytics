@@ -1,6 +1,6 @@
 # UAAP and NCAA Basketball Stats Post Pandemic (UAAP Seasons 84-89, NCAA Seasons 100-102)
 
-Standings, box scores, league leaders, awards and Final Four brackets for UAAP men's basketball Seasons 84 to 89 (Seasons 84-86 without player box scores; see below). The official UAAP LiveStats site only shows one game at a time. Pick a season with the switcher in the site header.
+Standings, box scores, league leaders, awards and Final Four brackets for UAAP men's basketball Seasons 84 to 89. Pick a season with the switcher in the site header.
 
 ## How it works
 1. `scrape_uaap.py` downloads every game's box score from uaap.livestats.ph (`/tournaments/uaap-season-<N>-men-s-basketball?game_id=<id>`) and writes `data/s<N>/games.csv` and `data/s<N>/player_game_stats.csv`.
@@ -22,12 +22,25 @@ It checks the current UAAP scoreboard, imports new games marked Final with
 matching player box scores, and rebuilds the site data. Close the CSV files in
 Excel before refreshing if Excel has locked them.
 
-## Seasons 84-86 (no box scores)
-LiveStats only goes back to Season 87, so these seasons are built from other sources:
+## Historical UAAP seasons
+The current LiveStats website only lists Season 87 onward. The schedule for Seasons 84–86 was built from these sources:
 - **Wikipedia** (the season's tournament page): every elimination score, each team's game order, the playoff games with their dates and game leaders, the awards, Mythical Five, Players of the Week, official SP leaders, season stat leaders and the FSA list.
-- **pbaannual1998.neocities.org** team pages (`/uaap/seniors/season/<year>/<year>uaap<team><season>`): elimination-game dates. Every team has one for Season 86; only FEU, UE and UST do for Season 85; Season 84 has none, so those games show no date. A date is only used when the team page's score matches Wikipedia's.
+- **pbaannual1998.neocities.org** team pages (`/uaap/seniors/season/<year>/<year>uaap<team><season>`): game dates where the team page's final score matches Wikipedia's.
+- **Ligang Pinoy**: [Season 84 elimination schedule](https://ligangpinoy.blogspot.com/2022/04/uaap-2022-season-84-complete-schedule.html) and [Season 86 roster heights](https://ligangpinoy.blogspot.com/2023/09/uaap-2023-season-86-teams-lineup-roster-players.html).
 
-`python import_history.py` writes `data/s84`-`s86/games.csv` and `game_leaders.json` (add `--refresh` to download the pages again). The awards and leader lists are typed into each `season.json` (`limited`, `awards.mythical`, `sp_leaders`, `stat_leaders`, `fsa`). With no `player_game_stats.csv`, `build_site_data.py` builds the season in limited mode: standings, head-to-head, team scoring, records from scores, the bracket and the official awards. Before Season 88 an FSA could win MVP (Malick Diouf, Season 85), any number of FSAs could make the Mythical Five, and there was no Best FSA award.
+`python import_history.py` writes the fallback schedules and playoff game leaders (add `--refresh` to download the pages again). It skips seasons with archived player box scores. The awards and leader lists are maintained in each `season.json`. Before Season 88 an FSA could win MVP (Malick Diouf, Season 85).
+
+Season 85 and 86 box scores come from the [original UAAP LiveStats captures](https://web.archive.org/web/20231207180347/https://uaap.livestats.ph/tournaments/uaap-season-86-men-s?game_id=62) in the Internet Archive. For Season 85 Finals Games 1 and 3, the importer uses the final UAAP box-score sheets transcribed in `data/s85/final_box_scores.csv`. The importer checks teams, dates and final scores, then checks that each team's player points add up to its final score. It keeps the site's existing game IDs. Player-level technical and unsportsmanlike foul counts are unavailable, so calculated Statistical Points are estimates.
+
+```
+python import_uaap_archive.py                  # download and import all 62 Season 86 games
+python import_uaap_archive.py --cached         # rebuild from cached snapshots
+python import_uaap_archive.py --season 85
+python build_site_data.py --season 85
+python build_site_data.py --season 86
+```
+
+If some captures fail to download, rerun the importer to retry the missing games.
 
 ## NCAA Seasons 100-102 (men's and juniors')
 The NCAA tournaments come from NCAA LiveStats (`ncaa.livestats.ph/tournaments/ncaa-season-<N>-men-s` and `...-juniors`) and use the same scraper. Each one has its own key and folder: `ncaa100m`, `ncaa100j`, ... `ncaa102j` (`data/ncaa101m/`, `site/data/ncaa101m.json`). Click the logo in the site header to switch between UAAP, NCAA Men's and NCAA Juniors'. The season picker then lists only that league's seasons.
@@ -85,9 +98,15 @@ Add one row per foreign student-athlete to `data/s<N>/fsa.csv` (`team,player`, s
 
 ## Player profiles
 
+Season 84 roster cards use the full names and listed years in `data/s84/roster.json`. Each `short_name` is the roster label and is unique within its team. The optional `history_ids` map links the roster entry to later box-score IDs, including transfers and name changes.
+
 Edit `data/s89/player_profiles.json` to update the names, heights, and Season 89 playing years shown on player pages. Each entry uses the same `TEAM|Box-score name` ID as the game stats. Run `python build_site_data.py` after making changes.
 
-Earlier seasons reuse these profiles for players who are still on a Season 89 roster, with the playing year shifted back. For example, a Season 89 3rd-year was a rookie in Season 87. That is how past rookies are identified.
+`data/uaap_careers.json` records documented debuts, appearances, and gaps across Seasons 84–89. Each career uses the box-score ID for each season to link aliases and transfers. The timeline year counts from the debut, including documented seasons spent in residency or on Team B. The Season played column counts appearances by season. Earlier profiles also use Season 89 roster years where a career is undocumented.
+
+Use a season’s `player_aliases` map to merge spelling variants within its box scores. Use a career entry with `history_only` to connect confirmed appearances across seasons where the full playing timeline is unknown. The site uses the career entry’s short name as the display label across linked seasons while keeping each season’s box-score ID for stats and links.
+
+For documented transfers, the career entry records the residency season, destination, eligibility deduction, and source. The Eligibility used column adds the deduction to the number of seasons played. The standard cap is five, and a documented lower limit can override it. Any remaining balance is subject to the UAAP’s age and high-school graduation cutoffs.
 
 Names, heights, and one-and-done labels come primarily from the supplied roster. Playing years and missing heights use published Season 89 roster listings for [Adamson](https://en.wikipedia.org/wiki/Adamson_Soaring_Falcons_basketball#Roster), [Ateneo](https://en.wikipedia.org/wiki/Ateneo_Blue_Eagles_men%27s_basketball#Roster), [La Salle](https://en.wikipedia.org/wiki/De_La_Salle_Green_Archers_basketball#Roster), [FEU](https://en.wikipedia.org/wiki/FEU_Tamaraws_basketball#Roster), [NU](https://en.wikipedia.org/wiki/NU_Bulldogs_basketball#Roster), [UE](https://en.wikipedia.org/wiki/UE_Red_Warriors_basketball#Roster), [UP](https://en.wikipedia.org/wiki/UP_Fighting_Maroons_men%27s_basketball#Roster), and [UST](https://en.wikipedia.org/wiki/2026_UST_Growling_Tigers_basketball_team#Roster). [The GAME's Season 89 reporting](https://thegame.ph/sports/basketball/uaap-season-89-underperformers-round-2/) lists Andrew Bongo as third-year. A missing playing year displays as “Unconfirmed.”
 
@@ -97,11 +116,11 @@ Profiles without a recorded Season 89 appearance appear as DNP on the Players an
 The Awards page projects every individual award from UAAP Statistical Points (SPs) per game:
 
 - **MVP**: top local player
-- **Rookie of the Year** (FSAs eligible): top player listed as `1st year` (one-and-done players are not rookies) in `data/player_profiles.json`
+- **Rookie of the Year** (FSAs eligible): highest-ranked eligible player listed as `1st year`. One-and-done and two-and-through players are ineligible.
 - **Best FSA**: first given in Season 88, and only when an FSA tops the overall SP race (Season 87 predates the award; no FSA topped the Season 88 race, so none was given)
-- **Mythical Team**: top 5 players overall, with at most one FSA (a second FSA is skipped for the next local)
+- **Mythical Team race (Seasons 84–89)**: the top four eligible locals and the top eligible FSA by SP. The FSA spot stays open if no FSA qualifies.
 
-SPs are computed like this:
+From Season 85, SPs are computed like this:
 
 ```
 SP = ( 2 × [PTS + REB + 2×AST + 2×STL + BLK]
@@ -109,7 +128,9 @@ SP = ( 2 × [PTS + REB + 2×AST + 2×STL + BLK]
        + 15 × team wins he played in ) ÷ games played
 ```
 
-This formula reproduces all 17 published Season 88 SP values exactly: the final ladder (Pasaol 81.5, Phillips 80.429, Akowe 79.286, ...) and the 1st-round ladder. The weights are at the top of `build_site_data.py` (`SP_STAT_WEIGHTS`, `PENALTY_FOUL_POINTS`, `WIN_BONUS`). FSAs cannot win MVP, and the usual 50%-of-games rule applies.
+Season 84 used the same weight for points, rebounds, assists, steals, and blocks. The league doubled the weight of assists and steals in Season 85. In Season 84, FSAs could win MVP and the Mythical Five had a one-FSA limit. [Season 84 selections](https://tiebreakertimes.com.ph/tbt/tamayo-phillips-make-mythical-team-as-uaap-says-all-league-team-is-positionless/239467) · [Season 85 formula change](https://tiebreakertimes.com.ph/tbt/malick-diouf-set-to-be-named-uaap-85-mens-mvp)
+
+The later formula reproduces all 17 published Season 88 SP values exactly: the final ladder (Pasaol 81.5, Phillips 80.429, Akowe 79.286, ...) and the 1st-round ladder. The weights are in `build_site_data.py` (`SP_ASSIST_STEAL_WEIGHT`, `PENALTY_FOUL_POINTS`, `WIN_BONUS`).
 
 Technical, unsportsmanlike (LiveStats calls these "flagrant") and disqualifying fouls come from each game's play-by-play and are stored in the `penalty_fouls` column. New games pick this up automatically. To fill it in for games already in the CSV, run `python scrape_uaap.py --fouls`. Team and bench technicals aren't charged to a player.
 

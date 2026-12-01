@@ -1,5 +1,15 @@
 {
   "complete": true,
+  "player_display_names": {"DLSU|R. Gonzales": "R. Gonzales"},
+  "documented_penalty_fouls": [
+    {"game_id": 34, "id": "UST|M. Tounkara", "count": 2, "source": "https://www.youtube.com/watch?v=YJ3T7MXXgHU"},
+    {"game_id": 48, "id": "UE|P. Momowei", "count": 2, "source": "https://sports.inquirer.net/593777/uaap-momowei-suspended-vs-ateneo-as-ue-appeal-denied"},
+    {"game_id": 56, "id": "ADU|J. Calisay", "count": 2, "source": "https://uaap.org/posts/articles/adamson-keeps-season-alive-forces-do-or-die-against-ue"},
+    {"game_id": 61, "id": "UP|R. Torres", "count": 2, "source": "https://tiebreakertimes.com.ph/tbt/reyland-torres-cleared-to-play-for-game-3-of-uaap-finals/323296"}
+  ],
+  "profile_overrides": {
+    "DLSU|R. Gonzales": {"full_name": "Raven Angelo Gonzales"}
+  },
   "awards": {
     "mvp": {
       "player": "K. Quiambao",
@@ -15,7 +25,14 @@
       "player": "J. Cagulangan",
       "team": "UP",
       "full_name": "JD Cagulangan"
-    }
+    },
+    "mythical": [
+      {"full_name": "Kevin Quiambao", "team": "DLSU"},
+      {"full_name": "Mike Phillips", "team": "DLSU"},
+      {"full_name": "JD Cagulangan", "team": "UP"},
+      {"full_name": "Nic Cabañero", "player": "N. Cabanero", "team": "UST"},
+      {"full_name": "Mo Konateh", "team": "FEU"}
+    ]
   },
   "player_of_the_week_source": "https://en.wikipedia.org/wiki/UAAP_Season_87_basketball_tournaments",
   "player_of_the_week": [

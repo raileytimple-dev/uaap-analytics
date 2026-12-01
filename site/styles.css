@@ -323,6 +323,14 @@ tbody tr.row-eliminated .team-label { opacity: .75; }
 .table-compact th { background: #e9eef6; color: #3f516b; font-size: 10px; }
 .table-compact .team-label { padding: 2px 5px; gap: 4px; font-size: 10px; }
 .table-compact .team-logo { width: 18px; height: 18px; }
+
+#player-season-history :is(th, td):nth-child(-n+3) { font-size: .875rem; }
+#player-season-history td { vertical-align: top; }
+.history-team { display: inline-flex; align-items: center; gap: .35rem; }
+.history-champion { display: inline-flex; color: #9a5609; }
+.history-final-four { display: inline-flex; align-items: center; justify-content: center; min-width: 24px; min-height: 24px; text-decoration: none; }
+.history-final-four:hover { background: #dcfce7; border-radius: 4px; text-decoration: none; }
+.history-note { display: block; white-space: normal; min-width: 8rem; font-size: .8125rem; }
 .record-matchup { display: flex; align-items: center; gap: 4px; margin-top: 4px; color: var(--muted); font-size: 11px; }
 
 .badge { display: inline-block; font-size: 10px; font-weight: 700; padding: 1px 5px; border-radius: 4px; background: #fef3c7; color: #92400e; margin-left: 4px; vertical-align: middle; }
@@ -433,6 +441,25 @@ tbody tr.row-eliminated .team-label { opacity: .75; }
 }
 .player-details dt { color: var(--muted); font-size: 14px; font-weight: 600; }
 .player-details dd { margin: 0; font-weight: 700; font-variant-numeric: tabular-nums; }
+#player-profile-awards { margin-top: 18px; }
+#player-awards-title { font-size: 1rem; margin: 0 0 8px; }
+.player-award-seasons, .player-award-list { list-style: none; margin: 0; padding: 0; }
+.player-award-seasons {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 8px;
+}
+.player-award-seasons > li {
+  padding: 10px 12px; border-radius: 8px;
+  border: 1px solid var(--line); background: rgb(255 255 255 / 70%);
+}
+.player-award-seasons h3 { margin: 0 0 6px; font-size: .875rem; }
+.player-award-seasons h3 span { color: var(--muted); }
+.player-award-list { display: flex; flex-wrap: wrap; gap: 4px 6px; }
+.player-award-list li {
+  display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 6px;
+  background: var(--team-tint); color: var(--team-ink); font-size: .8125rem; font-weight: 600;
+}
+.player-award-list .icon { width: 1em; height: 1em; }
+.player-award-star { color: #9a5609; fill: #fbbf24; }
 .note { font-size: 12px; color: var(--muted); margin-top: 8px; }
 
 .site-footer { color: var(--muted); font-size: 12px; margin-top: 40px; padding: 20px 0 28px; border-top: 1px solid var(--line); }

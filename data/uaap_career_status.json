@@ -1,0 +1,38 @@
+[
+  {
+    "season": 89,
+    "label": "Graduated",
+    "players": ["ADU|A. Fransman", "ADU|J. Barcelona", "ADU|M. Montebon", "ADU|M. Erolon", "ADU|R. Torres", "ADU|H. Cruz-Dumont", "ADU|O. Ojarikre"],
+    "source": "https://tiebreakertimes.com.ph/tbt/mathew-montebon-closes-adamson-chapter-with-no-regrets/391106"
+  },
+  {
+    "season": 89,
+    "label": "Final UAAP season",
+    "players": ["FEU|J. Bautista"],
+    "source": "https://www.abs-cbn.com/sports/basketball/2026/11/29/uaap-bautista-delivers-for-feu-to-turn-final-four-dream-into-reality-0048"
+  },
+  {
+    "season": 88,
+    "label": "Final UAAP season",
+    "players": ["DLSU|M. Phillips", "ADMU|J. Lazaro", "ADMU|K. Ladi", "ADMU|D. Escobar", "ADU|C. Manzano", "NU|J. Figueroa", "NU|J. Manansala", "NU|N. Enriquez", "UST|N. Cabanero", "UST|F. Padrigao", "UE|J. Abate", "UP|G. Abadiano", "UP|H. Alarcon", "UP|R. Torres", "UP|T. Fortea", "UP|E. Felicida"],
+    "source": "https://qa.philstar.com/sports/2025/12/26/2496751/disservice-to-grads"
+  },
+  {
+    "season": 88,
+    "label": "Final UAAP season",
+    "players": ["FEU|A. Bagunu", "FEU|M. Ona", "FEU|N. Owens"],
+    "source": "https://tiebreakertimes.com.ph/tbt/despite-interest-from-big-city-mpbl-teams-jorick-bautista-commits-to-final-season-with-feu/357825"
+  },
+  {
+    "season": 88,
+    "label": "Transferred to Benilde",
+    "players": ["UE|W. Lingolingo"],
+    "source": "https://tiebreakertimes.com.ph/tbt/wello-lingolingo-departs-ue-set-for-one-and-done-run-at-benilde"
+  },
+  {
+    "season": 87,
+    "label": "Turned pro",
+    "players": ["DLSU|K. Quiambao"],
+    "source": "https://thegame.ph/sports/basketball/after-storied-uaap-career-kevin-quiambao-officially-takes-his-act-to-korea/"
+  }
+]

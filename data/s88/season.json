@@ -1,5 +1,26 @@
 {
   "complete": true,
+  "documented_penalty_fouls": [
+    {"game_id": 23, "id": "UE|W. Lingolingo", "count": 1, "source": "https://tiebreakertimes.com.ph/tbt/wello-lingolingo-suspended-three-games-for-unsportsmanlike-foul/351869"},
+    {"game_id": 33, "id": "NU|G. Santiago", "count": 1, "source": "https://tiebreakertimes.com.ph/tbt/gelo-santiago-suspended-for-hit-on-waki-espina-out-for-remainder-of-uaap-round-2"},
+    {"game_id": 38, "id": "DLSU|V. Marasigan", "count": 1, "source": "https://www.youtube.com/watch?v=bqpEu8o9gc8"},
+    {"game_id": 52, "id": "DLSU|E. Gollena", "count": 1, "source": "https://tiebreakertimes.com.ph/tbt/ej-gollena-suspended-for-la-salle-ateneo-clash-after-dq-foul-vs-up/357476"}
+  ],
+  "profile_overrides": {
+    "NU|O. John": {
+      "full_name": "Omar John",
+      "season_notes": {
+        "87": {
+          "team": "NU",
+          "text": "Sat out the season after NU selected Mo Diassana as its foreign student-athlete",
+          "source": "https://tiebreakertimes.com.ph/tbt/omar-john-makes-up-for-lost-time-with-nu/348777"
+        }
+      }
+    }
+  },
+  "player_aliases": {
+    "ADMU|J. Espina": "W. Espina"
+  },
   "awards": {
     "mvp": {
       "player": "J. Pasaol",
@@ -15,7 +36,14 @@
       "player": "M. Phillips",
       "team": "DLSU",
       "full_name": "Mike Phillips"
-    }
+    },
+    "mythical": [
+      {"full_name": "Janrey Pasaol", "team": "FEU"},
+      {"full_name": "Mike Phillips", "team": "DLSU"},
+      {"full_name": "Collins Akowe", "team": "UST"},
+      {"full_name": "Jake Figueroa", "team": "NU"},
+      {"full_name": "Nic Cabañero", "player": "N. Cabanero", "team": "UST"}
+    ]
   },
   "player_of_the_week_source": "https://en.wikipedia.org/wiki/UAAP_Season_88_basketball_tournaments",
   "player_of_the_week": [

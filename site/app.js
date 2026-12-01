@@ -39,11 +39,13 @@ const seasonName = () => isNcaa() ? `NCAA Season ${DATA.meta.season}${isJuniors(
 const fsaEra = () => DATA.meta.fsa_era !== false; // the NCAA has no foreign student-athletes
 const playoffLabel = () => DATA.meta.playoff_label || "Final Four";
 // the MVP rating: UAAP Statistical Points (SP) or NCAA Player Average Value (PAV)
-const RT = () => DATA.meta.rating || { key: "sp", label: "SP", name: "Statistical Points", decimals: 1 };
+const RT = () => DATA.meta.rating || { key: "sp", label: "SP", name: "Statistical Points", decimals: 3 };
 const rtNum = (v) => num(v, RT().decimals);
 const rtPlural = () => RT().label + "s";
 const teamName = (code) => DATA.teams[code] || code;
-const playerLink = (p) => `<a href="${href("player/" + encodeURIComponent(p.id))}">${esc(p.player)}</a>`
+const playerDisplayName = (id, name, data = DATA) => data?.player_display_names?.[id] ?? name;
+const playerLabel = (p) => playerDisplayName(p.id, p.player);
+const playerLink = (p) => `<a href="${href("player/" + encodeURIComponent(p.id))}">${esc(playerLabel(p))}</a>`
   + (p.fsa ? '<span class="badge" title="Foreign Student-Athlete">FSA</span>' : "");
 const icon = (name, cls = "") => `<svg class="icon${cls ? " " + cls : ""}" aria-hidden="true"><use href="#i-${name}"/></svg>`;
 const teamLogoUrl = (code) => `assets/team-logos/${esc(code.toLowerCase())}.png`;
@@ -333,11 +335,10 @@ function pageGame(id) {
       ${teamLink(team, { full: true })}
       <strong class="${score === Math.max(scoreA, scoreB) ? "win" : "loss"}">${score}</strong>
     </div>`).join("");
-  const formatTime = (seconds) => `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")}`;
   const shooting = (key, label) => ({
     key, label, render: (p) => p.dnp ? "—" : `${p[key + "m"]}–${p[key + "a"]}`,
   });
-  const count = (key, label) => ({ key, label, render: (p) => p.dnp ? "—" : p[key] });
+  const count = (key, label) => ({ key, label, render: (p) => p.dnp ? "—" : p[key] ?? "—" });
   const cols = [
     { key: "player", label: "Player", left: true, sticky: true, render: (p) =>
       playerLink(p) + (p.starter ? ' <span class="small muted" title="Starter">★</span>' : "") },
@@ -347,13 +348,13 @@ function pageGame(id) {
     shooting("fg", "FG"), shooting("fg2", "2PT"), shooting("fg3", "3PT"), shooting("ft", "FT"),
     count("oreb", "OREB"), count("dreb", "DREB"), count("reb", "REB"), count("ast", "AST"),
     count("stl", "STL"), count("blk", "BLK"), count("tov", "TO"), count("pf", "PF"), count("fouls_drawn", "FD"),
-    { key: "plus_minus", label: "+/−", render: (p) => p.dnp ? "—" : `${p.plus_minus > 0 ? "+" : ""}${p.plus_minus}` },
+    { key: "plus_minus", label: "+/−", render: (p) => p.dnp ? "—" : signed(p.plus_minus).replace(".0", "") },
   ];
   const meta = `<ul class="meta-list">
       ${[["calendar", game.date], ["pin", game.venue], ["flag", (game.round || stageLabel(game.stage)) + (game.ot ? " · Overtime" : "")]].filter(([, v]) => v)
         .map(([i, v]) => `<li>${icon(i)}${esc(v)}</li>`).join("")}
     </ul>`;
-  if (isLimited()) {
+  if (!DATA.box_scores?.[id]) {
     const L = game.leaders;
     const leaderRows = L ? [["pts", "Points"], ["reb", "Rebounds"], ["ast", "Assists"]].map(([k, label]) =>
       `<tr><th scope="row" class="left">${label}</th><td class="left">${esc(L.a[k] || "—")}</td><td class="left">${esc(L.b[k] || "—")}</td></tr>`).join("") : "";
@@ -365,7 +366,8 @@ function pageGame(id) {
         <div class="table-wrap" tabindex="0" role="region" aria-label="Game leaders"><table>
           <thead><tr><th class="left">Stat</th><th class="left">${teamLink(a, { full: true })}</th><th class="left">${teamLink(b, { full: true })}</th></tr></thead>
           <tbody>${leaderRows}</tbody></table></div>` : ""}
-      ${limitedNotice(L ? "Only the final score and each team's game leaders are available." : "Only the final score is available for this game.")}`;
+      ${isLimited() ? limitedNotice(L ? "Only the final score and each team's game leaders are available." : "Only the final score is available for this game.")
+        : '<p class="muted small">The archived box score was captured before the game ended. The final score and published game leaders are shown above.</p>'}`;
   }
   const boxes = [a, b].map((team) => {
     const rows = (DATA.box_scores?.[id]?.[team] || []).map((p) => ({ ...p, id: `${team}|${p.player}` }));
@@ -378,7 +380,10 @@ function pageGame(id) {
     <h1>${esc(a)} vs. ${esc(b)} Box Score</h1>
     ${meta}
     <div class="box-score-summary" aria-label="Final score">${summary}</div>
-    <p class="muted small">★ Starter. Shooting lines show makes–attempts. FD = fouls drawn.</p>
+    <p class="muted small">★ Starter. Shooting lines show makes–attempts. FD = fouls drawn.
+      ${esc(DATA.meta.box_score_source || "")}</p>
+    ${game.box_score_note ? `<p class="muted small">${esc(game.box_score_note.text)}
+      <a href="${esc(game.box_score_note.source)}">Game recap</a></p>` : ""}
     ${boxes}`;
 }
 
@@ -596,20 +601,36 @@ function pagePredictor(top, qualified) {
 // MVP = top local, Rookie of the Year = top rookie, Best FSA = top FSA,
 // Mythical Team = top 5 overall. Everyone must meet the games-played rule.
 
-const ROOKIE_YEARS = ["1st year"]; // one-and-done players are not rookies
-const isRookie = (p) => ROOKIE_YEARS.includes(DATA.player_profiles?.[p.id]?.year);
+const isTwoAndThrough = (profile) => profile?.final_eligible_season?.label === "Two-and-through";
+const isRookie = (p) => {
+  const profile = DATA.player_profiles?.[p.id];
+  return profile?.year === "1st year" && !profile.one_and_done_source && !isTwoAndThrough(profile)
+    && !DATA.rookie_eligibility?.exclude?.includes(p.id);
+};
 const fullName = (p) => DATA.player_profiles?.[p.id]?.full_name
   || DATA.rookie_candidates?.[p.id]?.name
   || DATA.freshman_candidates?.[p.id]?.name
-  || p.player;
+  || playerDisplayName(p.id, p.player);
 
-// ---------- seasons without box scores (84-86) ----------
-// Only scores, the bracket and the official awards/leaders exist for these seasons.
+// ---------- seasons without a complete set of player box scores ----------
+// Archived seasons keep their published awards and leader lists.
 
 const isLimited = () => Boolean(DATA.meta.limited);
+const formatTime = (seconds) => `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")}`;
+
+function boxScoreCoverage(data, team, stage = "season") {
+  const games = data.games.filter((game) =>
+    (stage === "season" ? game.stage !== "playoffs" : game.stage === stage) &&
+    (!team || game.team_a === team || game.team_b === team));
+  const available = games.filter((game) => data.box_scores?.[game.game_id]).length;
+  return `${available} of ${games.length} ${team ? team + " " : ""}${stage === "season" ? "regular-season " : ""}games have box scores`;
+}
 const fsaBadge = (p) => (p?.fsa ? ' <span class="badge" title="Foreign Student-Athlete">FSA</span>' : "");
 // an official name with no player page behind it
-const plainName = (p) => `${esc(p.full_name)}${fsaBadge(p)}`;
+const plainName = (p) => `${esc(p.full_name || fullName(p))}${fsaBadge(p)}`;
+const officialPlayerName = (p, stage = current.stage) => p.id
+  ? `<a href="${href("player/" + encodeURIComponent(p.id), stage)}">${esc(p.full_name || fullName(p))}</a>${fsaBadge(p)}`
+  : plainName(p);
 
 function limitedNotice(what = "") {
   if (!isLimited()) return "";
@@ -618,7 +639,11 @@ function limitedNotice(what = "") {
     return `<a class="icon-link" href="${esc(url)}" target="_blank" rel="noopener">${esc(host)}${icon("external")}</a>`;
   }).join(" · ");
   return `<div class="card limited-note" role="note">${icon("info")}
-    <div><strong>${seasonName()} has no player box scores.</strong>
+    <div><strong>${DATA.meta.box_score_archive
+      ? (DATA.meta.missing_box_scores?.length
+        ? `${seasonName()} box scores are incomplete. ${boxScoreCoverage(DATA)}.`
+        : `Box scores are available for all ${DATA.games.length} ${seasonName()} games.`)
+      : `${seasonName()} has no player box scores.`}</strong>
       ${what || "Scores, standings, the bracket and the official awards and leaders are shown."}
       ${DATA.meta.note ? `<span class="muted"> ${esc(DATA.meta.note)}</span>` : ""}
       ${sources ? `<span class="limited-sources small">Sources: ${sources}</span>` : ""}</div>
@@ -629,7 +654,7 @@ function officialLeaderTable(id, rows, valueLabel, { rank = false, decimals = nu
   const fmt = (v) => (decimals === null ? String(v) : Number(v).toFixed(decimals));
   const cols = [
     ...(rank ? [{ key: "rank", label: "#", render: (_, i) => `<strong>${i + 1}</strong>` }] : [{ key: "cat", label: "Category", left: true }]),
-    { key: "player", label: "Player", left: true, render: (r) => plainName(r) },
+    { key: "player", label: "Player", left: true, render: officialPlayerName },
     { key: "team", label: "Team", left: true, render: (r) => teamLink(r.team) },
     { key: "value", label: valueLabel, render: (r) => `<strong>${esc(fmt(r.value))}${/%$/.test(r.cat) ? "%" : ""}</strong>` },
   ];
@@ -640,11 +665,11 @@ const AWARDS = {
   mvp: { label: "MVP", title: "Most Valuable Player", race: "MVP race", pick: (p) => !p.fsa, size: 1,
     who: "Local players" },
   rookie: { label: "Rookie", title: "Rookie of the Year", race: "Rookie of the Year race", pick: isRookie, size: 1,
-    who: "First-year players (one-and-done excluded)" },
+    who: "Eligible first-year players" },
   fsa: { label: "Best FSA", title: "Best Foreign Student-Athlete", race: "Best FSA race", pick: (p) => p.fsa, size: 1,
     mustLeadOverall: true, since: 88, who: "Only if an FSA tops the overall SP race · first given in Season 88" },
   mythical: { label: "Mythical Team", title: "Mythical Team", race: "Mythical Team race", pick: () => true, size: 5,
-    maxFsa: 1, who: "All players · only 1 FSA allowed" },
+    fsaSlot: true, who: "Top 4 locals and top eligible FSA" },
 };
 
 // NCAA PAV race; the other awards have their own qualification and ranking methods.
@@ -662,6 +687,11 @@ const NCAA_AWARDS = {
 const isNcaa102 = () => isNcaa() && DATA.meta.season === 102;
 
 function awardSet() {
+  if (!isNcaa() && DATA.meta.season <= 86) return {
+    ...AWARDS,
+    mvp: { ...AWARDS.mvp, pick: () => true, who: "All players" },
+    ...(DATA.rookie_eligibility ? { rookie: { ...AWARDS.rookie, who: "True freshmen from both eligible cohorts" } } : {}),
+  };
   if (!isNcaa()) return AWARDS;
   if (!isNcaa102()) return NCAA_AWARDS;
   const round = DATA.playoffs?.rounds?.find((r) => r.name === "Semifinals");
@@ -675,41 +705,60 @@ function awardSet() {
 
 let awardView = "mvp";
 
+function usesPublishedAwardSp() {
+  return RT().published_regular_season && current.stage === "season";
+}
+
 function spRanking(pick) {
   const ranked = DATA.stages[current.stage].players
     .filter((p) => p.qualified && p.sp !== null && pick(p))
-    .sort((a, b) => b.sp - a.sp)
-    .map((p) => ({ ...p }));
+    .map((p) => ({ ...p }))
+    .sort((a, b) => b.sp - a.sp);
   ranked.forEach((p, i) => { p.awardRank = i && p.sp === ranked[i - 1].sp ? ranked[i - 1].awardRank : i + 1; });
   return ranked;
 }
 
-// Award winners in SP order, honouring the FSA cap (the Mythical Team allows one FSA).
+const publishedSpLabel = (p) => p.published_sp ? ' <span class="muted small">Official</span>' : "";
+
+function playerSpColumn() {
+  const rating = RT();
+  const title = rating.published_regular_season ? "Published or calculated Statistical Points per game"
+    : `${rating.estimated ? "Estimated " : ""}${rating.name} per game`;
+  return { key: "sp", label: rating.label, title, render: (p) =>
+    rtNum(p.sp) + publishedSpLabel(p) + rankTag(p.ranks?.sp) };
+}
+
+function awardDisqualification(id) {
+  return current.stage === "r1" ? undefined : DATA.award_disqualifications?.[id];
+}
+
+// Award winners in SP order.
 function awardWinners(award, ranked) {
   if (award.waiting) return [];
+  const eligible = ranked.filter((p) => !awardDisqualification(p.id));
+  if (award.fsaSlot) {
+    const locals = eligible.filter((p) => !p.fsa).slice(0, award.size - 1);
+    const fsa = eligible.find((p) => p.fsa);
+    return eligible.filter((p) => p === fsa || locals.includes(p));
+  }
   // Best FSA is only given when an FSA leads the whole SP race.
   if (award.mustLeadOverall) {
     const leader = spRanking(() => true)[0];
     if (!leader || !award.pick(leader)) return [];
   }
-  const winners = [];
-  let fsaCount = 0;
-  for (const p of ranked) {
-    if (winners.length === award.size) break;
-    if (award.canWin && !award.canWin(p)) continue;
-    if (p.fsa && award.maxFsa !== undefined) {
-      if (fsaCount >= award.maxFsa) continue;
-      fsaCount++;
-    }
-    winners.push(p);
-  }
-  return winners;
+  return eligible.filter((p) => !award.canWin || award.canWin(p)).slice(0, award.size);
+}
+
+function awardDisqualificationBadge(p) {
+  const entry = awardDisqualification(p.id);
+  return entry ? ` <a class="status-tag status-blocked" href="${esc(entry.source)}"
+    title="${esc(entry.reason)}">Award ineligible</a>` : "";
 }
 
 function awardPlayerLine(p) {
   return `<a class="award-player" data-team="${esc(p.team)}" href="${href("player/" + encodeURIComponent(p.id))}">
     ${teamLogo(p.team)}
-    <span class="award-player-text"><strong>${esc(fullName(p))}</strong><span>${esc(teamName(p.team))}</span></span>
+    <span class="award-player-text"><strong>${esc(fullName(p))}</strong><span>${esc(teamName(p.team))}${p.fsa ? " · FSA" : ""}</span></span>
     <span class="award-sp"><strong>${rtNum(p.sp)}</strong> ${rtPlural()}</span>
   </a>`;
 }
@@ -725,13 +774,13 @@ function awardCard(key) {
     const place = overall.findIndex((p) => p.id === top.id) + 1;
     return `<div class="award-winner"><strong class="muted">Not awarded</strong>
       <span class="award-line">No FSA tops the overall SP race. Top FSA: ${esc(fullName(top))} (${esc(top.team)}),
-        ${num(top.sp)} SPs, No. ${place} overall.</span></div>`;
+        ${rtNum(top.sp)} SPs, No. ${place} overall.</span></div>`;
   };
   const notYet = award.since && DATA.meta.season < award.since;
   const body = notYet
     ? `<div class="award-winner"><strong class="muted">Not yet an award</strong>
         <span class="award-line">The UAAP first gave the Best FSA award in Season ${award.since}.
-          ${pool[0] ? `Top FSA by SPs: ${esc(fullName(pool[0]))} (${esc(pool[0].team)}), ${num(pool[0].sp)} SPs.` : ""}</span></div>`
+          ${pool[0] ? `Top FSA by SPs: ${esc(fullName(pool[0]))} (${esc(pool[0].team)}), ${rtNum(pool[0].sp)} SPs.` : ""}</span></div>`
     : award.waiting ? '<p class="muted small award-empty">Projected MVP appears once the semifinal field is set.</p>'
     : !winners.length ? (award.mustLeadOverall && pool.length ? notAwarded()
     : '<p class="muted small award-empty">No qualified players yet.</p>')
@@ -783,16 +832,21 @@ function resultMatch({ title, note, teams, winner, wins = null, games, seedOf = 
   </div>`;
 }
 
+function awardStatLine(stats, fields) {
+  return fields.filter(([key]) => Number.isFinite(stats?.[key]))
+    .map(([key, label]) => `${num(stats[key])} ${label}`).join(" · ");
+}
+
 function finalsMvpCard(compact = false) {
   const fm = DATA.awards?.finals_mvp;
   if (!fm) return "";
   const a = fm.averages;
   const inner = `${icon("award")}${teamLogo(fm.team)}
-    <div><span>Finals MVP</span><strong>${fm.id ? esc(fullName({ id: fm.id, player: fm.player })) : plainName(fm)}</strong>
-      ${a ? `<em>${num(a.pts)} PTS · ${num(a.reb)} REB · ${num(a.ast)} AST in ${a.gp} Finals game${a.gp === 1 ? "" : "s"}</em>` : ""}</div>`;
+    <div><span>Finals MVP</span><strong>${plainName(fm)}</strong>
+      ${a ? `<em>${awardStatLine(a, [["pts", "PTS"], ["reb", "REB"], ["ast", "AST"], ["blk", "BLK"]])} in ${a.gp} Finals game${a.gp === 1 ? "" : "s"}${a.source ? " · Published averages" : ""}</em>` : ""}</div>`;
   const cls = `bk-champion bk-fmvp${compact ? " bk-fmvp-compact" : ""}`;
   return fm.id
-    ? `<a class="${cls}" data-team="${esc(fm.team)}" href="${href("player/" + encodeURIComponent(fm.id))}">${inner}</a>`
+    ? `<a class="${cls}" data-team="${esc(fm.team)}" href="${href("player/" + encodeURIComponent(fm.id), "playoffs")}">${inner}</a>`
     : `<div class="${cls}" data-team="${esc(fm.team)}">${inner}</div>`;
 }
 
@@ -999,20 +1053,23 @@ function officialAwards() {
       ${teamLogo(info.team, "award-watermark")}
       <div class="award-winner">${body}</div>
     </section>`;
-  const playerBody = (info, line) => `
-    <strong>${info.id
-      ? `<a href="${href("player/" + encodeURIComponent(info.id))}">${esc(fullName({ id: info.id, player: info.player }))}</a>`
-      : plainName(info)}</strong>
+  const playerBody = (info, line, stage = "season") => `
+    <strong>${officialPlayerName(info, stage)}</strong>
     <span class="award-team">${esc(teamName(info.team))}</span>
-    <span class="award-line">${line}</span>`;
+    ${line ? `<span class="award-line">${line}</span>` : ""}`;
   const officialSp = DATA.official?.sp_leaders || [];
-  const seasonLine = (info) => {
-    if (!info.id) {
-      const i = officialSp.findIndex((r) => r.full_name === info.full_name && r.team === info.team);
-      return i >= 0 ? `Official SPs: ${officialSp[i].value} (No. ${i + 1})` : "";
-    }
-    const p = seasonRow(info.id);
-    return p ? `${esc(stageLabel("season"))}: ${rtNum(p.sp)} ${rtPlural()} · ${num(p.pts)} PTS · ${num(p.reb)} REB · ${num(p.ast)} AST` : "";
+  const scoringPoints = (info, row) => {
+    const published = officialSp.find((entry) => (info.id && entry.id === info.id) ||
+      (entry.full_name === info.full_name && entry.team === info.team));
+    if (published) return `${rtNum(published.value)} official ${rtPlural()}`;
+    if (!row || isLimited()) return "";
+    if (RT().check && !isNcaa()) return `${rtNum(row.sp)} calculated ${rtPlural()}`;
+    return RT().estimated ? "" : `${rtNum(row.sp)} ${rtPlural()}`;
+  };
+  const seasonStats = (info) => {
+    const row = seasonRow(info.id);
+    const line = awardStatLine(row, [["pts", "PTS"], ["reb", "REB"], ["ast", "AST"], ["stl", "STL"], ["blk", "BLK"]]);
+    return [scoringPoints(info, row), line].filter(Boolean).join(" · ");
   };
 
   const cards = [];
@@ -1026,14 +1083,14 @@ function officialAwards() {
   if (A.finals_mvp) {
     const a = A.finals_mvp.averages;
     cards.push(card("finals_mvp", "Finals MVP", A.finals_mvp, playerBody(A.finals_mvp, a
-      ? `Finals (${a.gp} games): ${num(a.pts)} PTS · ${num(a.reb)} REB · ${num(a.ast)} AST · ${num(a.stl)} STL · ${num(a.fg_pct)} FG%`
-      : "")));
+      ? `Finals (${a.gp} games) · ${awardStatLine(a, [["pts", "PTS"], ["reb", "REB"], ["ast", "AST"],
+        ["stl", "STL"], ["blk", "BLK"], ["fg_pct", "FG%"]])}${a.source ? ` · <a href="${esc(a.source)}">Published averages</a>` : ""}`
+      : "", "playoffs")));
   }
-  if (A.mvp) cards.push(card("mvp", "Most Valuable Player", A.mvp, playerBody(A.mvp, seasonLine(A.mvp))));
-  if (A.roy) cards.push(card("roy", "Rookie of the Year", A.roy, playerBody(A.roy, seasonLine(A.roy))));
-  if (A.foy) cards.push(card("foy", "Freshman of the Year", A.foy, playerBody(A.foy, seasonLine(A.foy))));
-  if (A.dpoy) cards.push(card("dpoy", "Defensive Player of the Year", A.dpoy, playerBody(A.dpoy, seasonLine(A.dpoy))));
-  if (A.mip) cards.push(card("mip", "Most Improved Player", A.mip, playerBody(A.mip, seasonLine(A.mip))));
+  for (const [key, label] of [["mvp", "Most Valuable Player"], ["roy", "Rookie of the Year"], ["foy", "Freshman of the Year"],
+    ["dpoy", "Defensive Player of the Year"], ["mip", "Most Improved Player"]]) {
+    if (A[key]) cards.push(card(key, label, A[key], playerBody(A[key], seasonStats(A[key]))));
+  }
 
   // official team selections (Mythical Five, All-Defensive Team)
   const teamList = (title, list) => !list ? "" : `
@@ -1041,20 +1098,20 @@ function officialAwards() {
       <header class="award-head">${icon("star")}
         <div><h3>${esc(title)}</h3><span class="official-tag">Official</span></div></header>
       <ol class="award-list">${list.map((p) => {
+        const stats = seasonStats(p);
         const inner = `${teamLogo(p.team)}
-          <span class="award-player-text"><strong>${p.id ? esc(fullName({ id: p.id, player: p.player })) : plainName(p)}</strong><span>${esc(teamName(p.team))}</span></span>`;
-        const row = p.id && seasonRow(p.id);
-        const value = row ? `<span class="award-sp"><strong>${rtNum(row.sp)}</strong> ${rtPlural()}</span>` : "";
+          <span class="award-player-text"><strong>${plainName(p)}</strong><span>${esc(teamName(p.team))}</span>
+          ${stats ? `<small class="muted">${stats}</small>` : ""}</span>`;
         return `<li>${p.id
-          ? `<a class="award-player" data-team="${esc(p.team)}" href="${href("player/" + encodeURIComponent(p.id))}">${inner}${value}</a>`
+          ? `<a class="award-player" data-team="${esc(p.team)}" href="${href("player/" + encodeURIComponent(p.id), "season")}">${inner}</a>`
           : `<div class="award-player" data-team="${esc(p.team)}">${inner}</div>`}</li>`;
       }).join("")}</ol>
       ${list.length > 5 && title === "Mythical Five" ? `<p class="small muted">${list.length} players were named (a tie for the last spot).</p>` : ""}
-      ${list.filter((p) => p.fsa).length > 1 ? `<p class="small muted">${list.filter((p) => p.fsa).length} FSAs made the team: there was no one-FSA limit this season.</p>` : ""}
     </section>`;
   const lists = teamList("Mythical Five", A.mythical) + teamList("All-Defensive Team", A.all_defensive);
 
   return `<h2>Official awards · ${seasonName()}</h2>
+    ${DATA.stages.season.players.length ? `<p class="muted small">Player averages use the ${esc(stageLabel("season").toLowerCase())} unless labeled Finals.</p>` : ""}
     <div class="award-grid official-grid">${cards.join("")}</div>
     ${lists ? `<div class="official-lists">${lists}</div>` : ""}`;
 }
@@ -1066,30 +1123,30 @@ function pageAwardsLimited() {
   const fsaList = O.fsa || [];
   return `
     <h1>${seasonName()} Awards</h1>
-    ${limitedNotice("The awards below are the official winners; there are no box scores to rebuild the SP race.")}
+    ${limitedNotice("The awards below are the official winners.")}
     ${officialAwards()}
     ${playersOfTheWeek()}
     <h2>Statistical Points leaders</h2>
     ${sp.length ? `<p class="muted small">${esc(O.sp_leaders_note || "Official Statistical Points")}.</p>
-      ${officialLeaderTable("official-sp", sp, "SP", { rank: true })}`
+      ${officialLeaderTable("official-sp", sp, "SP", { rank: true, decimals: RT().decimals })}`
       : '<p class="muted">The official SP ladder for this season isn’t published on the sources used here.</p>'}
     <section class="card rules-card">
       <h3>${icon("info")}Award rules before Season 88</h3>
       <ul>
         <li><strong>FSAs could win MVP</strong>${DATA.awards?.mvp?.fsa ? ` (${esc(DATA.awards.mvp.full_name)} did this season)` : ""}. The MVP went to the top of the SP race, local or foreign.</li>
-        <li><strong>No FSA limit on the Mythical Five.</strong> The top five in SPs made the team, however many were FSAs.</li>
+        <li><strong>One FSA spot on the Mythical Five.</strong> The other four spots go to local players.</li>
         <li><strong>No Best FSA award.</strong> It was first given in Season 88.</li>
       </ul>
     </section>
     ${fsaList.length ? `<h2>Foreign student-athletes · ${seasonName()}</h2>
-      <ul class="fsa-list">${fsaList.map((p) => `<li data-team="${esc(p.team)}">${teamLogo(p.team)}<span>${esc(p.full_name)}</span><span class="muted small">${esc(p.team)}</span></li>`).join("")}</ul>
+      <ul class="fsa-list">${fsaList.map((p) => `<li data-team="${esc(p.team)}">${teamLogo(p.team)}<span>${officialPlayerName(p)}</span><span class="muted small">${esc(p.team)}</span></li>`).join("")}</ul>
       ${O.fsa_note ? `<p class="small muted">${esc(O.fsa_note)}</p>` : ""}` : ""}`;
 }
 
 function ncaaAwardTable(key, rows, stats, empty) {
   const cols = [
     { key: "rank", label: "#", render: (_, i) => i + 1 },
-    { key: "player", label: "Player", left: true, sticky: true, render: playerLink },
+    { key: "player", label: "Player", left: true, sticky: true, render: playerLink, sortValue: playerLabel },
     { key: "team", label: "Team", left: true, render: (p) => teamLink(p.team) },
     { key: "gp", label: "GP" },
     ...stats,
@@ -1195,7 +1252,7 @@ function awardTrendChart(award, ranked) {
     <div class="mvp-trend-header">
       <div>
         <h3 id="mvp-trend-title">${esc(award.race)} over time</h3>
-        <p class="muted">Running ${esc(RT().label)} averages for ${group} after each team game.</p>
+        <p class="muted">Running ${esc(RT().label)} averages for ${group} after each team game.${usesPublishedAwardSp() ? " The final point uses the published season average where available." : ""}</p>
       </div>
       ${players.length > 2 ? '<button type="button" data-trend-compare>Compare top two</button>' : ""}
     </div>
@@ -1333,15 +1390,16 @@ function bindAwardTrend() {
       const point = points[i];
       button.setAttribute("aria-pressed", String(visible.has(i)));
       const label = button.querySelector(".mvp-trend-value");
-      label.textContent = point ? point.average.toFixed(2) : "—";
-      const detail = point ? (point.game_sp === null ? "Sat out" : `${point.game_sp} ${ratingLabel} that game`) : "No average yet";
+      label.textContent = point ? rtNum(point.average) : "—";
+      const detail = point?.published_sp ? "Published final average" : point
+        ? (point.game_sp === null ? "Sat out" : `${point.game_sp} ${ratingLabel} that game`) : "No average yet";
       button.title = detail;
       button.setAttribute("aria-label", `${fullName(players[i])}, ${point ? `${label.textContent} ${ratingLabel} per game, ` : ""}${detail}`);
     });
     const leader = [...visible].filter((i) => points[i])
       .sort((a, b) => points[b].average - points[a].average)[0];
     summary.textContent = leader === undefined ? "" :
-      `After team game ${game}, ${fullName(players[leader])} leads the players shown at ${points[leader].average.toFixed(2)} ${ratingLabel} per game.`;
+      `After team game ${game}, ${fullName(players[leader])} leads the players shown at ${rtNum(points[leader].average)} ${ratingLabel} per game.`;
     empty.hidden = visible.size > 0;
     draw();
   }
@@ -1375,11 +1433,15 @@ function pageAwards() {
   if (isLimited()) return pageAwardsLimited();
   const R = DATA.meta.rules;
   const bonus = R.sp_win_bonus;
+  const spStats = R.sp_assist_steal_weight === 1 ? "PTS + REB + AST + STL + BLK" : "PTS + REB + 2×AST + 2×STL + BLK";
   const AW = awardSet();
   if (!AW[awardView]) awardView = "mvp";
   const award = AW[awardView];
   const ranked = spRanking(award.pick);
   const rt = RT();
+  const publishedAwardSp = usesPublishedAwardSp();
+  const official = officialAwards();
+  const rookieEligibility = DATA.rookie_eligibility;
   const stageComplete = current.stage === "season"
     && DATA.stages.season.standings.every((team) => team.gp >= DATA.meta.elim_games);
 
@@ -1390,20 +1452,24 @@ function pageAwards() {
 
   const cols = [
     { key: "rank", label: "#", render: (p) => `<strong>${p.awardRank}</strong>` },
-    { key: "player", label: "Player", left: true, sticky: true,
+    { key: "player", label: "Player", left: true, sticky: true, sortValue: playerLabel,
       render: (p) => playerLink(p) + (isRookie(p) && awardView !== "rookie" ? ' <span class="badge badge-rookie" title="Rookie">R</span>' : "")
+        + awardDisqualificationBadge(p)
         + (inLine(p) && award.canWin ? ' <span class="status-tag">Projected MVP</span>' : "")
         + (award.canWin && !award.waiting && !award.canWin(p) ? ' <span class="status-tag status-blocked" title="Team did not reach the semifinals">MVP ineligible</span>' : "")
         + (blocked(p) ? ' <span class="status-tag status-blocked" title="Only one FSA can make the Mythical Team">FSA limit</span>' : "") },
     { key: "team", label: "Team", left: true, render: (p) => teamLink(p.team) },
     { key: "gp", label: "GP" },
     { key: "wins", label: "W", title: "Team wins in games he played", render: (p) => p.totals.wins },
-    { key: "sp", label: rt.label, title: `${rt.name} per game`, render: (p) => `<strong class="sp-value">${rtNum(p.sp)}</strong>` },
-    { key: "stats", label: rt.stats_label || "Stats ×2", title: rt.stats_title || "2 × (PTS + REB + 2×AST + 2×STL + BLK), per game",
+    { key: "sp", label: rt.label, title: `${rt.name} per game`, render: (p) =>
+      `<strong class="sp-value">${rtNum(p.sp)}</strong>` },
+    { key: "stats", label: rt.stats_label || "Stats ×2", title: rt.stats_title || `2 × (${spStats}), per game`,
       render: (p) => num(p.sp_parts.stats) },
     { key: "tov", label: "−TO", title: "Turnovers per game", render: (p) => `<span class="sp-minus">−${num(p.sp_parts.tov)}</span>` },
-    ...(R.sp_penalty_points ? [{ key: "pen", label: "−T/U", title: `${R.sp_penalty_points} points per technical / unsportsmanlike foul, per game`,
-      render: (p) => p.totals.penalty_fouls
+    ...(!isNcaa() || R.sp_penalty_points ? [{ key: "pen", label: "−T/U/DQ", title: R.sp_penalty_points
+      ? `${R.sp_penalty_points} points per recorded technical, unsportsmanlike, or disqualifying foul, per game`
+      : "Technical and unsportsmanlike foul deductions unavailable",
+      render: (p) => !R.sp_penalty_points ? '<span class="muted">—</span>' : p.totals.penalty_fouls
         ? `<span class="sp-minus" title="${p.totals.penalty_fouls} total">−${num(p.sp_parts.penalty)}</span>` : '<span class="muted">0</span>' }] : []),
     ...(bonus ? [{ key: "bonus", label: "+Wins", title: `${bonus} points per win, per game`,
       render: (p) => `<span class="sp-plus">+${num(p.sp_parts.bonus)}</span>` }] : []),
@@ -1419,19 +1485,23 @@ function pageAwards() {
   const inLine = (p) => winnerIds.has(p.id);
   const cutoff = winners.length ? winners[winners.length - 1].sp : Infinity;
   // an FSA who scored enough to make the team but is shut out by the one-FSA cap
-  const blocked = (p) => award.maxFsa !== undefined && p.fsa && !inLine(p) && p.sp >= cutoff;
+  const blocked = (p) => award.fsaSlot && p.fsa && !awardDisqualification(p.id) && !inLine(p) && p.sp >= cutoff;
+  const disqualifications = ranked.flatMap((p) => {
+    const entry = awardDisqualification(p.id);
+    return entry ? [`<p class="small muted">${esc(entry.reason)} <a href="${esc(entry.source)}">${esc(entry.source_label || "Commissioner’s explanation")}</a></p>`] : [];
+  });
   return `
     <h1>${seasonName()} Awards</h1>
-    ${officialAwards()}
+    ${isNcaa() ? official : ""}
     ${isNcaa() && !isNcaa102() ? ncaaExtraAwards() : ""}
     ${isNcaa102() ? "" : playersOfTheWeek()}
     ${isNcaa() && DATA.official?.sp_leaders?.length ? `<h2>Official PAVs</h2>
       <p class="muted small">${esc(DATA.official.sp_leaders_note || "Official Player Average Values")}. The race below is this site's estimate from the LiveStats box scores.</p>
       ${officialLeaderTable("official-pav", DATA.official.sp_leaders, "PAV", { rank: true, decimals: 2 })}` : ""}
-    <h2>${esc(rt.name)} race${rt.estimated ? " (estimated)" : ""} · ${stageLabel(current.stage)}</h2>
+    <h2>${esc(rt.name)} race${rt.estimated && !publishedAwardSp ? " (estimated)" : ""} · ${stageLabel(current.stage)}</h2>
     <p class="muted">${isNcaa()
       ? `The NCAA picks its MVP and Mythical Five by ${esc(rt.name)} (${rt.label}) per game. The PAVs here are estimates from the LiveStats box scores (see “How PAVs are counted”).`
-      : "Every award is decided by UAAP Statistical Points (SPs) per game."} ${current.stage === "season"
+      : esc(rt.check || "Every award is decided by UAAP Statistical Points (SPs) per game.")} ${current.stage === "season"
       ? (DATA.meta.complete || stageComplete ? `Final ${esc(stageLabel("season").toLowerCase())} numbers (${DATA.meta.elim_games || 14} games).` : `Projected from the ${esc(stageLabel("season").toLowerCase())} so far.`)
       : current.stage === "playoffs" ? `${esc(playoffLabel())} games only.` : `${stageLabel(current.stage)} only.`}</p>
     <div class="award-grid${isNcaa() && !isNcaa102() ? " award-grid-2" : ""}">
@@ -1440,27 +1510,34 @@ function pageAwards() {
 
     <h2 id="award-race">${esc(award.race)} · ${stageLabel(current.stage)}</h2>
     <div class="filters">${toggle}
-      <span class="muted small">${award.canWin ? "All qualified players are ranked by estimated PAV. Only semifinalists can win MVP." : esc(award.who) + (award.mustLeadOverall ? "" : ` · ${award.size === 1 ? "the leader wins" : `top ${award.size} make the team`}`)}</span></div>
+      <span class="muted small">${award.canWin ? "All qualified players are ranked by estimated PAV. Only semifinalists can win MVP." : esc(award.who) + (publishedAwardSp ? " · Official scores use the published totals. Game-by-game breakdowns use documented fouls." : award.mustLeadOverall || award.fsaSlot ? "" : ` · ${award.size === 1 ? "the leader wins" : `top ${award.size} make the team`}`)}</span></div>
     ${awardTrendChart(award, ranked)}
     ${table("award-race", cols, ranked, { sortable: false, scrollLabel: award.race, empty: "No qualified players yet.",
-      rowClass: (p) => (inLine(p) ? "row-award" : blocked(p) ? "row-blocked" : "") })}
+      rowClass: (p) => (inLine(p) ? "row-award" : blocked(p) || awardDisqualification(p.id) ? "row-blocked" : "") })}
+    ${disqualifications.join("")}
 
     <details class="sp-formula card">
       <summary class="sp-formula-head">${icon("info")}<strong>How ${rtPlural()} are counted</strong></summary>
       ${rt.steps ? `<ol>${rt.steps.map((x) => `<li>${x}</li>`).join("")}</ol>
       ${rt.check ? `<p class="small muted">${esc(rt.check)}</p>` : ""}` : `<ol>
-        <li><code>PTS + REB + (AST × 2) + (STL × 2) + BLK</code></li>
+        <li><code>${spStats}</code></li>
         <li>Multiply the result by <strong>2</strong></li>
-        <li>Subtract <strong>turnovers</strong> and <strong>${R.sp_penalty_points} points</strong> per technical / unsportsmanlike foul</li>
+        <li>Subtract <strong>turnovers</strong>${R.sp_penalty_points ? ` and <strong>${R.sp_penalty_points} points</strong> per recorded technical, unsportsmanlike, or disqualifying foul` : ""}</li>
         <li>Add <strong>${bonus} bonus points</strong> for each team win he played in</li>
         <li>Divide by <strong>games played</strong></li>
       </ol>
-      <p class="small muted">Checked against the official Season 88 SP ladder: this formula reproduces every published value exactly.</p>`}
+      <p class="small muted">${esc(rt.check || "Checked against the official Season 88 SP ladder: this formula reproduces every published value exactly.")}</p>`}
     </details>
     <p class="note">Players must appear in at least ${R.min_games_share * 100}% of their team’s games in the stage to qualify.
-      ${isNcaa() ? `For NCAA Season 102 MVP, the player’s team must also have reached the semifinals. Rookie of the Year covers first-time NCAA seniors players; Freshman of the Year is limited to true first-year college players.` : `Rookies are players listed as 1st year; one-and-done players are not eligible. Technical and unsportsmanlike fouls come from the LiveStats play-by-play;
-      team and bench technicals aren’t charged to a player.`}</p>
-    ${isNcaa102() ? ncaaExtraAwards() + playersOfTheWeek() : ""}`;
+      ${isNcaa() ? `For NCAA Season 102 MVP, the player’s team must also have reached the semifinals. Rookie of the Year covers first-time NCAA seniors players; Freshman of the Year is limited to true first-year college players.`
+        : rookieEligibility ? `${esc(rookieEligibility.description)} <a href="${esc(rookieEligibility.source)}">Reporting on the freshman cohorts</a>`
+          : `Rookies are players listed as 1st year.${R.sp_penalty_points ? " Player foul deductions use available LiveStats play-by-play and documented rulings." : ""}`}
+      ${isNcaa() ? "" : "One-and-done and two-and-through players are ineligible for Rookie of the Year."}</p>
+    ${isNcaa102() ? ncaaExtraAwards() + playersOfTheWeek() : ""}
+    ${isNcaa() ? "" : official}
+    ${!isNcaa() && DATA.official?.sp_leaders?.length ? `<h2>Official Statistical Points</h2>
+      <p class="muted small">${esc(DATA.official.sp_leaders_note)}.</p>
+      ${officialLeaderTable("official-sp", DATA.official.sp_leaders, "SP", { rank: true, decimals: rt.decimals })}` : ""}`;
 }
 
 function bindAwardToggle() {
@@ -1505,13 +1582,13 @@ function pageLeadersLimited() {
   const O = DATA.official || {};
   return `
     <h1>${seasonName()} League Leaders</h1>
-    ${limitedNotice("These are the official season leaders; full rankings need box scores.")}
+    ${limitedNotice("These are the official season leaders.")}
     ${O.stat_leaders?.length ? `<h2>Season stat leaders</h2>
       <p class="muted small">${esc(O.stat_leaders_note || "Official averages")}.</p>
       ${officialLeaderTable("official-stats", O.stat_leaders, "Average")}` : ""}
     ${O.sp_leaders?.length ? `<h2>Statistical Points leaders</h2>
       <p class="muted small">${esc(O.sp_leaders_note || "Official Statistical Points")}.</p>
-      ${officialLeaderTable("official-sp-leaders", O.sp_leaders, "SP", { rank: true })}` : ""}`;
+      ${officialLeaderTable("official-sp-leaders", O.sp_leaders, "SP", { rank: true, decimals: RT().decimals })}` : ""}`;
 }
 
 function pageLeaders() {
@@ -1523,7 +1600,8 @@ function pageLeaders() {
       { key: "rank", label: "#", render: (p) => esc(p.ranks[cat]) },
       { key: "player", label: "Player", left: true, render: playerLink },
       { key: "team", label: "Team", left: true, render: (p) => teamLink(p.team) },
-      { key: cat, label: cat.endsWith("pct") ? "%" : "Avg", render: (p) => `<strong>${cat === "sp" ? rtNum(p[cat]) : num(p[cat])}</strong>` },
+      { key: cat, label: cat.endsWith("pct") ? "%" : "Avg", render: (p) => cat === "sp"
+        ? `<strong>${rtNum(p.sp)}</strong>${publishedSpLabel(p)}` : `<strong>${num(p[cat])}</strong>` },
     ];
     return `<section class="card leader-card">
       <h3>${esc(cats[cat])}${cat.endsWith("pct") ? "" : " per game"} <a class="icon-link" href="${href("rankings/" + cat)}">Full ranking${icon("chevron-right")}</a></h3>
@@ -1552,7 +1630,8 @@ function pageRanking(cat) {
     { key: "player", label: "Player", left: true, render: playerLink },
     { key: "team", label: "Team", left: true, render: (p) => teamLink(p.team) },
     { key: "gp", label: "GP" },
-    { key: cat, label: esc(label), render: (p) => `<strong>${cat === "sp" ? rtNum(p[cat]) : num(p[cat])}</strong>` },
+    { key: cat, label: esc(label), render: (p) => cat === "sp"
+      ? `<strong>${rtNum(p.sp)}</strong>${publishedSpLabel(p)}` : `<strong>${num(p[cat])}</strong>` },
   ];
   if (PCT_SUPPORT[cat]) {
     const [m, a] = PCT_SUPPORT[cat];
@@ -1583,23 +1662,31 @@ function qualifiedForPlayerColumn(player, key) {
   return true;
 }
 
-function playerCols({ showTeam = true } = {}) {
+function playerRosterCols(showTeam = true) {
   const cols = [
-    { key: "player", label: "Player", left: true, sticky: true, render: playerLink },
+    { key: "player", label: "Player", left: true, sticky: true, render: playerLink, sortValue: playerLabel },
   ];
   if (showTeam) cols.push({ key: "team", label: "Team", left: true, render: (p) => teamLink(p.team), sortValue: (p) => p.team });
   cols.push(
     { key: "jersey", label: "#", title: "Jersey number", render: (p) => esc(p.jersey), sortValue: (p) => Number(p.jersey) },
+    ...(!isNcaa() ? [{ key: "position", label: "POS", title: "Position", value: (p) => p.position || DATA.player_profiles?.[p.id]?.position,
+      render: (p) => esc(p.position || DATA.player_profiles?.[p.id]?.position || "—") }] : []),
+  );
+  return cols;
+}
+
+function playerCols({ showTeam = true } = {}) {
+  return [
+    ...playerRosterCols(showTeam),
     { key: "gp", label: "GP" }, { key: "gs", label: "GS" },
-    statCol("sp", RT().label, { title: `${RT().name} per game`, d: RT().decimals }),
+    ...(!isLimited() ? [playerSpColumn()] : []),
     statCol("pts", "PTS"), statCol("min", "MIN"), statCol("reb", "REB"), statCol("ast", "AST"),
     statCol("stl", "STL"), statCol("blk", "BLK"), statCol("tov", "TO", { rank: false }),
     statCol("pf", "PF", { rank: false }), statCol("plus_minus", "+/-", { rank: false, fmt: signed }),
     statCol("fgm", "FGM"), statCol("fga", "FGA"), statCol("fg_pct", "FG%"),
     statCol("fg3m", "3PM"), statCol("fg3a", "3PA"), statCol("fg3_pct", "3P%"),
     statCol("ftm", "FTM"), statCol("fta", "FTA"), statCol("ft_pct", "FT%"),
-  );
-  return cols;
+  ];
 }
 
 function rosterPlayer(id, profile) {
@@ -1607,39 +1694,127 @@ function rosterPlayer(id, profile) {
   return { id, team, player: profile.full_name, jersey: profile.jersey, fsa: profile.fsa };
 }
 
+function hasCompleteBoxScoreArchive() {
+  return DATA.meta.box_score_archive && !DATA.meta.missing_box_scores?.length;
+}
+
+function seasonAppearanceIds() {
+  return new Set([...DATA.stages.season.players, ...(DATA.stages.playoffs?.players || [])].map((p) => p.id));
+}
+
 function playersWithoutAppearances() {
-  const activeIds = new Set(DATA.stages.season.players.map((p) => p.id));
-  return Object.entries(DATA.player_profiles || {})
-    .filter(([id]) => !activeIds.has(id))
-    .map(([id, profile]) => rosterPlayer(id, profile));
+  const profiles = Object.entries(DATA.player_profiles || {}).map(([id, profile]) => rosterPlayer(id, profile));
+  if (isNcaa()) {
+    const activeIds = seasonAppearanceIds();
+    return profiles.filter((p) => !activeIds.has(p.id));
+  }
+  const stage = DATA.stages[current.stage];
+  const teams = new Set(stage.standings.filter((team) => team.gp > 0).map((team) => team.team));
+  const activeIds = new Set(stage.players.map((p) => p.id));
+  const roster = new Map([...profiles, ...DATA.stages.season.players, ...(DATA.stages.playoffs?.players || [])]
+    .map((p) => [p.id, p]));
+  return [...roster.values()].filter((p) => teams.has(p.team) && !activeIds.has(p.id));
 }
 
 function dnpRoster(tableId, rows, showTeam = true) {
   if (!rows.length) return "";
+  if (!isNcaa()) return `<h2>Reserves · ${stageLabel(current.stage)}</h2>
+    ${table(tableId, playerRosterCols(showTeam), rows, { sortable: false, scrollLabel: "Reserves" })}`;
   const cols = [{ key: "player", label: "Player", left: true, render: playerLink }];
   if (showTeam) cols.push({ key: "team", label: "Team", left: true, render: (p) => teamLink(p.team) });
-  cols.push({ key: "status", label: "Status", render: () => '<span class="status-tag">DNP</span>' });
-  return `<h2>No appearances recorded · Season 89</h2>
+  const showReserves = hasCompleteBoxScoreArchive();
+  cols.push({ key: "status", label: "Status", render: () => `<span class="status-tag">${showReserves ? "Reserve" : "DNP"}</span>` });
+  return `<h2>${showReserves ? "Reserves" : "No appearances recorded"} · ${seasonName()}</h2>
     ${table(tableId, cols, rows, { sortable: false })}`;
 }
 
 function pagePlayersLimited() {
+  const roster = DATA.published_roster;
   return `
-    <h1>${seasonName()} Players</h1>
-    ${limitedNotice("Player stats need box scores, which aren't available for this season.")}
+    <h1>${seasonName()} ${roster ? "Rosters" : "Players"}</h1>
+    ${roster ? publishedRosterTable(roster) : limitedNotice("Player stats need box scores, which aren't available for this season.")}
+    ${DATA.meta.box_score_archive ? `<div class="action-row">
+      <a class="chip-link" href="${href("players", "season")}">Player stats${icon("chevron-right", "chip-chevron")}</a>
+    </div>
+    <h2>Available box scores</h2>
+      <ul>${DATA.games.filter((game) => DATA.box_scores[game.game_id]).map((game) =>
+        `<li><a href="${href("game/" + game.game_id)}">${esc(game.date)} · ${game.team_a} ${game.score_a}–${game.score_b} ${game.team_b}</a></li>`).join("")}</ul>` : ""}
     <div class="action-row">
       <a class="chip-link" href="${href("leaders")}">${icon("star")}Official stat leaders${icon("chevron-right", "chip-chevron")}</a>
       <a class="chip-link" href="${href("awards")}">${icon("award")}Awards and Mythical Five${icon("chevron-right", "chip-chevron")}</a>
+      ${!isNcaa() ? `<a class="chip-link" href="${href("career-coverage", "season")}">Career stats coverage${icon("chevron-right", "chip-chevron")}</a>` : ""}
     </div>`;
 }
 
+function publishedRosterTable(roster, code) {
+  const showRosterDetails = isLimited() || DATA.meta.box_score_archive;
+  const activeIds = seasonAppearanceIds();
+  const completeArchive = hasCompleteBoxScoreArchive();
+  const normalize = (value) => value.toLowerCase().normalize("NFD").replace(/\p{Diacritic}/gu, "");
+  const query = normalize(pf.q.trim());
+  const teamFilter = code || pf.team;
+  const teams = Object.entries(roster.teams).filter(([team]) => !teamFilter || team === teamFilter);
+  const aliases = new Set(Object.entries(DATA.player_aliases || {})
+    .filter(([alias]) => normalize(alias.split("|")[1]).includes(query))
+    .map(([, id]) => id));
+  const rows = teams.flatMap(([team, players]) => players
+      .filter((player) => code || aliases.has(`${team}|${player.short_name}`) ||
+        [player.name, player.short_name, playerDisplayName(`${team}|${player.short_name}`, player.short_name)]
+          .some((name) => normalize(name).includes(query)))
+      .map((player) => {
+        const id = `${team}|${player.short_name}`;
+        return { ...player, team, status: activeIds.has(id) ? "Lineup" : completeArchive ? "Reserve" : player.status };
+      }));
+  const cols = [
+    ...(showRosterDetails ? [{ key: "jersey", label: "#" }] : []),
+    { key: "name", label: "Player", left: true, render: (p) =>
+      `<a href="${href("player/" + encodeURIComponent(`${p.team}|${p.short_name}`), "season")}">${esc(playerDisplayName(`${p.team}|${p.short_name}`, p.short_name))}</a>` },
+    ...(!code ? [{ key: "team", label: "Team", left: true, render: (p) => teamLink(p.team) }] : []),
+    ...(rows.some((p) => p.status) || teams.some(([, players]) => players.some((p) => p.status))
+      ? [{ key: "status", label: "Roster status", left: true }] : []),
+    ...(showRosterDetails ? [
+      { key: "position", label: "Position", left: true },
+      { key: "height", label: "Height", left: true, render: (p) => p.height ? esc(formatPlayerHeight(p.height)) : "—" },
+      { key: "year", label: "Listed year" },
+    ] : []),
+  ];
+  const filters = code ? "" : `<div class="filters">
+    <label class="search-field">${icon("search")}<span class="sr-only">Search players</span>
+      <input type="search" id="pf-q" placeholder="Search player…" value="${esc(pf.q)}" /></label>
+    <select id="pf-team" aria-label="Team"><option value="">All teams</option>
+      ${Object.keys(roster.teams).map((team) =>
+        `<option value="${esc(team)}"${pf.team === team ? " selected" : ""}>${esc(teamName(team))}</option>`).join("")}
+    </select>
+    <span class="muted small">${rows.length} listed ${rows.length === 1 ? "player" : "players"}</span>
+  </div>`;
+  const lineupTeams = roster.lineup_teams || [];
+  const lineupNote = code
+    ? (lineupTeams.includes(code) ? "Player names cross-checked against the Smart GigaPlay lineup graphic." : "")
+    : (lineupTeams.length ? `Smart GigaPlay lineup coverage · ${lineupTeams.join(", ")}.` : "");
+  return `${code && isLimited() ? "<h2>Roster</h2>" : ""}
+    <p class="muted small">${showRosterDetails ? `Playing years come from the published roster. ${DATA.meta.box_score_archive
+        ? `${boxScoreCoverage(DATA, code)}.` : "Season 84 player box scores are incomplete."}
+      <a href="${esc(roster.source)}">Roster source</a>
+      ${esc(lineupNote)} ${esc(roster.lineup_notes?.[teamFilter] || "")}` : esc(roster.source_label)}</p>
+    ${filters}
+    ${table("published-roster", cols, rows, { sortable: false, scrollLabel: "Published roster",
+      empty: "No roster entries match these filters." })}`;
+}
+
 function pagePlayers() {
-  if (isLimited()) return pagePlayersLimited();
+  const archiveStats = DATA.meta.box_score_archive;
+  if (isLimited() && !archiveStats) return pagePlayersLimited();
+  const stagePlayers = DATA.stages[current.stage].players;
+  const showRanks = !archiveStats || stagePlayers.some((player) => Object.keys(player.ranks || {}).length);
   const query = pf.q.trim().toLowerCase();
+  const aliasMatches = new Set(Object.entries(DATA.player_aliases || {})
+    .filter(([alias]) => alias.split("|")[1].toLowerCase().includes(query))
+    .map(([, playerId]) => playerId));
   const matchesFilters = (p) => (!pf.team || p.team === pf.team) &&
-    (!query || p.player.toLowerCase().includes(query) ||
+    (!query || p.player.toLowerCase().includes(query) || playerLabel(p).toLowerCase().includes(query) ||
+      aliasMatches.has(p.id) ||
       DATA.player_profiles?.[p.id]?.full_name?.toLowerCase().includes(query));
-  let rows = filterByOrigin(DATA.stages[current.stage].players).filter(matchesFilters);
+  let rows = filterByOrigin(stagePlayers).filter(matchesFilters);
   const dnp = pf.qualified ? [] : filterByOrigin(playersWithoutAppearances()).filter(matchesFilters);
   const selectedStat = (sortState.players || { key: "pts" }).key;
   if (pf.qualified) rows = rows.filter((p) => qualifiedForPlayerColumn(p, selectedStat));
@@ -1660,7 +1835,8 @@ function pagePlayers() {
       <select id="pf-team" aria-label="Team"><option value="">All teams</option>${teamOpts}</select>
       ${originToggle()}
       <label class="check" title="Applies the qualification rules for the selected stat"><input type="checkbox" id="pf-qual" ${pf.qualified ? "checked" : ""}/> Qualified only (50% of team games${shootingRule})</label>
-      <span class="muted small">${rows.length} players · per-game averages · #n = league rank · click a column to sort</span>
+      <span class="muted small">${rows.length} ${rows.length === 1 ? "player" : "players"} · per-game averages · ${showRanks
+        ? "#n = league rank" : esc(boxScoreCoverage(DATA, pf.team, current.stage))} · click a column to sort</span>
     </div>
     ${table("players", playerCols(), rows, {
       defaultKey: "pts", scrollLabel: "Player stats", empty: "No player stats match these filters.",
@@ -1673,7 +1849,8 @@ function bindPlayerFilters() {
   if (!q) return;
   q.oninput = () => { pf.q = q.value; render(); const el = document.getElementById("pf-q"); el.focus(); el.setSelectionRange(el.value.length, el.value.length); };
   document.getElementById("pf-team").onchange = (e) => { pf.team = e.target.value; render(); };
-  document.getElementById("pf-qual").onchange = (e) => { pf.qualified = e.target.checked; render(); };
+  const qualified = document.getElementById("pf-qual");
+  if (qualified) qualified.onchange = (e) => { pf.qualified = e.target.checked; render(); };
 }
 
 const PLAYING_YEAR_LABELS = {
@@ -1683,13 +1860,42 @@ const PLAYING_YEAR_LABELS = {
   "4th year": "4th Year (Senior)",
   "5th year": "5th Year (Senior)",
 };
-const playingYearLabel = (year) => PLAYING_YEAR_LABELS[year] || year || "Unconfirmed";
+const playingYearLabel = (year, includeStanding = true) =>
+  (includeStanding && PLAYING_YEAR_LABELS[year]) || year || "—";
+
+function collegeStanding(profile) {
+  if (profile?.college_standing) return profile.college_standing;
+  if (profile?.one_and_done_source) return "Senior (typically 5th year)";
+  if (isTwoAndThrough(profile)) return "Senior (typically 4th year)";
+  return null;
+}
+
+function timelineYears(rows, verifiedDebut, excludedSeasons = []) {
+  const appearances = rows.filter((row) => row.competed);
+  const firstRecorded = appearances.at(-1)?.season;
+  const listedDebut = appearances.slice().reverse().map((row) => {
+    if (row.honors.some(({ key }) => key === "roy")) return row.season;
+    const year = row.year?.match(/^(\d+)(?:st|nd|rd|th) (?:year|UAAP season)$/);
+    return year ? row.season - Number(year[1]) + 1 : undefined;
+  }).find((debut) => debut && debut <= firstRecorded);
+  const debut = verifiedDebut ?? listedDebut ?? firstRecorded;
+  for (const row of rows) {
+    const year = debut ? row.season - debut + 1 - excludedSeasons.filter((n) => n >= debut && n <= row.season).length : 0;
+    if (year < 1 || (!row.competed && !row.documentedSeason)) {
+      row.year = undefined;
+      continue;
+    }
+    row.year = `${year}${{ 1: "st", 2: "nd", 3: "rd" }[year] || "th"} year`;
+    row.yearIsMinimum = !verifiedDebut && !listedDebut;
+  }
+  return rows;
+}
 
 function transferEligibilityFields(eligibility) {
   if (!eligibility) return "";
   const seasons = (n) => `${n} ${n === 1 ? "season" : "seasons"}`;
   const remaining = Number.isInteger(eligibility.remaining)
-    ? `${seasons(eligibility.remaining)} after Season ${eligibility.after}${eligibility.estimated ? " (projected)" : ""}`
+    ? `${seasons(eligibility.remaining)} after Season ${eligibility.after}${eligibility.cap_only ? " (under the cap)" : eligibility.estimated ? " (projected)" : ""}`
     : "Unconfirmed";
   return `
     <div><dt>Eligibility remaining:</dt><dd>${esc(remaining)}</dd></div>
@@ -1704,22 +1910,313 @@ function formatPlayerHeight(height) {
   return `${feet}′${inches}″ (${cm} cm)`;
 }
 
-const FIRST_PLAYER_HISTORY_SEASON = 87;
+const FIRST_PLAYER_HISTORY_SEASON = 84;
+
+const HISTORY_AWARD_LABELS = {
+  mvp: "MVP", finals_mvp: "Finals MVP", roy: "Rookie of the Year",
+  mythical: "Mythical Five",
+};
+
+function finalFourResult(bracket, team) {
+  const semi = bracket?.semis?.find((series) => series.teams.includes(team));
+  if (!semi) return "";
+
+  const finals = bracket.finals;
+  const reachedFinals = finals?.teams.includes(team);
+  const series = reachedFinals ? finals : semi;
+  const winner = series.winner;
+  if (!winner) return "Reached the Final Four. Result pending.";
+  const loser = series.teams.find((entry) => entry !== winner);
+  const seed = (entry) => `No. ${bracket.seeds.indexOf(entry) + 1} ${entry}`;
+  const score = `${series.wins[winner]}–${series.wins[loser]}`;
+  if (reachedFinals) {
+    const finish = winner === team ? "Won the championship" : "Lost in the Finals";
+    return `${finish}. ${winner} def. ${loser}, ${score}.`;
+  }
+  if (winner === team) return "Won the semifinal. Finals result pending.";
+  return `Lost in the semifinals. ${seed(winner)} def. ${seed(loser)}, ${score}. ${seed(semi.teams[0])} had the twice-to-beat advantage.`;
+}
 
 function playerHistoryRows(id, profile, seasons) {
   const statsBySeason = new Map(seasons.map((data) => [data.meta.season, data]));
-  const notes = profile?.season_notes || {};
-  const played = profile?.competition_seasons || [];
-  const seasonNumbers = [...new Set([...statsBySeason.keys(), ...Object.keys(notes).map(Number)])];
-  return seasonNumbers.filter((season) => season <= seasons[0].meta.season).sort((a, b) => b - a).flatMap((season) => {
-    const data = statsBySeason.get(season);
-    const seasonId = profile?.history_ids?.[season] || profile?.history_id || id;
-    const stats = data?.stages.season.players.find((p) => p.id === seasonId);
-    const playedYear = played.includes(season) ? played.filter((n) => n <= season).length : undefined;
-    if (stats) return [{ ...stats, season, playedYear, year: data.player_profiles?.[seasonId]?.year }];
-    const note = notes[season];
-    return note ? [{ season, team: note.team, year: note.year, playedYear, note }] : [];
+  const activeSeason = seasons[0].meta.season;
+  const archive = statsBySeason.get(FIRST_PLAYER_HISTORY_SEASON);
+  const rosterProfiles = archive?.player_profiles || {};
+  const knownIds = { ...profile?.history_ids, [activeSeason]: id };
+  const archiveId = knownIds[FIRST_PLAYER_HISTORY_SEASON];
+  const rosterId = activeSeason === FIRST_PLAYER_HISTORY_SEASON || Object.hasOwn(rosterProfiles, archiveId)
+    ? archiveId
+    : Object.keys(rosterProfiles).find((key) =>
+      Object.entries(rosterProfiles[key].history_ids || {}).some(([n, value]) => knownIds[n] === value));
+  const roster = rosterProfiles[rosterId];
+  const initialIds = { ...roster?.history_ids, ...knownIds };
+  const relatedProfiles = seasons.flatMap((data) => {
+    const number = data.meta.season;
+    const profiles = data.player_profiles || {};
+    const knownId = initialIds[number];
+    if (knownId) return profiles[knownId] ? [{ id: knownId, number, profile: profiles[knownId] }] : [];
+    const match = Object.entries(profiles).find(([, candidate]) =>
+      Object.entries(candidate.history_ids || {}).some(([n, value]) => initialIds[n] === value));
+    return match ? [{ id: match[0], number, profile: match[1] }] : [];
   });
+  const historyIds = Object.assign({}, ...relatedProfiles.map((match) =>
+    ({ ...match.profile.history_ids, [match.number]: match.id })), initialIds);
+  const careerProfile = profile?.competition_seasons ? profile :
+    relatedProfiles.find((match) => match.profile.competition_seasons)?.profile;
+  const notes = Object.assign({}, ...relatedProfiles.map((match) => match.profile.season_notes), profile?.season_notes);
+  const played = careerProfile?.competition_seasons || [];
+  const transfers = careerProfile?.transfer_deductions || {};
+  const seasonNumbers = [...new Set([...statsBySeason.keys(), ...Object.keys(notes).map(Number)])];
+  const rows = seasonNumbers.filter((season) => season >= FIRST_PLAYER_HISTORY_SEASON).sort((a, b) => b - a).flatMap((season) => {
+    const data = statsBySeason.get(season);
+    const archived = season === FIRST_PLAYER_HISTORY_SEASON && roster;
+    const note = notes[season] || (archived ? {
+      team: rosterId.split("|")[0], text: roster.roster_status,
+      source: (roster.roster_status === "Reserve" && archive.published_roster.reserve_sources?.[rosterId.split("|")[0]])
+        || archive.published_roster.source,
+    } : undefined);
+    const [currentTeam, boxName] = (profile?.history_id || id).split("|");
+    const seasonId = archived ? rosterId : historyIds[season] ||
+      (!roster || season === activeSeason ? `${note?.team || currentTeam}|${boxName}` : undefined);
+    const stats = data?.stages.season.players.find((p) => p.id === seasonId);
+    const playoffStats = data?.stages.playoffs?.players.find((p) => p.id === seasonId);
+    const seasonProfile = data?.player_profiles?.[seasonId];
+    const officialStats = data?.official?.archived_player_stats?.[seasonId];
+    const statKeys = { "Points per game": "pts", "Rebounds per game": "reb", "Assists per game": "ast",
+      "Steals per game": "stl", "Blocks per game": "blk" };
+    const archiveStats = archived ? {
+      ...Object.fromEntries((data.official?.stat_leaders || [])
+        .filter(({ id, cat }) => id === seasonId && statKeys[cat])
+        .map(({ cat, value }) => [statKeys[cat], value])),
+      ...officialStats,
+    } : null;
+    const team = stats?.team || playoffStats?.team || note?.team || (seasonProfile ? seasonId.split("|")[0] : undefined);
+    const fullName = seasonProfile?.full_name || profile?.full_name;
+    const honors = Object.entries(HISTORY_AWARD_LABELS).flatMap(([key, label]) => {
+      const award = data?.awards?.[key];
+      if (!award) return [];
+      return [award].flat().filter((winner) => winner.id ? winner.id === seasonId
+        : winner.full_name && (winner.full_name === fullName || (archived && rosterId ===
+          `${winner.team}|${winner.full_name[0]}. ${winner.full_name.split(" ").at(-1)}`))
+          && (team ? winner.team === team : data.meta.limited))
+        .map((winner) => ({ key, label, team: winner.team }));
+    });
+    if (!stats && !playoffStats && !note && !honors.length && !seasonProfile) return [];
+
+    const seasonTeam = team || honors[0]?.team;
+    const playedYear = played.includes(season) ? played.filter((n) => n <= season).length : undefined;
+    const transfer = transfers[season];
+    const eligibilityUsed = (playedYear || transfer) && careerProfile?.eligibility_limit
+      ? played.filter((n) => n <= season).length + Object.entries(transfers)
+        .reduce((total, [n, entry]) => total + (Number(n) <= season ? entry.deducted : 0), 0)
+      : undefined;
+    const competed = stats || playoffStats || playedYear || honors.length || (archiveStats && Object.keys(archiveStats).length);
+    const linkId = stats?.id || playoffStats?.id || (seasonProfile ? seasonId : undefined);
+    return [{
+      ...stats,
+      ...(!stats ? archiveStats : {}),
+      id: linkId,
+      shortName: linkId?.split("|")[1],
+      displayName: linkId && playerDisplayName(linkId, linkId.split("|")[1], data),
+      season,
+      team: seasonTeam,
+      height: seasonProfile?.height,
+      heightSource: seasonProfile?.height_source || (archived ? archive.published_roster.source : undefined),
+      playedYear,
+      transfer,
+      eligibilityUsed,
+      eligibilityLimit: careerProfile?.eligibility_limit,
+      archiveIncomplete: Boolean(archived && (competed ||
+        (roster.roster_status !== "Reserve" && !(careerProfile?.timeline_debut > season)))),
+      competed: Boolean(competed),
+      documentedSeason: Boolean(notes[season]),
+      year: archived ? (competed ? note?.year || seasonProfile?.year : undefined) : seasonProfile?.year || note?.year,
+      status: seasonProfile?.career_status,
+      playoffGames: playoffStats?.gp,
+      note: stats || playoffStats ? undefined : note,
+      listedReserve: !stats && !playoffStats && !note && seasonProfile?.lineup_status === "Reserve",
+      rosterOnly: Boolean(seasonProfile && !archived && !stats && !playoffStats && !note),
+      statsSource: !stats && archiveStats && Object.keys(archiveStats).length ? officialStats?.source || data.official.stat_leaders_source : "",
+      honors,
+      champion: Boolean(competed && seasonTeam && data?.playoffs?.champion === seasonTeam),
+      finalFour: competed && seasonTeam ? finalFourResult(data?.playoffs, seasonTeam) : "",
+    }];
+  });
+  return timelineYears(rows, careerProfile?.timeline_debut, careerProfile?.timeline_excluded_seasons);
+}
+
+function playerProfileAwards(rows) {
+  const seasons = rows.filter((row) => row.champion || row.honors.length);
+  if (!seasons.length) return "";
+  return `<h2 id="player-awards-title">Awards</h2>
+    <ul class="player-award-seasons">${seasons.map((row) => `<li>
+      <h3>Season ${row.season} <span>· ${esc(row.team)}</span></h3>
+      <ul class="player-award-list">
+        ${row.champion ? `<li>${icon("trophy", "history-champion")} Champion</li>` : ""}
+        ${row.honors.map(({ key, label }) =>
+          `<li>${key === "mvp" ? icon("star", "player-award-star") : ""}${esc(label)}</li>`).join("")}
+      </ul>
+    </li>`).join("")}</ul>`;
+}
+
+function playerHistoryHeight(rows, activeSeason) {
+  return rows.filter((row) => row.height && row.id)
+    .sort((a, b) => Math.abs(a.season - activeSeason) - Math.abs(b.season - activeSeason) || a.season - b.season)[0];
+}
+
+const CAREER_COUNT_STATS = [
+  ["pts", "PTS"], ["reb", "REB"],
+  ["ast", "AST"], ["stl", "STL"], ["blk", "BLK"], ["tov", "TO"],
+];
+const CAREER_SHOOTING_STATS = [
+  ["fg_pct", "FG%", "FGM–FGA", "fgm", "fga"],
+  ["fg3_pct", "3P%", "3PM–3PA", "fg3m", "fg3a"],
+  ["ft_pct", "FT%", "FTM–FTA", "ftm", "fta"],
+];
+
+function playerCareerStats(rows, seasons, partial = false, split = "all") {
+  const dataBySeason = new Map(seasons.map((data) => [data.meta.season, data]));
+  const includesStage = (stage) => split === "all" || split === stage ||
+    (split === "season" && (stage === "r1" || stage === "r2"));
+  const gaps = [];
+  const games = [];
+  for (const row of rows) {
+    if (row.season < FIRST_PLAYER_HISTORY_SEASON) continue;
+    const data = dataBySeason.get(row.season);
+    const teamGames = data?.games.filter((game) => includesStage(game.stage) &&
+      (game.team_a === row.team || game.team_b === row.team)) || [];
+    if (row.archiveIncomplete) {
+      if (!data?.meta.box_score_archive) {
+        if (split === "all" || teamGames.length) gaps.push(`Season ${row.season} player box scores are unavailable`);
+        continue;
+      }
+      if (teamGames.some((game) => !data.box_scores[game.game_id]?.[row.team])) {
+        gaps.push(`Season ${row.season} has incomplete box scores for ${row.team}`);
+        continue;
+      }
+    }
+    if (!row.competed) continue;
+    const expected = split === "all" ? (row.gp || 0) + (row.playoffGames || 0)
+      : data?.stages[split]?.players.find((player) => player.id === row.id)?.gp || 0;
+    const recorded = (data?.logs?.[row.id] || []).flatMap(({ game_id, stage }) => {
+      if (!includesStage(stage)) return [];
+      const player = data.box_scores?.[game_id]?.[row.team]?.find((entry) => entry.player === row.shortName);
+      return player && !player.dnp ? [player] : [];
+    });
+    if ((split === "all" && !expected) || expected !== recorded.length ||
+      teamGames.some((game) => !data.box_scores?.[game.game_id]?.[row.team])) {
+      gaps.push(`Season ${row.season} has missing box scores for ${row.team}`);
+    }
+    games.push(...recorded);
+  }
+
+  if (partial) gaps.push("Some seasons could not load");
+  if (gaps.length) return { averages: {}, totals: {}, gaps };
+  if (!games.length && (split === "all" || !rows.some((row) => row.competed))) {
+    return { averages: {}, totals: {}, gaps: ["No recorded game appearances"] };
+  }
+
+  const countKeys = ["seconds", ...CAREER_COUNT_STATS.map(([key]) => key),
+    ...CAREER_SHOOTING_STATS.flatMap(([, , , made, attempted]) => [made, attempted])];
+  const totals = {
+    gp: games.length,
+    gs: games.every((game) => typeof game.starter === "boolean")
+      ? games.filter((game) => game.starter).length : undefined,
+    ...Object.fromEntries(countKeys.map((key) => [key, games.every((game) => Number.isFinite(game[key]))
+      ? games.reduce((sum, game) => sum + game[key], 0) : undefined])),
+  };
+  const pct = (made, attempted) => totals[attempted] > 0 && Number.isFinite(totals[made])
+    ? 100 * totals[made] / totals[attempted] : undefined;
+  const average = (key) => games.length && Number.isFinite(totals[key]) ? totals[key] / games.length : undefined;
+  const minutes = average("seconds");
+  const averages = {
+    gp: totals.gp, gs: totals.gs, min: minutes == null ? undefined : minutes / 60,
+    ...Object.fromEntries(CAREER_COUNT_STATS.map(([key]) => [key, average(key)])),
+    ...Object.fromEntries(CAREER_SHOOTING_STATS.map(([key, , , made, attempted]) => [key, pct(made, attempted)])),
+  };
+  const unavailable = [["gs", "GS"], ["seconds", "MIN"], ...CAREER_COUNT_STATS]
+    .filter(([key]) => totals[key] == null)
+    .map(([, label]) => label);
+  for (const [, label, , made, attempted] of CAREER_SHOOTING_STATS) {
+    if (totals[made] == null || totals[attempted] == null) unavailable.push(label);
+  }
+  if (unavailable.length) gaps.push(`Missing statistics: ${unavailable.join(", ")}`);
+  return { averages, totals, gaps };
+}
+
+function careerStatsTables(history, seasons, partial) {
+  const rows = [
+    ["all", "Career total"], ["r1", "1st Round"], ["r2", "2nd Round"],
+    ["season", "Regular Season"], ["playoffs", "Final Four"],
+  ].map(([split, label]) => ({ label, ...playerCareerStats(history, seasons, partial, split) }));
+  const round = { key: "label", label: "Round", left: true, sticky: true };
+  const games = [["gp", "GP"], ["gs", "GS"]];
+  const averageCols = [round,
+    ...[...games, ["min", "MIN"], ...CAREER_COUNT_STATS, ...CAREER_SHOOTING_STATS].map(([key, label]) => ({
+      key, label, render: ({ averages }) => Number.isFinite(averages[key])
+        ? num(averages[key], key === "gp" || key === "gs" ? 0 : 1) : "",
+    })),
+  ];
+  const totalCols = [round,
+    ...games.map(([key, label]) => ({ key, label, render: ({ totals }) => totals[key] ?? "" })),
+    { key: "seconds", label: "MIN", render: ({ totals }) => totals.seconds == null ? "" : formatTime(totals.seconds) },
+    ...CAREER_COUNT_STATS.map(([key, label]) => ({ key, label, render: ({ totals }) => totals[key] ?? "" })),
+    ...CAREER_SHOOTING_STATS.map(([key, , label, made, attempted]) => ({ key, label,
+      render: ({ totals }) => totals[made] == null || totals[attempted] == null ? "" : `${totals[made]}–${totals[attempted]}`,
+    })),
+  ];
+  const gaps = [...new Set(rows.flatMap((row) => row.gaps))];
+  return `<h2>Career averages</h2>
+    <p class="muted small">Per game across UAAP Seasons 84–89. The full career row includes regular-season and playoff games.</p>
+    ${table("career-averages", averageCols, rows, { sortable: false, compact: true, scrollLabel: "Career averages by round" })}
+    <h2>Career totals</h2>
+    <p class="muted small">Totals across UAAP Seasons 84–89. Shooting columns show makes and attempts.</p>
+    ${table("career-totals", totalCols, rows, { sortable: false, compact: true, scrollLabel: "Career totals by round" })}
+    ${gaps.length ? `<p class="muted small">${esc(gaps.join(". "))}. <a href="${href("career-coverage", "season")}">See affected players</a></p>` : ""}`;
+}
+
+function careerCoverageRows(seasons) {
+  const seen = new Set();
+  const result = [];
+  const dataBySeason = new Map(seasons.map((data) => [data.meta.season, data]));
+  for (const data of [...seasons].sort((a, b) => b.meta.season - a.meta.season)) {
+    const profiles = data.player_profiles || {};
+    const ids = new Set([...Object.keys(profiles),
+      ...Object.values(data.stages).flatMap((stage) => stage.players.map((player) => player.id))]);
+    for (const id of ids) {
+      if (seen.has(`${data.meta.season}|${id}`)) continue;
+      const history = playerHistoryRows(id, profiles[id], [data, ...seasons.filter((entry) => entry !== data)]);
+      for (const row of history) if (row.id) seen.add(`${row.season}|${row.id}`);
+      const { gaps } = playerCareerStats(history, seasons);
+      if (!gaps.length) continue;
+      const name = history.map((row) => dataBySeason.get(row.season)?.player_profiles?.[row.id]?.full_name)
+        .find(Boolean) || playerDisplayName(id, id.split("|")[1], data);
+      result.push({ id, season: data.meta.season, name, team: id.split("|")[0], gaps });
+    }
+  }
+  return result.sort((a, b) => a.name.localeCompare(b.name) || a.team.localeCompare(b.team));
+}
+
+function pageCareerCoverage() {
+  return `<h1>Career stats coverage</h1>
+    <div id="career-coverage" aria-busy="true"><p class="muted small">Checking game records…</p></div>`;
+}
+
+async function bindCareerCoverage() {
+  const panel = document.getElementById("career-coverage");
+  const { seasons, partial } = await loadPlayerHistorySeasons(DATA);
+  if (!panel?.isConnected) return;
+  const rows = careerCoverageRows(seasons);
+  const cols = [
+    { key: "name", label: "Player", left: true, render: (row) =>
+      `<a href="${href("player/" + encodeURIComponent(row.id), "season", String(row.season))}">${esc(row.name)}</a>` },
+    { key: "team", label: "Team", left: true },
+    { key: "gaps", label: "Missing career stats", left: true, render: (row) => esc(row.gaps.join(". ")) },
+  ];
+  panel.innerHTML = `<p class="muted small">${rows.length} players have missing career statistics.${partial ? " Some seasons could not load." : ""}</p>`
+    + table("career-coverage-table", cols, rows, { sortable: false, scrollLabel: "Players with missing career statistics",
+      empty: "No missing career statistics in the loaded seasons." });
+  panel.removeAttribute("aria-busy");
 }
 
 function playerHistoryTable(rows, activeSeason) {
@@ -1730,39 +2227,93 @@ function playerHistoryTable(rows, activeSeason) {
         ? `<a href="${href("player/" + encodeURIComponent(r.id), "season", String(r.season))}">${label}</a>`
         : `<strong>${label}</strong>`;
     } },
-    { key: "team", label: "Team", left: true, render: (r) =>
-      r.note ? `${esc(r.team)} · <a href="${esc(r.note.source)}">${esc(r.note.text)}</a>` : esc(r.team) },
-    { key: "year", label: "Timeline year", left: true, render: (r) => esc(playingYearLabel(r.year)) },
+    ...(rows.some((r) => r.displayName) ? [{ key: "displayName", label: "Player", left: true, render: (r) =>
+      r.id && r.season !== activeSeason
+        ? `<a href="${href("player/" + encodeURIComponent(r.id), "season", String(r.season))}">${esc(r.displayName)}</a>`
+        : esc(r.displayName),
+    }] : []),
+    { key: "team", label: "Team", left: true, render: (r) => `
+      <span class="history-team">${esc(r.team)}${r.champion
+        ? `<span class="history-champion" role="img" aria-label="Champion" title="Champion">${icon("trophy")}</span>`
+        : ""}${r.finalFour ? `<a class="history-final-four" href="${href("predictor", "season", String(r.season))}"
+        title="${esc(r.finalFour)}" aria-label="Final Four bracket. ${esc(r.finalFour)}"><span aria-hidden="true">🍀</span></a>` : ""}</span>
+      ${r.note ? `<a class="history-note" href="${esc(r.note.source)}">${esc(r.transfer ? "Redshirted during transfer residency" : r.note.text)}</a>` : ""}
+      ${r.listedReserve ? '<span class="history-note muted">Listed as a reserve</span>' : ""}
+      ${r.rosterOnly ? '<span class="history-note muted">No recorded appearances</span>' : ""}
+      ${r.statsSource ? `<a class="history-note" href="${esc(r.statsSource)}">Published averages</a>` : ""}` },
+    { key: "year", label: "Timeline year", left: true,
+      render: (r) => `${esc(r.year || "—")}${r.yearIsMinimum ? '<sup aria-label="or later">*</sup>' : ""}`,
+    },
     ...(rows.some((r) => r.playedYear) ? [{ key: "playedYear", label: "Season played" }] : []),
+    ...(rows.some((r) => r.eligibilityLimit) ? [{ key: "eligibilityUsed", label: "Eligibility used",
+      render: (r) => r.eligibilityUsed == null ? "—" : `${r.eligibilityUsed} / ${r.eligibilityLimit}${r.transfer
+        ? `<a class="history-note" href="${esc(r.transfer.source)}">+${r.transfer.deducted} transfer</a>` : ""}`,
+    }] : []),
     { key: "gp", label: "GP" }, { key: "gs", label: "GS" },
     ...[
       ["min", "MIN"], ["pts", "PTS"], ["reb", "REB"], ["ast", "AST"], ["stl", "STL"],
       ["blk", "BLK"], ["tov", "TO"], ["fg_pct", "FG%"], ["fg3_pct", "3P%"], ["ft_pct", "FT%"],
     ].map(([key, label]) => statCol(key, label, { rank: false })),
+    ...(rows.some((r) => r.playoffGames) ? [{ key: "playoffGames", label: "Playoff GP",
+      render: (r) => r.playoffGames ? `<a href="${href("player/" + encodeURIComponent(r.id), "playoffs", String(r.season))}"
+        aria-label="Season ${r.season} playoff game log">${r.playoffGames}</a>` : "—",
+    }] : []),
+    ...(rows.some((r) => r.status) ? [{ key: "status", label: "Status", left: true,
+      render: (r) => r.status ? `<a href="${esc(r.status.source)}">${esc(r.status.label)}</a>` : "",
+    }] : []),
   ];
   return table("player-history", cols, rows, { sortable: false, compact: true,
-    scrollLabel: "Player season history", empty: "No regular-season appearances in the available box scores." });
+    scrollLabel: "Player season history", empty: "No regular-season appearances in the available box scores." })
+    + (rows.some((row) => row.yearIsMinimum) ? '<p class="muted small">* Earliest available game record used. The player may have started earlier.</p>' : "")
+    + (rows.some((row) => row.eligibilityLimit) ? '<p class="muted small">Eligibility used counts seasons played and transfer deductions. The remaining balance is subject to UAAP age and high-school graduation cutoffs.</p>' : "");
+}
+
+async function loadPlayerHistorySeasons(selected) {
+  const otherSeasons = SEASONS.filter((s) => s.league === "UAAP" &&
+    s.number >= FIRST_PLAYER_HISTORY_SEASON && s.season !== selected.meta.key);
+  const loaded = await Promise.allSettled(otherSeasons.map((s) => loadSeason(s.season)));
+  return {
+    seasons: [selected, ...loaded.flatMap((result) => result.status === "fulfilled" ? [result.value] : [])],
+    partial: loaded.some((result) => result.status === "rejected"),
+  };
 }
 
 async function bindPlayerHistory(id) {
   const panel = document.getElementById("player-season-history");
   if (!panel) return;
+  const awards = document.getElementById("player-profile-awards");
   const selected = DATA;
-  const earlier = SEASONS.filter((s) => s.league === "UAAP" && !s.limited
-    && s.number >= FIRST_PLAYER_HISTORY_SEASON && s.number < selected.meta.season)
-    .sort((a, b) => b.number - a.number);
-  const loaded = await Promise.allSettled(earlier.map((s) => loadSeason(s.season)));
+  const { seasons, partial } = await loadPlayerHistorySeasons(selected);
   if (!panel.isConnected) return;
-  const seasons = [selected, ...loaded.flatMap((result) => result.status === "fulfilled" ? [result.value] : [])];
-  const rows = playerHistoryRows(id, selected.player_profiles?.[id], seasons);
+  const profile = selected.player_profiles?.[id];
+  const rows = playerHistoryRows(id, profile, seasons);
+  const selectedRow = rows.find((row) => row.season === selected.meta.season);
+  const heightField = document.getElementById("player-height");
+  if (heightField && !selectedRow?.height) {
+    const listed = playerHistoryHeight(rows, selected.meta.season);
+    if (listed) {
+      const source = listed.heightSource || href("player/" + encodeURIComponent(listed.id), "season", String(listed.season));
+      heightField.innerHTML = `<a href="${esc(source)}" title="Height listed in Season ${listed.season}">${esc(formatPlayerHeight(listed.height))}</a>`;
+    }
+  }
+  const yearField = document.getElementById("player-timeline-year");
+  if (yearField) yearField.textContent = selectedRow?.yearIsMinimum
+    ? `At least ${selectedRow.year}`
+    : playingYearLabel(selectedRow?.year, !collegeStanding(profile));
+  if (awards) {
+    const markup = playerProfileAwards(rows);
+    awards.innerHTML = markup;
+    awards.hidden = !markup;
+  }
   panel.innerHTML = playerHistoryTable(rows, selected.meta.season)
-    + (loaded.some((result) => result.status === "rejected")
-      ? '<p class="small muted">Some earlier seasons could not load. Reload the page to try again.</p>' : "");
+    + (partial
+      ? '<p class="small muted">Some seasons could not load. Reload the page to try again.</p>' : "")
+    + careerStatsTables(rows, seasons, partial);
   panel.removeAttribute("aria-busy");
 }
 
 function pagePlayer(id) {
-  if (isLimited()) return pagePlayersLimited();
+  if (isLimited() && !DATA.published_roster) return pagePlayersLimited();
   const splits = stageIds().map((sid) => {
     const p = DATA.stages[sid].players.find((x) => x.id === id);
     return p ? { ...p, stageId: sid } : null;
@@ -1771,13 +2322,15 @@ function pagePlayer(id) {
   const profile = Object.hasOwn(profiles, id) ? profiles[id] : null;
   if (!splits.length && !profile) return `<p>Player not found.</p>`;
   const p = splits[splits.length - 1] || rosterPlayer(id, profile);
+  const boxScoreArchive = DATA.meta.box_score_archive;
   const year = profile?.year;
+  const standing = collegeStanding(profile);
   const eligibility = profile?.transfer_eligibility;
   const finalEligibleSeason = profile?.final_eligible_season;
   const playedSeasons = profile?.competition_seasons?.filter((season) => season <= DATA.meta.season).length;
   const history = !isNcaa() && DATA.meta.season >= FIRST_PLAYER_HISTORY_SEASON ? `
     <h2>Season history</h2>
-    <p class="muted small">Regular-season averages and shooting percentages. Timeline year includes documented sit-out years. Season played counts actual competition when the full history is known.</p>
+    <p class="muted small">Regular-season averages and shooting percentages. Timeline year includes documented sit-out years. Season played counts years with game appearances when the full history is known.</p>
     <div id="player-season-history" aria-busy="true"><p class="muted small">Loading season history…</p></div>` : "";
   const header = `
     <section class="card player-profile" data-team="${esc(p.team)}" aria-labelledby="player-name">
@@ -1785,21 +2338,33 @@ function pagePlayer(id) {
       <div class="player-head">
         ${p.jersey ? `<span class="player-number">#${esc(p.jersey)}</span>` : ""}
         <div class="player-identity">
-          <h1 id="player-name">${esc(profile?.full_name || p.player)}${p.fsa ? ' <span class="badge">FSA</span>' : ""}</h1>
+          <h1 id="player-name">${esc(profile?.full_name || playerDisplayName(p.id, p.player))}${p.fsa ? ' <span class="badge">FSA</span>' : ""}</h1>
           <a class="player-team" href="${href("team/" + p.team)}">${esc(teamName(p.team))}</a>
         </div>
       </div>
       ${isNcaa() ? "" : `<dl class="player-details">
-        <div><dt>Height:</dt><dd>${esc(formatPlayerHeight(profile?.height))}</dd></div>
-        <div><dt>Timeline year:</dt><dd>${profile?.one_and_done_source
-          ? `<a href="${esc(profile.one_and_done_source)}">${esc(playingYearLabel(year))}</a>`
-          : esc(playingYearLabel(year))}</dd></div>
+        <div><dt>Height:</dt><dd id="player-height">${profile?.height_source && profile.height
+          ? `<a href="${esc(profile.height_source)}">${esc(formatPlayerHeight(profile.height))}</a>`
+          : esc(formatPlayerHeight(profile?.height))}</dd></div>
+        ${profile?.roster_status === "Reserve" && !year ? "" : `<div><dt>${profile?.roster_status ? "Listed year:" : "Timeline year:"}</dt>
+          <dd${profile?.roster_status ? "" : ' id="player-timeline-year"'}>${esc(playingYearLabel(profile?.one_and_done_source ? undefined : year, !standing))}</dd></div>`}
+        ${standing ? `<div><dt>College standing:</dt><dd>${esc(standing)}</dd></div>` : ""}
+        ${profile?.career_status ? `<div><dt>Status:</dt><dd><a href="${esc(profile.career_status.source)}">${esc(profile.career_status.label)}</a></dd></div>` : ""}
         ${playedSeasons ? `<div><dt>UAAP seasons played:</dt><dd>${playedSeasons}</dd></div>` : ""}
+        ${profile?.one_and_done_source ? `<div><dt>UAAP eligibility:</dt><dd><a href="${esc(profile.one_and_done_source)}">One-and-done</a></dd></div>` : ""}
         ${finalEligibleSeason ? `<div><dt>UAAP eligibility:</dt><dd><a href="${esc(finalEligibleSeason.source)}">${esc(finalEligibleSeason.label)} · Season ${esc(finalEligibleSeason.season)} is his ${finalEligibleSeason.season > DATA.meta.season ? "expected " : ""}final playing year</a></dd></div>` : ""}
         ${transferEligibilityFields(eligibility)}
-      </dl>${eligibility ? `<p class="note">${eligibility.detail ? esc(eligibility.detail) + " " : ""}<a href="${esc(eligibility.source)}">Eligibility source</a></p>` : ""}`}
+      </dl>${eligibility ? `<p class="note">${eligibility.detail ? esc(eligibility.detail) + " " : ""}<a href="${esc(eligibility.source)}">Eligibility source</a>${eligibility.limit_source ? ` · <a href="${esc(eligibility.limit_source)}">Original eligibility limit</a>` : ""}</p>` : ""}`}
+      ${history ? '<section id="player-profile-awards" aria-labelledby="player-awards-title" hidden></section>' : ""}
     </section>`;
 
+  if (profile?.roster_status && !splits.length) {
+    return `${header}
+      <p class="muted">${hasCompleteBoxScoreArchive() ? "Reserve" : esc(profile.roster_status)}. ${boxScoreArchive
+        ? `No appearances in the available box scores. ${esc(boxScoreCoverage(DATA, p.team))}.`
+        : "Season 84 box scores are incomplete."}</p>
+      ${history}`;
+  }
   if (!splits.length) {
     return `${header}
       <p><strong>DNP</strong> · No appearances recorded in the ${seasonName()} box scores on this site.</p>
@@ -1810,7 +2375,7 @@ function pagePlayer(id) {
   const splitCols = [
     { key: "stage", label: "Stage", left: true, render: (r) => `<strong>${stageLabel(r.stageId)}</strong>` },
     { key: "gp", label: "GP" }, { key: "gs", label: "GS" },
-    statCol("sp", RT().label, { title: `${RT().name} per game`, d: RT().decimals }),
+    ...(!isLimited() ? [playerSpColumn()] : []),
     statCol("min", "MIN"), statCol("pts", "PTS"), statCol("reb", "REB"), statCol("ast", "AST"),
     statCol("stl", "STL"), statCol("blk", "BLK"), statCol("tov", "TO", { rank: false }),
     statCol("pf", "PF", { rank: false }), statCol("plus_minus", "+/-", { rank: false, fmt: signed }),
@@ -1828,7 +2393,7 @@ function pagePlayer(id) {
     { key: "opp", label: "Opp", left: true, render: (g) => teamLink(g.opp) },
     { key: "result", label: "Result", left: true, render: (g) =>
       boxScoreLink(g.game_id, g.result, g.result[0] === "W", `Game vs. ${g.opp}`) },
-    { key: "min", label: "MIN", render: (g) => num(g.min) },
+    { key: "min", label: "MIN", render: (g) => g.seconds == null ? num(g.min) : formatTime(g.seconds) },
     { key: "pts", label: "PTS" }, { key: "reb", label: "REB" }, { key: "ast", label: "AST" },
     { key: "stl", label: "STL" }, { key: "blk", label: "BLK" }, { key: "tov", label: "TO" },
     { key: "fg", label: "FG", render: (g) => `${g.fgm}-${g.fga}` },
@@ -1840,8 +2405,10 @@ function pagePlayer(id) {
   return `${header}
     ${history}
     <h2>Averages by round</h2>
+    ${boxScoreArchive ? `<p class="muted small">${esc(boxScoreCoverage(DATA, p.team))}. Averages use the available box scores.</p>` : ""}
     ${table("splits", splitCols, splits, { sortable: false })}
-    <p class="note">#n under each number is his league rank for that round. No rank means he didn't meet the qualifying minimum.</p>
+    ${!boxScoreArchive || splits.some((row) => Object.keys(row.ranks || {}).length)
+      ? `<p class="note">#n under each number is his league rank for that round. Ranks use the qualifying minimums.</p>` : ""}
     <h2>Game log · ${stageLabel(current.stage)}</h2>
     ${table("log", logCols, logs, { sortable: false })}`;
 }
@@ -1888,7 +2455,7 @@ function pageTeams() {
     </li>`).join("");
   return `
     <h1>${stageLabel(current.stage)} Team Stats</h1>
-    ${limitedNotice("Team scoring comes from the final scores; other team stats need box scores.")}
+    ${limitedNotice("Team scoring averages come from the final scores.")}
     ${DATA.meta.key === "89" ? `<section aria-labelledby="team-coaches-heading">
       <h2 id="team-coaches-heading">Season 89 Coaches</h2>
       <ul class="team-coaches-grid">${coaches}</ul>
@@ -1934,9 +2501,14 @@ function pageTeam(code) {
     </div>
     <h2>${stageLabel(current.stage)} team averages</h2>
     ${ts ? table("team-one", teamCols().slice(1), [ts], { sortable: false, scrollLabel: "Team averages" }) : "<p class='muted'>No games yet.</p>"}
-    ${isLimited() ? teamOfficialPlayers(code) : `<h2>Roster · ${stageLabel(current.stage)}</h2>
+    ${isLimited() ? (DATA.published_roster?.teams[code] ? publishedRosterTable(DATA.published_roster, code) : "")
+      + teamOfficialPlayers(code) : `<h2>Roster · ${stageLabel(current.stage)}</h2>
     ${table("roster", playerCols({ showTeam: false }), roster, { defaultKey: "pts", scrollLabel: "Roster stats" })}
-    ${dnpRoster("roster-dnp", dnp, false)}`}
+    ${dnpRoster("roster-dnp", dnp, false)}
+    ${DATA.published_roster?.teams[code] ? `<details class="card">
+      <summary>Official lineup and reserves</summary>
+      ${publishedRosterTable(DATA.published_roster, code)}
+    </details>` : ""}`}
     <h2>Games</h2>
     <div class="table-wrap" tabindex="0" role="region" aria-label="Team game results"><table><thead><tr><th class="left">Date</th><th class="left">Round</th><th class="left">Opponent</th><th class="left">Result</th></tr></thead>
     <tbody>${gameRows}</tbody></table></div>`;
@@ -1948,18 +2520,18 @@ function teamOfficialPlayers(code) {
   const notes = new Map();
   const add = (p, text) => {
     if (!p || p.team !== code) return;
-    const key = p.full_name;
+    const key = p.id || p.full_name;
     if (!notes.has(key)) notes.set(key, { p, items: [] });
     notes.get(key).items.push(text);
   };
   add(A.mvp, "MVP"); add(A.roy, "Rookie of the Year"); add(A.finals_mvp, "Finals MVP");
   (A.mythical || []).forEach((p) => add(p, "Mythical Five"));
-  (O.sp_leaders || []).forEach((p, i) => add(p, `No. ${i + 1} in SPs (${p.value})`));
+  (O.sp_leaders || []).forEach((p, i) => add(p, `No. ${i + 1} in SPs (${rtNum(p.value)})`));
   (O.stat_leaders || []).forEach((p) => add(p, `${p.cat} leader (${p.value})`));
   (DATA.player_of_the_week || []).forEach((w) => w.full_name && add(w, `Player of the Week (${w.week})`));
   (O.fsa || []).forEach((p) => add(p, "Foreign student-athlete"));
   const rows = [...notes.values()].map(({ p, items }) =>
-    `<li><strong>${esc(p.full_name)}</strong>${fsaBadge(p)}<span class="muted small">${esc(items.join(" · "))}</span></li>`).join("");
+    `<li><strong>${officialPlayerName(p)}</strong><span class="muted small">${esc(items.join(" · "))}</span></li>`).join("");
   return `<h2>Notable players · ${seasonName()}</h2>
     ${rows ? `<ul class="notable-list">${rows}</ul>` : '<p class="muted">No players from this team appear in the official award or leader lists.</p>'}
     <p class="small muted">Full rosters and player stats aren't available for this season.</p>`;
@@ -1986,9 +2558,13 @@ function pageRecordsLimited() {
   const winners = teamGames.filter((g) => g.pts > g.opp_pts).map((g) => ({ ...g, margin: g.pts - g.opp_pts }));
   const totals = games.map((g) => ({ ...g, team: g.team_a, opp: g.team_b, pts: g.score_a, opp_pts: g.score_b, total: g.score_a + g.score_b }));
   const close = (DATA.stages[stage].closest_games || []).map((g) => ({ ...g, team: g.team_a, opp: g.team_b, pts: g.score_a, opp_pts: g.score_b }));
+  const leaders = stage === "season" ? DATA.official?.stat_leaders : undefined;
   return `
     <h1>${stageLabel(stage)} Records</h1>
-    ${limitedNotice("Records here come from the final scores; player records need box scores.")}
+    ${limitedNotice(leaders?.length ? "Published player averages and team records are available." :
+      "Team records are based on the final scores.")}
+    ${leaders?.length ? `<h2>Published player leaders</h2>
+      ${officialLeaderTable("archived-player-records", leaders, "Average")}` : ""}
     ${section("Most points by a team", "PTS", top(teamGames, "pts"), (g) => g.pts)}
     ${section("Biggest wins", "Margin", top(winners, "margin"), (g) => g.margin)}
     ${section("Highest-scoring games", "Total", top(totals, "total"), (g) => g.total)}
@@ -2003,7 +2579,7 @@ function pageRecords() {
     const cols = [
       { key: "player", label: "Player", left: true, render: (r) => {
         const player = playersById.get(r.id);
-        return `${player ? playerLink(player) : esc(r.player)}
+        return `${player ? playerLink(player) : esc(playerDisplayName(r.id, r.player))}
           <div class="record-matchup">${teamLink(r.team)} <span>vs</span> ${teamLink(r.opp)}</div>`;
       } },
       { key: "date", label: "Date" },
@@ -2030,8 +2606,9 @@ function pageRecords() {
   const madeAttempts = (made, attempts) => Number.isInteger(made) && Number.isInteger(attempts)
     ? `${made}–${attempts}` : "—";
   const scoreRows = (stage.top_game_scores || []).map((r, i) => {
-    const player = playersById.get(`${r.team}|${r.player}`);
-    return `<tr><td>${i + 1}</td><td class="left">${player ? playerLink(player) : esc(r.player)}</td>
+    const id = `${r.team}|${r.player}`;
+    const player = playersById.get(id);
+    return `<tr><td>${i + 1}</td><td class="left">${player ? playerLink(player) : esc(playerDisplayName(id, r.player))}</td>
       <td class="left">${teamLink(r.team)}</td><td class="left">${teamLink(r.opp)}</td>
       <td>${esc(r.date)}</td><td>${esc(r.game_minutes ?? "—")}</td><td><strong>${num(r.game_score)}</strong></td>
       <td>${r.pts}</td><td>${madeAttempts(r.fgm, r.fga)}</td><td>${esc(r.fg3m ?? "—")}</td><td>${madeAttempts(r.ftm, r.fta)}</td>
@@ -2076,9 +2653,12 @@ function trackTrail() {
   const path = current.parts.join("/");
   const last = trail[trail.length - 1];
   const prev = trail[trail.length - 2];
-  if (last && last.path === path) return;
-  if (prev && prev.path === path) { trail.pop(); return; } // went back
-  trail.push({ path, parts: current.parts.slice() });
+  if (last?.path === path && last.season === current.season) {
+    last.stage = current.stage;
+    return;
+  }
+  if (prev?.path === path && prev.season === current.season) { trail.pop(); return; }
+  trail.push({ path, season: current.season, stage: current.stage, label: routeLabel(current.parts) });
 }
 
 function routeLabel(parts) {
@@ -2090,13 +2670,14 @@ function routeLabel(parts) {
     case "leaders": return "Leaders";
     case "rankings": return `${DATA.meta.player_cats[arg] || "Category"} ranking`;
     case "players": return "Players";
+    case "career-coverage": return "Career Stats Coverage";
     case "records": return "Records";
     case "awards": case "mvp": return "Awards";
     case "teams": return "Teams";
     case "team": return teamName(arg);
     case "player": {
       const id = decodeURIComponent(arg || "");
-      return DATA.player_profiles?.[id]?.full_name || id.split("|")[1] || "player";
+      return DATA.player_profiles?.[id]?.full_name || playerDisplayName(id, id.split("|")[1]) || "player";
     }
     case "game": {
       const g = DATA.games.find((x) => String(x.game_id) === arg);
@@ -2107,23 +2688,30 @@ function routeLabel(parts) {
 }
 
 // Detail pages get a back button; without in-app history it goes to the parent page.
-const BACK_FALLBACK = { game: [""], rankings: ["leaders"], player: ["players"], team: ["teams"] };
+const BACK_FALLBACK = { game: [""], rankings: ["leaders"], player: ["players"], team: ["teams"],
+  "career-coverage": ["players"] };
 
 function backButton(page) {
   const fallback = BACK_FALLBACK[page];
   if (!fallback) return "";
-  const target = trail.length > 1 ? trail[trail.length - 2].parts : fallback;
-  return `<a class="back-btn" href="${href(target.join("/"))}">${icon("back")}<span>Back to <strong>${esc(routeLabel(target))}</strong></span></a>`;
+  const target = trail[trail.length - 2];
+  const url = target ? href(target.path, target.stage, target.season) : href(fallback.join("/"));
+  return `<a class="back-btn" href="${url}">${icon("back")}<span>Back to <strong>${esc(target?.label || routeLabel(fallback))}</strong></span></a>`;
 }
 
 // ---------- seasons ----------
 
 function loadSeason(season) {
-  if (seasonCache[season]) return Promise.resolve(seasonCache[season]);
-  const info = SEASONS.find((x) => x.season === season);
-  return fetch(`data/${info.file}?v=${Date.now()}`, { cache: "no-store" })
-    .then((r) => { if (!r.ok) throw new Error(`${info.file}: HTTP ${r.status}`); return r.json(); })
-    .then((d) => (seasonCache[season] = d));
+  if (!seasonCache[season]) {
+    const info = SEASONS.find((x) => x.season === season);
+    seasonCache[season] = fetch(`data/${info.file}?v=${Date.now()}`, { cache: "no-store" })
+      .then((r) => { if (!r.ok) throw new Error(`${info.file}: HTTP ${r.status}`); return r.json(); })
+      .catch((error) => {
+        delete seasonCache[season];
+        throw error;
+      });
+  }
+  return seasonCache[season];
 }
 
 function showSeason(d) {
@@ -2206,10 +2794,21 @@ function route() {
 }
 
 // Switching seasons keeps the page when it exists in every season.
-function switchSeason(season) {
-  const [page] = current.parts;
+async function switchSeason(season) {
+  const [page, arg] = current.parts;
   const keep = { player: "players", game: "", predictor: "predictor" };
-  const path = page in keep ? keep[page] : current.parts.join("/");
+  let path = page in keep ? keep[page] : current.parts.join("/");
+  if (page === "player" && !isNcaa() && SEASONS.some((entry) => entry.season === season && entry.league === "UAAP")) {
+    const currentUrl = location.hash;
+    const selected = DATA;
+    const requestedId = decodeURIComponent(arg);
+    const id = selected.player_aliases?.[requestedId] || requestedId;
+    const { seasons } = await loadPlayerHistorySeasons(selected);
+    if (location.hash !== currentUrl || document.getElementById("season-select").value !== season) return;
+    const row = playerHistoryRows(id, selected.player_profiles?.[id], seasons)
+      .find((row) => String(row.season) === season);
+    if (row?.id) path = "player/" + encodeURIComponent(row.id);
+  }
   location.hash = href(path, current.stage, season);
 }
 
@@ -2217,14 +2816,16 @@ function render() {
   current = parseHash();
   trackTrail();
   const [page, arg, secondArg] = current.parts;
-  const showStages = page !== "predictor" && page !== "game";
+  const showStages = !["predictor", "game", "career-coverage"].includes(page) &&
+    !(page === "player" && isLimited() && !DATA.meta.box_score_archive && DATA.published_roster) &&
+    !(page === "players" && arg === "roster");
   document.getElementById("stage-bar").hidden = !showStages;
   if (showStages) renderStageBar();
   const back = backButton(page);
   document.getElementById("page-nav").innerHTML = back;
   document.getElementById("toolbar").classList.toggle("toolbar-empty", !showStages && !back);
 
-  const navKey = { leaders: "leaders", rankings: "leaders", players: "players", player: "players",
+  const navKey = { leaders: "leaders", rankings: "leaders", players: "players", player: "players", "career-coverage": "players",
     records: "records", awards: "awards", mvp: "awards", teams: "teams", team: "teams", predictor: "predictor", "head-to-head": "head-to-head" }[page] || "standings";
   document.querySelectorAll("[data-nav]").forEach((a) => {
     const active = a.dataset.nav === navKey;
@@ -2237,13 +2838,16 @@ function render() {
   if (playoffNav) playoffNav.textContent = DATA.playoffs || DATA.meta.key !== PREDICTOR_SEASON ? playoffLabel() : "Predictor";
 
   let html;
+  const requestedPlayer = page === "player" ? decodeURIComponent(arg || "") : "";
+  const playerId = DATA.player_aliases?.[requestedPlayer] || requestedPlayer;
   switch (page) {
     case "leaders": html = pageLeaders(); break;
     case "rankings": html = pageRanking(arg); break;
     case "records": html = pageRecords(); break;
     case "awards": case "mvp": html = pageAwards(); break;
-    case "players": html = pagePlayers(); break;
-    case "player": html = pagePlayer(decodeURIComponent(arg || "")); break;
+    case "players": html = arg === "roster" && DATA.published_roster ? pagePlayersLimited() : pagePlayers(); break;
+    case "career-coverage": html = isNcaa() ? pagePlayers() : pageCareerCoverage(); break;
+    case "player": html = pagePlayer(playerId); break;
     case "teams": html = pageTeams(); break;
     case "team": html = pageTeam(arg); break;
     case "game": html = pageGame(arg); break;
@@ -2254,8 +2858,13 @@ function render() {
       : `<h1>${esc(playoffLabel())}</h1><p class="muted">The bracket appears once this season's playoffs are complete.</p>`; break;
     default: html = pageStandings();
   }
-  app.innerHTML = html;
-  if (page === "player") bindPlayerHistory(decodeURIComponent(arg || ""));
+  const missingPlayoffs = DATA.games.filter((game) => game.stage === "playoffs"
+    && DATA.meta.missing_box_scores?.includes(game.game_id)).length;
+  const playoffCoverage = current.stage === "playoffs" && page !== "game" && missingPlayoffs
+    ? `<p class="card limited-note" role="note">Player stats exclude ${missingPlayoffs} playoff games without a complete box score. The bracket and game results cover every game.</p>` : "";
+  app.innerHTML = playoffCoverage + html;
+  if (page === "player") bindPlayerHistory(playerId);
+  if (page === "career-coverage" && !isNcaa()) bindCareerCoverage();
   bindOriginToggle();
   bindAwardToggle();
   bindPlayerFilters();

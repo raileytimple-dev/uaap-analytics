@@ -1,86 +1,175 @@
 {
   "complete": true,
-  "limited": true,
+  "profile_overrides": {
+    "DLSU|S. Winston": {
+      "competition_seasons": [84, 85],
+      "final_eligible_season": {
+        "season": 85,
+        "label": "Two-and-through",
+        "source": "https://tiebreakertimes.com.ph/tbt/ex-chippewas-winston-makes-seamless-transition-to-la-salle"
+      }
+    },
+    "UP|Z. Lucero": {
+      "competition_seasons": [84, 85],
+      "college_standing": "Graduate student",
+      "final_eligible_season": {
+        "season": 85,
+        "label": "Two-and-through",
+        "source": "https://tiebreakertimes.com.ph/tbt/zavier-lucero-commits-to-up-eligible-for-uaap-s84/231833"
+      }
+    }
+  },
+  "box_score_source": "UAAP Season 84 official box-score sheets",
+  "rating_note": "Season 84 SP uses the original assist and steal weights and documented player foul deductions.",
+  "documented_penalty_fouls": [
+    {"game_id": 26, "id": "UST|B. Santos", "count": 1, "source": "https://varsitarian.net/sports/basketball/20220412/uaap-suspends-ust-big-man-santos-for-1-game-coach-asks-league-for-reconsideration"}
+  ],
+  "rookie_eligibility": {
+    "exclude": ["UP|Z. Lucero", "DLSU|E. Nelle", "UP|M. Diouf"],
+    "description": "The Season 84 race covered freshmen from the 2020–21 and 2021–22 academic years. This ladder includes Chris Koon.",
+    "source": "https://tiebreakertimes.com.ph/tbt/tamayo-abarrientos-phillips-figure-in-three-way-uaap-roy-race/237133"
+  },
+  "box_score_notes": {
+    "6": {
+      "text": "The sheet marks four FEU starters, who scored 38 of FEU's 70 points. The game recap credits the bench with 16 points. RJ Abarrientos was the only unmarked player with the remaining 16 starter points, so he is credited with the fifth start.",
+      "source": "https://tiebreakertimes.com.ph/tbt/uaap-84-tio-catches-fire-as-ateneo-withstands-feus-challenge-for-second-win/235515"
+    }
+  },
+  "player_aliases": {
+    "DLSU|D. Winston": "S. Winston",
+    "ADU|A. Hanapi": "D. Hanapi",
+    "DLSU|Z. Estacio": "P. Estacio"
+  },
   "sources": [
+    "https://ligangpinoy.blogspot.com/2022/03/uaap-basketball-men-teams-roster-lineup.html",
+    "https://ligangpinoy.blogspot.com/2022/03/uaap-box-scores-ateneo-vs-up-game.html",
+    "https://ligangpinoy.blogspot.com/2022/04/uaap-2022-season-84-complete-schedule.html",
     "https://en.wikipedia.org/wiki/UAAP_Season_84_men%27s_basketball_tournament",
     "https://pbaannual1998.neocities.org/uaap/seniors/season/2022/2022season"
   ],
-  "note": "Season 84 was played from March to May 2022 (moved from 2021). Game dates for the elimination round aren't available.",
+  "note": "Season 84 was played from March to May 2022 (moved from 2021).",
+  "elimination_venue": "SM Mall of Asia Arena",
+  "elimination_schedule": [
+    {"round": 1, "date": "03/26/22", "matchups": ["FEU-UST","ADU-NU","ADMU-UP","DLSU-UE"]},
+    {"round": 1, "date": "03/29/22", "matchups": ["ADU-UE","ADMU-FEU","DLSU-NU","UP-UST"]},
+    {"round": 1, "date": "03/31/22", "matchups": ["ADMU-ADU","DLSU-FEU","NU-UP","UE-UST"]},
+    {"round": 1, "date": "04/02/22", "matchups": ["FEU-NU","UE-UP","ADU-UST","ADMU-DLSU"]},
+    {"round": 1, "date": "04/05/22", "matchups": ["DLSU-UST","ADU-UP","FEU-UE","ADMU-NU"]},
+    {"round": 1, "date": "04/07/22", "matchups": ["DLSU-UP","NU-UST","ADMU-UE","ADU-FEU"]},
+    {"round": 1, "date": "04/09/22", "matchups": ["NU-UE","ADU-DLSU","ADMU-UST","FEU-UP"]},
+    {"round": 2, "date": "04/12/22", "matchups": ["NU-UP","ADU-FEU","UE-UST","ADMU-DLSU"]},
+    {"round": 2, "date": "04/19/22", "matchups": ["FEU-UP","DLSU-UST","ADMU-UE","ADU-NU"]},
+    {"round": 2, "date": "04/21/22", "matchups": ["ADMU-UST","FEU-NU","ADU-UP","DLSU-UE"]},
+    {"round": 2, "date": "04/23/22", "matchups": ["ADU-UST","ADMU-NU","DLSU-UP","FEU-UE"]},
+    {"round": 2, "date": "04/26/22", "matchups": ["DLSU-FEU","UE-UP","ADMU-ADU","NU-UST"]},
+    {"round": 2, "date": "04/28/22", "matchups": ["NU-UE","ADU-DLSU","ADMU-FEU","UP-UST"]},
+    {"round": 2, "date": "05/01/22", "matchups": ["ADU-UE","FEU-UST","DLSU-NU","ADMU-UP"]}
+  ],
   "fsa": [
     {
+      "id": "ADMU|A. Kouame",
+      "full_name": "Ange Kouame",
+      "team": "ADMU",
+      "fsa": true
+    },
+    {
+      "id": "ADU|L. Douanga",
       "full_name": "Lenda Douanga",
       "team": "ADU",
       "fsa": true
     },
     {
+      "id": "DLSU|B. Nwankwo",
       "full_name": "Bright Nwankwo",
       "team": "DLSU",
       "fsa": true
     },
     {
+      "id": "FEU|E. Ojuola",
       "full_name": "Emman Ojuola",
       "team": "FEU",
       "fsa": true
     },
     {
+      "id": "NU|I. Gaye",
       "full_name": "Issa Gaye",
       "team": "NU",
       "fsa": true
     },
     {
+      "id": "UP|M. Diouf",
       "full_name": "Malick Diouf",
       "team": "UP",
       "fsa": true
     }
   ],
-  "fsa_note": "Ange Kouame (Ateneo) was naturalized as a Filipino in 2021, so he played as a local.",
+  "fsa_note": "The UAAP counted Ange Kouame toward the Mythical Five’s one-FSA limit after his naturalization.",
   "awards": {
     "mvp": {
+      "id": "ADMU|A. Kouame",
       "full_name": "Ange Kouame",
-      "team": "ADMU"
+      "team": "ADMU",
+      "fsa": true
     },
     "roy": {
+      "id": "UP|C. Tamayo",
       "full_name": "Carl Tamayo",
       "team": "UP"
     },
     "finals_mvp": {
+      "id": "UP|M. Diouf",
       "full_name": "Malick Diouf",
       "team": "UP",
       "fsa": true
     },
     "mythical": [
       {
+        "id": "ADMU|A. Kouame",
         "full_name": "Ange Kouame",
-        "team": "ADMU"
+        "team": "ADMU",
+        "fsa": true
       },
       {
+        "id": "DLSU|J. Baltazar",
         "full_name": "Justine Baltazar",
         "team": "DLSU"
       },
       {
+        "id": "DLSU|M. Phillips",
         "full_name": "Mike Phillips",
         "team": "DLSU"
       },
       {
+        "id": "UP|Z. Lucero",
         "full_name": "Zavier Lucero",
         "team": "UP"
       },
       {
+        "id": "UP|C. Tamayo",
         "full_name": "Carl Tamayo",
         "team": "UP"
       }
     ]
   },
   "stat_leaders_note": "Elimination-round averages",
+  "stat_leaders_source": "https://en.wikipedia.org/wiki/UAAP_Season_84_men%27s_basketball_tournament#Statistical_leaders",
+  "archived_player_stats": {
+    "DLSU|M. Phillips": {"pts": 8.07, "reb": 11.43, "source": "https://opinyon.net/national/ange-kouame-hailed-uaap-season-84-mvp"},
+    "UP|C. Tamayo": {"pts": 13.14, "reb": 7.29, "ast": 1.36, "source": "https://tiebreakertimes.com.ph/tbt/unofficial-count-kouame-runs-away-with-uaap-84-mvp-tamayo-is-top-rookie"},
+    "UP|Z. Lucero": {"pts": 13.43, "reb": 8.07, "ast": 1.64, "stl": 1.5, "source": "https://stage.tiebreakertimes.com.ph/tbt/kouame-becomes-first-atenean-to-win-uaap-mvp-since-kiefer/239543"},
+    "ADMU|A. Kouame": {"gp": 14, "pts": 12.86, "reb": 11, "ast": 1.71, "stl": 1, "blk": 2.07, "source": "https://stage.tiebreakertimes.com.ph/tbt/kouame-becomes-first-atenean-to-win-uaap-mvp-since-kiefer/239543"}
+  },
   "stat_leaders": [
     {
       "cat": "Points per game",
+      "id": "ADU|J. Lastimosa",
       "full_name": "Jerom Lastimosa",
       "team": "ADU",
       "value": 14.71
     },
     {
       "cat": "Rebounds per game",
+      "id": "FEU|E. Ojuola",
       "full_name": "Emman Ojuola",
       "team": "FEU",
       "value": 11.5,
@@ -88,18 +177,21 @@
     },
     {
       "cat": "Assists per game",
+      "id": "UP|J. Cagulangan",
       "full_name": "JD Cagulangan",
       "team": "UP",
       "value": 5.29
     },
     {
       "cat": "Steals per game",
+      "id": "UE|C. Escamis",
       "full_name": "Clint Escamis",
       "team": "UE",
       "value": 2.14
     },
     {
       "cat": "Blocks per game",
+      "id": "ADMU|A. Kouame",
       "full_name": "Ange Kouame",
       "team": "ADMU",
       "value": 2.07

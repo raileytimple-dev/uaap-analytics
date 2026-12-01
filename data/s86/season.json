@@ -1,13 +1,151 @@
 {
   "complete": true,
-  "limited": true,
+  "award_disqualifications": {
+    "UE|P. Momowei": {
+      "reason": "A one-game suspension after two unsportsmanlike fouls made Precious Momowei ineligible for individual awards.",
+      "source": "https://tiebreakertimes.com.ph/tbt/behind-the-decision-uaap-commissioner-lopa-clarifies-momoweis-suspension"
+    }
+  },
+  "source": "Archived UAAP LiveStats",
+  "profile_overrides": {
+    "UP|C. Cansino": {
+      "season_notes": {
+        "85": {
+          "team": "UP",
+          "text": "Missed the season recovering from a torn right ACL",
+          "source": "https://tiebreakertimes.com.ph/tbt/cj-cansino-returns-to-up-with-new-faces"
+        }
+      }
+    }
+  },
+  "roster_height_source": "https://ligangpinoy.blogspot.com/2023/09/uaap-2023-season-86-teams-lineup-roster-players.html",
+  "roster_heights": {
+    "ADMU|A. Bongo": "6'4",
+    "ADMU|C. Koon": "6'4",
+    "ADMU|G. Chiu": "6'9",
+    "ADMU|G. Gomez": "6'0",
+    "ADMU|I. Espinosa": "5'8",
+    "ADMU|J. Brown": "5'10",
+    "ADMU|J. Credo": "6'4",
+    "ADMU|J. Lazaro": "6'4",
+    "ADMU|J. Obasa": "6'10",
+    "ADMU|K. Ballungay": "6'7",
+    "ADMU|K. Gamber": "6'4",
+    "ADMU|L. Nieto": "5'11",
+    "ADMU|M. Amos": "6'7",
+    "ADMU|S. Quitevis": "6'0",
+    "ADMU|S. Tuano": "6'3",
+    "ADU|C. Manzano": "6'4",
+    "ADU|E. Ramos": "6'3",
+    "ADU|J. Barcelona": "6'4",
+    "ADU|J. Calisay": "6'2",
+    "ADU|J. Colonia": "6'2",
+    "ADU|J. Lastimosa": "6'0",
+    "ADU|J. Sabandal": "5'11",
+    "ADU|J. Yerro": "6'2",
+    "ADU|K. Canete": "6'2",
+    "ADU|M. Anabo": "6'2",
+    "ADU|M. Barasi": "6'7",
+    "ADU|M. Erolon": "6'0",
+    "ADU|M. Montebon": "6'0",
+    "ADU|V. Magbuhos": "6'5",
+    "DLSU|B. Nwankwo": "6'9",
+    "DLSU|B. Phillips III": "6'8",
+    "DLSU|C. Austria": "6'3",
+    "DLSU|E. Abadam": "6'4",
+    "DLSU|E. Gollena": "6'3",
+    "DLSU|E. Nelle": "5'10",
+    "DLSU|I. Phillips": "6'9",
+    "DLSU|J. David": "6'0",
+    "DLSU|J. Macalalag": "6'1",
+    "DLSU|J. Manuel": "6'3",
+    "DLSU|J. Policarpio": "6'5",
+    "DLSU|K. Quiambao": "6'7",
+    "DLSU|M. Nonoy": "5'8",
+    "DLSU|M. Phillips": "6'8",
+    "DLSU|R. Cortez": "6'7",
+    "FEU|A. Bagunu": "6'3",
+    "FEU|C. Anonuevo": "6'4",
+    "FEU|J. Bautista": "5'11",
+    "FEU|J. Tempra": "6'4",
+    "FEU|L. Buenaventura": "6'5",
+    "FEU|L. Felipe": "6'4",
+    "FEU|L. Gonzales": "6'1",
+    "FEU|M. Faty": "6'11",
+    "FEU|M. Ona": "6'5",
+    "FEU|P. Sleat": "6'0",
+    "FEU|R. Alforque": "6'1",
+    "FEU|R. Competente": "6'2",
+    "FEU|R. Montemayor": "6'2",
+    "FEU|X. Torres": "6'4",
+    "NU|D. Lim": "6'1",
+    "NU|D. Reyes": "6'8",
+    "NU|J. Figueroa": "6'3",
+    "NU|J. Manansala": "6'4",
+    "NU|K. Baclaan": "5'8",
+    "NU|L. Casinillo": "6'0",
+    "NU|M. Malonzo": "6'3",
+    "NU|O. John": "6'10",
+    "NU|P. Palacielo": "6'6",
+    "NU|P. Yu": "6'3",
+    "NU|R. Jumamoy": "5'11",
+    "UE|A. Sawat": "6'3",
+    "UE|D. Fikes": "6'5",
+    "UE|E. Galang": "6'4",
+    "UE|G. Wilson": "6'1",
+    "UE|J. Alcantara": "6'1",
+    "UE|J. Cruz-Dumont": "6'2",
+    "UE|K. Spandonis": "6'0",
+    "UE|M. Cabero": "6'3",
+    "UE|M. Langit": "6'0",
+    "UE|P. Momowei": "6'9",
+    "UE|R. Remogat": "5'10",
+    "UE|W. Lingolingo": "6'1",
+    "UP|C. Briones": "6'6",
+    "UP|C. Cansino": "6'2",
+    "UP|C. Gonzales": "5'10",
+    "UP|F. Lopez": "6'4",
+    "UP|G. Abadiano": "6'0",
+    "UP|H. Alarcon": "6'1",
+    "UP|J. Cagulangan": "5'9",
+    "UP|J. Felicilda": "5'7",
+    "UP|L. Pablo": "6'7",
+    "UP|M. Belmonte": "6'5",
+    "UP|M. Diouf": "6'11",
+    "UP|R. Torres": "6'1",
+    "UP|S. Alter": "6'9",
+    "UP|S. Gagate": "6'8",
+    "UP|S. Torculas": "6'4",
+    "UP|T. Fortea": "6'1",
+    "UST|A. Crisostomo": "6'5",
+    "UST|A. Faye": "6'8",
+    "UST|C. Manaytay": "6'4",
+    "UST|I. Calum": "5'9",
+    "UST|I. Lazarte": "6'2",
+    "UST|J. Gesalem": "6'1",
+    "UST|K. Duremdes": "6'2",
+    "UST|K. Magdangal": "6'2",
+    "UST|N. Cabanero": "6'2",
+    "UST|P. Manalang": "5'9",
+    "UST|S. Moore": "6'2",
+    "UST|T. Esmena": "6'5",
+    "UST|V. Ventulan": "6'4"
+  },
+  "rating_note": "SP is calculated from the archived box scores and documented player foul deductions. Published final regular-season averages are marked Official.",
+  "documented_penalty_fouls": [
+    {"game_id": 10, "id": "DLSU|C. Austria", "count": 1, "source": "https://tiebreakertimes.com.ph/tbt/uaap-86-mbb-kq-motor-mike-put-on-show-as-la-salle-breezes-past-adamson"},
+    {"game_id": 19, "id": "UE|P. Momowei", "count": 1, "source": "https://tiebreakertimes.com.ph/tbt/behind-the-decision-uaap-commissioner-lopa-clarifies-momoweis-suspension"},
+    {"game_id": 48, "id": "UE|P. Momowei", "count": 1, "source": "https://tiebreakertimes.com.ph/tbt/behind-the-decision-uaap-commissioner-lopa-clarifies-momoweis-suspension"}
+  ],
   "sources": [
+    "https://web.archive.org/web/20231207180347/https://uaap.livestats.ph/tournaments/uaap-season-86-men-s?game_id=62",
     "https://en.wikipedia.org/wiki/UAAP_Season_86_basketball_tournaments",
     "https://pbaannual1998.neocities.org/uaap/seniors/season/2023/2023season86"
   ],
   "fsa": [
     {
       "full_name": "Mudiaga Ojarikre",
+      "player": "O. Ojarikre",
       "team": "ADU",
       "fsa": true
     },
@@ -123,7 +261,8 @@
       "team": "ADU"
     }
   ],
-  "sp_leaders_note": "Final elimination-round Statistical Points",
+  "use_published_regular_season_sp": true,
+  "sp_leaders_note": "Published final elimination-round Statistical Points",
   "sp_leaders": [
     {
       "cat": "SP",
@@ -141,7 +280,7 @@
       "cat": "SP",
       "full_name": "Evan Nelle",
       "team": "DLSU",
-      "value": 77.536
+      "value": 77.538
     },
     {
       "cat": "SP",
@@ -155,6 +294,21 @@
       "full_name": "LJ Gonzales",
       "team": "FEU",
       "value": 66.857
+    },
+    {
+      "cat": "SP",
+      "full_name": "Precious Momowei",
+      "team": "UE",
+      "value": 66.77,
+      "fsa": true,
+      "source": "https://sports.inquirer.net/541849/la-salles-kevin-quiambao-is-first-local-to-win-uaap-mvp-in-8-years"
+    },
+    {
+      "cat": "SP",
+      "full_name": "Francis Lopez",
+      "team": "UP",
+      "value": 60.36,
+      "source": "https://sports.inquirer.net/541849/la-salles-kevin-quiambao-is-first-local-to-win-uaap-mvp-in-8-years"
     }
   ],
   "stat_leaders_note": "Elimination-round averages",

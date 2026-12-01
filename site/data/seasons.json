@@ -40,7 +40,7 @@
   "label": "Season 86",
   "file": "s86.json",
   "complete": true,
-  "limited": true,
+  "limited": false,
   "champion": "DLSU"
  },
  {
@@ -51,7 +51,7 @@
   "label": "Season 85",
   "file": "s85.json",
   "complete": true,
-  "limited": true,
+  "limited": false,
   "champion": "ADMU"
  },
  {
@@ -62,7 +62,7 @@
   "label": "Season 84",
   "file": "s84.json",
   "complete": true,
-  "limited": true,
+  "limited": false,
   "champion": "UP"
  },
  {

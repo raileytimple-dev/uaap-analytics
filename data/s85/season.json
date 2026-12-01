@@ -1,15 +1,144 @@
 {
   "complete": true,
-  "limited": true,
+  "award_disqualifications": {
+    "DLSU|E. Nelle": {
+      "reason": "Evan Nelle finished in the top five in Statistical Points but was ineligible for the Season 85 Mythical Five.",
+      "source": "https://www.philstar.com/sports/2022/12/14/2230740/uaap-awards-ups-diouf-wins-mvp-tamayo-mythical-5",
+      "source_label": "Season 85 awards report"
+    }
+  },
+  "source": "Archived UAAP LiveStats and official UAAP Finals box-score sheets",
+  "player_aliases": {
+    "DLSU|A. Winston": "S. Winston",
+    "UST|D. Cabanero": "N. Cabanero",
+    "ADMU|S. Ildefonso": "D. Ildefonso",
+    "DLSU|Z. Estacio": "P. Estacio",
+    "NU|J. Baclaan": "K. Baclaan",
+    "NU|W. Yu": "P. Yu",
+    "UE|G. Gilbuena": "G. Abatayo",
+    "UST|J. Calimag": "R. Calimag",
+    "UST|J. Garing": "A. Garing"
+  },
+  "profile_overrides": {
+    "DLSU|S. Winston": {
+      "full_name": "Deschon Chasen-Alexander “Schonny” Winston",
+      "year": "2nd UAAP season",
+      "competition_seasons": [84, 85],
+      "college_standing": "Graduate student",
+      "final_eligible_season": {
+        "season": 85,
+        "label": "Two-and-through",
+        "source": "https://tiebreakertimes.com.ph/tbt/ex-chippewas-winston-makes-seamless-transition-to-la-salle"
+      },
+      "season_notes": {
+        "84": {
+          "team": "DLSU",
+          "year": "1st UAAP season",
+          "text": "Played · full box scores unavailable",
+          "source": "https://tiebreakertimes.com.ph/tbt/ex-chippewas-winston-makes-seamless-transition-to-la-salle"
+        }
+      }
+    },
+    "UP|Z. Lucero": {
+      "college_standing": "Graduate student",
+      "final_eligible_season": {
+        "season": 85,
+        "label": "Two-and-through",
+        "source": "https://www.philstar.com/sports/2022/09/28/2212907/its-uaap-championship-or-bust-ups-zavier-lucero-final-playing-year"
+      }
+    }
+  },
+  "roster_height_source": "https://ligangpinoy.blogspot.com/2022/10/2022-uaap-season-85-mens-basketball-teams-roster-lineup-players-coaches.html",
+  "roster_heights": {
+    "ADMU|D. Ildefonso": "6'3",
+    "ADMU|J. Fetalvero": "6'1",
+    "ADMU|J. Lazaro": "6'4",
+    "ADMU|K. Ong": "6'8",
+    "ADU|A. Flowers": "6'4",
+    "ADU|C. Manzano": "6'4",
+    "ADU|J. Barcelona": "6'4",
+    "ADU|J. Colonia": "6'2",
+    "ADU|J. Fuentebella": "6'3",
+    "ADU|J. Jaymalin": "6'1",
+    "ADU|J. Lastimosa": "6'0",
+    "ADU|J. Yerro": "6'2",
+    "ADU|L. Douanga": "6'10",
+    "ADU|V. Magbuhos": "6'5",
+    "ADU|W. Magbuhos": "6'3",
+    "DLSU|A. Buensalida": "6'5",
+    "DLSU|B. Nwankwo": "6'9",
+    "DLSU|E. Abadam": "6'4",
+    "DLSU|E. Nelle": "5'10",
+    "DLSU|I. Blanco": "6'3",
+    "DLSU|J. Macalalag": "6'2",
+    "DLSU|J. Manuel": "6'3",
+    "DLSU|K. Quiambao": "6'6",
+    "DLSU|M. Nonoy": "5'8",
+    "DLSU|R. Cortez": "6'7",
+    "FEU|C. Anonuevo": "6'4",
+    "FEU|J. Tempra": "6'4",
+    "FEU|K. Guibao": "6'3",
+    "FEU|P. Sleat": "6'0",
+    "FEU|P. Tchuente": "6'11",
+    "FEU|R. Alforque": "6'1",
+    "FEU|R. Gravera": "6'5",
+    "FEU|X. Torres": "6'4",
+    "NU|G. Mahinay": "6'6",
+    "NU|J. Manansala": "6'4",
+    "NU|J. Tibayan": "6'3",
+    "NU|K. Baclaan": "5'8",
+    "UE|A. Beltran": "6'5",
+    "UE|A. Sawat": "6'3",
+    "UE|H. Pagsanjan": "6'1",
+    "UE|K. Paranada": "5'10",
+    "UP|A. Eusebio": "6'5",
+    "UP|C. Gonzales": "5'10",
+    "UP|C. Tamayo": "6'7",
+    "UP|G. Abadiano": "6'0",
+    "UP|H. Alarcon": "6'1",
+    "UP|H. Galinato": "6'6",
+    "UP|J. Spencer": "6'4",
+    "UP|M. Diouf": "6'11",
+    "UP|M. Ramos": "6'2",
+    "UP|R. Calimag": "6'2",
+    "UP|T. Fortea": "6'1",
+    "UP|Z. Lucero": "6'7",
+    "UST|A. Faye": "6'8",
+    "UST|C. Manaytay": "6'4",
+    "UST|I. Herrera": "6'6",
+    "UST|I. Lazarte": "6'2",
+    "UST|K. Duremdes": "6'2",
+    "UST|K. Magdangal": "6'2",
+    "UST|M. Pangilinan": "6'0",
+    "UST|N. Cabanero": "6'3",
+    "UST|P. Manalang": "5'10",
+    "UST|R. Calimag": "6'4",
+    "UST|R. Mantua": "6'4"
+  },
+  "rating_note": "SP is calculated from the archived box scores and documented player foul deductions.",
+  "documented_penalty_fouls": [
+    {"game_id": 5, "id": "DLSU|E. Nelle", "count": 1, "source": "https://tiebreakertimes.com.ph/tbt/evan-nelle-to-sit-out-la-salle-ust-game-due-to-suspension"},
+    {"game_id": 13, "id": "DLSU|E. Nelle", "count": 1, "source": "https://tiebreakertimes.com.ph/tbt/evan-nelle-to-sit-out-la-salle-ust-game-due-to-suspension"},
+    {"game_id": 16, "id": "DLSU|C. Austria", "count": 1, "source": "https://sports.inquirer.net/481573/uaap-suspends-usts-adama-faye-la-salles-cj-austria-for-unsportsmanlike-fouls"},
+    {"game_id": 17, "id": "UST|A. Faye", "count": 1, "source": "https://varsitarian.net/sports/sports/20221018/ust-to-miss-suspended-big-man-adama-faye-in-crucial-game-vs-feu"},
+    {"game_id": 30, "id": "DLSU|E. Nelle", "count": 1, "source": "https://www.rappler.com/sports/uaap/la-salle-star-evan-nelle-suspended-game-third-unsportsmanlike-foul/"},
+    {"game_id": 51, "id": "NU|K. Baclaan", "count": 2, "source": "https://tribune.net.ph/amp/story/2022/11/25/flopping-baclaan-gets-one-game-ban"}
+  ],
   "sources": [
+    "https://ligangpinoy.blogspot.com/2022/10/2022-uaap-season-85-mens-basketball-teams-roster-lineup-players-coaches.html",
+    "https://web.archive.org/web/20221207234629/https://uaap.livestats.ph/tournaments/uaap-season-85-men-s?game_id=57",
     "https://en.wikipedia.org/wiki/UAAP_Season_85_basketball_tournaments",
     "https://pbaannual1998.neocities.org/uaap/seniors/season/2022/2022season85"
   ],
-  "note": "Game dates come from the team pages that exist (FEU, UE and UST); other elimination games show no date.",
   "fsa": [
     {
       "full_name": "Lenda Douanga",
       "team": "ADU",
+      "fsa": true
+    },
+    {
+      "full_name": "Ange Kouame",
+      "team": "ADMU",
       "fsa": true
     },
     {
@@ -38,7 +167,7 @@
       "fsa": true
     }
   ],
-  "fsa_note": "Ange Kouame (Ateneo) played as a naturalized Filipino.",
+  "fsa_note": "The UAAP counted Ange Kouame toward the Mythical Five’s one-FSA limit after his naturalization.",
   "awards": {
     "mvp": {
       "full_name": "Malick Diouf",
@@ -51,7 +180,14 @@
     },
     "finals_mvp": {
       "full_name": "Ange Kouame",
-      "team": "ADMU"
+      "team": "ADMU",
+      "published_averages": {
+        "gp": 3,
+        "pts": 17.7,
+        "reb": 11,
+        "blk": 3,
+        "source": "https://www.philstar.com/sports/2022/12/19/2231914/ateneo-swan-song-kouame-wins-uaap-finals-mvp"
+      }
     },
     "mythical": [
       {

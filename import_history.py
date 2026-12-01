@@ -22,7 +22,7 @@ import csv
 import json
 import os
 import re
-from datetime import date
+from datetime import date, datetime
 
 from urllib.request import Request, urlopen
 
@@ -258,6 +258,10 @@ def order_games(games, orders, dates):
 
 
 def import_season(season, refresh):
+    out_dir = os.path.join("data", f"s{season}")
+    if os.path.isfile(os.path.join(out_dir, "player_game_stats.csv")):
+        print(f"Season {season}: keeping the schedule matched to the archived box scores")
+        return
     year = SEASONS[season][0]
     text = men_section(wiki_text(season, refresh))
     games = elimination_games(text)
@@ -266,7 +270,23 @@ def import_season(season, refresh):
     ordered = order_games(games, orders, neocities_dates(season, refresh))
     playoffs = playoff_games(text, year)
 
-    out_dir = os.path.join("data", f"s{season}")
+    config_path = os.path.join(out_dir, "season.json")
+    if os.path.exists(config_path):
+        with open(config_path, encoding="utf-8") as f:
+            config = json.load(f)
+        schedule = config.get("elimination_schedule", [])
+        if schedule:
+            dates = {
+                (day["round"], tuple(sorted(pair.split("-")))):
+                    datetime.strptime(day["date"], "%m/%d/%y").date()
+                for day in schedule for pair in day["matchups"]
+            }
+            for game in ordered:
+                pair = tuple(sorted((game["team_a"], game["team_b"])))
+                game["date"] = dates.pop((game["round"], pair))
+                game["venue"] = config.get("elimination_venue", "")
+            if dates:
+                raise ValueError(f"Season {season}: extra matchups in the published schedule")
     os.makedirs(out_dir, exist_ok=True)
     rows, leaders = [], {}
     for gid, g in enumerate(ordered + playoffs, start=1):
