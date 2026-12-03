@@ -19,7 +19,8 @@ Stages:
   1st Round      = each team's first 7 games (by date)
   2nd Round      = each team's games 8-14
   Regular Season = both rounds combined (id "season")
-  Final Four     = every game after a team's 14th (seeding playoffs, semifinals, Finals)
+  Final Four     = semifinal and Finals games
+  Extra Games    = seeding tiebreakers, excluded from aggregated stats
 
 Usage:
   python build_site_data.py              # every season in data/
@@ -614,7 +615,7 @@ def closest_games(results, stage):
     for g in results:
         if stage != "season" and g["stage"] != stage:
             continue
-        if stage == "season" and g["stage"] == "playoffs":
+        if stage == "season" and g["stage"] not in ("r1", "r2"):
             continue
         rows.append({
             **g,
@@ -765,7 +766,7 @@ def playoff_rounds(results, standings_rows, complete):
 
 
 def configured_playoffs(results, cfg):
-    """Playoffs described in season.json (the NCAA formats). Each round lists its
+    """Playoffs described in season.json. Each round lists its
     series; a team can be given as a code, or as "W:<series id>" / "L:<series id>"
     for the winner/loser of an earlier series, so an unfinished bracket fills in
     as games are added.
@@ -792,7 +793,10 @@ def configured_playoffs(results, cfg):
                     teams.append(t)
             sources = {i: t for i, t in enumerate(s["teams"]) if re.fullmatch(r"[WL]:\w+", t)}
             rule = s.get("rule", "single")
-            gs = ([g for g in games if {g["team_a"], g["team_b"]} == set(teams)] if all(teams) else [])
+            game_ids = s.get("game_ids")
+            gs = [g for g in games if g["game_id"] not in labels
+                  and (game_ids is None or g["game_id"] in game_ids)
+                  and {g["team_a"], g["team_b"]} == set(teams)] if all(teams) else []
             wins = {t: sum(winner(g) == t for g in gs) for t in teams if t}
             need = {t: (1 if rule == "single" or (rule == "ttb" and i == 0) else 2)
                     for i, t in enumerate(teams) if t}
@@ -1163,6 +1167,23 @@ def build_season(key):
             row["box_score_note"] = box_score_note
         results.append(row)
 
+    if config.get("playoffs"):
+        labels, bracket = configured_playoffs(results, config["playoffs"])
+        complete = complete or bool(bracket["champion"])
+    else:
+        labels, bracket = playoff_rounds(results, standings(stage_filter(tg, "season"), ncaa), complete)
+    extra_ids = {game_id for game_id, label in labels.items()
+                 if not ncaa and label in ("Seeding playoff", "Seeding playoffs")}
+    for frame in (tg, pgs):
+        frame.loc[frame["game_id"].isin(extra_ids), "stage"] = "extra"
+    for g in results:
+        if g["game_id"] in extra_ids:
+            g.update(stage="extra", round="Extra Games")
+        elif g["game_id"] in labels:
+            g["round"] = labels[g["game_id"]]
+        elif len(rounds) == 1 and g["stage"] != "playoffs":
+            g["round"] = elim_label
+
     stage_list = STAGES + ([PLAYOFF_STAGE] if (tg["stage"] == "playoffs").any() else [])
     stages = {}
     for st in stage_list:
@@ -1205,17 +1226,6 @@ def build_season(key):
                 for pos, r in enumerate(rows, start=1):
                     r["rank"] = pos
                 stages[sid]["groups"][name] = rows
-
-    if config.get("playoffs"):
-        labels, bracket = configured_playoffs(results, config["playoffs"])
-        complete = complete or bool(bracket["champion"])
-    else:
-        labels, bracket = playoff_rounds(results, stages["season"]["standings"], complete)
-    for g in results:
-        if g["game_id"] in labels:
-            g["round"] = labels[g["game_id"]]
-        elif len(rounds) == 1 and g["stage"] != "playoffs":
-            g["round"] = elim_label
 
     def find_player(name, team=None):
         rows = stages["season"]["players"] + stages.get("playoffs", {}).get("players", [])
@@ -1326,6 +1336,7 @@ def build_season(key):
             profiles.setdefault(entry["id"], {}).setdefault("full_name", pick["full_name"])
         if name and pick.get("start"):
             d = pgs[(pgs["team"] == pick["team"]) & (pgs["player"] == name) & ~pgs["dnp"]
+                    & (pgs["stage"] != "extra")
                     & (pgs["when"] >= pick["start"]) & (pgs["when"] <= pick["end"])]
             if len(d):
                 wins = sum(win_of[(g, pick["team"])] for g in d["game_id"])
@@ -1402,7 +1413,7 @@ def build_season(key):
         "player_of_the_week": weekly,
         "player_of_the_week_source": config.get("player_of_the_week_source"),
         "box_scores": box_scores(pgs),
-        "logs": game_logs(pgs, tg, exact_time=box_score_archive),
+        "logs": game_logs(pgs[pgs["stage"] != "extra"], tg, exact_time=box_score_archive),
     }
 
     if not limited and (not ncaa or season == 102):

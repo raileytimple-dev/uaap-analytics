@@ -4,7 +4,7 @@ Standings, box scores, league leaders, awards and Final Four brackets for UAAP m
 
 ## How it works
 1. `scrape_uaap.py` downloads every game's box score from uaap.livestats.ph (`/tournaments/uaap-season-<N>-men-s-basketball?game_id=<id>`) and writes `data/s<N>/games.csv` and `data/s<N>/player_game_stats.csv`.
-2. `build_site_data.py` splits each team's games into the **1st Round** (games 1-7), **2nd Round** (games 8-14), **Regular Season** (both) and **Final Four** (every later game: seeding playoffs, semifinals and Finals). It computes averages, standings, league ranks and Statistical Points, and writes `site/data/s<N>.json` plus `site/data/seasons.json`.
+2. `build_site_data.py` splits UAAP games into the **1st Round** (games 1–7), **2nd Round** (games 8–14), **Regular Season** (both), and **Final Four** (semifinals and Finals). Seeding tiebreakers appear under **Extra Games** and count only toward seeding. The builder computes averages, standings, league ranks and Statistical Points, and writes `site/data/s<N>.json` plus `site/data/seasons.json`.
 3. `site/` is a static website (HTML/CSS/JS, no build step) that reads those files.
 
 ## Run it

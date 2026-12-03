@@ -129,6 +129,10 @@ a:hover { text-decoration: underline; }
 }
 .stage-bar button:hover { color: var(--text); }
 .stage-bar button.active { background: var(--card); color: var(--accent); box-shadow: var(--shadow-sm); }
+.archive-nav { margin: 0; }
+.archive-nav a { padding: 6px 14px; border-radius: 7px; color: var(--muted); font-size: 13px; font-weight: 600; }
+.archive-nav a:hover { color: var(--text); text-decoration: none; }
+.archive-nav a.active { background: var(--card); color: var(--accent); box-shadow: var(--shadow-sm); }
 
 h1 { font-size: clamp(28px, 4vw, 40px); line-height: 1.12; letter-spacing: -.04em; margin: 20px 0 10px; }
 h2 { font-size: clamp(19px, 2.5vw, 22px); line-height: 1.25; letter-spacing: -.02em; margin: 32px 0 12px; }
@@ -484,6 +488,8 @@ tbody tr.row-eliminated .team-label { opacity: .75; }
   .toolbar { margin-top: 14px; }
   .stage-bar { margin-left: 0; width: 100%; display: flex; flex-wrap: nowrap; }
   .stage-bar button { flex: 1; padding-inline: 6px; }
+  .archive-nav { flex-wrap: wrap; }
+  .archive-nav a { flex: 1 0 auto; text-align: center; padding-inline: 8px; }
   .page-nav { width: 100%; }
   .filters .search-field, .filters .search-field input[type="search"] { width: 100%; }
   .to-top { right: 12px; bottom: 12px; }
@@ -731,6 +737,16 @@ tbody tr.row-award { --row-surface: #fff8e6; }
 tbody tr.row-award:hover { --row-surface: #fdf0cc; }
 tbody tr.row-award > td:first-child { box-shadow: inset 3px 0 0 #f59e0b; }
 .badge-rookie { background: #e0f2fe; color: #075985; }
+.coach-badge { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
+.coach-badge .icon { width: 13px; height: 13px; opacity: 1; margin: 0; align-self: center; }
+.coach-badge-gold { background: #fef3c7; color: #854d0e; }
+.coach-badge-gold .icon { color: #a16207; }
+.coach-badge-silver { background: #e2e8f0; color: #334155; }
+.coach-badge-silver .icon { color: #64748b; }
+.coach-badge-clover, .coach-badge-comeback { background: #dcfce7; color: #166534; }
+.coach-badge-ttb { background: #fee2e2; color: #991b1b; }
+.coach-legend { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin: 0 0 12px; }
+.coach-legend .badge { margin-left: 0; }
 details.sp-formula { margin-top: 20px; }
 details.sp-formula > summary { cursor: pointer; list-style: none; }
 details.sp-formula > summary::-webkit-details-marker { display: none; }

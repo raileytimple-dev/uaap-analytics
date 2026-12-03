@@ -8,19 +8,55 @@ const loadingMarkup = app.innerHTML;
 
 const STAGE_IDS = ["r1", "r2", "season", "playoffs"];
 const stageIds = () => DATA.meta.stages.map((s) => s.id);
+const gameInStage = (game, stage) => stage === "season"
+  ? game.stage === "r1" || game.stage === "r2" : game.stage === stage;
 const PREDICTOR_SEASON = "89"; // the interactive Final Four predictor is for Season 89
-const TEAM_COACHES = {
-  ADMU: { name: "Louie Alas", interim: true },
+const SEASON_85_COACHES = {
+  ADMU: { name: "Tab Baldwin" },
   ADU: { name: "Nash Racela" },
-  DLSU: { name: "Topex Robinson" },
-  FEU: { name: "Sean Chambers" },
+  DLSU: { name: "Derrick Pumaren" },
+  FEU: { name: "Olsen Racela" },
   NU: { name: "Jeff Napa" },
-  UE: {
-    name: "Paolo Hubalde", interim: true, record: "1–11",
-    previous: { name: "Chris Gavina", record: "0–2" },
-  },
+  UE: { name: "Jack Santiago" },
   UP: { name: "Goldwin Monteverde" },
+  UST: { name: "Bal David" },
+};
+const SEASON_86_COACHES = {
+  ...SEASON_85_COACHES,
+  DLSU: { name: "Topex Robinson" },
+  FEU: { name: "Denok Miranda" },
   UST: { name: "Pido Jarencio" },
+};
+const SEASON_87_COACHES = {
+  ...SEASON_86_COACHES,
+  FEU: { name: "Sean Chambers" },
+};
+const TEAM_COACHES = {
+  84: {
+    ...SEASON_85_COACHES,
+    UE: {
+      name: "Jamike Jarin", label: "Acting head coach (final ten games)",
+      previous: { name: "Jack Santiago", label: "Head coach (first four games)", gameIds: [3, 5, 12, 16] },
+    },
+    UST: { name: "Jinino Manansala", interim: true },
+  },
+  85: SEASON_85_COACHES,
+  86: SEASON_86_COACHES,
+  87: SEASON_87_COACHES,
+  88: {
+    ...SEASON_87_COACHES,
+    UE: { name: "Chris Gavina", acting: {
+      name: "RJ Argamino", label: "Acting head coach (four games)", gameIds: [27, 31, 36, 39],
+    } },
+  },
+  89: {
+    ...SEASON_87_COACHES,
+    ADMU: { name: "Louie Alas", interim: true },
+    UE: {
+      name: "Paolo Hubalde", interim: true,
+      previous: { name: "Chris Gavina", label: "Head coach (first two games)", gameIds: [4, 6] },
+    },
+  },
 };
 const LEADER_CATS = ["sp", "pts", "reb", "ast", "stl", "blk", "tov", "pf", "plus_minus", "min",
   "fg_pct", "fgm", "fga", "fg3_pct", "fg3m", "fg3a", "ft_pct", "ftm", "fta"];
@@ -224,7 +260,7 @@ function pageStandings() {
       render: (r) => `<span class="${r.streak[0] === "W" ? "win" : "loss"}">${r.streak}</span>` },
   );
 
-  const games = DATA.games.filter((g) => current.stage === "season" ? g.stage !== "playoffs" : g.stage === current.stage)
+  const games = DATA.games.filter((g) => gameInStage(g, current.stage))
     .slice().reverse();
   const gameRows = games.map((g) => {
     const aWin = g.score_a > g.score_b;
@@ -240,6 +276,7 @@ function pageStandings() {
       <h1>${esc(playoffLabel())} Results</h1>
       <div class="action-row">
         <a class="chip-link" href="${href("predictor")}">${icon("target")}${DATA.playoffs || isNcaa() ? `${esc(playoffLabel())} bracket` : "Final Four scenarios"}${icon("chevron-right", "chip-chevron")}</a>
+        ${extraGamesLink()}
       </div>
       <div class="table-wrap" tabindex="0" role="region" aria-label="Final Four results"><table>
         <thead><tr><th class="left">Date</th><th class="left">Team A</th><th class="left">Team B</th><th class="left">Venue</th><th class="left">Round</th></tr></thead>
@@ -259,11 +296,14 @@ function pageStandings() {
   return `
     ${standingsHeader(games[0])}
     ${limitedNotice()}
-    <p class="muted small">Ranked by win %, then head-to-head among tied teams, then point differential.</p>
+    <p class="muted small">${current.stage === "season" && DATA.meta.key === PREDICTOR_SEASON && DATA.playoffs
+      ? "The No. 2 and No. 4 seeds were settled by separate playoff games. The standings show elimination-round records."
+      : "Ranked by win %, then head-to-head among tied teams, then point differential."}</p>
     ${groupNote}
     <div class="action-row">
       <a class="chip-link" href="${href("head-to-head")}">${icon("h2h")}Head-to-head records${icon("chevron-right", "chip-chevron")}</a>
       <a class="chip-link" href="${href("predictor")}">${icon("target")}${DATA.playoffs || isNcaa() ? `${esc(playoffLabel())} ${DATA.meta.complete ? "results" : "bracket"}` : "Final Four scenarios"}${icon("chevron-right", "chip-chevron")}</a>
+      ${extraGamesLink()}
     </div>
     ${standingsTables}
     <h2>Results</h2>
@@ -323,6 +363,24 @@ function pageHeadToHead() {
       <table><thead><tr><th scope="col" class="left table-sticky">Team</th>${columns}<th scope="col">Total W–L</th></tr></thead>
       <tbody>${rows}</tbody></table>
     </div>`;
+}
+
+function extraGamesLink() {
+  return !isNcaa() && DATA.meta.season >= 84
+    ? `<a class="chip-link" href="${href("extra-games", "season")}">Extra Games${icon("chevron-right", "chip-chevron")}</a>` : "";
+}
+
+function pageExtraGames() {
+  const rows = DATA.games.filter((game) => game.stage === "extra");
+  const cols = [
+    { key: "date", label: "Date", left: true },
+    { key: "team_a", label: "Team A", left: true, render: (g) => teamScore(g.team_a, g.team_b, g.score_a, g.score_a > g.score_b, g.game_id) },
+    { key: "team_b", label: "Team B", left: true, render: (g) => teamScore(g.team_b, g.team_a, g.score_b, g.score_b > g.score_a, g.game_id) },
+    { key: "venue", label: "Venue", left: true },
+  ];
+  return `<h1>${seasonName()} Extra Games</h1>
+    <p class="muted">One-game tiebreakers settle ties for the No. 2 or No. 4 seed. Use the scores to open each box score. These games count only toward seeding.</p>
+    ${table("extra-games", cols, rows, { sortable: false, scrollLabel: "Extra Games results", empty: "No seeding tiebreakers this season." })}`;
 }
 
 function pageGame(id) {
@@ -620,7 +678,7 @@ const formatTime = (seconds) => `${Math.floor(seconds / 60)}:${String(seconds % 
 
 function boxScoreCoverage(data, team, stage = "season") {
   const games = data.games.filter((game) =>
-    (stage === "season" ? game.stage !== "playoffs" : game.stage === stage) &&
+    gameInStage(game, stage) &&
     (!team || game.team_a === team || game.team_b === team));
   const available = games.filter((game) => data.box_scores?.[game.game_id]).length;
   return `${available} of ${games.length} ${team ? team + " " : ""}${stage === "season" ? "regular-season " : ""}games have box scores`;
@@ -718,14 +776,13 @@ function spRanking(pick) {
   return ranked;
 }
 
-const publishedSpLabel = (p) => p.published_sp ? ' <span class="muted small">Official</span>' : "";
 
 function playerSpColumn() {
   const rating = RT();
   const title = rating.published_regular_season ? "Published or calculated Statistical Points per game"
     : `${rating.estimated ? "Estimated " : ""}${rating.name} per game`;
   return { key: "sp", label: rating.label, title, render: (p) =>
-    rtNum(p.sp) + publishedSpLabel(p) + rankTag(p.ranks?.sp) };
+    rtNum(p.sp) + rankTag(p.ranks?.sp) };
 }
 
 function awardDisqualification(id) {
@@ -858,7 +915,7 @@ function pagePlayoffs() {
 
   const columns = [];
   if (P.seeding.length) {
-    columns.push(col("Seeding playoffs", "Tied teams play once for a spot", P.seeding.map((g) => resultMatch({
+    columns.push(col("Extra Games", "Tied teams play once for a seed", P.seeding.map((g) => resultMatch({
       title: `${g.teams.join(" vs. ")}`, note: "One game · winner takes the higher seed",
       teams: g.teams, winner: g.winner, games: [g.game_id],
     })).join("")));
@@ -894,6 +951,7 @@ function pagePlayoffs() {
     <div class="action-row">
       ${isLimited() ? "" : `<a class="chip-link" href="${href("leaders", "playoffs")}">${icon("star")}Final Four leaders${icon("chevron-right", "chip-chevron")}</a>`}
       <a class="chip-link" href="${href("awards", "season")}">${icon("award")}Season awards${icon("chevron-right", "chip-chevron")}</a>
+      ${extraGamesLink()}
     </div>
     <div class="bracket bracket-results" role="region" aria-label="Final Four bracket" tabindex="0"
       style="--bk-cols: ${columns.length}">${columns.join("")}</div>
@@ -970,7 +1028,7 @@ function pagePlayoffRounds() {
   // the champion and the third-place game sit in the Finals column, so the bracket stays narrow
   const columns = P.rounds.filter((r) => r !== third).map((r) => {
     const finals = r.name === "Finals";
-    return col(r.name, r.note, r.series.map((s) => seriesCard(s, byId)).join("") + (finals ? champ : "")
+    return col(r.name === "Seeding playoffs" ? "Extra Games" : r.name, r.note, r.series.map((s) => seriesCard(s, byId)).join("") + (finals ? champ : "")
       + (finals && third ? `<h4 class="bk-subhead">Third place</h4>${third.series.map((s) => seriesCard(s, byId)).join("")}` : ""),
       finals ? " bk-col-final" : "");
   });
@@ -991,6 +1049,7 @@ function pagePlayoffRounds() {
     <div class="action-row">
       <a class="chip-link" href="${href("leaders", "playoffs")}">${icon("star")}${esc(playoffLabel())} leaders${icon("chevron-right", "chip-chevron")}</a>
       <a class="chip-link" href="${href("awards", "season")}">${icon("award")}Season awards${icon("chevron-right", "chip-chevron")}</a>
+      ${extraGamesLink()}
     </div>
     <div class="bracket bracket-results bracket-rounds" role="region" aria-label="${esc(playoffLabel())} bracket" tabindex="0"
       style="--bk-cols: ${columns.length}">${columns.join("")}</div>
@@ -1601,7 +1660,7 @@ function pageLeaders() {
       { key: "player", label: "Player", left: true, render: playerLink },
       { key: "team", label: "Team", left: true, render: (p) => teamLink(p.team) },
       { key: cat, label: cat.endsWith("pct") ? "%" : "Avg", render: (p) => cat === "sp"
-        ? `<strong>${rtNum(p.sp)}</strong>${publishedSpLabel(p)}` : `<strong>${num(p[cat])}</strong>` },
+        ? `<strong>${rtNum(p.sp)}</strong>` : `<strong>${num(p[cat])}</strong>` },
     ];
     return `<section class="card leader-card">
       <h3>${esc(cats[cat])}${cat.endsWith("pct") ? "" : " per game"} <a class="icon-link" href="${href("rankings/" + cat)}">Full ranking${icon("chevron-right")}</a></h3>
@@ -1631,7 +1690,7 @@ function pageRanking(cat) {
     { key: "team", label: "Team", left: true, render: (p) => teamLink(p.team) },
     { key: "gp", label: "GP" },
     { key: cat, label: esc(label), render: (p) => cat === "sp"
-      ? `<strong>${rtNum(p.sp)}</strong>${publishedSpLabel(p)}` : `<strong>${num(p[cat])}</strong>` },
+      ? `<strong>${rtNum(p.sp)}</strong>` : `<strong>${num(p[cat])}</strong>` },
   ];
   if (PCT_SUPPORT[cat]) {
     const [m, a] = PCT_SUPPORT[cat];
@@ -1675,9 +1734,13 @@ function playerRosterCols(showTeam = true) {
   return cols;
 }
 
-function playerCols({ showTeam = true } = {}) {
+function playerCols({ showTeam = true, showYear = false } = {}) {
   return [
     ...playerRosterCols(showTeam),
+    ...(showYear ? [{ key: "year", label: "Year", left: true,
+      sortValue: (p) => playerSeasonStanding(p).rank,
+      render: (p) => esc(playerSeasonStanding(p).label || "—"),
+    }] : []),
     { key: "gp", label: "GP" }, { key: "gs", label: "GS" },
     ...(!isLimited() ? [playerSpColumn()] : []),
     statCol("pts", "PTS"), statCol("min", "MIN"), statCol("reb", "REB"), statCol("ast", "AST"),
@@ -1838,7 +1901,8 @@ function pagePlayers() {
       <span class="muted small">${rows.length} ${rows.length === 1 ? "player" : "players"} · per-game averages · ${showRanks
         ? "#n = league rank" : esc(boxScoreCoverage(DATA, pf.team, current.stage))} · click a column to sort</span>
     </div>
-    ${table("players", playerCols(), rows, {
+    <p class="muted small">Year shows class standing or a documented One-and-done or Two-and-through designation. A dash means the year is unconfirmed.</p>
+    ${table("players", playerCols({ showYear: true }), rows, {
       defaultKey: "pts", scrollLabel: "Player stats", empty: "No player stats match these filters.",
     })}
     ${dnpRoster("players-dnp", dnp)}`;
@@ -1853,21 +1917,34 @@ function bindPlayerFilters() {
   if (qualified) qualified.onchange = (e) => { pf.qualified = e.target.checked; render(); };
 }
 
-const PLAYING_YEAR_LABELS = {
-  "1st year": "1st Year (Freshman)",
-  "2nd year": "2nd Year (Sophomore)",
-  "3rd year": "3rd Year (Junior)",
-  "4th year": "4th Year (Senior)",
-  "5th year": "5th Year (Senior)",
-};
-const playingYearLabel = (year, includeStanding = true) =>
-  (includeStanding && PLAYING_YEAR_LABELS[year]) || year || "—";
+const playerYearHistory = new Map();
 
-function collegeStanding(profile) {
-  if (profile?.college_standing) return profile.college_standing;
-  if (profile?.one_and_done_source) return "Senior (typically 5th year)";
-  if (isTwoAndThrough(profile)) return "Senior (typically 4th year)";
-  return null;
+function playerSeasonStanding(player, data = DATA, documentedYear) {
+  const profile = data.player_profiles?.[player.id];
+  const year = profile?.year || documentedYear || playerYearHistory.get(data.meta.key)?.get(player.id);
+  if (profile?.one_and_done_source || year === "One-and-done") return { label: "One-and-done", rank: 6 };
+  if (isTwoAndThrough(profile) || year === "Two-and-through") return { label: "Two-and-through", rank: 7 };
+  const ordinal = Number(/^([1-9]\d*)(?:st|nd|rd|th) year$/i.exec(year || "")?.[1]) || null;
+  const label = profile?.college_standing || (ordinal
+    ? ["Freshman", "Sophomore", "Junior", "Senior"][Math.min(ordinal, 4) - 1] : "");
+  const rank = ({ Freshman: 1, Sophomore: 2, Junior: 3, Senior: 4, "Graduate student": 5 })[label] ?? null;
+  return { label, rank };
+}
+
+async function loadPlayerYearHistory(selected) {
+  const key = selected.meta.key;
+  if (playerYearHistory.has(key) || selected.meta.league === "NCAA") return;
+  const missing = new Set(Object.values(selected.stages).flatMap(({ players }) => players || [])
+    .map((player) => player.id).filter((id) => !selected.player_profiles?.[id]?.year));
+  if (!missing.size) return;
+  const { seasons, partial } = await loadPlayerHistorySeasons(selected);
+  const years = new Map();
+  for (const id of missing) {
+    const row = playerHistoryRows(id, selected.player_profiles?.[id], seasons)
+      .find((entry) => entry.season === selected.meta.season);
+    if (row?.year && !row.yearIsMinimum) years.set(id, row.year);
+  }
+  if (!partial || !playerYearHistory.has(key)) playerYearHistory.set(key, years);
 }
 
 function timelineYears(rows, verifiedDebut, excludedSeasons = []) {
@@ -2076,8 +2153,7 @@ const CAREER_SHOOTING_STATS = [
 
 function playerCareerStats(rows, seasons, partial = false, split = "all") {
   const dataBySeason = new Map(seasons.map((data) => [data.meta.season, data]));
-  const includesStage = (stage) => split === "all" || split === stage ||
-    (split === "season" && (stage === "r1" || stage === "r2"));
+  const includesStage = (stage) => stage !== "extra" && (split === "all" || gameInStage({ stage }, split));
   const gaps = [];
   const games = [];
   for (const row of rows) {
@@ -2296,10 +2372,11 @@ async function bindPlayerHistory(id) {
       heightField.innerHTML = `<a href="${esc(source)}" title="Height listed in Season ${listed.season}">${esc(formatPlayerHeight(listed.height))}</a>`;
     }
   }
-  const yearField = document.getElementById("player-timeline-year");
-  if (yearField) yearField.textContent = selectedRow?.yearIsMinimum
-    ? `At least ${selectedRow.year}`
-    : playingYearLabel(selectedRow?.year, !collegeStanding(profile));
+  const yearField = document.getElementById("player-class-year");
+  if (yearField) {
+    const documentedYear = selectedRow?.yearIsMinimum ? undefined : selectedRow?.year;
+    yearField.textContent = playerSeasonStanding({ id }, selected, documentedYear).label || "Unconfirmed";
+  }
   if (awards) {
     const markup = playerProfileAwards(rows);
     awards.innerHTML = markup;
@@ -2323,8 +2400,7 @@ function pagePlayer(id) {
   if (!splits.length && !profile) return `<p>Player not found.</p>`;
   const p = splits[splits.length - 1] || rosterPlayer(id, profile);
   const boxScoreArchive = DATA.meta.box_score_archive;
-  const year = profile?.year;
-  const standing = collegeStanding(profile);
+  const year = playerSeasonStanding({ id }).label;
   const eligibility = profile?.transfer_eligibility;
   const finalEligibleSeason = profile?.final_eligible_season;
   const playedSeasons = profile?.competition_seasons?.filter((season) => season <= DATA.meta.season).length;
@@ -2346,9 +2422,7 @@ function pagePlayer(id) {
         <div><dt>Height:</dt><dd id="player-height">${profile?.height_source && profile.height
           ? `<a href="${esc(profile.height_source)}">${esc(formatPlayerHeight(profile.height))}</a>`
           : esc(formatPlayerHeight(profile?.height))}</dd></div>
-        ${profile?.roster_status === "Reserve" && !year ? "" : `<div><dt>${profile?.roster_status ? "Listed year:" : "Timeline year:"}</dt>
-          <dd${profile?.roster_status ? "" : ' id="player-timeline-year"'}>${esc(playingYearLabel(profile?.one_and_done_source ? undefined : year, !standing))}</dd></div>`}
-        ${standing ? `<div><dt>College standing:</dt><dd>${esc(standing)}</dd></div>` : ""}
+        <div><dt>Year:</dt><dd id="player-class-year">${esc(year || "Unconfirmed")}</dd></div>
         ${profile?.career_status ? `<div><dt>Status:</dt><dd><a href="${esc(profile.career_status.source)}">${esc(profile.career_status.label)}</a></dd></div>` : ""}
         ${playedSeasons ? `<div><dt>UAAP seasons played:</dt><dd>${playedSeasons}</dd></div>` : ""}
         ${profile?.one_and_done_source ? `<div><dt>UAAP eligibility:</dt><dd><a href="${esc(profile.one_and_done_source)}">One-and-done</a></dd></div>` : ""}
@@ -2386,7 +2460,7 @@ function pagePlayer(id) {
   ];
 
   const logs = (DATA.logs[id] || []).filter((g) =>
-    current.stage === "season" ? g.stage !== "playoffs" : g.stage === current.stage);
+    gameInStage(g, current.stage));
   const logCols = [
     { key: "date", label: "Date", left: true },
     { key: "stage", label: "Round", left: true, render: (g) => esc(gameById(g.game_id)?.round || stageLabel(g.stage)) },
@@ -2434,21 +2508,169 @@ function teamCols() {
   ];
 }
 
+const coachId = (name) => name.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+const coachStints = (coach) => [coach.previous, coach, coach.acting].filter(Boolean);
+
+function coachAssignments(id) {
+  const assignments = [];
+  for (const [season, teams] of Object.entries(TEAM_COACHES)) {
+    for (const [code, coach] of Object.entries(teams)) {
+      const stint = coachStints(coach).find((s) => coachId(s.name) === id);
+      if (stint) assignments.push({ season, code, coach, stint });
+    }
+  }
+  return assignments.reverse();
+}
+
+function coachGames(data, code, coach, stint) {
+  const assignedElsewhere = new Set(coachStints(coach).filter((s) => s !== stint).flatMap((s) => s.gameIds || []));
+  return data.games.filter((game) => (game.team_a === code || game.team_b === code)
+    && !["scheduled", "upcoming"].includes(game.stage)
+    && Number.isFinite(game.score_a) && Number.isFinite(game.score_b) && game.score_a !== game.score_b
+    && (stint.gameIds ? stint.gameIds.includes(game.game_id) : !assignedElsewhere.has(game.game_id)));
+}
+
+function coachRecord(games, code) {
+  const wins = games.filter((g) => (g.score_a > g.score_b ? g.team_a : g.team_b) === code).length;
+  return { wins, losses: games.length - wins };
+}
+
+const coachRecordText = ({ wins, losses }) => `${wins}–${losses}`;
+
+function coachPostseasonAccolades(data, code, games, isLeadCoach) {
+  const playoffs = data.playoffs;
+  const finalsIds = playoffs?.finals?.games || [];
+  const isFinals = (game) => game.stage === "playoffs" && (finalsIds.includes(game.game_id) || /^finals\b/i.test(game.round || ""));
+  const coachedFinals = games.filter(isFinals);
+  const semifinals = playoffs?.semis
+    || playoffs?.rounds?.find((round) => /^semifinals\b/i.test(round.name))?.series || [];
+  const series = semifinals.find((match) => match.teams.includes(code));
+  const played = series?.games || [];
+  const qualified = series && (played.length ? games.some((game) => played.includes(game.game_id)) : isLeadCoach);
+  let honor = qualified ? "Final Four" : "";
+  if (coachedFinals.length) {
+    const titleGame = data.games.findLast((game) => isFinals(game) && (game.team_a === code || game.team_b === code)
+      && (game.score_a > game.score_b ? game.team_a : game.score_b > game.score_a ? game.team_b : null) === code);
+    honor = playoffs?.champion === code && coachedFinals.includes(titleGame) ? "Champion" : "Finalist";
+  }
+  const advantage = series?.rule === "ttb" ? series.teams[series.seeds?.findIndex((seed) => seed === 1 || seed === 2)]
+    : playoffs?.semis && series?.teams.find((team) => playoffs.seeds?.slice(0, 2).includes(team));
+  let ttb = "";
+  if (advantage && series.winner && series.winner !== advantage && games.some((game) => game.game_id === played.at(-1))) {
+    ttb = code === advantage ? "TTB" : code === series.winner ? "Comeback" : "";
+  }
+  return { honor, ttb };
+}
+
+function coachAccoladeBadge(label, season = "") {
+  const badges = {
+    Champion: ["gold", icon("trophy"), "Won the championship"],
+    Finalist: ["silver", icon("trophy"), "Reached the Finals"],
+    "Final Four": ["clover", '<span aria-hidden="true">🍀</span>', "Reached the Final Four"],
+    TTB: ["ttb", "", "Lost a series while holding the twice-to-beat advantage"],
+    Comeback: ["comeback", "", "Won a series against a team with the twice-to-beat advantage"],
+  };
+  if (!label) return "";
+  const [style, symbol, meaning] = badges[label];
+  return `<span class="badge coach-badge coach-badge-${style}" title="${meaning}">${symbol}${season ? `Season ${esc(season)} · ` : ""}${label}</span>`;
+}
+
+function coachAccoladeLegend() {
+  return `<div class="coach-legend small muted" aria-label="Coach accolade legend">
+    <strong>Accolade legend</strong>
+    ${["Champion", "Finalist", "Final Four", "TTB", "Comeback"].map((label) => coachAccoladeBadge(label)).join("")}
+    <span>TTB means lost with twice-to-beat. Comeback means won against twice-to-beat.</span>
+  </div>`;
+}
+
+let coachSeasonData = {};
+
+function pageCoach(id) {
+  const assignments = coachAssignments(id);
+  if (!assignments.length) return "<h1>Coach not found</h1>";
+  const rows = assignments.map(({ season, code, coach, stint }) => {
+    const data = coachSeasonData[season];
+    const games = coachGames(data, code, coach, stint);
+    return {
+      season, code, name: stint.name, team: data.teams[code], gp: games.length,
+      ...coachPostseasonAccolades(data, code, games, coach === stint),
+      ...coachRecord(games, code),
+      regular: coachRecord(games.filter((g) => gameInStage(g, "season")), code),
+      extra: coachRecord(games.filter((g) => g.stage === "extra"), code),
+      playoffs: coachRecord(games.filter((g) => g.stage === "playoffs"), code),
+    };
+  });
+  const [latest] = rows;
+  const finalFour = rows.filter((row) => row.honor);
+  const finals = finalFour.filter((row) => row.honor !== "Final Four");
+  const championships = finals.filter((row) => row.honor === "Champion").length;
+  const sum = (key, split) => rows.reduce((total, row) => total + (split ? row[split][key] : row[key]), 0);
+  const career = { gp: sum("gp"), wins: sum("wins"), losses: sum("losses") };
+  for (const split of ["regular", "extra", "playoffs"]) {
+    career[split] = { wins: sum("wins", split), losses: sum("losses", split) };
+  }
+  const pct = (row) => row.gp ? `${(100 * row.wins / row.gp).toFixed(1)}%` : "—";
+  const stats = [
+    { key: "gp", label: "GP" }, { key: "wins", label: "W" }, { key: "losses", label: "L" },
+    { key: "pct", label: "Win %", render: pct },
+    { key: "regular", label: "Regular season", render: (row) => coachRecordText(row.regular) },
+    { key: "extra", label: "Extra Games", render: (row) => coachRecordText(row.extra) },
+    { key: "playoffs", label: "Playoffs", render: (row) => coachRecordText(row.playoffs) },
+  ];
+  const seasons = [
+    { key: "season", label: "Season", left: true, render: (row) => `Season ${esc(row.season)}` },
+    { key: "team", label: "Team", left: true, render: (row) =>
+      `<a href="${href("team/" + row.code, "season", row.season)}">${esc(row.team)}</a>` },
+    { key: "honor", label: "Accolades", left: true, render: (row) =>
+      coachAccoladeBadge(row.honor) + coachAccoladeBadge(row.ttb) || "—" },
+    ...stats,
+  ];
+  return `<section class="card player-profile" data-team="${esc(latest.code)}" aria-labelledby="coach-name">
+      ${teamLogo(latest.code, "player-watermark")}
+      <div class="player-head"><div class="player-identity">
+        <h1 id="coach-name">${esc(latest.name)}</h1>
+        <a class="player-team" href="${href("team/" + latest.code, "season", latest.season)}">${esc(latest.team)} · Season ${esc(latest.season)}</a>
+      </div></div>
+      <dl class="player-details">
+        <div><dt>Career W–L</dt><dd>${coachRecordText(career)}</dd></div>
+        <div><dt>Games coached</dt><dd>${career.gp}</dd></div>
+        <div><dt>Win percentage</dt><dd>${pct(career)}</dd></div>
+        ${finalFour.length ? `<div><dt>Championships</dt><dd>${championships}</dd></div>
+        <div><dt>Finals appearances</dt><dd>${finals.length}</dd></div>
+        <div><dt>Final Four appearances</dt><dd>${finalFour.length}</dd></div>` : ""}
+      </dl>
+      ${finalFour.length ? `<p aria-label="Season accolades">${finalFour.map((row) =>
+        coachAccoladeBadge(row.honor, row.season) + coachAccoladeBadge(row.ttb, row.season)).join(" ")}</p>` : ""}
+    </section>
+    <h2>Career totals</h2>
+    <p class="muted small">Records cover completed UAAP men's games from Seasons ${Object.keys(TEAM_COACHES).at(0)}–${Object.keys(TEAM_COACHES).at(-1)}. The total includes regular-season games, Extra Games and playoffs.</p>
+    ${table("coach-career", stats, [career], { sortable: false, scrollLabel: "Coach career totals" })}
+    <h2>Season history</h2>
+    ${coachAccoladeLegend()}
+    ${table("coach-seasons", seasons, rows, { sortable: false, scrollLabel: "Coach season history" })}`;
+}
+
 function teamCoachLines(code) {
-  const coach = DATA.meta.key === "89" ? TEAM_COACHES[code] : null;
+  const coach = TEAM_COACHES[DATA.meta.key]?.[code];
   if (!coach) return "";
   const role = coach.interim ? "Interim head coach" : "Head coach";
-  const line = (label, { name, record }) => `
+  const line = (stint) => {
+    const games = coachGames(DATA, code, coach, stint);
+    const { honor, ttb } = coachPostseasonAccolades(DATA, code, games, coach === stint);
+    return `
     <p class="team-coach small muted">
       ${icon("clipboard")}
-      <span>${label}: <strong>${esc(name)}</strong>${record ? ` <span class="coach-record">(${esc(record)})</span>` : ""}</span>
+      <span>${stint.label || role}: <strong><a href="${href("coach/" + coachId(stint.name))}">${esc(stint.name)}</a></strong>
+        <span class="coach-record" title="Season win–loss record">(${coachRecordText(coachRecord(games, code))})</span>${coachAccoladeBadge(honor)}${coachAccoladeBadge(ttb)}</span>
     </p>`;
-  return (coach.previous ? line("Head coach (first two games)", coach.previous) : "") + line(role, coach);
+  };
+  return coachStints(coach).map(line).join("");
 }
 
 function pageTeams() {
   const rows = DATA.stages[current.stage].teams;
-  const coaches = Object.keys(DATA.teams).map((code) => `
+  const coachList = TEAM_COACHES[DATA.meta.key];
+  const coaches = Object.keys(coachList || {}).map((code) => `
     <li class="card team-coach-card">
       ${teamLink(code, { full: true })}
       ${teamCoachLines(code)}
@@ -2456,8 +2678,9 @@ function pageTeams() {
   return `
     <h1>${stageLabel(current.stage)} Team Stats</h1>
     ${limitedNotice("Team scoring averages come from the final scores.")}
-    ${DATA.meta.key === "89" ? `<section aria-labelledby="team-coaches-heading">
-      <h2 id="team-coaches-heading">Season 89 Coaches</h2>
+    ${coachList ? `<section aria-labelledby="team-coaches-heading">
+      <h2 id="team-coaches-heading">${seasonName()} Coaches</h2>
+      ${coachAccoladeLegend()}
       <ul class="team-coaches-grid">${coaches}</ul>
     </section>` : ""}
     <p class="muted small">Per-game averages. #n = rank among the ${Object.keys(DATA.teams).length} teams (for OPP, TO and DRTG, lower is better).
@@ -2478,7 +2701,7 @@ function pageTeam(code) {
   const roster = DATA.stages[current.stage].players.filter((p) => p.team === code);
   const dnp = playersWithoutAppearances().filter((p) => p.team === code);
   const games = DATA.games.filter((g) => (g.team_a === code || g.team_b === code) &&
-    (current.stage === "season" ? g.stage !== "playoffs" : g.stage === current.stage));
+    gameInStage(g, current.stage));
   const gameRows = games.map((g) => {
     const home = g.team_a === code;
     const us = home ? g.score_a : g.score_b, them = home ? g.score_b : g.score_a;
@@ -2541,7 +2764,7 @@ function teamOfficialPlayers(code) {
 
 function pageRecordsLimited() {
   const stage = current.stage;
-  const games = DATA.games.filter((g) => stage === "season" ? g.stage !== "playoffs" : g.stage === stage);
+  const games = DATA.games.filter((g) => gameInStage(g, stage));
   const teamGames = games.flatMap((g) => [
     { ...g, team: g.team_a, opp: g.team_b, pts: g.score_a, opp_pts: g.score_b },
     { ...g, team: g.team_b, opp: g.team_a, pts: g.score_b, opp_pts: g.score_a },
@@ -2667,13 +2890,14 @@ function loadArchive() {
 const sourceFile = (file, label) => `<a href="${ARCHIVE_ROOT}${esc(file)}">${esc(label)}</a>`;
 const sourcePost = (url, label = "Source post") => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a>`;
 
-function archiveSeasonPosts({ season, account, results, standings, awards = [], updates = [] }) {
+function archiveSeasonPosts({ season, account, results, standings, awards = [], updates = [] }, view) {
   const dateCol = { key: "date", label: "Date", left: true };
   const sourceCol = { key: "source", label: "Source", render: (row) => sourcePost(row.post_url, "Post") };
   const resultCols = [
     dateCol,
     { key: "result", label: "Final score", left: true, render: (row) =>
-      `${esc(row.winner)} ${esc(row.winner_score)}–${esc(row.loser_score)} ${esc(row.loser)}${row.round ? ` <span class="muted small">· ${esc(row.round)}</span>` : ""}` },
+      `<span class="match-score">${archiveTeam(row.winner)} <strong>${esc(row.winner_score)}–${esc(row.loser_score)}</strong> ${archiveTeam(row.loser)}</span>` },
+    { key: "round", label: "Stage", left: true, render: (row) => esc(row.round || "Regular season") },
     sourceCol,
   ];
   const teams = ["ADMU", "ADU", "DLSU", "FEU", "NU", "UE", "UP", "UST"];
@@ -2689,20 +2913,53 @@ function archiveSeasonPosts({ season, account, results, standings, awards = [], 
   ];
   const updateCols = [dateCol, { key: "summary", label: "Update", left: true }, sourceCol];
   const options = (label) => ({ sortable: false, scrollLabel: `Season ${season} ${label}` });
-  return `<h3>Game results</h3>
-    <p class="muted small">Final scores posted by ${sourcePost(account, "@UAAP_Season80")}.</p>
-    ${table(`archive-${season}-results`, resultCols, results, options("posted game results"))}
-    <h3>Standings updates</h3>
-    <p class="muted small">Win–loss records as published on each date.</p>
-    ${table(`archive-${season}-standings`, standingsCols, standings, options("posted standings updates"))}
-    ${awards.length ? `<h3>Awards</h3>${table(`archive-${season}-awards`, awardCols, awards, options("posted awards"))}` : ""}
-    ${updates.length ? `<h3>Other basketball updates</h3>${table(`archive-${season}-updates`, updateCols, updates, options("other basketball updates"))}` : ""}`;
+  if (view === "results") return `<p class="muted small">Final scores posted by ${sourcePost(account, "@UAAP_Season80")}.</p>
+    ${table(`archive-${season}-results`, resultCols, results, options("posted game results"))}`;
+  if (view === "standings") {
+    const latest = standings[0];
+    const records = Object.entries(latest.records).map(([team, record]) => {
+      const [w, l] = record.split("-").map(Number);
+      return { team, w, l, pct: w / (w + l) };
+    });
+    const recordCols = [
+      { key: "team", label: "Team", left: true, render: (row) => archiveTeam(row.team) },
+      { key: "w", label: "W" },
+      { key: "l", label: "L" },
+      { key: "pct", label: "PCT", render: (row) => Number.isFinite(row.pct) ? row.pct.toFixed(3).replace(/^0/, "") : "—" },
+    ];
+    return `<p class="muted small">Latest archived standings · ${esc(latest.date)} · ${sourcePost(latest.post_url)}</p>
+      ${table(`archive-${season}-latest-standings`, recordCols, records, options("latest archived standings"))}
+      <h2>Standings by date</h2>
+      ${table(`archive-${season}-standings`, standingsCols, standings, options("posted standings updates"))}`;
+  }
+  if (view === "awards") return table(`archive-${season}-awards`, awardCols, awards, options("posted awards"));
+  return table(`archive-${season}-updates`, updateCols, updates, options("other basketball updates"));
 }
 
-function pageArchive() {
+function archiveTeam(code) {
+  return `<span class="team-label" data-team="${esc(code)}">${teamLogo(code)}<span>${esc(code)}</span></span>`;
+}
+
+function archiveNav(items, active, label) {
+  return `<nav class="stage-bar archive-nav" aria-label="${label}">${items.map(([id, text, url]) =>
+    `<a href="${url}"${id === active ? ' class="active" aria-current="page"' : ""}>${text}</a>`).join("")}</nav>`;
+}
+
+function pageArchive(requestedSeason, requestedView) {
   const archive = archiveData;
   if (!archive) return `<h1>UAAP Stats Archive</h1><p>The archive could not be loaded. Reload the page to try again.</p>`;
   const seasons = [...new Set(archive.images.map((row) => row.season))].sort((a, b) => b - a);
+  const season = seasons.includes(Number(requestedSeason)) ? Number(requestedSeason) : seasons[0];
+  const posts = archive.seasons[season];
+  const views = [["media", "Box scores & media"]];
+  if (posts?.results.length) views.push(["results", "Game results"]);
+  if (posts?.standings.length) views.push(["standings", "Standings"]);
+  if (posts?.awards?.length) views.push(["awards", "Awards"]);
+  if (posts?.updates?.length) views.push(["updates", "Updates"]);
+  const [view, title] = views.find(([id]) => id === requestedView) || views[0];
+  const url = (year, tab = "") => href(`archive/${year}${tab ? "/" + tab : ""}`);
+  const seasonNav = archiveNav(seasons.map((year) => [year, `Season ${year}`, url(year, view)]), season, "Archive season");
+  const viewNav = views.length > 1 ? archiveNav(views.map(([id, name]) => [id, name, url(season, id)]), view, "Archive section") : "";
   const cols = [
     { key: "date", label: "Date", left: true },
     { key: "title", label: "Matchup or topic", left: true },
@@ -2710,19 +2967,15 @@ function pageArchive() {
     { key: "links", label: "Sources", left: true, render: (row) =>
       `${sourceFile(row.image_file, "Image")} · ${sourcePost(row.post_url, "Post")}` },
   ];
-  const groups = seasons.map((season) => {
-    const sheets = archive.images.filter((row) => row.season === season).reverse();
-    const posts = archive.seasons[season];
-    const images = `${sheets.length} ${sheets.length === 1 ? "image" : "images"}`;
-    return `<details class="sp-formula card"${season === seasons[0] ? " open" : ""}>
-      <summary class="sp-formula-head">${icon("chevron-right")}<strong>Season ${season}</strong> <span class="muted small">${images}${posts ? ` · ${posts.results.length} results` : ""}</span></summary>
-      ${table("archive-" + season, cols, sheets, { sortable: false, scrollLabel: `Season ${season} source images` })}
-      ${posts ? archiveSeasonPosts(posts) : ""}
-    </details>`;
-  }).join("");
-  return `<h1>UAAP Stats Archive</h1>
-    <p class="muted">UAAP men's basketball stat sheets, results and standings from ${sourcePost(archive.account, "Pong Ducanes (@ompongski)")} and ${sourcePost(archive.seasons[80].account, "@UAAP_Season80")}.</p>
-    ${groups}
+  const content = view === "media"
+    ? table("archive-" + season, cols, archive.images.filter((row) => row.season === season).reverse(),
+      { sortable: false, scrollLabel: `Season ${season} source images` })
+    : archiveSeasonPosts(posts, view);
+  return `<section class="standings-header" aria-labelledby="archive-title">
+      <div class="standings-heading"><p>UAAP Men's Basketball Archive · Season ${season}</p><h1 id="archive-title">${title}</h1></div>
+    </section>
+    <div class="filters">${seasonNav}${viewNav}</div>
+    ${content}
     <p class="small muted">${sourceFile("media-index.json", "Media index")} ·
       ${sourceFile("season-79-posts.json", "Season 79 post data")} ·
       ${sourceFile("season-80-results.json", "Season 80 results and standings data")} ·
@@ -2753,6 +3006,7 @@ function routeLabel(parts) {
   switch (page) {
     case undefined: case "": return "Standings";
     case "head-to-head": return "Head-to-Head";
+    case "extra-games": return "Extra Games";
     case "predictor": return DATA.playoffs || DATA.meta.key !== PREDICTOR_SEASON ? playoffLabel() : "Predictor";
     case "leaders": return "Leaders";
     case "rankings": return `${DATA.meta.player_cats[arg] || "Category"} ranking`;
@@ -2763,6 +3017,7 @@ function routeLabel(parts) {
     case "awards": case "mvp": return "Awards";
     case "teams": return "Teams";
     case "team": return teamName(arg);
+    case "coach": return coachAssignments(arg)[0]?.stint.name || "Coach";
     case "player": {
       const id = decodeURIComponent(arg || "");
       return DATA.player_profiles?.[id]?.full_name || playerDisplayName(id, id.split("|")[1]) || "player";
@@ -2776,7 +3031,7 @@ function routeLabel(parts) {
 }
 
 // Detail pages get a back button; without in-app history it goes to the parent page.
-const BACK_FALLBACK = { game: [""], rankings: ["leaders"], player: ["players"], team: ["teams"],
+const BACK_FALLBACK = { game: [""], rankings: ["leaders"], player: ["players"], team: ["teams"], coach: ["teams"],
   "career-coverage": ["players"] };
 
 function backButton(page) {
@@ -2877,13 +3132,21 @@ document.addEventListener("keydown", (e) => {
 async function route() {
   current = parseHash();
   const requestedHash = location.hash;
-  const { season, parts: [page] } = current;
+  const { season, parts: [page, arg] } = current;
   const switchData = DATA?.meta.key !== season;
   if (switchData) app.innerHTML = loadingMarkup;
   try {
-    const [seasonData] = await Promise.all([switchData ? loadSeason(season) : DATA, page === "archive" ? loadArchive() : undefined]);
+    const coachData = page === "coach" ? Promise.all(coachAssignments(arg)
+      .map(({ season: year }) => loadSeason(year).then((data) => [year, data]))) : undefined;
+    const [seasonData, , coachSeasons] = await Promise.all([
+      switchData ? loadSeason(season) : DATA, page === "archive" ? loadArchive() : undefined, coachData,
+    ]);
+    if (page === "players" && arg !== "roster" && requestedHash === location.hash) {
+      await loadPlayerYearHistory(seasonData);
+    }
     if (requestedHash !== location.hash) return;
     if (switchData) showSeason(seasonData);
+    if (coachSeasons) coachSeasonData = Object.fromEntries(coachSeasons);
     render();
   } catch (error) {
     if (requestedHash === location.hash) showLoadError(error);
@@ -2913,7 +3176,7 @@ function render() {
   current = parseHash();
   trackTrail();
   const [page, arg, secondArg] = current.parts;
-  const showStages = !["predictor", "game", "career-coverage", "archive"].includes(page) &&
+  const showStages = !["predictor", "game", "coach", "career-coverage", "extra-games", "archive"].includes(page) &&
     !(page === "player" && isLimited() && !DATA.meta.box_score_archive && DATA.published_roster) &&
     !(page === "players" && arg === "roster");
   document.getElementById("stage-bar").hidden = !showStages;
@@ -2923,7 +3186,7 @@ function render() {
   document.getElementById("toolbar").classList.toggle("toolbar-empty", !showStages && !back);
 
   const navKey = { leaders: "leaders", rankings: "leaders", players: "players", player: "players", "career-coverage": "players",
-    records: "records", archive: "archive", awards: "awards", mvp: "awards", teams: "teams", team: "teams", predictor: "predictor", "head-to-head": "head-to-head" }[page] || "standings";
+    records: "records", archive: "archive", awards: "awards", mvp: "awards", teams: "teams", team: "teams", coach: "teams", predictor: "predictor", "head-to-head": "head-to-head" }[page] || "standings";
   document.querySelectorAll("[data-nav]").forEach((a) => {
     const active = a.dataset.nav === navKey;
     a.classList.toggle("active", active);
@@ -2941,14 +3204,16 @@ function render() {
     case "leaders": html = pageLeaders(); break;
     case "rankings": html = pageRanking(arg); break;
     case "records": html = pageRecords(); break;
-    case "archive": html = pageArchive(); break;
+    case "archive": html = pageArchive(arg, secondArg); break;
     case "awards": case "mvp": html = pageAwards(); break;
     case "players": html = arg === "roster" && DATA.published_roster ? pagePlayersLimited() : pagePlayers(); break;
     case "career-coverage": html = isNcaa() ? pagePlayers() : pageCareerCoverage(); break;
     case "player": html = pagePlayer(playerId); break;
     case "teams": html = pageTeams(); break;
     case "team": html = pageTeam(arg); break;
+    case "coach": html = pageCoach(arg); break;
     case "game": html = pageGame(arg); break;
+    case "extra-games": html = pageExtraGames(); break;
     case "head-to-head": html = pageHeadToHead(); break;
     case "predictor": html = DATA.playoffs?.format === "rounds" ? pagePlayoffRounds()
       : DATA.playoffs ? pagePlayoffs()
@@ -2958,7 +3223,7 @@ function render() {
   }
   const missingPlayoffs = DATA.games.filter((game) => game.stage === "playoffs"
     && DATA.meta.missing_box_scores?.includes(game.game_id)).length;
-  const playoffCoverage = current.stage === "playoffs" && !["game", "archive"].includes(page) && missingPlayoffs
+  const playoffCoverage = current.stage === "playoffs" && !["game", "coach", "archive"].includes(page) && missingPlayoffs
     ? `<p class="card limited-note" role="note">Player stats exclude ${missingPlayoffs} playoff games without a complete box score. The bracket and game results cover every game.</p>` : "";
   app.innerHTML = playoffCoverage + html;
   if (page === "player") bindPlayerHistory(playerId);

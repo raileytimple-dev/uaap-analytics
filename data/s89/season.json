@@ -1,4 +1,29 @@
 {
+  "playoffs": {
+    "rounds": [
+      {
+        "name": "Seeding playoffs",
+        "note": "One game for the No. 2 and No. 4 seeds",
+        "series": [
+          {"id": "seed2", "teams": ["FEU", "NU"], "game_ids": [60]},
+          {"id": "seed4", "teams": ["DLSU", "UST"], "game_ids": [59]}
+        ]
+      },
+      {
+        "name": "Semifinals",
+        "note": "Top two seeds are twice-to-beat",
+        "series": [
+          {"id": "s1", "teams": ["UP", "W:seed4"], "seeds": [1, 4], "rule": "ttb"},
+          {"id": "s2", "teams": ["W:seed2", "L:seed2"], "seeds": [2, 3], "rule": "ttb"}
+        ]
+      },
+      {
+        "name": "Finals",
+        "note": "Best-of-three",
+        "series": [{"id": "f", "teams": ["W:s1", "W:s2"], "rule": "bo3"}]
+      }
+    ]
+  },
   "documented_penalty_fouls": [
     {"game_id": 26, "id": "UE|D. Santos", "count": 1, "source": "https://tiebreakertimes.com.ph/tbt/ues-dexter-santos-suspended-for-disqualifying-foul-vs-ududo/387152"}
   ],
