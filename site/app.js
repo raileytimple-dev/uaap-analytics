@@ -2642,6 +2642,93 @@ function pageRecords() {
       <tbody>${closeRows}</tbody></table></div>`;
 }
 
+// ---------- source archive ----------
+
+const ARCHIVE_ROOT = "assets/uaap-archive/";
+let archiveData;
+let archiveRequest;
+
+function loadArchive() {
+  if (!archiveRequest) {
+    const files = ["media-index.json", "season-79-posts.json", "season-80-results.json"];
+    archiveRequest = Promise.all(files.map((file) => fetch(ARCHIVE_ROOT + file)
+      .then((response) => {
+        if (!response.ok) throw new Error(`${file}: HTTP ${response.status}`);
+        return response.json();
+      })))
+      .then(([media, ...seasons]) => {
+        archiveData = { ...media, seasons: Object.fromEntries(seasons.map((data) => [data.season, data])) };
+      })
+      .catch(() => { archiveRequest = undefined; });
+  }
+  return archiveRequest;
+}
+
+const sourceFile = (file, label) => `<a href="${ARCHIVE_ROOT}${esc(file)}">${esc(label)}</a>`;
+const sourcePost = (url, label = "Source post") => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a>`;
+
+function archiveSeasonPosts({ season, account, results, standings, awards = [], updates = [] }) {
+  const dateCol = { key: "date", label: "Date", left: true };
+  const sourceCol = { key: "source", label: "Source", render: (row) => sourcePost(row.post_url, "Post") };
+  const resultCols = [
+    dateCol,
+    { key: "result", label: "Final score", left: true, render: (row) =>
+      `${esc(row.winner)} ${esc(row.winner_score)}–${esc(row.loser_score)} ${esc(row.loser)}${row.round ? ` <span class="muted small">· ${esc(row.round)}</span>` : ""}` },
+    sourceCol,
+  ];
+  const teams = ["ADMU", "ADU", "DLSU", "FEU", "NU", "UE", "UP", "UST"];
+  const standingsCols = [
+    dateCol,
+    ...teams.map((team) => ({ key: team, label: team, render: (row) => esc(row.records[team]) })),
+    sourceCol,
+  ];
+  const awardCols = [
+    { key: "award", label: "Award", left: true },
+    { key: "recipient", label: "Recipient", left: true },
+    sourceCol,
+  ];
+  const updateCols = [dateCol, { key: "summary", label: "Update", left: true }, sourceCol];
+  const options = (label) => ({ sortable: false, scrollLabel: `Season ${season} ${label}` });
+  return `<h3>Game results</h3>
+    <p class="muted small">Final scores posted by ${sourcePost(account, "@UAAP_Season80")}.</p>
+    ${table(`archive-${season}-results`, resultCols, results, options("posted game results"))}
+    <h3>Standings updates</h3>
+    <p class="muted small">Win–loss records as published on each date.</p>
+    ${table(`archive-${season}-standings`, standingsCols, standings, options("posted standings updates"))}
+    ${awards.length ? `<h3>Awards</h3>${table(`archive-${season}-awards`, awardCols, awards, options("posted awards"))}` : ""}
+    ${updates.length ? `<h3>Other basketball updates</h3>${table(`archive-${season}-updates`, updateCols, updates, options("other basketball updates"))}` : ""}`;
+}
+
+function pageArchive() {
+  const archive = archiveData;
+  if (!archive) return `<h1>UAAP Stats Archive</h1><p>The archive could not be loaded. Reload the page to try again.</p>`;
+  const seasons = [...new Set(archive.images.map((row) => row.season))].sort((a, b) => b - a);
+  const cols = [
+    { key: "date", label: "Date", left: true },
+    { key: "title", label: "Matchup or topic", left: true },
+    { key: "type", label: "Format", left: true },
+    { key: "links", label: "Sources", left: true, render: (row) =>
+      `${sourceFile(row.image_file, "Image")} · ${sourcePost(row.post_url, "Post")}` },
+  ];
+  const groups = seasons.map((season) => {
+    const sheets = archive.images.filter((row) => row.season === season).reverse();
+    const posts = archive.seasons[season];
+    const images = `${sheets.length} ${sheets.length === 1 ? "image" : "images"}`;
+    return `<details class="sp-formula card"${season === seasons[0] ? " open" : ""}>
+      <summary class="sp-formula-head">${icon("chevron-right")}<strong>Season ${season}</strong> <span class="muted small">${images}${posts ? ` · ${posts.results.length} results` : ""}</span></summary>
+      ${table("archive-" + season, cols, sheets, { sortable: false, scrollLabel: `Season ${season} source images` })}
+      ${posts ? archiveSeasonPosts(posts) : ""}
+    </details>`;
+  }).join("");
+  return `<h1>UAAP Stats Archive</h1>
+    <p class="muted">UAAP men's basketball stat sheets, results and standings from ${sourcePost(archive.account, "Pong Ducanes (@ompongski)")} and ${sourcePost(archive.seasons[80].account, "@UAAP_Season80")}.</p>
+    ${groups}
+    <p class="small muted">${sourceFile("media-index.json", "Media index")} ·
+      ${sourceFile("season-79-posts.json", "Season 79 post data")} ·
+      ${sourceFile("season-80-results.json", "Season 80 results and standings data")} ·
+      ${sourceFile("historical-media-posts.json", "Historical post data")}</p>`;
+}
+
 // ---------- router ----------
 
 // ---------- back button ----------
@@ -2672,6 +2759,7 @@ function routeLabel(parts) {
     case "players": return "Players";
     case "career-coverage": return "Career Stats Coverage";
     case "records": return "Records";
+    case "archive": return "Archive";
     case "awards": case "mvp": return "Awards";
     case "teams": return "Teams";
     case "team": return teamName(arg);
@@ -2786,11 +2874,20 @@ document.addEventListener("keydown", (e) => {
 });
 
 // Re-render, loading another season's data first when the URL asks for one.
-function route() {
+async function route() {
   current = parseHash();
-  if (DATA && DATA.meta.key === current.season) { render(); return Promise.resolve(); }
-  app.innerHTML = loadingMarkup;
-  return loadSeason(current.season).then((d) => { showSeason(d); render(); }).catch(showLoadError);
+  const requestedHash = location.hash;
+  const { season, parts: [page] } = current;
+  const switchData = DATA?.meta.key !== season;
+  if (switchData) app.innerHTML = loadingMarkup;
+  try {
+    const [seasonData] = await Promise.all([switchData ? loadSeason(season) : DATA, page === "archive" ? loadArchive() : undefined]);
+    if (requestedHash !== location.hash) return;
+    if (switchData) showSeason(seasonData);
+    render();
+  } catch (error) {
+    if (requestedHash === location.hash) showLoadError(error);
+  }
 }
 
 // Switching seasons keeps the page when it exists in every season.
@@ -2816,7 +2913,7 @@ function render() {
   current = parseHash();
   trackTrail();
   const [page, arg, secondArg] = current.parts;
-  const showStages = !["predictor", "game", "career-coverage"].includes(page) &&
+  const showStages = !["predictor", "game", "career-coverage", "archive"].includes(page) &&
     !(page === "player" && isLimited() && !DATA.meta.box_score_archive && DATA.published_roster) &&
     !(page === "players" && arg === "roster");
   document.getElementById("stage-bar").hidden = !showStages;
@@ -2826,7 +2923,7 @@ function render() {
   document.getElementById("toolbar").classList.toggle("toolbar-empty", !showStages && !back);
 
   const navKey = { leaders: "leaders", rankings: "leaders", players: "players", player: "players", "career-coverage": "players",
-    records: "records", awards: "awards", mvp: "awards", teams: "teams", team: "teams", predictor: "predictor", "head-to-head": "head-to-head" }[page] || "standings";
+    records: "records", archive: "archive", awards: "awards", mvp: "awards", teams: "teams", team: "teams", predictor: "predictor", "head-to-head": "head-to-head" }[page] || "standings";
   document.querySelectorAll("[data-nav]").forEach((a) => {
     const active = a.dataset.nav === navKey;
     a.classList.toggle("active", active);
@@ -2844,6 +2941,7 @@ function render() {
     case "leaders": html = pageLeaders(); break;
     case "rankings": html = pageRanking(arg); break;
     case "records": html = pageRecords(); break;
+    case "archive": html = pageArchive(); break;
     case "awards": case "mvp": html = pageAwards(); break;
     case "players": html = arg === "roster" && DATA.published_roster ? pagePlayersLimited() : pagePlayers(); break;
     case "career-coverage": html = isNcaa() ? pagePlayers() : pageCareerCoverage(); break;
@@ -2860,7 +2958,7 @@ function render() {
   }
   const missingPlayoffs = DATA.games.filter((game) => game.stage === "playoffs"
     && DATA.meta.missing_box_scores?.includes(game.game_id)).length;
-  const playoffCoverage = current.stage === "playoffs" && page !== "game" && missingPlayoffs
+  const playoffCoverage = current.stage === "playoffs" && !["game", "archive"].includes(page) && missingPlayoffs
     ? `<p class="card limited-note" role="note">Player stats exclude ${missingPlayoffs} playoff games without a complete box score. The bracket and game results cover every game.</p>` : "";
   app.innerHTML = playoffCoverage + html;
   if (page === "player") bindPlayerHistory(playerId);

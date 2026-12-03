@@ -1,0 +1,242 @@
+{
+  "season": 80,
+  "account": "https://x.com/UAAP_Season80",
+  "results": [
+    {
+      "date": "2017-10-04",
+      "winner": "ADU",
+      "winner_score": 73,
+      "loser": "UP",
+      "loser_score": 71,
+      "post_url": "https://x.com/UAAP_Season80/status/915489244516200448"
+    },
+    {
+      "date": "2017-09-27",
+      "winner": "ADMU",
+      "winner_score": 94,
+      "loser": "UST",
+      "loser_score": 84,
+      "post_url": "https://x.com/UAAP_Season80/status/912994373666709504"
+    },
+    {
+      "date": "2017-09-27",
+      "winner": "FEU",
+      "winner_score": 90,
+      "loser": "NU",
+      "loser_score": 83,
+      "post_url": "https://x.com/UAAP_Season80/status/912954325810405376"
+    },
+    {
+      "date": "2017-09-23",
+      "winner": "UP",
+      "winner_score": 98,
+      "loser": "DLSU",
+      "loser_score": 87,
+      "post_url": "https://x.com/UAAP_Season80/status/911538107522064385"
+    },
+    {
+      "date": "2017-09-23",
+      "winner": "FEU",
+      "winner_score": 78,
+      "loser": "UST",
+      "loser_score": 65,
+      "post_url": "https://x.com/UAAP_Season80/status/911500776689737728"
+    },
+    {
+      "date": "2017-09-20",
+      "winner": "DLSU",
+      "winner_score": 85,
+      "loser": "ADU",
+      "loser_score": 73,
+      "post_url": "https://x.com/UAAP_Season80/status/910452458505175040"
+    },
+    {
+      "date": "2017-09-20",
+      "winner": "NU",
+      "winner_score": 94,
+      "loser": "UST",
+      "loser_score": 84,
+      "post_url": "https://x.com/UAAP_Season80/status/910416161128407040"
+    },
+    {
+      "date": "2017-09-17",
+      "winner": "ADMU",
+      "winner_score": 94,
+      "loser": "FEU",
+      "loser_score": 82,
+      "post_url": "https://x.com/UAAP_Season80/status/909363497011601410"
+    },
+    {
+      "date": "2017-09-17",
+      "winner": "UP",
+      "winner_score": 84,
+      "loser": "UE",
+      "loser_score": 71,
+      "post_url": "https://x.com/UAAP_Season80/status/909327784568168448"
+    },
+    {
+      "date": "2017-09-16",
+      "winner": "ADU",
+      "winner_score": 88,
+      "loser": "UST",
+      "loser_score": 81,
+      "post_url": "https://x.com/UAAP_Season80/status/909013104616292353"
+    },
+    {
+      "date": "2017-09-16",
+      "winner": "DLSU",
+      "winner_score": 115,
+      "loser": "NU",
+      "loser_score": 109,
+      "post_url": "https://x.com/UAAP_Season80/status/908971971072757760"
+    },
+    {
+      "date": "2017-09-13",
+      "winner": "ADMU",
+      "winner_score": 92,
+      "loser": "UP",
+      "loser_score": 71,
+      "post_url": "https://x.com/UAAP_Season80/status/907926890786070528"
+    },
+    {
+      "date": "2017-09-13",
+      "winner": "FEU",
+      "winner_score": 90,
+      "loser": "UE",
+      "loser_score": 83,
+      "post_url": "https://x.com/UAAP_Season80/status/907885712908861440"
+    },
+    {
+      "date": "2017-09-10",
+      "winner": "DLSU",
+      "winner_score": 95,
+      "loser": "FEU",
+      "loser_score": 90,
+      "post_url": "https://x.com/UAAP_Season80/status/906837237181976576"
+    },
+    {
+      "date": "2017-09-10",
+      "winner": "UP",
+      "winner_score": 74,
+      "loser": "UST",
+      "loser_score": 73,
+      "post_url": "https://x.com/UAAP_Season80/status/906797053212213248"
+    },
+    {
+      "date": "2017-09-09",
+      "winner": "ADMU",
+      "winner_score": 85,
+      "loser": "ADU",
+      "loser_score": 65,
+      "post_url": "https://x.com/UAAP_Season80/status/906476243989667841"
+    },
+    {
+      "date": "2017-09-09",
+      "winner": "NU",
+      "winner_score": 86,
+      "loser": "UE",
+      "loser_score": 69,
+      "post_url": "https://x.com/UAAP_Season80/status/906440296094777344"
+    }
+  ],
+  "standings": [
+    {
+      "date": "2017-09-27",
+      "records": {
+        "ADMU": "5-0",
+        "DLSU": "3-1",
+        "UP": "3-1",
+        "FEU": "3-2",
+        "ADU": "2-2",
+        "NU": "2-3",
+        "UE": "0-4",
+        "UST": "0-5"
+      },
+      "post_url": "https://x.com/UAAP_Season80/status/912994397616082944"
+    },
+    {
+      "date": "2017-09-23",
+      "records": {
+        "ADMU": "3-0",
+        "DLSU": "3-1",
+        "UP": "3-1",
+        "NU": "2-1",
+        "FEU": "2-2",
+        "ADU": "1-2",
+        "UE": "0-3",
+        "UST": "0-4"
+      },
+      "post_url": "https://x.com/UAAP_Season80/status/911538580878639104"
+    },
+    {
+      "date": "2017-09-20",
+      "records": {
+        "ADMU": "3-0",
+        "DLSU": "3-0",
+        "UP": "2-1",
+        "NU": "2-1",
+        "ADU": "1-2",
+        "FEU": "1-2",
+        "UST": "0-3",
+        "UE": "0-3"
+      },
+      "post_url": "https://x.com/UAAP_Season80/status/910452697077186560"
+    },
+    {
+      "date": "2017-09-17",
+      "records": {
+        "ADMU": "3-0",
+        "DLSU": "2-0",
+        "UP": "2-1",
+        "NU": "1-1",
+        "ADU": "1-1",
+        "FEU": "1-2",
+        "UST": "0-2",
+        "UE": "0-3"
+      },
+      "post_url": "https://x.com/UAAP_Season80/status/909364178783158273"
+    },
+    {
+      "date": "2017-09-16",
+      "records": {
+        "ADMU": "2-0",
+        "DLSU": "2-0",
+        "NU": "1-1",
+        "FEU": "1-1",
+        "UP": "1-1",
+        "ADU": "1-1",
+        "UST": "0-2",
+        "UE": "0-2"
+      },
+      "post_url": "https://x.com/UAAP_Season80/status/909013337098174464"
+    },
+    {
+      "date": "2017-09-13",
+      "records": {
+        "ADMU": "2-0",
+        "DLSU": "1-0",
+        "NU": "1-0",
+        "FEU": "1-1",
+        "UP": "1-1",
+        "ADU": "0-1",
+        "UST": "0-1",
+        "UE": "0-2"
+      },
+      "post_url": "https://x.com/UAAP_Season80/status/907927059460005889"
+    },
+    {
+      "date": "2017-09-10",
+      "records": {
+        "ADMU": "1-0",
+        "DLSU": "1-0",
+        "NU": "1-0",
+        "UP": "1-0",
+        "ADU": "0-1",
+        "FEU": "0-1",
+        "UE": "0-1",
+        "UST": "0-1"
+      },
+      "post_url": "https://x.com/UAAP_Season80/status/906840371937796097"
+    }
+  ]
+}

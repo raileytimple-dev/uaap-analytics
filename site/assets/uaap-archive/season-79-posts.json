@@ -1,0 +1,877 @@
+{
+  "season": 79,
+  "account": "https://x.com/UAAP_Season80",
+  "results": [
+    {
+      "date": "2016-12-07",
+      "post_url": "https://x.com/UAAP_Season80/status/806442485614415872",
+      "winner": "DLSU",
+      "winner_score": 79,
+      "loser": "ADMU",
+      "loser_score": 72,
+      "round": "Finals (Game 2)"
+    },
+    {
+      "date": "2016-12-03",
+      "post_url": "https://x.com/UAAP_Season80/status/804988609996562432",
+      "winner": "DLSU",
+      "winner_score": 67,
+      "loser": "ADMU",
+      "loser_score": 65,
+      "round": "Finals (Game 1)"
+    },
+    {
+      "date": "2016-11-30",
+      "post_url": "https://x.com/UAAP_Season80/status/803907781073903616",
+      "winner": "ADMU",
+      "winner_score": 69,
+      "loser": "FEU",
+      "loser_score": 68,
+      "round": "Final Four (Game 2) (OT)"
+    },
+    {
+      "date": "2016-11-26",
+      "post_url": "https://x.com/UAAP_Season80/status/802458225341628416",
+      "winner": "FEU",
+      "winner_score": 62,
+      "loser": "ADMU",
+      "loser_score": 61,
+      "round": "Final Four"
+    },
+    {
+      "date": "2016-11-23",
+      "post_url": "https://x.com/UAAP_Season80/status/801371814970560512",
+      "winner": "DLSU",
+      "winner_score": 69,
+      "loser": "ADU",
+      "loser_score": 64,
+      "round": "Final Four"
+    },
+    {
+      "date": "2016-11-16",
+      "post_url": "https://x.com/UAAP_Season80/status/798839973851996160",
+      "winner": "ADMU",
+      "winner_score": 73,
+      "loser": "ADU",
+      "loser_score": 67
+    },
+    {
+      "date": "2016-11-16",
+      "post_url": "https://x.com/UAAP_Season80/status/798801457252155392",
+      "winner": "FEU",
+      "winner_score": 64,
+      "loser": "UE",
+      "loser_score": 61
+    },
+    {
+      "date": "2016-11-13",
+      "post_url": "https://x.com/UAAP_Season80/status/797713571287183360",
+      "winner": "UE",
+      "winner_score": 80,
+      "loser": "UP",
+      "loser_score": 67
+    },
+    {
+      "date": "2016-11-12",
+      "post_url": "https://x.com/UAAP_Season80/status/797388814696128513",
+      "winner": "DLSU",
+      "winner_score": 73,
+      "loser": "FEU",
+      "loser_score": 67
+    },
+    {
+      "date": "2016-11-12",
+      "post_url": "https://x.com/UAAP_Season80/status/797351902413340672",
+      "winner": "ADMU",
+      "winner_score": 74,
+      "loser": "UST",
+      "loser_score": 64
+    },
+    {
+      "date": "2016-10-26",
+      "post_url": "https://x.com/UAAP_Season80/status/791230040033796096",
+      "winner": "UP",
+      "winner_score": 71,
+      "loser": "NU",
+      "loser_score": 66
+    },
+    {
+      "date": "2016-10-26",
+      "post_url": "https://x.com/UAAP_Season80/status/791192784011005952",
+      "winner": "DLSU",
+      "winner_score": 95,
+      "loser": "UE",
+      "loser_score": 66
+    },
+    {
+      "date": "2016-10-23",
+      "post_url": "https://x.com/UAAP_Season80/status/790141521446117376",
+      "winner": "ADMU",
+      "winner_score": 65,
+      "loser": "NU",
+      "loser_score": 50
+    },
+    {
+      "date": "2016-10-23",
+      "post_url": "https://x.com/UAAP_Season80/status/790104150285561856",
+      "winner": "DLSU",
+      "winner_score": 99,
+      "loser": "UST",
+      "loser_score": 56
+    },
+    {
+      "date": "2016-10-22",
+      "post_url": "https://x.com/UAAP_Season80/status/789777954029002753",
+      "winner": "ADU",
+      "winner_score": 79,
+      "loser": "UE",
+      "loser_score": 71
+    },
+    {
+      "date": "2016-10-22",
+      "post_url": "https://x.com/UAAP_Season80/status/789741473700851713",
+      "winner": "FEU",
+      "winner_score": 63,
+      "loser": "UP",
+      "loser_score": 60
+    },
+    {
+      "date": "2016-10-19",
+      "post_url": "https://x.com/UAAP_Season80/status/788691314296524800",
+      "winner": "DLSU",
+      "winner_score": 113,
+      "loser": "NU",
+      "loser_score": 88
+    },
+    {
+      "date": "2016-10-19",
+      "post_url": "https://x.com/UAAP_Season80/status/788627722792828928",
+      "winner": "ADMU",
+      "winner_score": 75,
+      "loser": "UE",
+      "loser_score": 61
+    },
+    {
+      "date": "2016-10-15",
+      "post_url": "https://x.com/UAAP_Season80/status/787245457869111297",
+      "winner": "UST",
+      "winner_score": 73,
+      "loser": "NU",
+      "loser_score": 66
+    },
+    {
+      "date": "2016-10-15",
+      "post_url": "https://x.com/UAAP_Season80/status/787207714476691456",
+      "winner": "DLSU",
+      "winner_score": 78,
+      "loser": "UP",
+      "loser_score": 72
+    },
+    {
+      "date": "2016-10-12",
+      "post_url": "https://x.com/UAAP_Season80/status/786151706270642177",
+      "winner": "FEU",
+      "winner_score": 59,
+      "loser": "UST",
+      "loser_score": 48
+    },
+    {
+      "date": "2016-10-12",
+      "post_url": "https://x.com/UAAP_Season80/status/786116996244971520",
+      "winner": "UP",
+      "winner_score": 70,
+      "loser": "ADU",
+      "loser_score": 66
+    },
+    {
+      "date": "2016-10-09",
+      "post_url": "https://x.com/UAAP_Season80/status/785071556678422528",
+      "winner": "DLSU",
+      "winner_score": 86,
+      "loser": "ADU",
+      "loser_score": 79
+    },
+    {
+      "date": "2016-10-09",
+      "post_url": "https://x.com/UAAP_Season80/status/785032381455413248",
+      "winner": "FEU",
+      "winner_score": 57,
+      "loser": "NU",
+      "loser_score": 56
+    },
+    {
+      "date": "2016-10-08",
+      "post_url": "https://x.com/UAAP_Season80/status/784706991822221312",
+      "winner": "UP",
+      "winner_score": 56,
+      "loser": "ADMU",
+      "loser_score": 52
+    },
+    {
+      "date": "2016-10-08",
+      "post_url": "https://x.com/UAAP_Season80/status/784669748164300800",
+      "winner": "UE",
+      "winner_score": 71,
+      "loser": "UST",
+      "loser_score": 61
+    },
+    {
+      "date": "2016-10-05",
+      "post_url": "https://x.com/UAAP_Season80/status/783612725817544704",
+      "winner": "FEU",
+      "winner_score": 78,
+      "loser": "NU",
+      "loser_score": 75
+    },
+    {
+      "date": "2016-10-05",
+      "post_url": "https://x.com/UAAP_Season80/status/783578324501008384",
+      "winner": "ADU",
+      "winner_score": 79,
+      "loser": "UST",
+      "loser_score": 52
+    },
+    {
+      "date": "2016-10-02",
+      "post_url": "https://x.com/UAAP_Season80/status/782526290347732994",
+      "winner": "DLSU",
+      "winner_score": 97,
+      "loser": "ADMU",
+      "loser_score": 81
+    },
+    {
+      "date": "2016-10-02",
+      "post_url": "https://x.com/UAAP_Season80/status/782463615680917504",
+      "winner": "UE",
+      "winner_score": 64,
+      "loser": "ADU",
+      "loser_score": 57
+    },
+    {
+      "date": "2016-10-01",
+      "post_url": "https://x.com/UAAP_Season80/status/782164963464847360",
+      "winner": "FEU",
+      "winner_score": 79,
+      "loser": "UST",
+      "loser_score": 72
+    },
+    {
+      "date": "2016-10-01",
+      "post_url": "https://x.com/UAAP_Season80/status/782129586037325824",
+      "winner": "NU",
+      "winner_score": 80,
+      "loser": "UP",
+      "loser_score": 69
+    },
+    {
+      "date": "2016-09-28",
+      "post_url": "https://x.com/UAAP_Season80/status/781083664780173312",
+      "winner": "DLSU",
+      "winner_score": 84,
+      "loser": "UE",
+      "loser_score": 78
+    },
+    {
+      "date": "2016-09-28",
+      "post_url": "https://x.com/UAAP_Season80/status/781042842672193536",
+      "winner": "ADMU",
+      "winner_score": 79,
+      "loser": "UP",
+      "loser_score": 64
+    },
+    {
+      "date": "2016-09-25",
+      "post_url": "https://x.com/UAAP_Season80/status/779956900326547456",
+      "winner": "FEU",
+      "winner_score": 51,
+      "loser": "UP",
+      "loser_score": 49
+    },
+    {
+      "date": "2016-09-24",
+      "post_url": "https://x.com/UAAP_Season80/status/779639205513170944",
+      "winner": "ADMU",
+      "winner_score": 84,
+      "loser": "UE",
+      "loser_score": 69
+    },
+    {
+      "date": "2016-09-24",
+      "post_url": "https://x.com/UAAP_Season80/status/779595240478867456",
+      "winner": "DLSU",
+      "winner_score": 91,
+      "loser": "ADU",
+      "loser_score": 75
+    },
+    {
+      "date": "2016-09-21",
+      "post_url": "https://x.com/UAAP_Season80/status/778543773634539520",
+      "winner": "ADU",
+      "winner_score": 64,
+      "loser": "NU",
+      "loser_score": 51
+    },
+    {
+      "date": "2016-09-21",
+      "post_url": "https://x.com/UAAP_Season80/status/778509216122155008",
+      "winner": "UP",
+      "winner_score": 75,
+      "loser": "UE",
+      "loser_score": 71
+    },
+    {
+      "date": "2016-09-17",
+      "post_url": "https://x.com/UAAP_Season80/status/777092613354627072",
+      "winner": "ADU",
+      "winner_score": 62,
+      "loser": "ADMU",
+      "loser_score": 61
+    },
+    {
+      "date": "2016-09-17",
+      "post_url": "https://x.com/UAAP_Season80/status/777061060998082560",
+      "winner": "UST",
+      "winner_score": 83,
+      "loser": "UP",
+      "loser_score": 77
+    },
+    {
+      "date": "2016-09-14",
+      "post_url": "https://x.com/UAAP_Season80/status/776004745571938305",
+      "winner": "DLSU",
+      "winner_score": 100,
+      "loser": "UST",
+      "loser_score": 62
+    },
+    {
+      "date": "2016-09-14",
+      "post_url": "https://x.com/UAAP_Season80/status/775968640516497409",
+      "winner": "ADMU",
+      "winner_score": 76,
+      "loser": "FEU",
+      "loser_score": 71
+    },
+    {
+      "date": "2016-09-11",
+      "post_url": "https://x.com/UAAP_Season80/status/774883838245740544",
+      "winner": "FEU",
+      "winner_score": 75,
+      "loser": "ADU",
+      "loser_score": 65
+    },
+    {
+      "date": "2016-09-10",
+      "post_url": "https://x.com/UAAP_Season80/status/774565932815396864",
+      "winner": "DLSU",
+      "winner_score": 89,
+      "loser": "UP",
+      "loser_score": 71
+    },
+    {
+      "date": "2016-09-10",
+      "post_url": "https://x.com/UAAP_Season80/status/774528167398608896",
+      "winner": "UST",
+      "winner_score": 88,
+      "loser": "UE",
+      "loser_score": 85
+    },
+    {
+      "date": "2016-09-07",
+      "post_url": "https://x.com/UAAP_Season80/status/773476744648990720",
+      "winner": "DLSU",
+      "winner_score": 83,
+      "loser": "FEU",
+      "loser_score": 78
+    },
+    {
+      "date": "2016-09-07",
+      "post_url": "https://x.com/UAAP_Season80/status/773435856409530368",
+      "winner": "NU",
+      "winner_score": 72,
+      "loser": "UE",
+      "loser_score": 66
+    },
+    {
+      "date": "2016-09-04",
+      "post_url": "https://x.com/UAAP_Season80/status/772410162065739777",
+      "winner": "ADMU",
+      "winner_score": 73,
+      "loser": "UST",
+      "loser_score": 69
+    },
+    {
+      "date": "2016-09-04",
+      "post_url": "https://x.com/UAAP_Season80/status/772345523000840192",
+      "winner": "ADU",
+      "winner_score": 104,
+      "loser": "UP",
+      "loser_score": 85
+    }
+  ],
+  "standings": [
+    {
+      "date": "2016-11-16",
+      "post_url": "https://x.com/UAAP_Season80/status/798840193331494912",
+      "records": {
+        "DLSU": "13-1",
+        "ADMU": "10-4",
+        "FEU": "9-5",
+        "ADU": "8-6",
+        "NU": "5-9",
+        "UP": "5-9",
+        "UE": "3-11",
+        "UST": "3-11"
+      }
+    },
+    {
+      "date": "2016-11-12",
+      "post_url": "https://x.com/UAAP_Season80/status/797389018556006401",
+      "records": {
+        "DLSU": "13-1",
+        "ADMU": "9-4",
+        "FEU": "8-5",
+        "ADU": "7-5",
+        "NU": "5-8",
+        "UP": "5-8",
+        "UST": "3-11",
+        "UE": "2-10"
+      }
+    },
+    {
+      "date": "2016-10-26",
+      "post_url": "https://x.com/UAAP_Season80/status/791230364920389636",
+      "records": {
+        "DLSU": "12-0",
+        "FEU": "8-2",
+        "ADMU": "6-4",
+        "ADU": "5-5",
+        "NU": "4-8",
+        "UP": "4-8",
+        "UST": "3-8",
+        "UE": "2-9"
+      }
+    },
+    {
+      "date": "2016-10-23",
+      "post_url": "https://x.com/UAAP_Season80/status/790141699783655424",
+      "records": {
+        "DLSU": "11-0",
+        "FEU": "8-2",
+        "ADMU": "6-4",
+        "ADU": "5-5",
+        "NU": "4-7",
+        "UST": "3-8",
+        "UP": "3-8",
+        "UE": "2-8"
+      }
+    },
+    {
+      "date": "2016-10-22",
+      "post_url": "https://x.com/UAAP_Season80/status/789778583937888256",
+      "records": {
+        "DLSU": "10-0",
+        "FEU": "8-2",
+        "ADMU": "5-4",
+        "ADU": "5-5",
+        "NU": "4-6",
+        "UST": "3-7",
+        "UP": "3-8",
+        "UE": "2-8"
+      }
+    },
+    {
+      "date": "2016-10-19",
+      "post_url": "https://x.com/UAAP_Season80/status/788691470358163456",
+      "records": {
+        "DLSU": "10-0",
+        "FEU": "7-2",
+        "ADMU": "5-4",
+        "ADU": "4-5",
+        "NU": "4-6",
+        "UP": "3-7",
+        "UST": "3-7",
+        "UE": "2-7"
+      }
+    },
+    {
+      "date": "2016-10-15",
+      "post_url": "https://x.com/UAAP_Season80/status/787245676107149312",
+      "records": {
+        "DLSU": "9-0",
+        "FEU": "7-2",
+        "ADMU": "4-4",
+        "NU": "4-5",
+        "ADU": "4-5",
+        "UP": "3-7",
+        "UST": "3-7",
+        "UE": "2-6"
+      }
+    },
+    {
+      "date": "2016-10-12",
+      "post_url": "https://x.com/UAAP_Season80/status/786151991131054080",
+      "records": {
+        "DLSU": "8-0",
+        "FEU": "7-2",
+        "NU": "4-4",
+        "ADMU": "4-4",
+        "ADU": "4-5",
+        "UP": "3-6",
+        "UE": "2-6",
+        "UST": "2-7"
+      }
+    },
+    {
+      "date": "2016-10-09",
+      "post_url": "https://x.com/UAAP_Season80/status/785071698617901056",
+      "records": {
+        "DLSU": "8-0",
+        "FEU": "6-2",
+        "ADU": "4-4",
+        "NU": "4-4",
+        "ADMU": "4-4",
+        "UST": "2-6",
+        "UP": "2-6",
+        "UE": "2-6"
+      }
+    },
+    {
+      "date": "2016-10-08",
+      "post_url": "https://x.com/UAAP_Season80/status/784707602517139458",
+      "records": {
+        "DLSU": "7-0",
+        "FEU": "5-2",
+        "ADU": "4-3",
+        "NU": "4-3",
+        "ADMU": "4-4",
+        "UST": "2-6",
+        "UP": "2-6",
+        "UE": "2-6"
+      }
+    },
+    {
+      "date": "2016-10-05",
+      "post_url": "https://x.com/UAAP_Season80/status/783612879907856385",
+      "records": {
+        "DLSU": "7-0",
+        "FEU": "5-2",
+        "ADU": "4-3",
+        "NU": "4-3",
+        "ADMU": "4-3",
+        "UST": "2-5",
+        "UP": "1-6",
+        "UE": "1-6"
+      }
+    },
+    {
+      "date": "2016-10-02",
+      "post_url": "https://x.com/UAAP_Season80/status/782526585769340929",
+      "records": {
+        "DLSU": "7-0",
+        "FEU": "4-2",
+        "NU": "4-2",
+        "ADMU": "4-3",
+        "ADU": "3-3",
+        "UST": "2-4",
+        "UP": "1-6",
+        "UE": "1-6"
+      }
+    },
+    {
+      "date": "2016-10-01",
+      "post_url": "https://x.com/UAAP_Season80/status/782165507067682816",
+      "records": {
+        "DLSU": "6-0",
+        "ADMU": "4-2",
+        "NU": "4-2",
+        "FEU": "4-2",
+        "ADU": "3-2",
+        "UST": "2-4",
+        "UP": "1-6",
+        "UE": "0-6"
+      }
+    },
+    {
+      "date": "2016-09-28",
+      "post_url": "https://x.com/UAAP_Season80/status/781083961539780608",
+      "records": {
+        "DLSU": "6-0",
+        "ADMU": "4-2",
+        "ADU": "3-2",
+        "FEU": "3-2",
+        "NU": "3-2",
+        "UST": "2-3",
+        "UP": "1-5",
+        "UE": "0-6"
+      }
+    },
+    {
+      "date": "2016-09-24",
+      "post_url": "https://x.com/UAAP_Season80/status/779639755059245056",
+      "records": {
+        "DLSU": "5-0",
+        "ADU": "3-2",
+        "ADMU": "3-2",
+        "NU": "2-2",
+        "UST": "2-2",
+        "FEU": "2-2",
+        "UP": "1-3",
+        "UE": "0-5"
+      }
+    },
+    {
+      "date": "2016-09-21",
+      "post_url": "https://x.com/UAAP_Season80/status/778545054403076096",
+      "records": {
+        "DLSU": "4-0",
+        "ADU": "3-1",
+        "NU": "2-2",
+        "ADMU": "2-2",
+        "UST": "2-2",
+        "FEU": "2-2",
+        "UP": "1-3",
+        "UE": "0-4"
+      }
+    },
+    {
+      "date": "2016-09-17",
+      "post_url": "https://x.com/UAAP_Season80/status/777092944872386560",
+      "records": {
+        "DLSU": "3-0",
+        "NU": "2-0",
+        "ADU": "2-1",
+        "ADMU": "2-2",
+        "UST": "2-2",
+        "FEU": "1-2",
+        "UE": "0-2",
+        "UP": "0-3"
+      }
+    },
+    {
+      "date": "2016-09-14",
+      "post_url": "https://x.com/UAAP_Season80/status/776005092134621184",
+      "records": {
+        "DLSU": "3-0",
+        "NU": "2-0",
+        "ADMU": "2-1",
+        "ADU": "1-1",
+        "FEU": "1-2",
+        "UST": "1-2",
+        "UE": "0-2",
+        "UP": "0-2"
+      }
+    },
+    {
+      "date": "2016-09-10",
+      "post_url": "https://x.com/UAAP_Season80/status/774566344188538880",
+      "records": {
+        "DLSU": "2-0",
+        "ADU": "1-0",
+        "ADMU": "1-0",
+        "NU": "1-0",
+        "UST": "1-1",
+        "FEU": "0-1",
+        "UE": "0-2",
+        "UP": "0-2"
+      }
+    },
+    {
+      "date": "2016-09-07",
+      "post_url": "https://x.com/UAAP_Season80/status/773477139471409152",
+      "records": {
+        "ADU": "1-0",
+        "ADMU": "1-0",
+        "DLSU": "1-0",
+        "NU": "1-0",
+        "FEU": "0-1",
+        "UE": "0-1",
+        "UP": "0-1",
+        "UST": "0-1"
+      }
+    }
+  ],
+  "awards": [
+    {
+      "award": "Champion",
+      "recipient": "De La Salle Green Archers",
+      "post_url": "https://x.com/UAAP_Season80/status/806446855827525632"
+    },
+    {
+      "award": "Runner-up",
+      "recipient": "Ateneo Blue Eagles",
+      "post_url": "https://x.com/UAAP_Season80/status/806446025099526144"
+    },
+    {
+      "award": "Third place",
+      "recipient": "FEU Tamaraws",
+      "post_url": "https://x.com/UAAP_Season80/status/806445656210477056"
+    },
+    {
+      "award": "Season MVP",
+      "recipient": "Ben Mbala (DLSU)",
+      "post_url": "https://x.com/UAAP_Season80/status/806394603280760833"
+    },
+    {
+      "award": "Finals MVP",
+      "recipient": "Jeron Teng (DLSU)",
+      "post_url": "https://x.com/UAAP_Season80/status/806447072803065856"
+    },
+    {
+      "award": "Rookie of the Year",
+      "recipient": "Aljun Melecio (DLSU)",
+      "post_url": "https://x.com/UAAP_Season80/status/806392645379588097"
+    },
+    {
+      "award": "Mythical Five",
+      "recipient": "Ben Mbala (DLSU)",
+      "post_url": "https://x.com/UAAP_Season80/status/806393216924876800"
+    },
+    {
+      "award": "Mythical Five",
+      "recipient": "Jeron Teng (DLSU)",
+      "post_url": "https://x.com/UAAP_Season80/status/806393383270883328"
+    },
+    {
+      "award": "Mythical Five",
+      "recipient": "Raymar Jose (FEU)",
+      "post_url": "https://x.com/UAAP_Season80/status/806393597620879360"
+    },
+    {
+      "award": "Mythical Five",
+      "recipient": "Paul Desiderio (UP)",
+      "post_url": "https://x.com/UAAP_Season80/status/806397123008851968"
+    },
+    {
+      "award": "Mythical Five",
+      "recipient": "Thirdy Ravena (ADMU)",
+      "post_url": "https://x.com/UAAP_Season80/status/806394143975079936"
+    },
+    {
+      "award": "PSBankable Player of the Finals",
+      "recipient": "Jeron Teng (DLSU)",
+      "post_url": "https://x.com/UAAP_Season80/status/806447959860604928"
+    }
+  ],
+  "updates": [
+    {
+      "date": "2016-12-07",
+      "summary": "La Salle earned its ninth UAAP men's basketball championship.",
+      "post_url": "https://x.com/UAAP_Season80/status/806442714375995392"
+    },
+    {
+      "date": "2016-12-07",
+      "summary": "Finals Game 2 had a reported attendance of 17,495.",
+      "post_url": "https://x.com/UAAP_Season80/status/806440387468365825"
+    },
+    {
+      "date": "2016-12-07",
+      "summary": "La Salle led Ateneo 59?52 after three quarters in Finals Game 2.",
+      "post_url": "https://x.com/UAAP_Season80/status/806434255727300608"
+    },
+    {
+      "date": "2016-12-03",
+      "summary": "Jeron Teng was named Player of the Game in Finals Game 1 with 10 points, four rebounds and three assists.",
+      "post_url": "https://x.com/UAAP_Season80/status/804990183212871680"
+    },
+    {
+      "date": "2016-12-03",
+      "summary": "Finals Game 1 had a reported attendance of 16,712.",
+      "post_url": "https://x.com/UAAP_Season80/status/804986819276218368"
+    },
+    {
+      "date": "2016-12-03",
+      "summary": "La Salle and Ateneo were tied at 52 after three quarters in Finals Game 1.",
+      "post_url": "https://x.com/UAAP_Season80/status/804980097371381760"
+    },
+    {
+      "date": "2016-12-03",
+      "summary": "At halftime of Finals Game 1, La Salle had eight assists and Ateneo had four.",
+      "post_url": "https://x.com/UAAP_Season80/status/804972485640716288"
+    },
+    {
+      "date": "2016-12-03",
+      "summary": "La Salle led the Finals Game 1 first-half rebounding count 19?18. Ateneo had nine offensive boards and La Salle had four.",
+      "post_url": "https://x.com/UAAP_Season80/status/804972303180148737"
+    },
+    {
+      "date": "2016-12-03",
+      "summary": "La Salle shot 56% in the first half of Finals Game 1. Ateneo shot 28%.",
+      "post_url": "https://x.com/UAAP_Season80/status/804971761523531776"
+    },
+    {
+      "date": "2016-12-03",
+      "summary": "La Salle led Ateneo 36?26 at halftime in Finals Game 1.",
+      "post_url": "https://x.com/UAAP_Season80/status/804970591979638784"
+    },
+    {
+      "date": "2016-12-03",
+      "summary": "La Salle led Ateneo 19?6 after one quarter in Finals Game 1.",
+      "post_url": "https://x.com/UAAP_Season80/status/804961876186513408"
+    },
+    {
+      "date": "2016-11-30",
+      "summary": "Finals schedule: December 3 at MOA Arena and December 7 at Smart Araneta Coliseum. December 10 was reserved for a third game if needed.",
+      "post_url": "https://x.com/UAAP_Season80/status/803934314136150016"
+    },
+    {
+      "date": "2016-11-26",
+      "summary": "Raymar Jose had 20 points and 23 rebounds for FEU in the November 26 semifinal.",
+      "post_url": "https://x.com/UAAP_Season80/status/802462477950730241"
+    },
+    {
+      "date": "2016-11-16",
+      "summary": "The Final Four matchups were La Salle vs. Adamson and Ateneo vs. FEU.",
+      "post_url": "https://x.com/UAAP_Season80/status/798840460236058624"
+    },
+    {
+      "date": "2016-10-19",
+      "summary": "Ben Mbala posted 29 points and 14 rebounds against NU on October 19.",
+      "post_url": "https://x.com/UAAP_Season80/status/788692709724655616"
+    },
+    {
+      "date": "2016-10-05",
+      "summary": "Round 2 opened with UST?UE and Ateneo?UP on October 8, followed by NU?FEU and Adamson?La Salle on October 9.",
+      "post_url": "https://x.com/UAAP_Season80/status/783616208247533568"
+    },
+    {
+      "date": "2016-10-02",
+      "summary": "La Salle finished the first round undefeated.",
+      "post_url": "https://x.com/UAAP_Season80/status/782526988204421121"
+    },
+    {
+      "date": "2016-10-01",
+      "summary": "Matt Salem scored 26 points on 9-of-13 shooting for NU on October 1.",
+      "post_url": "https://x.com/UAAP_Season80/status/782130438315782144"
+    },
+    {
+      "date": "2016-09-25",
+      "summary": "UP led FEU 5?4 after one quarter on September 25.",
+      "post_url": "https://x.com/UAAP_Season80/status/779932640119894016"
+    },
+    {
+      "date": "2016-09-24",
+      "summary": "Anton Asistio recorded 21 points and three rebounds on September 24.",
+      "post_url": "https://x.com/UAAP_Season80/status/779640209319141377"
+    },
+    {
+      "date": "2016-09-24",
+      "summary": "Ben Mbala scored 21 points on 9-of-11 shooting against Adamson on September 24.",
+      "post_url": "https://x.com/UAAP_Season80/status/779595905200644096"
+    },
+    {
+      "date": "2016-09-10",
+      "summary": "Ben Mbala scored 30 points and grabbed 14 rebounds on September 10.",
+      "post_url": "https://x.com/UAAP_Season80/status/774566788788920321"
+    },
+    {
+      "date": "2016-09-10",
+      "summary": "Renzo Subido had 26 points on 9-of-16 shooting and four rebounds on September 10.",
+      "post_url": "https://x.com/UAAP_Season80/status/774530159042899968"
+    },
+    {
+      "date": "2016-09-04",
+      "summary": "The opening matchups on September 4 were UP?Adamson and UST?Ateneo.",
+      "post_url": "https://x.com/UAAP_Season80/status/772283947560554496"
+    }
+  ]
+}
