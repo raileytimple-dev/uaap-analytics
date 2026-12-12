@@ -5,8 +5,26 @@
   "elim_label": "Group Stage",
   "playoff_label": "Playoffs",
   "sources": [
-    "https://en.wikipedia.org/wiki/NCAA_Season_102_basketball_tournaments"
+    "https://en.wikipedia.org/wiki/NCAA_Season_102_basketball_tournaments",
+    "https://tiebreakertimes.com.ph/tbt/jhonlord-cruz-brings-juniors-mvp-honors-back-to-jru-after-12-years/392454"
   ],
+  "awards": {
+    "dpoy": {
+      "full_name": "Cris Parame",
+      "team": "MU"
+    },
+    "mip": {
+      "full_name": "Lord Dulanas",
+      "team": "UPHSD"
+    },
+    "all_defensive": [
+      { "full_name": "Cris Parame", "team": "MU" },
+      { "full_name": "Jhonlord Cruz", "team": "JRU" },
+      { "full_name": "Patrick Pasinos", "team": "CSB" },
+      { "full_name": "Ethan Aguas", "team": "CSJL" },
+      { "full_name": "Brian Orca", "team": "UPHSD" }
+    ]
+  },
   "groups": {
     "A": [
       "JRU",

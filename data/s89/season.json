@@ -1,4 +1,16 @@
 {
+  "sources": ["https://www.abs-cbn.com/sports/basketball/2026/11/29/uaap-nu-s-jumamoy-set-to-be-crowned-season-89-mvp-1514"],
+  "awards": {
+    "mvp": {"id": "NU|R. Jumamoy", "team": "NU", "full_name": "Reinhard Jumamoy"},
+    "roy": {"id": "ADMU|K. Alas", "team": "ADMU", "full_name": "Kieffer Alas"},
+    "mythical": [
+      {"id": "NU|R. Jumamoy", "team": "NU", "full_name": "Reinhard Jumamoy"},
+      {"id": "UP|V. Pre", "team": "UP", "full_name": "Veejay Pre"},
+      {"id": "FEU|M. Konateh", "team": "FEU", "full_name": "Mo Konateh", "fsa": true},
+      {"id": "UST|M. Llemit", "team": "UST", "full_name": "Mark Llemit"},
+      {"id": "UST|A. Acido", "team": "UST", "full_name": "Amiel Acido"}
+    ]
+  },
   "playoffs": {
     "rounds": [
       {

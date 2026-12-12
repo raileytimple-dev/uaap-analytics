@@ -1,0 +1,319 @@
+{
+  "ADU|M. Montebon": {
+    "name": "Mathew Montebon",
+    "debut": [86, "Corroborated"],
+    "previous": ["Paul Smith’s College (New York), 2021–22", "Corroborated"],
+    "remarks": "Montebon played one season for Paul Smith’s College before Adamson. His Season 86 roster lists YR 1 and he was described as a UAAP rookie. It was his second documented collegiate playing season. Academic sophomore standing at Adamson remains unverified.",
+    "sources": [
+      "https://tiebreakertimes.com.ph/tbt/mathew-montebon-closes-adamson-chapter-with-no-regrets/391106",
+      "https://tiebreakertimes.com.ph/tbt/uaap-86-mbb-matthew-montebon-saves-adamsons-season-deals-ue-heartbreak",
+      "https://basketball.realgm.com/ncaa/conferences/Yankee-Small-College-Conference/192/Paul-Smiths-College/1954/players"
+    ],
+    "years": {"86": "2nd", "87": "3rd", "88": "4th", "89": "5th"}
+  },
+  "UE|J. Abate": {
+    "name": "John Abate",
+    "debut": [87, "Inferred"],
+    "previous": ["Spring Hill College", "Confirmed"],
+    "remarks": "UE identified Abate as a graduate-school student in Season 87. He was recruited on a two-season allowance. The allowances below are measured after the stated season.",
+    "sources": [
+      "https://www.ue.edu.ph/mla/introducing-the-ue-red-warriors-mens-basketball-team-for-uaap-season-87/",
+      "https://tiebreakertimes.com.ph/tbt/ust-scores-three-new-recruits-including-two-and-thru-john-abate/277489",
+      "https://mb.com.ph/2025/11/10/ues-john-abate-calls-it-quits-after-suffering-nose-injury",
+      "https://shcbadgers.com/sports/mens-basketball/roster/2021-22?path=general"
+    ],
+    "seasons": {
+      "87": {"academic": ["Graduate student", "Confirmed"], "pathway": "Two-and-through", "remaining": 1},
+      "88": {"pathway": "Two-and-through", "remaining": 0}
+    }
+  },
+  "UP|C. Cansino": {
+    "name": "CJ Cansino",
+    "debut": [81, "Corroborated"],
+    "previous": ["University of Santo Tomas", "Corroborated"],
+    "remarks": "Cansino entered UAAP men’s basketball with UST in Season 81 and transferred to UP before Season 84. His Season 85 absence followed right ACL surgery. No academic year or eligibility charge is assigned from the absence.",
+    "sources": [
+      "https://tiebreakertimes.com.ph/tbt/cj-cansino-returns-to-up-with-new-faces",
+      "https://www.pna.gov.ph/articles/1113044",
+      "https://www.abs-cbn.com/sports/07/04/22/ups-cj-cansino-undergoes-surgery-for-acl-tear",
+      "https://sports.inquirer.net/490808/uaap-cj-cansino-raring-to-return-next-season-after-up-loss"
+    ],
+    "seasons": {"85": {"team": "UP", "absence": "Missed the entire season while recovering from right ACL surgery."}}
+  },
+  "NU|O. John": {
+    "name": "Omar John",
+    "remarks": "The public account attributes the Season 87 absence to NU using Mo Diassana in the FSA spot. Any injury-related eligibility exception remains unverified.",
+    "sources": [
+      "https://tiebreakertimes.com.ph/tbt/omar-john-makes-up-for-lost-time-with-nu/348777",
+      "https://tiebreakertimes.com.ph/tbt/omar-john-leaves-nu-for-japan-3x3-squad/375086"
+    ],
+    "seasons": {"87": {"team": "NU", "absence": "Sat out while NU used Mo Diassana in its FSA spot."}}
+  },
+  "UST|P. Osang": {
+    "name": "Peter Chukwudi Osang",
+    "debut": [89, "Confirmed"],
+    "remarks": "UST’s student publication identifies November 11, 2026 as his first UAAP game, after missing the FSA slot in Seasons 87 and 88.",
+    "sources": ["https://varsitarian.net/sports/basketball/20261111/peter-osang-shines-in-uaap-debut-as-tigers-crush-ue-for-second-straight-win"],
+    "seasons": {
+      "87": {"team": "UST", "absence": "FSA slot assigned to Mo Tounkara."},
+      "88": {"team": "UST", "absence": "FSA slot assigned to Collins Akowe."},
+      "89": {"type": ["FSA", "Confirmed"]}
+    }
+  },
+  "UST|C. Akowe": {
+    "name": "Collins Idemudia Akowe",
+    "debut": [88, "Confirmed"],
+    "remarks": "The Varsitarian identifies Season 88 as his rookie season and Season 89 as his second year with UST. His earlier NU Nazareth participation was boys’ basketball.",
+    "sources": [
+      "https://varsitarian.net/sports/basketball/20250910/growling-tigers-season-88-roster-co-captains-cabanero-padrigao-front-usts-push-in-last-uaap-ride",
+      "https://varsitarian.net/sports/basketball/20260913/after-dominant-rookie-year-collins-akowe-believes-his-best-is-still-ahead"
+    ],
+    "seasons": {
+      "88": {"type": ["FSA", "Confirmed"], "listed_year": ["1st year (rookie)", "Confirmed"], "height": ["6′10″", "Confirmed"]},
+      "89": {"type": ["FSA", "Confirmed"], "listed_year": ["2nd year", "Confirmed"], "height": ["6′10″", "Confirmed"]}
+    }
+  },
+  "UST|D. Sevilla": {
+    "name": "Donovan Tyler Sevilla",
+    "debut": [89, "Inferred"],
+    "previous": ["Worcester Polytechnic Institute; Sonoma State University", "Confirmed"],
+    "remarks": "The Varsitarian lists him at 6′1″; the Season 89 team roster on Wikipedia lists 6′0″. The cited interview describes one season of UAAP eligibility.",
+    "sources": [
+      "https://varsitarian.net/sports/basketball/20260913/tigers-get-timely-boost-as-2-one-and-done-players-make-season-89-roster-ahead-of-new-residency-rule",
+      "https://sonomaseawolves.com/sports/mens-basketball/roster"
+    ],
+    "seasons": {"89": {"height": ["6′1″", "Unverified"], "pathway": "One-and-done", "remaining": 0}}
+  },
+  "UST|L. Jumawan": {
+    "name": "Landyn Keola Jumawan",
+    "debut": [89, "Inferred"],
+    "previous": ["Lee College; Northwestern State University", "Confirmed"],
+    "sources": [
+      "https://varsitarian.net/sports/basketball/20260913/tigers-get-timely-boost-as-2-one-and-done-players-make-season-89-roster-ahead-of-new-residency-rule",
+      "https://nsudemons.com/sports/mens-basketball/roster/landyn-jumawan/10239",
+      "https://nsudemons.com/news/2023/11/14/demon-basketball-demons-sign-lee-colleges-jumawan.aspx"
+    ],
+    "seasons": {"89": {"height": ["6′4″", "Unverified"], "pathway": "One-and-done", "remaining": 0}}
+  },
+  "UP|Q. Millora-Brown": {
+    "name": "Quentin Millora-Brown",
+    "debut": [87, "Corroborated"],
+    "previous": ["Rice University; Vanderbilt University; The Citadel", "Confirmed"],
+    "remarks": "The Citadel confirms prior NCAA Division I play and his move to UP. Reporting identifies his one-and-done season and links his available season to the NCAA COVID waiver. FIBA and UAAP status are separate.",
+    "sources": [
+      "https://citadelsports.com/news/2024/7/24/mens-basketball-millora-brown-to-continue-playing-career-in-philippines",
+      "https://sports.inquirer.net/583989/uaap-up-one-and-done-recruit-millora-brown-solid-in-debut",
+      "https://tiebreakertimes.com.ph/tbt/quentin-millora-brown-confident-in-gilas-eligibility-hopes-to-make-dream-a-reality/320555",
+      "https://all-starmagazine.com/news-and-updates/elite-prospect-quentin-millora-brown-to-join-up-fighting-maroons/"
+    ],
+    "seasons": {"87": {"pathway": "One-and-done", "remaining": 0}}
+  },
+  "UP|Z. Lucero": {
+    "name": "Zavier Lucero",
+    "debut": [84, "Inferred"],
+    "previous": ["California State University Maritime Academy", "Unverified"],
+    "sources": ["https://tiebreakertimes.com.ph/tbt/zavier-lucero-commits-to-up-eligible-for-uaap-s84/231833"],
+    "seasons": {"84": {"pathway": "Two-and-through", "remaining": 1}, "85": {"pathway": "Two-and-through", "remaining": 0}}
+  },
+  "DLSU|S. Winston": {
+    "name": "Schonny Winston",
+    "debut": [84, "Inferred"],
+    "previous": ["Central Michigan University", "Unverified"],
+    "sources": ["https://tiebreakertimes.com.ph/tbt/ex-chippewas-winston-makes-seamless-transition-to-la-salle"],
+    "seasons": {"84": {"pathway": "Two-and-through", "remaining": 1}, "85": {"pathway": "Two-and-through", "remaining": 0}}
+  },
+  "UE|L. Villegas": {
+    "name": "Luis Villegas",
+    "debut": [85, "Inferred"],
+    "sources": ["https://tiebreakertimes.com.ph/tbt/a-four-or-a-three-la-villegas-gives-ue-versatility/252525"],
+    "seasons": {"85": {"pathway": "One-and-done", "remaining": 0}}
+  },
+  "DLSU|R. Gonzales": {
+    "name": "Raven Gonzales",
+    "remarks": "Raven used his mother’s surname, Gonzales, beginning in Season 87. Earlier records list Raven Cortez.",
+    "sources": [
+      "https://tiebreakertimes.com.ph/tbt/raven-honors-mom-with-surname-change-to-gonzales/314686",
+      "https://tiebreakertimes.com.ph/tbt/la-salle-to-have-cortez-estacio-as-reserves/234906"
+    ],
+    "seasons": {
+      "84": {"historical_name": "Raven Cortez", "remark": "Initially designated a COVID replacement. The project records one appearance. The announced reserve eligibility threshold was more than three appearances."},
+      "85": {"historical_name": "Raven Cortez"},
+      "86": {"historical_name": "Raven Cortez"}
+    }
+  },
+  "NU|D. Lim": {
+    "name": "Donn Spencer Lim",
+    "debut": [82, "Corroborated"],
+    "previous": ["De La Salle University", "Corroborated"],
+    "previous_since": 85,
+    "remarks": "Season 82 game reporting predates this workbook’s Season 84 start. Season 85 was transfer residency at NU. The enrollment timeline supplied for Seasons 84–87 includes that sit-out year.",
+    "sources": [
+      "https://thelasallian.com/2019/10/19/uaap-tamaraws-execute-wire-to-wire-victory-against-green-archers-81-60/",
+      "https://tiebreakertimes.com.ph/tbt/donn-lim-transfers-to-nu/245143"
+    ],
+    "seasons": {
+      "84": {"timeline": "2nd year"},
+      "85": {"team": "NU", "timeline": "3rd year", "absence": "Transfer residency"},
+      "86": {"timeline": "4th year"},
+      "87": {"timeline": "5th year"}
+    }
+  },
+  "ADU|R. Mantua": {
+    "name": "Royce Deakin Mantua",
+    "debut": [84, "Inferred"],
+    "previous": ["University of Santo Tomas", "Corroborated"],
+    "previous_since": 86,
+    "remarks": "Season 84 and 85 game logs show UST appearances. The enrollment timeline supplied for Season 87 includes the Season 86 residency, while the Season 87 roster archive labels it his third year.",
+    "sources": [
+      "https://tiebreakertimes.com.ph/tbt/royce-mantua-overcomes-emotions-in-facing-ex-team-ust",
+      "https://thegame.ph/sports/basketball/what-we-learned-from-adamson-and-feus-uaap-season-87-debuts/"
+    ],
+    "seasons": {
+      "84": {"timeline": "1st year"},
+      "85": {"timeline": "2nd year"},
+      "86": {"team": "ADU", "timeline": "3rd year", "absence": "Transfer residency"},
+      "87": {"timeline": "4th year"}
+    }
+  },
+  "UST|N. Cabanero": {
+    "name": "Nic Cabañero",
+    "debut": [84, "Confirmed"],
+    "remarks": "UST’s student publication traces his first season to Season 84 and identifies Season 88 as his fifth and final playing year. The Season 88 roster describes him as a graduating senior.",
+    "sources": [
+      "https://varsitarian.net/sports/basketball/20250613/cabanero-to-have-last-dance-with-growling-tigers-in-season-88",
+      "https://varsitarian.net/sports/basketball/20250910/growling-tigers-season-88-roster-co-captains-cabanero-padrigao-front-usts-push-in-last-uaap-ride"
+    ],
+    "seasons": {
+      "88": {"listed_year": ["5th year (final playing year)", "Confirmed"], "academic": ["Graduating senior", "Confirmed"], "remaining": 0}
+    }
+  },
+  "DLSU|E. Nelle": {
+    "name": "Evan Nelle",
+    "debut": [84, "Inferred"],
+    "previous": ["San Beda University", "Corroborated"],
+    "remarks": "Played college basketball for San Beda before joining La Salle. His earliest UAAP box score falls after that collegiate experience.",
+    "sources": [
+      "https://sports.inquirer.net/382321/evan-nelle-says-goodbye-to-san-beda-after-move-to-la-salle",
+      "https://thegame.ph/sports/basketball/the-top-players-of-the-uaap-season-86-mens-basketball-tournament/"
+    ]
+  },
+  "DLSU|J. Cortez": {
+    "name": "Jacob Cortez",
+    "debut": [88, "Inferred"],
+    "previous": ["San Beda University", "Corroborated"],
+    "sources": [
+      "https://www.gmanetwork.com/news/sports/basketball/893784/jacob-cortez-transfers-to-la-salle/story/",
+      "https://tiebreakertimes.com.ph/tbt/usts-jacob-cortez-commits-to-san-beda/215952"
+    ],
+    "seasons": {"87": {"team": "DLSU", "absence": "Transfer residency after NCAA play for San Beda."}}
+  },
+  "ADMU|T. Roberts": {
+    "name": "Travis Roberts",
+    "debut": [89, "Corroborated"],
+    "previous": ["Jacksonville State University; Alcorn State University", "Confirmed"],
+    "sources": [
+      "https://alcornsports.com/sports/womens-basketball/roster/travis-roberts/5306",
+      "https://tiebreakertimes.com.ph/tbt/travis-roberts-focused-on-making-most-of-lone-uaap-season-with-ateneo",
+      "https://www.sports-reference.com/cbb/players/travis-roberts-1.html"
+    ],
+    "seasons": {"89": {"pathway": "One-and-done", "remaining": 0}}
+  },
+  "ADMU|E. Kapihe": {
+    "name": "EJ Kapihe",
+    "previous": ["The College of Wooster", "Confirmed"],
+    "sources": [
+      "https://woosterathletics.com/roster.aspx?path=mbball&season=2023-24",
+      "https://tiebreakertimes.com.ph/tbt/sultan-baruwa-cleared-dieonte-miles-ruled-ineligible-for-uaap-season-89"
+    ]
+  },
+  "ADMU|K. Alas": {
+    "name": "Kieffer Louie Alas",
+    "debut": [89, "Corroborated"],
+    "sources": [
+      "https://tribune.net.ph/2026/09/17/alas-downplays-incredible-debut",
+      "https://uaap.livestats.ph/tournaments/uaap-season-89-men-s-basketball?game_id=4",
+      "https://www.youtube.com/watch?v=WXYpvVnRYM8"
+    ],
+    "seasons": {"89": {"listed_year": ["1st year (rookie)", "Corroborated"]}}
+  },
+  "NU|M. Diassana": {
+    "name": "Mo Diassana",
+    "debut": [87, "Corroborated"],
+    "remarks": "Diassana was injured in NU’s Season 87 opener. His recorded appearance remains part of S87. He missed S88 during his ACL recovery and returned in S89.",
+    "sources": [
+      "https://tiebreakertimes.com.ph/tbt/nus-mo-diassana-ruled-out-for-uaap-season-87-due-to-acl-injury",
+      "https://tiebreakertimes.com.ph/tbt/mo-diassana-turns-painful-setback-into-renewed-purpose-for-nu",
+      "https://thegame.ph/sports/basketball/uaap-season-89-ranking-this-years-fsa-class/"
+    ],
+    "seasons": {"88": {"team": "NU", "absence": "Missed the season during left ACL recovery."}}
+  },
+  "DLSU|K. Quiambao": {
+    "name": "Kevin Quiambao",
+    "debut": [85, "Corroborated"],
+    "sources": [
+      "https://sports.inquirer.net/543212/kevin-quiambao-uaap-finals-mvp-returning-next-season-for-la-salle",
+      "https://www.philstar.com/sports/2023/11/29/2315123/la-salles-quiambao-crowned-uaap-season-86-mvp/amp/"
+    ],
+    "seasons": {
+      "85": {"listed_year": ["1st year (rookie)", "Corroborated"]},
+      "86": {"listed_year": ["2nd year (sophomore season)", "Corroborated"]}
+    }
+  },
+  "ADMU|J. Bahay": {
+    "name": "Jared Bahay",
+    "debut": [87, "Corroborated"],
+    "sources": [
+      "https://sports.inquirer.net/583977/uaap-jared-bahay-shows-readiness-in-ateneo-debut-amid-boos",
+      "https://mb.com.ph/2024/9/7/jd-cagulangan-clarifies-up-has-nothing-against-ateneo-rookie-jared-bahay"
+    ],
+    "seasons": {"87": {"listed_year": ["1st year (rookie)", "Corroborated"]}}
+  },
+  "ADMU|A. Kouame": {
+    "name": "Kakou Ange Franck Williams Kouame",
+    "debut": [81, "Confirmed"],
+    "historic_play": [81, 82],
+    "remarks": "Senate records confirm his Season 81 rookie season and Season 82 appearances. His naturalization and his UAAP FSA designation refer to separate determinations.",
+    "sources": [
+      "https://legacy.senate.gov.ph/lisdata/3471031537%21.pdf#page=28",
+      "https://legacy.senate.gov.ph/lisdata/3471031537%21.pdf#page=27",
+      "https://tiebreakertimes.com.ph/tbt/bright-akhuetie-set-runaway-mvp-ange-kouame-leads-roy-race/134958"
+    ]
+  },
+  "ADMU|D. Ildefonso": {
+    "name": "Sean Dave Geroy Ildefonso",
+    "debut": [81, "Corroborated"],
+    "previous": ["National University", "Corroborated"],
+    "sources": [
+      "https://www.abs-cbn.com/sports/10/19/18/nus-dave-ildefonso-concedes-uaap-rookie-of-the-year-race",
+      "https://www.panaynews.net/nu-bulldogs-dave-ildefonso-plays-beyond-his-years/",
+      "https://theguidon.com/2022/10/building-the-ranks-with-overseas-recruitment/"
+    ]
+  },
+  "DLSU|J. Baltazar": {
+    "name": "Justine Baltazar",
+    "debut": [79, "Corroborated"],
+    "sources": [
+      "https://tiebreakertimes.com.ph/tbt/playing-against-mbala-sharpens-rookie-baltazar/66355",
+      "https://thelasallian.com/2016/09/06/uaap-green-archers-out-to-reclaim-glory-in-uaap-season-79/",
+      "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    ]
+  },
+  "ADU|J. Lastimosa": {
+    "name": "Jerom Lastimosa",
+    "debut": [81, "Corroborated"],
+    "sources": [
+      "https://www.dugout.ph/2018/11/soaring-falcon-point-guard-jerom.html",
+      "https://tiebreakertimes.com.ph/tbt/jerie-pingoy-getting-ready-for-pba-draft"
+    ]
+  },
+  "UP|R. Rivero": {
+    "name": "Ricci Paolo Rivero",
+    "debut": [79, "Corroborated"],
+    "historic_play": [79, 80, 82],
+    "previous": ["De La Salle University", "Corroborated"],
+    "sources": [
+      "https://thelasallian.com/2016/09/06/uaap-green-archers-out-to-reclaim-glory-in-uaap-season-79/",
+      "https://tiebreakertimes.com.ph/tbt/ricci-rivero-has-no-hard-feelings-after-boos-from-la-salle/161734"
+    ]
+  }
+}

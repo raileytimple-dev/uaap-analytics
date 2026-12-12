@@ -10,6 +10,13 @@ ROOT = sys.argv[1] if len(sys.argv) > 1 else os.path.dirname(os.path.abspath(__f
 def save(key, d):
     os.makedirs(os.path.join(ROOT, "data", key), exist_ok=True)
     path = os.path.join(ROOT, "data", key, "season.json")
+    if key == "ncaa102m" and os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            existing = json.load(f)
+        for field in ("awards", "rookie_candidates", "freshman_candidates", "rookie_audit_exclusions"):
+            if field in existing:
+                d[field] = existing[field]
+        d["sources"] = list(dict.fromkeys(d["sources"] + existing.get("sources", [])))
     with open(path, "w", encoding="utf-8") as f:
         json.dump(d, f, ensure_ascii=False, indent=2)
     print("wrote", path)
@@ -155,6 +162,13 @@ save("ncaa101j", {
 # ---------- Season 102 (in progress): same format; No. 4 is twice-to-beat in the play-in ----------
 save("ncaa102m", {
     "player_aliases": {"SBU|S. Torculas": "A. Torculas"},
+    "sp_leaders": [dict(P("Lawrence Mangubat", "JRU"), value=45.91),
+                   dict(P("Aldous Torculas", "SBU"), value=44.84),
+                   dict(P("Jonathan Manalili", "CSJL"), value=44.14),
+                   dict(P("Yam Concepcion", "MU"), value=42.84),
+                   dict(P("T-Mc Ongotan", "AU"), value=41.33)],
+    "sp_leaders_note": "Official group-stage PAVs reported by GMA News on December 12, 2026; all five also match the calculated formula with recorded penalty fouls",
+    "sp_leaders_source": "https://www.gmanetwork.com/news/sports/basketball/1012426/ncaa-jru-s-lawrence-mangubat-named-season-102-men-s-basketball-mvp/story/",
     "rounds": [13], "elim_label": "Group Stage", "playoff_label": "Playoffs",
     "sources": [SRC[102]],
     "groups": {"A": ["SBU", "JRU", "CSB", "MU", "LPU"], "B": ["CSJL", "EAC", "AU", "UPHSD", "SSCR"]},

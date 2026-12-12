@@ -1,0 +1,983 @@
+{
+  "account": "https://x.com/ompongski",
+  "source": "https://teapawt.org/ompongski",
+  "archive_pages_read": 24,
+  "posts": [
+    {
+      "season": 89,
+      "post_id": "2128107700827623933",
+      "url": "https://x.com/ompongski/status/2128107700827623933",
+      "posted_at": "Dec 2, 2026 · 12:43 PM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HYiOoc3bMAE8PVB.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "DLSU",
+      "score_a": 94,
+      "score_b": 87,
+      "team_b": "UST",
+      "livestats_game_id": 59,
+      "stage": "extra"
+    },
+    {
+      "season": 89,
+      "post_id": "2128051978278424596",
+      "url": "https://x.com/ompongski/status/2128051978278424596",
+      "posted_at": "Dec 2, 2026 · 9:01 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HYhb_MTbkAA2b2L.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "FEU",
+      "score_a": 82,
+      "score_b": 78,
+      "team_b": "NU",
+      "livestats_game_id": 60,
+      "stage": "extra"
+    },
+    {
+      "season": 89,
+      "post_id": "2126646687863374129",
+      "url": "https://x.com/ompongski/status/2126646687863374129",
+      "posted_at": "Nov 28, 2026 · 11:57 AM UTC",
+      "media": [],
+      "kind": "game_result",
+      "team_a": "UP",
+      "score_a": 77,
+      "score_b": 67,
+      "team_b": "NU",
+      "livestats_game_id": 57,
+      "stage": "r2"
+    },
+    {
+      "season": 89,
+      "post_id": "2126605412866887772",
+      "url": "https://x.com/ompongski/status/2126605412866887772",
+      "posted_at": "Nov 28, 2026 · 9:13 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HYM4WK4bsAABm_Z.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "FEU",
+      "score_a": 74,
+      "score_b": 72,
+      "team_b": "DLSU",
+      "livestats_game_id": 56,
+      "stage": "r2"
+    },
+    {
+      "season": 89,
+      "post_id": "2125559825577005492",
+      "url": "https://x.com/ompongski/status/2125559825577005492",
+      "posted_at": "Nov 25, 2026 · 11:58 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HX-BYi9a8AAw2HR.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "UST",
+      "score_a": 76,
+      "score_b": 63,
+      "team_b": "ADU",
+      "livestats_game_id": 55,
+      "stage": "r2"
+    },
+    {
+      "season": 89,
+      "post_id": "2125518507773419569",
+      "url": "https://x.com/ompongski/status/2125518507773419569",
+      "posted_at": "Nov 25, 2026 · 9:14 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HX9bziobkAACH-G.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "ADMU",
+      "score_a": 86,
+      "score_b": 81,
+      "team_b": "UE",
+      "livestats_game_id": 54,
+      "stage": "r2"
+    },
+    {
+      "season": 89,
+      "post_id": "2124481024159846735",
+      "url": "https://x.com/ompongski/status/2124481024159846735",
+      "posted_at": "Nov 22, 2026 · 12:32 PM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HXusI-jakAAtdM3.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "DLSU",
+      "score_a": 88,
+      "score_b": 80,
+      "team_b": "UP",
+      "livestats_game_id": 53,
+      "stage": "r2"
+    },
+    {
+      "season": 89,
+      "post_id": "2124425031124127754",
+      "url": "https://x.com/ompongski/status/2124425031124127754",
+      "posted_at": "Nov 22, 2026 · 8:49 AM UTC",
+      "media": [],
+      "kind": "stats_post"
+    },
+    {
+      "season": 89,
+      "post_id": "2124422220000936148",
+      "url": "https://x.com/ompongski/status/2124422220000936148",
+      "posted_at": "Nov 22, 2026 · 8:38 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HXt2vvDbQAAG5n8.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "FEU",
+      "score_a": 85,
+      "score_b": 63,
+      "team_b": "NU",
+      "livestats_game_id": 52,
+      "stage": "r2"
+    },
+    {
+      "season": 89,
+      "post_id": "2121939004031697034",
+      "url": "https://x.com/ompongski/status/2121939004031697034",
+      "posted_at": "Nov 15, 2026 · 12:10 PM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HXKkRqfa8AEsRVM.jpg"
+      ],
+      "kind": "standings"
+    },
+    {
+      "season": 89,
+      "post_id": "2121935724228514296",
+      "url": "https://x.com/ompongski/status/2121935724228514296",
+      "posted_at": "Nov 15, 2026 · 11:57 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HXKhSvYaEAA2hbm.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "UST",
+      "score_a": 89,
+      "score_b": 84,
+      "team_b": "ADMU",
+      "livestats_game_id": 51,
+      "stage": "r2"
+    },
+    {
+      "season": 89,
+      "post_id": "2121926558952865937",
+      "url": "https://x.com/ompongski/status/2121926558952865937",
+      "posted_at": "Nov 15, 2026 · 11:21 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HXKY8ivbIAATh8s.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "DLSU",
+      "score_a": 84,
+      "score_b": 69,
+      "team_b": "ADU",
+      "livestats_game_id": 50,
+      "stage": "r2"
+    },
+    {
+      "season": 89,
+      "post_id": "2121570305625956794",
+      "url": "https://x.com/ompongski/status/2121570305625956794",
+      "posted_at": "Nov 14, 2026 · 11:45 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HXFU8PNaoAAVfbC.jpg"
+      ],
+      "kind": "standings"
+    },
+    {
+      "season": 89,
+      "post_id": "2121569532515164401",
+      "url": "https://x.com/ompongski/status/2121569532515164401",
+      "posted_at": "Nov 14, 2026 · 11:42 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HXFUO7obwAEeUc9.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "FEU",
+      "score_a": 71,
+      "score_b": 68,
+      "team_b": "UP",
+      "livestats_game_id": 49,
+      "stage": "r2"
+    },
+    {
+      "season": 89,
+      "post_id": "2121541476010324138",
+      "url": "https://x.com/ompongski/status/2121541476010324138",
+      "posted_at": "Nov 14, 2026 · 9:51 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HXE6uR3bgAE8SKR.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "NU",
+      "score_a": 91,
+      "score_b": 74,
+      "team_b": "UE",
+      "livestats_game_id": 48,
+      "stage": "r2"
+    },
+    {
+      "season": 89,
+      "post_id": "2120523217429467497",
+      "url": "https://x.com/ompongski/status/2120523217429467497",
+      "posted_at": "Nov 11, 2026 · 2:25 PM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HW2cn8cb0AAMgFN.jpg",
+        "https://pbs.twimg.com/media/HW2cn8maQAIFeg6.jpg",
+        "https://pbs.twimg.com/media/HW2cn8pbgAAQrr3.jpg"
+      ],
+      "kind": "standings"
+    },
+    {
+      "season": 89,
+      "post_id": "2120484234490241451",
+      "url": "https://x.com/ompongski/status/2120484234490241451",
+      "posted_at": "Nov 11, 2026 · 11:50 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HW15JPxbEAASCz7.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "ADU",
+      "score_a": 62,
+      "score_b": 55,
+      "team_b": "ADMU",
+      "livestats_game_id": 47,
+      "stage": "r2"
+    },
+    {
+      "season": 89,
+      "post_id": "2120442798038257779",
+      "url": "https://x.com/ompongski/status/2120442798038257779",
+      "posted_at": "Nov 11, 2026 · 9:05 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HW1TebHa4AAFUxR.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "UST",
+      "score_a": 97,
+      "score_b": 70,
+      "team_b": "UE",
+      "livestats_game_id": 46,
+      "stage": "r2"
+    },
+    {
+      "season": 89,
+      "post_id": "2119433506812219539",
+      "url": "https://x.com/ompongski/status/2119433506812219539",
+      "posted_at": "Nov 8, 2026 · 2:14 PM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HWm9igJbMAEdIYX.jpg",
+        "https://pbs.twimg.com/media/HWm9igFa8AAnR3K.jpg",
+        "https://pbs.twimg.com/media/HWm9if9aoAAeo0X.jpg"
+      ],
+      "kind": "standings"
+    },
+    {
+      "season": 89,
+      "post_id": "2119390599199789540",
+      "url": "https://x.com/ompongski/status/2119390599199789540",
+      "posted_at": "Nov 8, 2026 · 11:24 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HWmWg6lbQAAuyT6.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "UST",
+      "score_a": 86,
+      "score_b": 85,
+      "team_b": "FEU",
+      "livestats_game_id": 45,
+      "stage": "r2"
+    },
+    {
+      "season": 89,
+      "post_id": "2119352835838218496",
+      "url": "https://x.com/ompongski/status/2119352835838218496",
+      "posted_at": "Nov 8, 2026 · 8:54 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HWl0KdzbcAASSyy.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "NU",
+      "score_a": 84,
+      "score_b": 80,
+      "team_b": "DLSU",
+      "livestats_game_id": 44,
+      "stage": "r2"
+    },
+    {
+      "season": 89,
+      "post_id": "2119047641703297163",
+      "url": "https://x.com/ompongski/status/2119047641703297163",
+      "posted_at": "Nov 7, 2026 · 12:41 PM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HWhelqxaUAAt394.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "UP",
+      "score_a": 82,
+      "score_b": 74,
+      "team_b": "ADMU",
+      "livestats_game_id": 43,
+      "stage": "r2"
+    },
+    {
+      "season": 89,
+      "post_id": "2118989901681348611",
+      "url": "https://x.com/ompongski/status/2118989901681348611",
+      "posted_at": "Nov 7, 2026 · 8:52 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HWgqFTFbcAABokJ.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "UE",
+      "score_a": 53,
+      "score_b": 47,
+      "team_b": "ADU",
+      "livestats_game_id": 42,
+      "stage": "r2"
+    },
+    {
+      "season": 89,
+      "post_id": "2117942062498873375",
+      "url": "https://x.com/ompongski/status/2117942062498873375",
+      "posted_at": "Nov 4, 2026 · 11:28 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HWRxEvTbwAAf9mE.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "UP",
+      "score_a": 82,
+      "score_b": 70,
+      "team_b": "ADU",
+      "livestats_game_id": 41,
+      "stage": "r2"
+    },
+    {
+      "season": 89,
+      "post_id": "2117902804266426575",
+      "url": "https://x.com/ompongski/status/2117902804266426575",
+      "posted_at": "Nov 4, 2026 · 8:52 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HWRNX6TacAArLKM.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "FEU",
+      "score_a": 94,
+      "score_b": 83,
+      "team_b": "UE",
+      "livestats_game_id": 40,
+      "stage": "r2"
+    },
+    {
+      "season": 89,
+      "post_id": "2116514917520154930",
+      "url": "https://x.com/ompongski/status/2116514917520154930",
+      "posted_at": "Oct 31, 2026 · 12:57 PM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HV9fF_MbQAAL8nk.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "DLSU",
+      "score_a": 76,
+      "score_b": 73,
+      "team_b": "ADMU",
+      "livestats_game_id": 39,
+      "stage": "r2"
+    },
+    {
+      "season": 89,
+      "post_id": "2116454423660765590",
+      "url": "https://x.com/ompongski/status/2116454423660765590",
+      "posted_at": "Oct 31, 2026 · 8:57 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HV8oFCDbcAAMkCu.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "NU",
+      "score_a": 75,
+      "score_b": 71,
+      "team_b": "UST",
+      "livestats_game_id": 38,
+      "stage": "r2"
+    },
+    {
+      "season": 89,
+      "post_id": "2115406341368131868",
+      "url": "https://x.com/ompongski/status/2115406341368131868",
+      "posted_at": "Oct 28, 2026 · 11:32 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HVtu2p5b0AASPcV.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "FEU",
+      "score_a": 73,
+      "score_b": 66,
+      "team_b": "ADU",
+      "livestats_game_id": 37,
+      "stage": "r2"
+    },
+    {
+      "season": 89,
+      "post_id": "2115364614749982864",
+      "url": "https://x.com/ompongski/status/2115364614749982864",
+      "posted_at": "Oct 28, 2026 · 8:46 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HVtI5p4agAAVNl6.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "ADMU",
+      "score_a": 69,
+      "score_b": 65,
+      "team_b": "NU",
+      "livestats_game_id": 36,
+      "stage": "r2"
+    },
+    {
+      "season": 89,
+      "post_id": "2114331642475278673",
+      "url": "https://x.com/ompongski/status/2114331642475278673",
+      "posted_at": "Oct 25, 2026 · 12:22 PM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HVeda6vbkAASWoO.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "DLSU",
+      "score_a": 92,
+      "score_b": 80,
+      "team_b": "UST",
+      "livestats_game_id": 35,
+      "stage": "r2"
+    },
+    {
+      "season": 89,
+      "post_id": "2114287859746398295",
+      "url": "https://x.com/ompongski/status/2114287859746398295",
+      "posted_at": "Oct 25, 2026 · 9:28 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HVd1iljaoAAsYni.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "UP",
+      "score_a": 101,
+      "score_b": 70,
+      "team_b": "UE",
+      "livestats_game_id": 34,
+      "stage": "r2"
+    },
+    {
+      "season": 89,
+      "post_id": "2113980924744630759",
+      "url": "https://x.com/ompongski/status/2113980924744630759",
+      "posted_at": "Oct 24, 2026 · 1:08 PM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HVZecikaIAAXfrg.jpg"
+      ],
+      "kind": "standings"
+    },
+    {
+      "season": 89,
+      "post_id": "2113965717343384050",
+      "url": "https://x.com/ompongski/status/2113965717343384050",
+      "posted_at": "Oct 24, 2026 · 12:07 PM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HVZQnSmacAA4QMI.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "NU",
+      "score_a": 79,
+      "score_b": 43,
+      "team_b": "ADU",
+      "livestats_game_id": 33,
+      "stage": "r2"
+    },
+    {
+      "season": 89,
+      "post_id": "2113922749316125070",
+      "url": "https://x.com/ompongski/status/2113922749316125070",
+      "posted_at": "Oct 24, 2026 · 9:17 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HVYph7eagAAl_2B.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "ADMU",
+      "score_a": 75,
+      "score_b": 72,
+      "team_b": "FEU",
+      "livestats_game_id": 32,
+      "stage": "r2"
+    },
+    {
+      "season": 89,
+      "post_id": "2112895261421048173",
+      "url": "https://x.com/ompongski/status/2112895261421048173",
+      "posted_at": "Oct 21, 2026 · 1:14 PM UTC",
+      "media": [],
+      "kind": "stats_post"
+    },
+    {
+      "season": 89,
+      "post_id": "2112889433251107245",
+      "url": "https://x.com/ompongski/status/2112889433251107245",
+      "posted_at": "Oct 21, 2026 · 12:51 PM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HVJ9ua2bUAENC1P.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "UP",
+      "score_a": 103,
+      "score_b": 101,
+      "team_b": "UST",
+      "livestats_game_id": 31,
+      "stage": "r2"
+    },
+    {
+      "season": 89,
+      "post_id": "2112836809801785769",
+      "url": "https://x.com/ompongski/status/2112836809801785769",
+      "posted_at": "Oct 21, 2026 · 9:22 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HVJN2UoaAAARVot.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "DLSU",
+      "score_a": 97,
+      "score_b": 88,
+      "team_b": "UE",
+      "livestats_game_id": 30,
+      "stage": "r2"
+    },
+    {
+      "season": 89,
+      "post_id": "2111801753146663380",
+      "url": "https://x.com/ompongski/status/2111801753146663380",
+      "posted_at": "Oct 18, 2026 · 12:49 PM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HU6gf40b0AAkGl6.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "ADU",
+      "score_a": 63,
+      "score_b": 60,
+      "team_b": "DLSU",
+      "livestats_game_id": 29,
+      "stage": "r1"
+    },
+    {
+      "season": 89,
+      "post_id": "2111751652462182820",
+      "url": "https://x.com/ompongski/status/2111751652462182820",
+      "posted_at": "Oct 18, 2026 · 9:30 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HU5y7upbEAAQN4E.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "NU",
+      "score_a": 69,
+      "score_b": 65,
+      "team_b": "FEU",
+      "livestats_game_id": 28,
+      "stage": "r1"
+    },
+    {
+      "season": 89,
+      "post_id": "2111439826570641881",
+      "url": "https://x.com/ompongski/status/2111439826570641881",
+      "posted_at": "Oct 17, 2026 · 12:50 PM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HU1XRcqaMAABfTn.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "UST",
+      "score_a": 80,
+      "score_b": 68,
+      "team_b": "ADMU",
+      "livestats_game_id": 27,
+      "stage": "r1"
+    },
+    {
+      "season": 89,
+      "post_id": "2111383827134460299",
+      "url": "https://x.com/ompongski/status/2111383827134460299",
+      "posted_at": "Oct 17, 2026 · 9:08 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HU0kZY3aMAEd9_B.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "UP",
+      "score_a": 91,
+      "score_b": 81,
+      "team_b": "UE",
+      "livestats_game_id": 26,
+      "stage": "r1"
+    },
+    {
+      "season": 89,
+      "post_id": "2110340388007624982",
+      "url": "https://x.com/ompongski/status/2110340388007624982",
+      "posted_at": "Oct 14, 2026 · 12:02 PM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HUlvZCnagAAZLyk.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "UP",
+      "score_a": 69,
+      "score_b": 67,
+      "team_b": "ADU",
+      "livestats_game_id": 25,
+      "stage": "r1"
+    },
+    {
+      "season": 89,
+      "post_id": "2110297559440973848",
+      "url": "https://x.com/ompongski/status/2110297559440973848",
+      "posted_at": "Oct 14, 2026 · 9:12 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HUlIbv9bUAAFRXA.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "UST",
+      "score_a": 81,
+      "score_b": 69,
+      "team_b": "FEU",
+      "livestats_game_id": 24,
+      "stage": "r1"
+    },
+    {
+      "season": 89,
+      "post_id": "2109259996974469195",
+      "url": "https://x.com/ompongski/status/2109259996974469195",
+      "posted_at": "Oct 11, 2026 · 12:29 PM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HUWYq37aYAAi-0V.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "UP",
+      "score_a": 80,
+      "score_b": 76,
+      "team_b": "DLSU",
+      "livestats_game_id": 23,
+      "stage": "r1"
+    },
+    {
+      "season": 89,
+      "post_id": "2109200810227958228",
+      "url": "https://x.com/ompongski/status/2109200810227958228",
+      "posted_at": "Oct 11, 2026 · 8:33 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HUVi9HIaoAA8B3v.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "ADU",
+      "score_a": 71,
+      "score_b": 64,
+      "team_b": "UE",
+      "livestats_game_id": 22,
+      "stage": "r1"
+    },
+    {
+      "season": 89,
+      "post_id": "2109165070202859597",
+      "url": "https://x.com/ompongski/status/2109165070202859597",
+      "posted_at": "Oct 11, 2026 · 6:11 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HUVCc04bcAAvKij.jpg",
+        "https://pbs.twimg.com/media/HUVCc04bUAAcBMt.jpg",
+        "https://pbs.twimg.com/media/HUVCc04bkAAE4gI.jpg"
+      ],
+      "kind": "standings"
+    },
+    {
+      "season": 89,
+      "post_id": "2108898402083987589",
+      "url": "https://x.com/ompongski/status/2108898402083987589",
+      "posted_at": "Oct 10, 2026 · 12:32 PM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HURP6qXa0AAYyUW.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "FEU",
+      "score_a": 93,
+      "score_b": 70,
+      "team_b": "ADMU",
+      "livestats_game_id": 21,
+      "stage": "r1"
+    },
+    {
+      "season": 89,
+      "post_id": "2108856840062980229",
+      "url": "https://x.com/ompongski/status/2108856840062980229",
+      "posted_at": "Oct 10, 2026 · 9:47 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HUQqAsZbEAAwZDT.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "NU",
+      "score_a": 87,
+      "score_b": 85,
+      "team_b": "UST",
+      "livestats_game_id": 20,
+      "stage": "r1"
+    },
+    {
+      "season": 89,
+      "post_id": "2107809053783339492",
+      "url": "https://x.com/ompongski/status/2107809053783339492",
+      "posted_at": "Oct 7, 2026 · 12:23 PM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HUBxDlTbQAAYyyc.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "DLSU",
+      "score_a": 83,
+      "score_b": 76,
+      "team_b": "ADMU",
+      "livestats_game_id": 19,
+      "stage": "r1"
+    },
+    {
+      "season": 89,
+      "post_id": "2107754239892308311",
+      "url": "https://x.com/ompongski/status/2107754239892308311",
+      "posted_at": "Oct 7, 2026 · 8:45 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HUA_Tr3akAAW2ui.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "NU",
+      "score_a": 85,
+      "score_b": 66,
+      "team_b": "ADU",
+      "livestats_game_id": 18,
+      "stage": "r1"
+    },
+    {
+      "season": 89,
+      "post_id": "2106713407227592752",
+      "url": "https://x.com/ompongski/status/2106713407227592752",
+      "posted_at": "Oct 4, 2026 · 11:49 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HTyMrBEbkAEgTPS.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "FEU",
+      "score_a": 90,
+      "score_b": 79,
+      "team_b": "UP",
+      "livestats_game_id": 17,
+      "stage": "r1"
+    },
+    {
+      "season": 89,
+      "post_id": "2106668957512212495",
+      "url": "https://x.com/ompongski/status/2106668957512212495",
+      "posted_at": "Oct 4, 2026 · 8:53 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HTxkO-ebIAAzAqt.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "DLSU",
+      "score_a": 112,
+      "score_b": 87,
+      "team_b": "UE",
+      "livestats_game_id": 16,
+      "stage": "r1"
+    },
+    {
+      "season": 89,
+      "post_id": "2106356328302305294",
+      "url": "https://x.com/ompongski/status/2106356328302305294",
+      "posted_at": "Oct 3, 2026 · 12:10 PM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HTtH6duacAEoheA.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "ADMU",
+      "score_a": 87,
+      "score_b": 76,
+      "team_b": "NU",
+      "livestats_game_id": 15,
+      "stage": "r1"
+    },
+    {
+      "season": 89,
+      "post_id": "2106337116271849877",
+      "url": "https://x.com/ompongski/status/2106337116271849877",
+      "posted_at": "Oct 3, 2026 · 10:54 AM UTC",
+      "media": [],
+      "kind": "stats_post"
+    },
+    {
+      "season": 89,
+      "post_id": "2106336864886227190",
+      "url": "https://x.com/ompongski/status/2106336864886227190",
+      "posted_at": "Oct 3, 2026 · 10:53 AM UTC",
+      "media": [],
+      "kind": "stats_post"
+    },
+    {
+      "season": 89,
+      "post_id": "2106313035153625560",
+      "url": "https://x.com/ompongski/status/2106313035153625560",
+      "posted_at": "Oct 3, 2026 · 9:18 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HTsgibFbMAAHADp.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "ADU",
+      "score_a": 85,
+      "score_b": 57,
+      "team_b": "UST",
+      "livestats_game_id": 14,
+      "stage": "r1"
+    },
+    {
+      "season": 89,
+      "post_id": "2105260284931916040",
+      "url": "https://x.com/ompongski/status/2105260284931916040",
+      "posted_at": "Sep 30, 2026 · 11:35 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HTdjESabgAAlVhe.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "FEU",
+      "score_a": 90,
+      "score_b": 78,
+      "team_b": "DLSU",
+      "livestats_game_id": 12,
+      "stage": "r1"
+    },
+    {
+      "season": 89,
+      "post_id": "2105224997824532678",
+      "url": "https://x.com/ompongski/status/2105224997824532678",
+      "posted_at": "Sep 30, 2026 · 9:15 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HTdC-AfaYAAYJBr.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "UST",
+      "score_a": 98,
+      "score_b": 87,
+      "team_b": "UE",
+      "livestats_game_id": 13,
+      "stage": "r1"
+    },
+    {
+      "season": 89,
+      "post_id": "2103818892678512991",
+      "url": "https://x.com/ompongski/status/2103818892678512991",
+      "posted_at": "Sep 26, 2026 · 12:08 PM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HTJEFsdaIAAFNU6.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "NU",
+      "score_a": 72,
+      "score_b": 64,
+      "team_b": "UP",
+      "livestats_game_id": 10,
+      "stage": "r1"
+    },
+    {
+      "season": 89,
+      "post_id": "2103770555052875970",
+      "url": "https://x.com/ompongski/status/2103770555052875970",
+      "posted_at": "Sep 26, 2026 · 8:56 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HTIYKfraEAAGmnb.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "FEU",
+      "score_a": 93,
+      "score_b": 70,
+      "team_b": "UE",
+      "livestats_game_id": 9,
+      "stage": "r1"
+    },
+    {
+      "season": 89,
+      "post_id": "2103730997007450500",
+      "url": "https://x.com/ompongski/status/2103730997007450500",
+      "posted_at": "Sep 26, 2026 · 6:18 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HTH0LjIbUAAAcxS.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "ADMU",
+      "score_a": 73,
+      "score_b": 68,
+      "team_b": "ADU",
+      "livestats_game_id": 8,
+      "stage": "r1"
+    },
+    {
+      "season": 89,
+      "post_id": "2101282501755093326",
+      "url": "https://x.com/ompongski/status/2101282501755093326",
+      "posted_at": "Sep 19, 2026 · 12:09 PM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HSlBSzkbEAAjYAy.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "UP",
+      "score_a": 94,
+      "score_b": 75,
+      "team_b": "ADMU",
+      "livestats_game_id": 7,
+      "stage": "r1"
+    },
+    {
+      "season": 89,
+      "post_id": "2101235118224662953",
+      "url": "https://x.com/ompongski/status/2101235118224662953",
+      "posted_at": "Sep 19, 2026 · 9:01 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HSkV360bgAA8gak.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "NU",
+      "score_a": 76,
+      "score_b": 56,
+      "team_b": "UE",
+      "livestats_game_id": 6,
+      "stage": "r1"
+    },
+    {
+      "season": 89,
+      "post_id": "2100201118542467239",
+      "url": "https://x.com/ompongski/status/2100201118542467239",
+      "posted_at": "Sep 16, 2026 · 12:32 PM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HSVpx9xa0AETe2U.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "UST",
+      "score_a": 80,
+      "score_b": 75,
+      "team_b": "DLSU",
+      "livestats_game_id": 5,
+      "stage": "r1"
+    },
+    {
+      "season": 89,
+      "post_id": "2100160154000052678",
+      "url": "https://x.com/ompongski/status/2100160154000052678",
+      "posted_at": "Sep 16, 2026 · 9:49 AM UTC",
+      "media": [
+        "https://pbs.twimg.com/media/HSVEf5RbEAA3IRX.jpg"
+      ],
+      "kind": "game_result",
+      "team_a": "ADMU",
+      "score_a": 101,
+      "score_b": 74,
+      "team_b": "UE",
+      "livestats_game_id": 4,
+      "stage": "r1"
+    }
+  ]
+}

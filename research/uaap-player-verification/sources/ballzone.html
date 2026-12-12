@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>BallZone — Live Stats for Philippine Basketball &amp; Football</title>
+<meta name="description" content="BallZone brings live box scores, standings, stat leaders and instant highlights to Philippine leagues and teams." />
+<link rel="icon" href="/assets/favicon.png" type="image/png" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<style>
+  body{ padding:0; }
+  .wrap{ max-width:1120px; margin:0 auto; padding:0 24px; }
+
+  /* Site header */
+  .site-header{ position:sticky; top:0; z-index:40; background:rgba(14,19,25,0.92); backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line); }
+  .site-header .wrap{ display:flex; align-items:center; justify-content:space-between; gap:16px; padding:12px 24px; }
+  .logo-link{ display:flex; align-items:center; gap:10px; text-decoration:none; }
+  .logo-link img{ height:38px; width:auto; display:block; }
+  .site-nav{ display:flex; align-items:center; gap:4px; flex-wrap:wrap; }
+  .site-nav a{ color:var(--ink-dim); text-decoration:none; font-size:13.5px; font-weight:600; padding:8px 12px; border-radius:8px; }
+  .site-nav a:hover{ color:var(--ink); background:var(--surface); }
+  .site-nav a.active{ color:var(--ink); background:var(--surface-2); }
+  .nav-cta{ background:var(--orange) !important; color:#0E1319 !important; }
+  .burger{ display:none; background:none; border:1px solid var(--line); color:var(--ink); border-radius:8px; padding:8px 11px; font-size:15px; }
+
+  /* Search: the fastest route from a name to a profile */
+  .navsearch{ position:relative; margin-left:auto; min-width:0; }
+  .navsearch input{ background:var(--surface-2); border:1px solid var(--line); color:var(--ink);
+    border-radius:999px; padding:8px 14px; font-size:13px; width:230px; max-width:42vw; font-family:inherit; }
+  .navsearch input::placeholder{ color:var(--ink-dim); }
+  .navsearch input:focus{ outline:2px solid var(--orange); outline-offset:1px; }
+  .navsearch-results{ position:absolute; top:calc(100% + 6px); right:0; width:320px; max-width:84vw; z-index:40;
+    background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:6px; max-height:60vh; overflow-y:auto; }
+  .nsr{ display:flex; align-items:center; gap:10px; padding:8px 10px; border-radius:8px; text-decoration:none; color:inherit; }
+  .nsr:hover{ background:var(--surface-2); }
+  .nsr .nm{ font-weight:600; font-size:13px; }
+  .nsr .mt{ font-size:11.5px; color:var(--ink-dim); }
+  .nsr .no{ font-family:'Bebas Neue',sans-serif; font-size:17px; color:var(--orange); min-width:28px; }
+  .nsr-empty{ padding:10px; font-size:12.5px; color:var(--ink-dim); }
+
+  /* Player directory */
+  .dir-controls{ display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin-top:6px; }
+  .dir-controls input{ flex:1 1 260px; min-width:0; background:var(--surface-2); border:1px solid var(--line);
+    color:var(--ink); border-radius:10px; padding:11px 14px; font-size:14px; font-family:inherit; }
+  .dir-filters{ display:flex; gap:6px; flex-wrap:wrap; }
+  .dir-chip{ background:var(--surface-2); border:1px solid var(--line); color:var(--ink-dim); border-radius:999px;
+    padding:8px 14px; font-size:12.5px; font-weight:600; cursor:pointer; font-family:inherit; }
+  .dir-chip:hover{ color:var(--ink); }
+  .dir-chip.active{ background:var(--orange); border-color:var(--orange); color:#0E1319; }
+  .dir-row{ display:flex; align-items:center; gap:14px; padding:13px 15px; background:var(--surface);
+    border:1px solid var(--line); border-radius:12px; margin-bottom:8px; text-decoration:none; color:inherit; }
+  .dir-row:hover{ border-color:var(--orange); }
+  .dir-row .num{ font-family:'Bebas Neue',sans-serif; font-size:24px; color:var(--orange); min-width:38px; }
+  .dir-row .who{ flex:1 1 auto; min-width:0; }
+  .dir-row .who .n{ font-weight:600; font-size:15px; }
+  .dir-row .who .m{ font-size:12.5px; color:var(--ink-dim); }
+  .dir-row .tracked{ text-align:right; }
+  .dir-row .tracked .v{ font-family:'Bebas Neue',sans-serif; font-size:22px; }
+  .dir-row .tracked .l{ font-size:9.5px; text-transform:uppercase; letter-spacing:.07em; color:var(--ink-dim); }
+
+  /* Clips on a profile */
+  .clipgrid{ display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:10px; }
+  .clipcard{ background:var(--surface); border:1px solid var(--line); border-radius:12px; overflow:hidden;
+    text-decoration:none; color:inherit; display:block; }
+  .clipcard:hover{ border-color:var(--orange); }
+  .clipcard .thumb{ aspect-ratio:16/9; background-size:cover; background-position:center; position:relative; }
+  .clipcard .thumb span{ position:absolute; inset:0; display:flex; align-items:center; justify-content:center;
+    font-size:26px; color:#fff; text-shadow:0 2px 8px rgba(0,0,0,.6); }
+  .clipcard .meta{ padding:9px 11px; }
+  .clipcard .meta .t{ font-weight:600; font-size:13px; }
+  .clipcard .meta .s{ font-size:11.5px; color:var(--ink-dim); }
+
+  /* Hero */
+  .hero{ padding:56px 0 36px; display:grid; grid-template-columns:1.1fr 0.9fr; gap:32px; align-items:center; }
+  .hero h1{ font-size:40px; line-height:1.1; margin-bottom:14px; letter-spacing:-0.5px; }
+  .hero h1 span{ color:var(--orange); }
+  .hero p{ color:var(--ink-dim); font-size:15px; line-height:1.6; max-width:520px; }
+  .hero-actions{ display:flex; gap:10px; margin-top:22px; flex-wrap:wrap; }
+  .hero-art{ display:flex; justify-content:center; }
+  .hero-art img{ width:100%; max-width:330px; opacity:.95; }
+  .cards .empty-mini{ grid-column:1 / -1; text-align:left; padding:14px 2px; }
+  .player-head{ display:flex; align-items:center; gap:18px; padding:20px 24px; }
+  .ph-num{ font-family:'Bebas Neue'; font-size:46px; color:var(--orange); line-height:1; min-width:70px; text-align:center; }
+  .avg-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(92px,1fr)); gap:8px; }
+  .avg-box{ background:var(--surface-2); border:1px solid var(--line); border-radius:10px; padding:12px 10px; text-align:center; }
+  .avg-box .v{ font-family:'Bebas Neue'; font-size:26px; color:var(--ink); line-height:1; }
+  .avg-box .l{ font-size:9.5px; color:var(--ink-dim); text-transform:uppercase; letter-spacing:.07em; margin-top:4px; }
+  .avg-box.lead .v{ color:var(--orange); }
+  a.pl-link{ color:inherit; text-decoration:none; border-bottom:1px dotted var(--ink-dim); }
+  a.pl-link:hover{ color:var(--orange); border-bottom-color:var(--orange); }
+  .offerings{ display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:4px 0 38px; }
+  .offer{ background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:18px 20px; position:relative; }
+  .offer h3{ font-size:15px; margin:0 0 7px; color:var(--ink); }
+  .offer p{ font-size:12.5px; color:var(--ink-dim); line-height:1.6; margin:0; }
+  .offer.featured{ border-color:var(--orange); }
+  .offer .tag{ position:absolute; top:-9px; left:20px; background:var(--orange); color:#0E1319; font-size:9.5px;
+    font-weight:700; letter-spacing:.06em; text-transform:uppercase; padding:3px 8px; border-radius:20px; }
+  @media (max-width:860px){ .offerings{ grid-template-columns:1fr; } }
+
+  /* Sections */
+  section.block{ padding:14px 0 34px; }
+  .block-head{ display:flex; align-items:baseline; justify-content:space-between; gap:12px; margin-bottom:14px; }
+  .block-head h2{ font-size:19px; }
+  .block-head a{ font-size:12.5px; color:var(--ink-dim); text-decoration:underline; }
+  .cards{ display:grid; grid-template-columns:repeat(auto-fill, minmax(280px,1fr)); gap:12px; }
+
+  /* Result card */
+  .result{ background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:14px 16px; text-decoration:none;
+    color:inherit; display:block; transition:border-color .15s ease, transform .15s ease; }
+  .result:hover{ border-color:var(--orange); transform:translateY(-2px); }
+  .result .league{ font-size:10.5px; text-transform:uppercase; letter-spacing:.07em; color:var(--ink-dim); margin-bottom:10px;
+    display:flex; align-items:center; justify-content:space-between; gap:8px; }
+  .result .side{ display:flex; align-items:center; justify-content:space-between; gap:10px; padding:4px 0; font-size:14px; }
+  .result .side.win{ font-weight:700; }
+  .result .side .sc{ font-family:'Bebas Neue'; font-size:21px; }
+  .result .side.win .sc{ color:var(--orange); }
+  .result .foot{ font-size:11px; color:var(--ink-dim); margin-top:10px; border-top:1px solid var(--line); padding-top:8px;
+    display:flex; justify-content:space-between; gap:8px; }
+
+  /* League card */
+  .league-card{ background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:18px; text-decoration:none;
+    color:inherit; display:flex; flex-direction:column; gap:6px; transition:border-color .15s ease; }
+  .league-card:hover{ border-color:var(--orange); }
+  .league-card .nm{ font-size:16px; font-weight:700; }
+  .league-card .meta{ font-size:12px; color:var(--ink-dim); }
+  .sport-tag{ font-size:10px; text-transform:uppercase; letter-spacing:.06em; padding:3px 8px; border-radius:5px;
+    background:var(--orange-dim); color:var(--orange); align-self:flex-start; margin-top:4px; }
+
+  /* Console cards */
+  .console-grid{ display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .console-card{ background:var(--surface); border:1px solid var(--line); border-radius:14px; padding:24px; }
+  .console-card h3{ font-size:17px; margin-bottom:6px; }
+  .console-card p{ font-size:13px; color:var(--ink-dim); line-height:1.6; margin-bottom:14px; }
+  .console-card.featured-service{ border-color:var(--orange); position:relative; }
+  .svc-tag{ position:absolute; top:-10px; left:22px; background:var(--orange); color:#0E1319; font-size:10px;
+    font-weight:700; letter-spacing:.06em; text-transform:uppercase; padding:4px 10px; border-radius:20px; }
+  .console-card ul{ margin:0 0 16px 18px; font-size:12.5px; color:var(--ink-dim); line-height:1.8; }
+
+  /* Prose */
+  .prose{ max-width:760px; }
+  .prose h2{ font-size:22px; margin:26px 0 10px; }
+  .prose h3{ font-size:15px; margin:20px 0 6px; color:var(--orange); }
+  .prose p, .prose li{ font-size:14px; color:var(--ink-dim); line-height:1.75; }
+  .prose ul{ margin-left:18px; }
+  .contact-grid{ display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; margin-top:18px; }
+  .contact-card{ background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:16px; }
+  .contact-card .lbl{ font-size:10.5px; text-transform:uppercase; letter-spacing:.07em; color:var(--ink-dim); }
+  .contact-card a{ color:var(--ink); font-size:14px; font-weight:600; text-decoration:none; word-break:break-all; }
+  .contact-card a:hover{ color:var(--orange); }
+
+  footer.site-footer{ border-top:1px solid var(--line); margin-top:40px; padding:24px 0 40px; }
+  footer.site-footer .wrap{ display:flex; justify-content:space-between; gap:14px; flex-wrap:wrap; font-size:12px; color:var(--ink-dim); }
+  footer.site-footer img{ height:26px; opacity:.75; }
+
+  .live-dot{ display:inline-block; width:7px; height:7px; border-radius:50%; background:var(--orange); margin-right:5px; animation:pulse 1.4s infinite; }
+  @keyframes pulse{ 0%,100%{opacity:1} 50%{opacity:.25} }
+  .page{ display:none; }
+  .page.active{ display:block; }
+  .public-video{ width:100%; aspect-ratio:16/9; border:0; border-radius:10px; background:#000; }
+  .updated-note{ font-size:11px; color:var(--ink-dim); text-align:right; margin-top:6px; }
+
+  @media (max-width:860px){
+    .hero{ grid-template-columns:1fr; padding:30px 0 20px; }
+    .hero h1{ font-size:30px; }
+    .hero-art{ display:none; }
+    .console-grid{ grid-template-columns:1fr; }
+    .site-nav{ display:none; position:absolute; top:62px; right:16px; left:16px; flex-direction:column; align-items:stretch;
+      background:var(--surface); border:1px solid var(--line); border-radius:12px; padding:8px; }
+    .site-nav.open{ display:flex; }
+    .burger{ display:block; }
+  }
+  /* Advanced stats cards */
+  .adv-card{ background:var(--surface-2); border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin:12px 0; }
+  .adv-title{ font-size:9.5px; text-transform:uppercase; letter-spacing:.09em; color:var(--ink-dim); margin:2px 0 8px; font-weight:700; }
+  .adv-title + .adv-row + .adv-title{ margin-top:14px; }
+  .adv-row{ display:grid; grid-template-columns:repeat(auto-fit, minmax(72px, 1fr)); gap:8px; }
+  .adv-cell{ background:var(--surface); border:1px solid var(--line); border-radius:9px; padding:9px 6px; text-align:center; }
+  .adv-v{ font-family:'Bebas Neue', sans-serif; font-size:21px; line-height:1; color:var(--ink); }
+  .adv-l{ font-size:9px; text-transform:uppercase; letter-spacing:.06em; color:var(--ink-dim); margin-top:4px; }
+  .adv-note{ font-size:11px; color:var(--ink-dim); margin-top:10px; line-height:1.5; }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo-link" href="/"><img src="/assets/logo-light.png" alt="BallZone" /></a>
+    <button class="burger" onclick="document.getElementById('nav').classList.toggle('open')">☰</button>
+    <nav class="site-nav" id="nav">
+      <a href="/" data-nav="home">Home</a>
+      <a href="/leagues" data-nav="leagues">Leagues</a>
+      <a href="/players" data-nav="players">Players</a>
+      <a href="/about" data-nav="about">About Us</a>
+      <a href="/contact" data-nav="contact">Contact Us</a>
+      <a href="/console" data-nav="console" class="nav-cta">Enter BZ Console</a>
+    </nav>
+    <div class="navsearch">
+      <input id="navSearch" type="search" placeholder="Search players, teams, leagues" autocomplete="off"
+             aria-label="Search players, teams and leagues" />
+      <div class="navsearch-results" id="navResults" hidden></div>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <!-- HOME -->
+  <div class="page active" id="pg-home">
+    <div class="hero">
+      <div>
+        <h1>Providing <span>verified, evidence-backed</span> stats and performance data analytics to Philippine basketball and football players, teams and leagues.</h1>
+        <p>Every number opens the video behind it, so a coach, a scout or a parent can check it rather than take your word for it.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="/leagues">Browse leagues</a>
+          <a class="btn ghost" href="/console">Enter BZ Console</a>
+        </div>
+      </div>
+      <div class="hero-art"><img src="/assets/logo-light.png" alt="" /></div>
+    </div>
+
+    <div class="offerings">
+      <div class="offer featured">
+        <span class="tag">For players</span>
+        <h3>A record a scout can check</h3>
+        <p>Your season, tracked match by match, on one public link you can send to a coach, a scout or a university. Every number opens the video behind it, so nobody has to take your word for it.</p>
+      </div>
+      <div class="offer">
+        <h3>For teams</h3>
+        <p>Your own games and training sessions, with per-player stats, possession and passing, season trends and a full match report. Private to your staff.</p>
+      </div>
+      <div class="offer">
+        <h3>For leagues</h3>
+        <p>Standings, results, stat leaders and award races, updating while the game is still being played, on a page anyone can follow.</p>
+      </div>
+    </div>
+    <p class="sub" style="margin:-28px 0 38px;">Tagged by our own taggers, or by you — most customers have us do it, so nobody on your side
+      watches a game twice.</p>
+
+    <section class="block" id="liveBlock" style="display:none;">
+      <div class="block-head"><h2><span class="live-dot"></span>Live now</h2></div>
+      <div class="cards" id="liveCards"></div>
+    </section>
+
+    <section class="block">
+      <div class="block-head"><h2>Recent results</h2><a href="/leagues">All leagues →</a></div>
+      <div class="cards" id="recentCards"></div>
+    </section>
+
+    <section class="block">
+      <div class="block-head"><h2>Featured leagues</h2><a href="/leagues">See all →</a></div>
+      <div class="cards" id="featuredCards"></div>
+    </section>
+
+    <section class="block" id="upcomingBlock" style="display:none;">
+      <div class="block-head"><h2>Upcoming fixtures</h2></div>
+      <div class="cards" id="upcomingCards"></div>
+    </section>
+  </div>
+
+  <!-- LEAGUES -->
+  <div class="page" id="pg-leagues">
+    <section class="block">
+      <div class="block-head" style="margin-top:26px;"><h2>Leagues</h2></div>
+      <div class="cards" id="allLeagues"></div>
+    </section>
+  </div>
+
+  <!-- PLAYERS -->
+  <div class="page" id="pg-players">
+    <section class="block">
+      <div class="block-head" style="margin-top:26px;">
+        <h2>Players</h2>
+        <span class="sub" id="dirCount"></span>
+      </div>
+      <div class="dir-controls">
+        <input id="dirSearch" type="search" placeholder="Search by player, team or competition" autocomplete="off"
+               aria-label="Search players" />
+        <div class="dir-filters">
+          <button class="dir-chip active" data-sport="">All sports</button>
+          <button class="dir-chip" data-sport="football">Football</button>
+          <button class="dir-chip" data-sport="basketball">Basketball</button>
+        </div>
+      </div>
+      <p class="sub" style="margin:10px 0 16px;">Ordered by games tracked, so the players with the most
+        behind them come first.</p>
+      <div id="dirList"></div>
+    </section>
+  </div>
+
+  <!-- ABOUT -->
+  <div class="page" id="pg-about">
+    <section class="block prose" style="padding-top:30px;">
+      <h1 style="font-size:28px;">About BallZone</h1>
+      <p id="aboutIntro"></p>
+      <h2>Our mission</h2>
+      <p id="aboutMission"></p>
+      <h2>Our vision</h2>
+      <p id="aboutVision"></p>
+      <h2>What we do</h2>
+      <ul id="aboutWhat"></ul>
+      <h2 id="verification">How we verify stats</h2>
+      <p>Every set of numbers on BallZone carries a badge saying how it got here. We would rather tell you a figure is weak than let you assume it is strong.</p>
+      <div id="aboutVerification"></div>
+      <p id="aboutVerificationNote"></p>
+    </section>
+  </div>
+
+  <!-- CONTACT -->
+  <div class="page" id="pg-contact">
+    <section class="block prose" style="padding-top:30px;">
+      <h1 style="font-size:28px;">Contact us</h1>
+      <p>Interested in BallZone for your league or team, or want a demo? Get in touch.</p>
+      <div class="contact-grid" id="contactCards"></div>
+      <h2>For leagues and teams</h2>
+      <p>Tell us your sport, how many teams you have, and when your season starts, and we'll set up your account.</p>
+    </section>
+  </div>
+
+  <!-- CONSOLE ENTRY -->
+  <div class="page" id="pg-console">
+    <section class="block" style="padding-top:30px;">
+      <div class="prose" style="margin-bottom:18px;">
+        <h1 style="font-size:28px;">Enter the BZ Console</h1>
+        <p>Two consoles, depending on who you are. Both need a login from BallZone.</p>
+      </div>
+      <div class="console-grid" style="margin-bottom:16px;">
+        <div class="console-card">
+          <h3>League Console</h3>
+          <p>For league officials and organisers running a competition.</p>
+          <ul>
+            <li>Teams, coaches and season rosters</li>
+            <li>Fixtures, lineups and live tagging</li>
+            <li>Standings, leaders, MVP and award races</li>
+          </ul>
+          <a class="btn primary" href="/admin.html">Open League Console →</a>
+        </div>
+        <div class="console-card">
+          <h3>Team Console</h3>
+          <p>For coaches and team staff tracking their own games and training.</p>
+          <ul>
+            <li>Private roster, opponents and sessions</li>
+            <li>Game, scrimmage and training tagging</li>
+            <li>Season stats, shooting splits and clips</li>
+          </ul>
+          <a class="btn primary" href="/team.html">Open Team Console →</a>
+        </div>
+      </div>
+      <div class="console-card featured-service">
+        <span class="svc-tag">Managed service</span>
+        <h3>Don't want to tag it yourself?</h3>
+        <p>Our taggers work from your footage and deliver the finished box score, match report and clips. Priced per match, so you only pay for the games that matter — a full league season, a cup run, or a single rivalry match.</p>
+        <ul>
+          <li>You send the footage; we do the rest</li>
+          <li>Same live pages your fans and players see</li>
+          <li>Per-match pricing, no long commitment</li>
+        </ul>
+        <a class="btn primary" href="/contact">Ask about managed tagging →</a>
+      </div>
+      <p class="sub" style="margin-top:16px;">Don't have a login yet? <a href="/contact" style="text-decoration:underline;">Contact us</a> and we'll get you set up.</p>
+    </section>
+  </div>
+
+  <!-- LEAGUE DETAIL -->
+  <div class="page" id="pg-league">
+    <div class="panel" style="padding:18px 22px; margin-top:24px;">
+      <h2 id="pubLeagueName">League</h2>
+      <p class="sub" id="pubLeagueSport" style="margin-bottom:0;"></p>
+    </div>
+    <div class="panel">
+      <div class="tabs scroll" id="pubLeagueTabs"></div>
+      <div id="pubLeagueContent"><div class="empty-mini">Loading…</div></div>
+    </div>
+  </div>
+
+  <!-- PLAYER PROFILE -->
+  <div class="page" id="pg-player">
+    <div class="panel player-head">
+      <div class="ph-num" id="plNum">#0</div>
+      <div>
+        <h2 id="plName" style="margin-bottom:4px;">Player</h2>
+        <p class="sub" id="plMeta" style="margin:0;"></p>
+      </div>
+    </div>
+    <!-- Filled by upsell.js on a league profile nobody is tracking yet. Stays empty
+         for a tracked player, and for a player with no finished games. -->
+    <div id="plUpsell"></div>
+    <div class="panel">
+      <div class="section-label">Season averages</div>
+      <div class="avg-grid" id="plAverages"></div>
+      <div id="plAdvanced"></div>
+      <div class="section-label" style="margin-top:20px;">Totals</div>
+      <div id="plTotals"></div>
+    </div>
+    <div class="panel" id="plClips" hidden></div>
+    <div class="panel">
+      <div class="section-label">Game by game</div>
+      <div id="plGames"></div>
+    </div>
+  </div>
+
+  <!-- GAME DETAIL -->
+  <div class="page" id="pg-game">
+    <div class="scoreboard" style="margin-top:24px;">
+      <div class="team-block home">
+        <div class="team-dot home"></div>
+        <div><div class="team-name-static" id="pgHomeName">Home</div></div>
+        <div class="team-score home num" id="pgHomeScore">0</div>
+      </div>
+      <div class="vs-divider" style="text-align:center;">
+        <div id="pgStatus" class="badge">Scheduled</div>
+        <div id="pgMeta" style="font-size:11px; margin-top:6px;"></div>
+      </div>
+      <div class="team-block away">
+        <div class="team-dot away"></div>
+        <div><div class="team-name-static" id="pgAwayName">Away</div></div>
+        <div class="team-score away num" id="pgAwayScore">0</div>
+      </div>
+    </div>
+
+    <div class="main-grid">
+      <div>
+        <div class="panel" id="pgVideoPanel" style="display:none;">
+          <iframe id="pgVideo" class="public-video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>
+        </div>
+        <div class="panel">
+          <div class="section-label">Live activity</div>
+          <div id="pgActivity"><div class="empty-mini">No events yet.</div></div>
+        </div>
+      </div>
+      <div class="panel">
+        <div class="tabs">
+          <button class="active" data-pg-tab="box" onclick="switchGameTab('box')">Box score</button>
+          <button data-pg-tab="report" onclick="switchGameTab('report')">Match report</button>
+          <button data-pg-tab="hl" onclick="switchGameTab('hl')">Highlights</button>
+        </div>
+        <div id="pgBox"></div>
+        <div id="pgReport" style="display:none;"></div>
+        <div id="pgHighlights" style="display:none;"></div>
+        <div class="updated-note" id="pgUpdated"></div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <img src="/assets/logo-light.png" alt="BallZone" />
+    <div id="footerNote"></div>
+  </div>
+</footer>
+
+<div class="toast" id="toast"></div>
+
+<script src="/config.js"></script>
+<script src="/tablesort.js"></script>
+<script src="/public.js"></script>
+<script src="/upsell.js"></script>
+</body>
+</html>

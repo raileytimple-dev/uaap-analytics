@@ -1,0 +1,49 @@
+{
+  "ncaa100j": {
+    "CSB|I. Tud": {"full_name": "Ivan Tud", "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=6"},
+    "AU|J. Pascual": {"full_name": "Jeremy Pascual", "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=5"},
+    "CSB|M. Osis": {"full_name": "Migz Osis", "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=29"},
+    "SSCR|J. Apostol": {"full_name": "Jozef Sigfrid Apostol", "source": "https://en.wikipedia.org/wiki/UE_Red_Warriors_basketball#Current_roster"},
+    "SSCR|A. Hadji Casan": {"full_name": "Alinor Hadji Casan", "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=12"},
+    "EAC|E. Castillo": {"full_name": "EJ Castillo", "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=13"},
+    "EAC|E. Castillo (#10)": {"full_name": "Eyo Castillo", "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=13"}
+  },
+  "ncaa100m": {
+    "EAC|G. Quinal": {"full_name": "Nico Quinal", "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"},
+    "EAC|K. Jacob": {"full_name": "Mac Chester Jacob", "source": "https://qa.philstar.com/sports/2024/05/24/2357582/stags-trample-altas-lead-ncaa-3x3-pool-b"},
+    "LPU|D. Culanay": {"full_name": "JD Culanay", "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"},
+    "MU|M. Cuenco": {"full_name": "Marc Cyrus Cuenco", "source": "https://peoplestaliba.com/mapua-tinanghal-na-aubc-champion/"},
+    "SBU|D. Celzo": {"full_name": "Joe Celzo", "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"},
+    "SBU|J. Royo": {"full_name": "AJ Royo", "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"},
+    "SSCR|R. Gabat": {"full_name": "Ralph Gabat", "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"},
+    "UPHSD|J. Manuel": {"full_name": "Axl Jon Manuel", "source": "https://qa.philstar.com/sports/2024/08/30/2381552/altas-raring-pull-surprises"},
+    "SBU|B. Lina": {"full_name": "John Bismarck Lina", "source": "https://basketball.realgm.com/player/John-Bismarck-Lina/Summary/151475"},
+    "CSB|J. Eusebio": {"full_name": "Anton Eusebio", "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"},
+    "SBU|RC Calimag": {"full_name": "Recaredo Christian Calimag", "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=15"},
+    "SBU|Richi Calimag": {"full_name": "Recaredo Calimag Jr.", "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=73"}
+  },
+  "ncaa101j": {
+    "UPHSD|C. Ferrer": {"full_name": "Cristito Ferrer", "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=7"},
+    "JRU|R. Quilban": {"full_name": "Rhoko Quilban", "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=55"}
+  },
+  "ncaa101m": {
+    "CSJL|J. Baliling": {"full_name": "Jovel Baliling", "source": "https://en.wikipedia.org/wiki/NCAA_Season_101_basketball_tournaments#Squads"},
+    "JRU|J. Canoza": {"full_name": "John Canoza", "source": "https://en.wikipedia.org/wiki/NCAA_Season_101_basketball_tournaments#Squads"},
+    "MU|M. Nitura": {"full_name": "Marcus Cyrus Nitura", "source": "https://www.pna.gov.ph/articles/1265157"},
+    "SBU|B. Lina": {"full_name": "John Bismarck Lina", "source": "https://basketball.realgm.com/player/John-Bismarck-Lina/Summary/151475"},
+    "SBU|RC Calimag": {"full_name": "Recaredo Christian Calimag", "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=15"},
+    "CSJL|P. Rosillo": {"full_name": "Peter Rosillo", "source": "https://tiebreakertimes.com.ph/tbt/peter-rosillo-transfers-from-mapua-to-letran/293867"},
+    "SSCR|T. Felebrico": {"full_name": "Tristan Felebrico", "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"}
+  },
+  "ncaa102m": {
+    "SBU|A. Torculas": {"full_name": "Aldous Torculas", "source": "https://thebedan.com/2025/03/08/from-maroon-to-red-uaap-champion-aldous-torculas-commits-to-san-beda/"},
+    "CSJL|C. Gammad": {"full_name": "Chad Gammad", "source": "https://www.philstar.com/about-us/sports/2026/11/26/2572824/bombers-sweep-knights-book-long-awaited-ncaa-finals-return"},
+    "CSJL|J. Estrada": {"full_name": "Jimboy Estrada", "source": "https://en.wikipedia.org/wiki/NCAA_Season_102_basketball_tournaments#Squads"},
+    "AU|T. Ongotan": {"full_name": "T-Mc Ongotan", "source": "https://en.wikipedia.org/wiki/NCAA_Season_102_basketball_tournaments#Squads"},
+    "CSJL|C. Dy": {"full_name": "Chris John Dy", "source": "https://en.wikipedia.org/wiki/NCAA_Season_102_basketball_tournaments#Squads"},
+    "MU|M. Nitura": {"full_name": "Marcus Cyrus Nitura", "source": "https://www.pna.gov.ph/articles/1265157"},
+    "SBU|J. Lina": {"full_name": "John Bismarck Lina", "source": "https://basketball.realgm.com/player/John-Bismarck-Lina/Summary/151475"},
+    "SBU|RC Calimag": {"full_name": "Recaredo Christian Calimag", "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=15"},
+    "SBU|Richi Calimag": {"full_name": "Recaredo Calimag Jr.", "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=73"}
+  }
+}

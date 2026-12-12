@@ -692,6 +692,20 @@ a.bk-lost:hover { opacity: .85; }
   background: linear-gradient(135deg, #fde68a, #f59e0b); color: #78350f;
 }
 .award-head h3 { margin: 0; font-size: 15px; }
+.award-title-link { color: inherit; text-decoration: underline; text-decoration-color: var(--line); }
+.award-title-link:hover { color: var(--accent); text-decoration-color: currentColor; }
+.award-history-entry { margin: 20px 0; }
+.award-history-nav { margin: 12px 0 20px; }
+.award-history-player {
+  position: relative; isolation: isolate; overflow: hidden; display: flex; align-items: center; gap: 12px;
+  min-width: 190px; min-height: 80px; padding: 12px; border: 1px solid var(--line); border-top: 2px solid var(--team-highlight);
+  border-radius: 10px; background: linear-gradient(135deg, var(--card) 30%, var(--team-tint)); color: var(--team-ink);
+}
+.award-history-player > .team-logo { width: 36px; height: 36px; object-fit: contain; flex: none; }
+.award-history-player > span { position: relative; }
+.award-history-player strong, .award-history-player small { display: block; }
+.award-history-player small { color: var(--muted); margin-top: 3px; font-size: 11px; }
+.award-history-watermark { position: absolute; z-index: -1; width: 95px; height: 95px; right: -8px; bottom: -15px; object-fit: contain; opacity: .14; }
 .award-head span { color: var(--muted); font-size: 12px; }
 .award-watermark {
   position: absolute; z-index: -1; right: -14px; bottom: -10px; width: 130px; height: 130px;
@@ -737,6 +751,17 @@ tbody tr.row-award { --row-surface: #fff8e6; }
 tbody tr.row-award:hover { --row-surface: #fdf0cc; }
 tbody tr.row-award > td:first-child { box-shadow: inset 3px 0 0 #f59e0b; }
 .badge-rookie { background: #e0f2fe; color: #075985; }
+.badge-freshman { background: #ede9fe; color: #5b21b6; }
+.opponent-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0; }
+.opponent-tabs .chip-link { display: inline-flex; align-items: center; gap: 6px; font: inherit; cursor: pointer; }
+.opponent-tabs .team-logo { width: 24px; height: 24px; object-fit: contain; }
+.opponent-tabs button[aria-pressed="true"] { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
+.opponent-filters label { display: inline-flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.opponent-season-button { padding: 4px 0; border: 0; background: transparent; color: var(--accent); font: inherit; cursor: pointer; text-align: left; }
+.opponent-season-button:hover { text-decoration: underline; }
+.opponent-season-button[aria-pressed="true"] { font-weight: 800; }
+tbody tr.row-opponent-selected { --row-surface: var(--accent-soft); }
+#player-opponent-stats h3 { margin-top: 24px; }
 .coach-badge { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; }
 .coach-badge .icon { width: 13px; height: 13px; opacity: 1; margin: 0; align-self: center; }
 .coach-badge-gold { background: #fef3c7; color: #854d0e; }
@@ -877,12 +902,6 @@ div.award-player:hover { box-shadow: none; transform: none; }
 /* ---------- NCAA ---------- */
 .official-lists { display: grid; gap: 16px; margin-top: 16px; }
 .official-lists .award-mythical { padding-bottom: 16px; }
-.award-grid-2 { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); }
-.award-grid-2 .award-mythical { grid-column: auto; }
-.award-watch { margin: 8px 0; }
-.award-watch > summary { cursor: pointer; }
-.award-watch .table-wrap { margin-top: 12px; }
-@media (max-width: 960px) { .award-grid-2 { grid-template-columns: 1fr; } }
 .bk-pending { color: var(--muted); font-size: 12px; padding: 6px 10px; }
 .bk-live { display: inline-block; margin-left: 6px; padding: 0 6px; border-radius: 4px; background: #fef3c7; color: #92400e; font-size: 10px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; }
 .bracket-rounds { grid-template-columns: repeat(var(--bk-cols), minmax(220px, 1fr)); }

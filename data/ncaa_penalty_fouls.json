@@ -1,0 +1,2593 @@
+{
+  "ncaa100j": {
+    "source_base": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors",
+    "missing_cache": [],
+    "penalties": [
+      {
+        "id": "MU|C. Rodriguez",
+        "game_id": 4,
+        "count": 1
+      },
+      {
+        "id": "MU|F. Reyes",
+        "game_id": 4,
+        "count": 1
+      },
+      {
+        "id": "CSB|G. Quines",
+        "game_id": 6,
+        "count": 1
+      },
+      {
+        "id": "SSCR|B. Marasigan",
+        "game_id": 6,
+        "count": 1
+      },
+      {
+        "id": "CSJL|D. Padilla",
+        "game_id": 9,
+        "count": 1
+      },
+      {
+        "id": "CSJL|B. Reyes",
+        "game_id": 9,
+        "count": 1
+      },
+      {
+        "id": "MU|D. Miranda",
+        "game_id": 9,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|R. Baldoria",
+        "game_id": 10,
+        "count": 1
+      },
+      {
+        "id": "CSB|A. Podador",
+        "game_id": 10,
+        "count": 1
+      },
+      {
+        "id": "MU|C. Rodriguez",
+        "game_id": 14,
+        "count": 1
+      },
+      {
+        "id": "JRU|A. Lacusong",
+        "game_id": 15,
+        "count": 1
+      },
+      {
+        "id": "EAC|I. Cuajao",
+        "game_id": 20,
+        "count": 1
+      },
+      {
+        "id": "EAC|K. Coronel",
+        "game_id": 20,
+        "count": 1
+      },
+      {
+        "id": "CSB|G. Quines",
+        "game_id": 21,
+        "count": 1
+      },
+      {
+        "id": "CSJL|J. Cargo",
+        "game_id": 21,
+        "count": 1
+      },
+      {
+        "id": "CSJL|D. Padilla",
+        "game_id": 21,
+        "count": 1
+      },
+      {
+        "id": "CSJL|Q. Magcale",
+        "game_id": 21,
+        "count": 1
+      },
+      {
+        "id": "AU|A. Mendoza",
+        "game_id": 22,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|A. Borja",
+        "game_id": 22,
+        "count": 1
+      },
+      {
+        "id": "CSB|C. Abad",
+        "game_id": 24,
+        "count": 1
+      },
+      {
+        "id": "AU|L. Pillas",
+        "game_id": 29,
+        "count": 1
+      },
+      {
+        "id": "AU|A. Manansala",
+        "game_id": 29,
+        "count": 1
+      },
+      {
+        "id": "CSB|G. Quines",
+        "game_id": 29,
+        "count": 1
+      },
+      {
+        "id": "CSJL|D. Padilla",
+        "game_id": 31,
+        "count": 1
+      },
+      {
+        "id": "MU|D. Miranda",
+        "game_id": 32,
+        "count": 1
+      },
+      {
+        "id": "SBU|R. Medroso",
+        "game_id": 33,
+        "count": 1
+      },
+      {
+        "id": "AU|J. Ladica",
+        "game_id": 33,
+        "count": 1
+      },
+      {
+        "id": "SBU|B. Reroma",
+        "game_id": 33,
+        "count": 1
+      },
+      {
+        "id": "SSCR|S. Penaverde",
+        "game_id": 34,
+        "count": 1
+      },
+      {
+        "id": "CSJL|D. Padilla",
+        "game_id": 34,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|J. Pagulayan",
+        "game_id": 35,
+        "count": 1
+      },
+      {
+        "id": "CSB|G. Quines",
+        "game_id": 42,
+        "count": 1
+      },
+      {
+        "id": "JRU|C. Satparam",
+        "game_id": 42,
+        "count": 1
+      },
+      {
+        "id": "MU|S. Salvador",
+        "game_id": 43,
+        "count": 1
+      },
+      {
+        "id": "CSB|G. Quines",
+        "game_id": 45,
+        "count": 2
+      },
+      {
+        "id": "UPHSD|A. Borja",
+        "game_id": 47,
+        "count": 1
+      },
+      {
+        "id": "CSJL|D. Padilla",
+        "game_id": 47,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|I. Callangan",
+        "game_id": 48,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|L. Nitura",
+        "game_id": 48,
+        "count": 1
+      },
+      {
+        "id": "CSJL|T. Cruz",
+        "game_id": 49,
+        "count": 1
+      },
+      {
+        "id": "CSJL|A. Alforque",
+        "game_id": 49,
+        "count": 1
+      },
+      {
+        "id": "CSB|G. Gomez",
+        "game_id": 50,
+        "count": 1
+      },
+      {
+        "id": "CSB|G. Quines",
+        "game_id": 51,
+        "count": 1
+      },
+      {
+        "id": "SBU|R. Medroso",
+        "game_id": 52,
+        "count": 1
+      },
+      {
+        "id": "CSB|M. Osis",
+        "game_id": 55,
+        "count": 2
+      },
+      {
+        "id": "UPHSD|I. Callangan",
+        "game_id": 55,
+        "count": 1
+      },
+      {
+        "id": "CSB|D. Ortega",
+        "game_id": 55,
+        "count": 1
+      }
+    ],
+    "missing_play_by_play": []
+  },
+  "ncaa100m": {
+    "source_base": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-men-s",
+    "missing_cache": [],
+    "penalties": [],
+    "missing_play_by_play": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94
+    ]
+  },
+  "ncaa101j": {
+    "source_base": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors",
+    "missing_cache": [],
+    "penalties": [
+      {
+        "id": "MU|J. Gemao",
+        "game_id": 1,
+        "count": 1
+      },
+      {
+        "id": "MU|F. Reyes",
+        "game_id": 1,
+        "count": 1
+      },
+      {
+        "id": "LPU|L. Pelayo",
+        "game_id": 1,
+        "count": 1
+      },
+      {
+        "id": "MU|J. Palis",
+        "game_id": 1,
+        "count": 1
+      },
+      {
+        "id": "SBU|J. Wagan",
+        "game_id": 2,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|H. Llupar",
+        "game_id": 3,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|L. Dulanas",
+        "game_id": 3,
+        "count": 1
+      },
+      {
+        "id": "SSCR|A. Aninipot",
+        "game_id": 3,
+        "count": 1
+      },
+      {
+        "id": "SSCR|K. Gaviola",
+        "game_id": 3,
+        "count": 1
+      },
+      {
+        "id": "CSJL|M. Pascual",
+        "game_id": 4,
+        "count": 1
+      },
+      {
+        "id": "CSJL|A. Villanueva",
+        "game_id": 4,
+        "count": 1
+      },
+      {
+        "id": "CSJL|N. Cabañero",
+        "game_id": 4,
+        "count": 1
+      },
+      {
+        "id": "MU|J. Palis",
+        "game_id": 5,
+        "count": 1
+      },
+      {
+        "id": "CSB|J. Teodoro",
+        "game_id": 6,
+        "count": 1
+      },
+      {
+        "id": "EAC|C. Bonus",
+        "game_id": 6,
+        "count": 1
+      },
+      {
+        "id": "EAC|J. Domingo",
+        "game_id": 6,
+        "count": 1
+      },
+      {
+        "id": "CSB|C. Jugo",
+        "game_id": 6,
+        "count": 1
+      },
+      {
+        "id": "LPU|A. Peña",
+        "game_id": 7,
+        "count": 2
+      },
+      {
+        "id": "CSJL|I. Chua",
+        "game_id": 8,
+        "count": 1
+      },
+      {
+        "id": "SBU|A. Larosa",
+        "game_id": 8,
+        "count": 1
+      },
+      {
+        "id": "EAC|J. Domingo",
+        "game_id": 10,
+        "count": 1
+      },
+      {
+        "id": "JRU|C. Satparam",
+        "game_id": 10,
+        "count": 1
+      },
+      {
+        "id": "EAC|P. Bercasio",
+        "game_id": 10,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|C. Ferrer",
+        "game_id": 11,
+        "count": 1
+      },
+      {
+        "id": "CSJL|H. Macadangdang",
+        "game_id": 15,
+        "count": 1
+      },
+      {
+        "id": "JRU|D. Usop",
+        "game_id": 17,
+        "count": 1
+      },
+      {
+        "id": "CSB|B. Yutuc",
+        "game_id": 17,
+        "count": 1
+      },
+      {
+        "id": "SSCR|K. Urbina",
+        "game_id": 18,
+        "count": 1
+      },
+      {
+        "id": "EAC|J. Domingo",
+        "game_id": 20,
+        "count": 1
+      },
+      {
+        "id": "SBU|J. San Juan",
+        "game_id": 20,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|L. Dulanas",
+        "game_id": 22,
+        "count": 1
+      },
+      {
+        "id": "CSJL|H. Macadangdang",
+        "game_id": 22,
+        "count": 1
+      },
+      {
+        "id": "SBU|M. San Buenaventura",
+        "game_id": 23,
+        "count": 1
+      },
+      {
+        "id": "MU|F. Reyes",
+        "game_id": 23,
+        "count": 1
+      },
+      {
+        "id": "MU|J. Palis",
+        "game_id": 23,
+        "count": 1
+      },
+      {
+        "id": "MU|M. Bernabe",
+        "game_id": 23,
+        "count": 1
+      },
+      {
+        "id": "AU|J. Baluyot",
+        "game_id": 24,
+        "count": 1
+      },
+      {
+        "id": "CSJL|T. Pascual",
+        "game_id": 26,
+        "count": 1
+      },
+      {
+        "id": "CSJL|I. Chua",
+        "game_id": 26,
+        "count": 1
+      },
+      {
+        "id": "SSCR|J. Ynot",
+        "game_id": 27,
+        "count": 1
+      },
+      {
+        "id": "SSCR|M. Gutierrez",
+        "game_id": 27,
+        "count": 1
+      },
+      {
+        "id": "AU|A. Manansala",
+        "game_id": 28,
+        "count": 1
+      },
+      {
+        "id": "CSB|C. Jugo",
+        "game_id": 28,
+        "count": 1
+      },
+      {
+        "id": "CSB|J. Teodoro",
+        "game_id": 28,
+        "count": 1
+      },
+      {
+        "id": "AU|M. Pangilinan",
+        "game_id": 28,
+        "count": 1
+      },
+      {
+        "id": "AU|Y. Tagorda",
+        "game_id": 28,
+        "count": 1
+      },
+      {
+        "id": "CSJL|J. Cargo",
+        "game_id": 29,
+        "count": 1
+      },
+      {
+        "id": "JRU|C. Satparam",
+        "game_id": 30,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|J. Corpuz",
+        "game_id": 32,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|E. Zamoras",
+        "game_id": 32,
+        "count": 1
+      },
+      {
+        "id": "SBU|B. Tauber",
+        "game_id": 33,
+        "count": 1
+      },
+      {
+        "id": "AU|A. Mendoza",
+        "game_id": 33,
+        "count": 1
+      },
+      {
+        "id": "AU|S. Vergara",
+        "game_id": 33,
+        "count": 1
+      },
+      {
+        "id": "JRU|M. Estocapio",
+        "game_id": 34,
+        "count": 1
+      },
+      {
+        "id": "MU|J. Palis",
+        "game_id": 34,
+        "count": 1
+      },
+      {
+        "id": "CSB|J. Hizon",
+        "game_id": 36,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|H. Llupar",
+        "game_id": 36,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|J. Corpuz",
+        "game_id": 36,
+        "count": 1
+      },
+      {
+        "id": "SSCR|M. Esperanza",
+        "game_id": 37,
+        "count": 1
+      },
+      {
+        "id": "SSCR|J. Ynot",
+        "game_id": 37,
+        "count": 1
+      },
+      {
+        "id": "CSJL|N. Egea",
+        "game_id": 38,
+        "count": 1
+      },
+      {
+        "id": "CSJL|D. Lumague",
+        "game_id": 38,
+        "count": 1
+      },
+      {
+        "id": "EAC|T. Allam",
+        "game_id": 39,
+        "count": 1
+      },
+      {
+        "id": "MU|R. Relojo",
+        "game_id": 39,
+        "count": 1
+      },
+      {
+        "id": "MU|J. Bagro",
+        "game_id": 39,
+        "count": 1
+      },
+      {
+        "id": "CSB|P. Pasinos",
+        "game_id": 40,
+        "count": 1
+      },
+      {
+        "id": "SSCR|J. Ynot",
+        "game_id": 41,
+        "count": 1
+      },
+      {
+        "id": "CSJL|D. Lumague",
+        "game_id": 41,
+        "count": 1
+      },
+      {
+        "id": "SBU|J. Wagan",
+        "game_id": 42,
+        "count": 1
+      },
+      {
+        "id": "LPU|L. Pelayo",
+        "game_id": 44,
+        "count": 1
+      },
+      {
+        "id": "AU|S. Franco",
+        "game_id": 45,
+        "count": 1
+      },
+      {
+        "id": "LPU|S. Creus",
+        "game_id": 46,
+        "count": 1
+      },
+      {
+        "id": "JRU|K. Taparan",
+        "game_id": 48,
+        "count": 1
+      },
+      {
+        "id": "CSJL|N. Garcia",
+        "game_id": 48,
+        "count": 1
+      },
+      {
+        "id": "JRU|L. Callueng",
+        "game_id": 48,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|L. Nitura",
+        "game_id": 49,
+        "count": 1
+      },
+      {
+        "id": "AU|A. Manansala",
+        "game_id": 50,
+        "count": 1
+      },
+      {
+        "id": "CSB|C. Jugo",
+        "game_id": 51,
+        "count": 1
+      },
+      {
+        "id": "EAC|J. Domingo",
+        "game_id": 51,
+        "count": 1
+      },
+      {
+        "id": "CSJL|I. Chua",
+        "game_id": 53,
+        "count": 1
+      },
+      {
+        "id": "AU|R. Ladica",
+        "game_id": 54,
+        "count": 1
+      },
+      {
+        "id": "EAC|X. Macahipay",
+        "game_id": 55,
+        "count": 1
+      },
+      {
+        "id": "EAC|T. Allam",
+        "game_id": 55,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|J. Corpuz",
+        "game_id": 58,
+        "count": 1
+      },
+      {
+        "id": "MU|F. Reyes",
+        "game_id": 58,
+        "count": 1
+      },
+      {
+        "id": "JRU|C. Satparam",
+        "game_id": 59,
+        "count": 1
+      },
+      {
+        "id": "JRU|K. Taparan",
+        "game_id": 59,
+        "count": 1
+      },
+      {
+        "id": "SSCR|K. Humady",
+        "game_id": 60,
+        "count": 1
+      },
+      {
+        "id": "SSCR|C. Victoria",
+        "game_id": 60,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|A. Cristobal",
+        "game_id": 61,
+        "count": 1
+      },
+      {
+        "id": "CSJL|I. Chua",
+        "game_id": 62,
+        "count": 1
+      },
+      {
+        "id": "EAC|J. Domingo",
+        "game_id": 62,
+        "count": 1
+      },
+      {
+        "id": "CSB|C. Jugo",
+        "game_id": 64,
+        "count": 1
+      },
+      {
+        "id": "AU|J. Baluyot",
+        "game_id": 65,
+        "count": 1
+      },
+      {
+        "id": "SSCR|M. Gutierrez",
+        "game_id": 67,
+        "count": 1
+      },
+      {
+        "id": "JRU|P. Loque",
+        "game_id": 68,
+        "count": 1
+      },
+      {
+        "id": "AU|R. Ladica",
+        "game_id": 69,
+        "count": 1
+      },
+      {
+        "id": "CSB|P. Pasinos",
+        "game_id": 69,
+        "count": 2
+      },
+      {
+        "id": "UPHSD|L. Nitura",
+        "game_id": 70,
+        "count": 1
+      },
+      {
+        "id": "MU|F. Reyes",
+        "game_id": 71,
+        "count": 1
+      },
+      {
+        "id": "SSCR|K. Castillo",
+        "game_id": 72,
+        "count": 1
+      },
+      {
+        "id": "EAC|J. Castro",
+        "game_id": 72,
+        "count": 1
+      },
+      {
+        "id": "EAC|X. Macahipay",
+        "game_id": 72,
+        "count": 1
+      },
+      {
+        "id": "SSCR|J. Ramiso",
+        "game_id": 72,
+        "count": 1
+      },
+      {
+        "id": "CSJL|T. Pascual",
+        "game_id": 73,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|L. Nitura",
+        "game_id": 73,
+        "count": 1
+      },
+      {
+        "id": "CSJL|M. Pascual",
+        "game_id": 73,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|P. Binagatan",
+        "game_id": 73,
+        "count": 1
+      },
+      {
+        "id": "MU|J. Palis",
+        "game_id": 74,
+        "count": 1
+      },
+      {
+        "id": "AU|M. Pangilinan",
+        "game_id": 74,
+        "count": 1
+      },
+      {
+        "id": "EAC|J. Domingo",
+        "game_id": 75,
+        "count": 2
+      },
+      {
+        "id": "CSJL|H. Macadangdang",
+        "game_id": 75,
+        "count": 1
+      },
+      {
+        "id": "CSJL|M. Pascual",
+        "game_id": 75,
+        "count": 1
+      },
+      {
+        "id": "CSJL|J. Cargo",
+        "game_id": 76,
+        "count": 1
+      },
+      {
+        "id": "MU|J. Bagro",
+        "game_id": 77,
+        "count": 1
+      },
+      {
+        "id": "MU|J. Palis",
+        "game_id": 77,
+        "count": 2
+      },
+      {
+        "id": "MU|M. Bernabe",
+        "game_id": 77,
+        "count": 1
+      },
+      {
+        "id": "AU|S. Franco",
+        "game_id": 77,
+        "count": 1
+      },
+      {
+        "id": "MU|G. Mercado",
+        "game_id": 77,
+        "count": 1
+      },
+      {
+        "id": "AU|A. Manansala",
+        "game_id": 78,
+        "count": 1
+      },
+      {
+        "id": "MU|R. Relojo",
+        "game_id": 78,
+        "count": 1
+      },
+      {
+        "id": "CSJL|H. Macadangdang",
+        "game_id": 79,
+        "count": 1
+      },
+      {
+        "id": "EAC|J. Domingo",
+        "game_id": 79,
+        "count": 1
+      },
+      {
+        "id": "AU|C. Dy",
+        "game_id": 81,
+        "count": 1
+      },
+      {
+        "id": "CSJL|M. Pascual",
+        "game_id": 81,
+        "count": 1
+      },
+      {
+        "id": "CSJL|T. Pascual",
+        "game_id": 82,
+        "count": 1
+      }
+    ],
+    "missing_play_by_play": []
+  },
+  "ncaa101m": {
+    "source_base": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s",
+    "missing_cache": [],
+    "penalties": [
+      {
+        "id": "MU|M. Cuenco",
+        "game_id": 1,
+        "count": 1
+      },
+      {
+        "id": "SBU|J. Sajonia",
+        "game_id": 2,
+        "count": 1
+      },
+      {
+        "id": "CSB|J. Sanchez",
+        "game_id": 2,
+        "count": 1
+      },
+      {
+        "id": "AU|J. Hernal",
+        "game_id": 5,
+        "count": 1
+      },
+      {
+        "id": "MU|M. Igliane",
+        "game_id": 5,
+        "count": 2
+      },
+      {
+        "id": "AU|T. Ongotan",
+        "game_id": 5,
+        "count": 2
+      },
+      {
+        "id": "AU|Y. Camay",
+        "game_id": 5,
+        "count": 1
+      },
+      {
+        "id": "EAC|A. Lucero",
+        "game_id": 6,
+        "count": 1
+      },
+      {
+        "id": "LPU|O. Gordon",
+        "game_id": 7,
+        "count": 1
+      },
+      {
+        "id": "LPU|L. Pallingayan",
+        "game_id": 7,
+        "count": 1
+      },
+      {
+        "id": "CSJL|K. Santos",
+        "game_id": 8,
+        "count": 1
+      },
+      {
+        "id": "JRU|S. Argente",
+        "game_id": 10,
+        "count": 1
+      },
+      {
+        "id": "CSB|I. Torres",
+        "game_id": 12,
+        "count": 2
+      },
+      {
+        "id": "SBU|D. Celzo",
+        "game_id": 14,
+        "count": 1
+      },
+      {
+        "id": "CSJL|J. Manalili",
+        "game_id": 15,
+        "count": 1
+      },
+      {
+        "id": "EAC|A. Lucero",
+        "game_id": 15,
+        "count": 1
+      },
+      {
+        "id": "AU|T. Ongotan",
+        "game_id": 16,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|J. Alcantara",
+        "game_id": 16,
+        "count": 1
+      },
+      {
+        "id": "JRU|S. Argente",
+        "game_id": 17,
+        "count": 2
+      },
+      {
+        "id": "MU|Y. Concepcion",
+        "game_id": 18,
+        "count": 1
+      },
+      {
+        "id": "MU|M. Nitura",
+        "game_id": 18,
+        "count": 1
+      },
+      {
+        "id": "LPU|J. Daileg",
+        "game_id": 19,
+        "count": 1
+      },
+      {
+        "id": "AU|L. Buenaventura",
+        "game_id": 19,
+        "count": 1
+      },
+      {
+        "id": "AU|J. Hernal",
+        "game_id": 19,
+        "count": 1
+      },
+      {
+        "id": "EAC|W. Oftana",
+        "game_id": 20,
+        "count": 1
+      },
+      {
+        "id": "EAC|G. Loristo",
+        "game_id": 20,
+        "count": 1
+      },
+      {
+        "id": "EAC|K. Ochavo",
+        "game_id": 20,
+        "count": 1
+      },
+      {
+        "id": "CSJL|D. Cuajao",
+        "game_id": 22,
+        "count": 1
+      },
+      {
+        "id": "EAC|A. Lucero",
+        "game_id": 23,
+        "count": 1
+      },
+      {
+        "id": "AU|T. Ongotan",
+        "game_id": 23,
+        "count": 1
+      },
+      {
+        "id": "MU|Y. Concepcion",
+        "game_id": 24,
+        "count": 1
+      },
+      {
+        "id": "LPU|G. Montaño",
+        "game_id": 26,
+        "count": 1
+      },
+      {
+        "id": "CSB|J. Eusebio",
+        "game_id": 28,
+        "count": 1
+      },
+      {
+        "id": "MU|M. Cuenco",
+        "game_id": 29,
+        "count": 1
+      },
+      {
+        "id": "MU|D. Delos Reyes",
+        "game_id": 29,
+        "count": 1
+      },
+      {
+        "id": "CSJL|D. Cuajao",
+        "game_id": 29,
+        "count": 1
+      },
+      {
+        "id": "CSJL|K. Santos",
+        "game_id": 29,
+        "count": 1
+      },
+      {
+        "id": "CSJL|J. Estrada",
+        "game_id": 29,
+        "count": 1
+      },
+      {
+        "id": "MU|C. Escamis",
+        "game_id": 29,
+        "count": 1
+      },
+      {
+        "id": "LPU|L. Pallingayan",
+        "game_id": 30,
+        "count": 1
+      },
+      {
+        "id": "LPU|M. Versoza",
+        "game_id": 30,
+        "count": 1
+      },
+      {
+        "id": "CSB|R. Celis",
+        "game_id": 31,
+        "count": 1
+      },
+      {
+        "id": "SSCR|R. Gabat",
+        "game_id": 31,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|J. Boral",
+        "game_id": 32,
+        "count": 1
+      },
+      {
+        "id": "MU|C. Escamis",
+        "game_id": 34,
+        "count": 1
+      },
+      {
+        "id": "MU|D. Delos Reyes",
+        "game_id": 34,
+        "count": 1
+      },
+      {
+        "id": "AU|E. Geronimo",
+        "game_id": 38,
+        "count": 1
+      },
+      {
+        "id": "EAC|J. Bagay",
+        "game_id": 39,
+        "count": 1
+      },
+      {
+        "id": "EAC|A. Lucero",
+        "game_id": 39,
+        "count": 1
+      },
+      {
+        "id": "MU|D. Delos Reyes",
+        "game_id": 39,
+        "count": 1
+      },
+      {
+        "id": "LPU|O. Gordon",
+        "game_id": 40,
+        "count": 1
+      },
+      {
+        "id": "SSCR|I. Cuajao",
+        "game_id": 41,
+        "count": 1
+      },
+      {
+        "id": "CSB|G. Cometa",
+        "game_id": 43,
+        "count": 1
+      },
+      {
+        "id": "MU|E. Sapasap",
+        "game_id": 43,
+        "count": 1
+      },
+      {
+        "id": "CSB|W. Ynot",
+        "game_id": 43,
+        "count": 1
+      },
+      {
+        "id": "LPU|J. Barba",
+        "game_id": 44,
+        "count": 1
+      },
+      {
+        "id": "SBU|D. Celzo",
+        "game_id": 44,
+        "count": 1
+      },
+      {
+        "id": "JRU|A. Laurenaria",
+        "game_id": 45,
+        "count": 1
+      },
+      {
+        "id": "MU|Y. Concepcion",
+        "game_id": 46,
+        "count": 1
+      },
+      {
+        "id": "SBU|J. Sajonia",
+        "game_id": 47,
+        "count": 1
+      },
+      {
+        "id": "CSJL|C. Gammad",
+        "game_id": 48,
+        "count": 1
+      },
+      {
+        "id": "JRU|H. Herrera",
+        "game_id": 48,
+        "count": 1
+      },
+      {
+        "id": "SSCR|O. Castor",
+        "game_id": 49,
+        "count": 1
+      },
+      {
+        "id": "MU|C. Escamis",
+        "game_id": 50,
+        "count": 1
+      },
+      {
+        "id": "LPU|R. Villegas",
+        "game_id": 52,
+        "count": 1
+      },
+      {
+        "id": "EAC|W. Oftana",
+        "game_id": 55,
+        "count": 1
+      },
+      {
+        "id": "CSJL|D. Cuajao",
+        "game_id": 56,
+        "count": 1
+      },
+      {
+        "id": "CSJL|P. Rosillo",
+        "game_id": 56,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|M. Gojo Cruz",
+        "game_id": 57,
+        "count": 1
+      },
+      {
+        "id": "MU|M. Cuenco",
+        "game_id": 57,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|L. Casinilio",
+        "game_id": 57,
+        "count": 1
+      },
+      {
+        "id": "SSCR|C. Ricio",
+        "game_id": 59,
+        "count": 1
+      },
+      {
+        "id": "CSJL|J. Manalili",
+        "game_id": 61,
+        "count": 1
+      },
+      {
+        "id": "EAC|A. Lucero",
+        "game_id": 61,
+        "count": 1
+      },
+      {
+        "id": "CSJL|J. Estrada",
+        "game_id": 61,
+        "count": 1
+      },
+      {
+        "id": "SSCR|C. Ricio",
+        "game_id": 62,
+        "count": 1
+      },
+      {
+        "id": "MU|S. Reyes",
+        "game_id": 62,
+        "count": 1
+      },
+      {
+        "id": "CSB|S. Umali",
+        "game_id": 63,
+        "count": 1
+      },
+      {
+        "id": "AU|C. Libang",
+        "game_id": 64,
+        "count": 1
+      },
+      {
+        "id": "LPU|R. Villegas",
+        "game_id": 64,
+        "count": 1
+      },
+      {
+        "id": "AU|K. Vinoya",
+        "game_id": 64,
+        "count": 1
+      },
+      {
+        "id": "SBU|J. Sajonia",
+        "game_id": 65,
+        "count": 1
+      },
+      {
+        "id": "SBU|B. Lina",
+        "game_id": 65,
+        "count": 1
+      },
+      {
+        "id": "JRU|S. Salvador",
+        "game_id": 67,
+        "count": 1
+      },
+      {
+        "id": "AU|C. Libang",
+        "game_id": 68,
+        "count": 1
+      },
+      {
+        "id": "CSB|J. Sanchez",
+        "game_id": 69,
+        "count": 1
+      },
+      {
+        "id": "CSB|I. Torres",
+        "game_id": 69,
+        "count": 1
+      },
+      {
+        "id": "CSB|A. Liwag",
+        "game_id": 69,
+        "count": 1
+      },
+      {
+        "id": "MU|S. Reyes",
+        "game_id": 69,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|P. Sleat",
+        "game_id": 70,
+        "count": 1
+      },
+      {
+        "id": "JRU|V. Sarmiento",
+        "game_id": 70,
+        "count": 1
+      },
+      {
+        "id": "CSB|I. Torres",
+        "game_id": 72,
+        "count": 1
+      },
+      {
+        "id": "MU|M. Cuenco",
+        "game_id": 72,
+        "count": 1
+      },
+      {
+        "id": "MU|M. Igliane",
+        "game_id": 72,
+        "count": 1
+      },
+      {
+        "id": "CSB|W. Ynot",
+        "game_id": 72,
+        "count": 1
+      },
+      {
+        "id": "AU|A. Acop",
+        "game_id": 73,
+        "count": 1
+      },
+      {
+        "id": "CSJL|J. Manalili",
+        "game_id": 73,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|M. Gojo Cruz",
+        "game_id": 74,
+        "count": 1
+      },
+      {
+        "id": "CSJL|J. Roque",
+        "game_id": 74,
+        "count": 1
+      },
+      {
+        "id": "CSB|J. Sanchez",
+        "game_id": 75,
+        "count": 1
+      },
+      {
+        "id": "SBU|D. Celzo",
+        "game_id": 76,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|J. Alcantara",
+        "game_id": 77,
+        "count": 1
+      },
+      {
+        "id": "CSJL|J. Manalili",
+        "game_id": 79,
+        "count": 1
+      },
+      {
+        "id": "CSJL|D. Cuajao",
+        "game_id": 79,
+        "count": 1
+      },
+      {
+        "id": "SBU|A. Miller",
+        "game_id": 79,
+        "count": 2
+      },
+      {
+        "id": "CSJL|A. Buensalida",
+        "game_id": 79,
+        "count": 1
+      },
+      {
+        "id": "SBU|B. Lina",
+        "game_id": 79,
+        "count": 1
+      },
+      {
+        "id": "CSJL|M. Omega",
+        "game_id": 79,
+        "count": 1
+      },
+      {
+        "id": "SBU|B. Lina",
+        "game_id": 81,
+        "count": 1
+      }
+    ],
+    "missing_play_by_play": []
+  },
+  "ncaa102j": {
+    "source_base": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors",
+    "missing_cache": [],
+    "penalties": [
+      {
+        "id": "SSCR|J. Tepan",
+        "game_id": 1,
+        "count": 1
+      },
+      {
+        "id": "CSJL|M. Perdigon",
+        "game_id": 4,
+        "count": 1
+      },
+      {
+        "id": "CSJL|N. Garcia",
+        "game_id": 4,
+        "count": 2
+      },
+      {
+        "id": "CSJL|L. Luna",
+        "game_id": 4,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|K. Patalinghug",
+        "game_id": 4,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|B. Orca",
+        "game_id": 4,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|A. Cristobal",
+        "game_id": 4,
+        "count": 1
+      },
+      {
+        "id": "CSJL|R. Sidhu",
+        "game_id": 4,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|S. Roquid",
+        "game_id": 4,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|L. Dulanas",
+        "game_id": 4,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|S. Roquid",
+        "game_id": 5,
+        "count": 1
+      },
+      {
+        "id": "CSB|A. Villavicencio",
+        "game_id": 6,
+        "count": 1
+      },
+      {
+        "id": "LPU|J. Juan",
+        "game_id": 6,
+        "count": 2
+      },
+      {
+        "id": "SBU|D. Nonato",
+        "game_id": 7,
+        "count": 1
+      },
+      {
+        "id": "SSCR|T. Pineda",
+        "game_id": 8,
+        "count": 1
+      },
+      {
+        "id": "MU|R. Relojo",
+        "game_id": 9,
+        "count": 1
+      },
+      {
+        "id": "LPU|S. Creus",
+        "game_id": 9,
+        "count": 1
+      },
+      {
+        "id": "LPU|L. Pelayo",
+        "game_id": 9,
+        "count": 1
+      },
+      {
+        "id": "LPU|G. Conejo",
+        "game_id": 9,
+        "count": 1
+      },
+      {
+        "id": "SSCR|P. Allado",
+        "game_id": 10,
+        "count": 1
+      },
+      {
+        "id": "SSCR|K. Humady",
+        "game_id": 10,
+        "count": 1
+      },
+      {
+        "id": "JRU|L. Cinco",
+        "game_id": 11,
+        "count": 1
+      },
+      {
+        "id": "SBU|J. Barrion",
+        "game_id": 13,
+        "count": 1
+      },
+      {
+        "id": "LPU|S. Creus",
+        "game_id": 13,
+        "count": 1
+      },
+      {
+        "id": "CSJL|M. Lumague",
+        "game_id": 14,
+        "count": 1
+      },
+      {
+        "id": "EAC|B. Baniqued",
+        "game_id": 14,
+        "count": 1
+      },
+      {
+        "id": "AU|L. Pillas",
+        "game_id": 15,
+        "count": 2
+      },
+      {
+        "id": "UPHSD|S. Villaruel",
+        "game_id": 15,
+        "count": 1
+      },
+      {
+        "id": "AU|J. Sapo",
+        "game_id": 15,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|K. Patalinghug",
+        "game_id": 15,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|D. Rosales",
+        "game_id": 15,
+        "count": 1
+      },
+      {
+        "id": "CSB|S. Esomchi",
+        "game_id": 16,
+        "count": 1
+      },
+      {
+        "id": "MU|A. Docto III",
+        "game_id": 17,
+        "count": 1
+      },
+      {
+        "id": "SSCR|J. Tepan",
+        "game_id": 19,
+        "count": 1
+      },
+      {
+        "id": "SSCR|S. Serrano",
+        "game_id": 19,
+        "count": 1
+      },
+      {
+        "id": "EAC|J. Cernias",
+        "game_id": 19,
+        "count": 1
+      },
+      {
+        "id": "EAC|T. Allam",
+        "game_id": 19,
+        "count": 1
+      },
+      {
+        "id": "SSCR|M. Gutierrez",
+        "game_id": 19,
+        "count": 1
+      },
+      {
+        "id": "LPU|R. Garcia",
+        "game_id": 20,
+        "count": 1
+      },
+      {
+        "id": "JRU|M. Sanchez",
+        "game_id": 20,
+        "count": 1
+      },
+      {
+        "id": "MU|C. Parame",
+        "game_id": 21,
+        "count": 1
+      },
+      {
+        "id": "MU|J. Alanza",
+        "game_id": 21,
+        "count": 1
+      },
+      {
+        "id": "CSB|C. Jugo",
+        "game_id": 22,
+        "count": 1
+      },
+      {
+        "id": "CSB|S. Esomchi",
+        "game_id": 22,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|S. Roquid",
+        "game_id": 22,
+        "count": 1
+      },
+      {
+        "id": "CSB|J. Calanasan",
+        "game_id": 25,
+        "count": 1
+      },
+      {
+        "id": "SBU|M. Del Rosario",
+        "game_id": 26,
+        "count": 1
+      },
+      {
+        "id": "AU|P. Tan",
+        "game_id": 27,
+        "count": 1
+      },
+      {
+        "id": "EAC|X. Macahipay",
+        "game_id": 28,
+        "count": 1
+      },
+      {
+        "id": "MU|K. Sy",
+        "game_id": 28,
+        "count": 1
+      },
+      {
+        "id": "CSJL|T. Pascual",
+        "game_id": 29,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|F. Rosales",
+        "game_id": 30,
+        "count": 1
+      },
+      {
+        "id": "CSB|J. Hizon",
+        "game_id": 32,
+        "count": 1
+      },
+      {
+        "id": "CSB|M. Arsic",
+        "game_id": 32,
+        "count": 1
+      },
+      {
+        "id": "CSB|S. Esomchi",
+        "game_id": 32,
+        "count": 1
+      },
+      {
+        "id": "CSB|P. Pasinos",
+        "game_id": 32,
+        "count": 1
+      },
+      {
+        "id": "CSJL|L. Luna",
+        "game_id": 33,
+        "count": 1
+      },
+      {
+        "id": "CSJL|R. Someros",
+        "game_id": 33,
+        "count": 1
+      },
+      {
+        "id": "EAC|J. Dela Cruz",
+        "game_id": 34,
+        "count": 1
+      },
+      {
+        "id": "EAC|K. Auditor",
+        "game_id": 34,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|S. Roquid",
+        "game_id": 35,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|V. Urdaneta",
+        "game_id": 35,
+        "count": 1
+      },
+      {
+        "id": "CSB|A. Gacrama",
+        "game_id": 37,
+        "count": 1
+      },
+      {
+        "id": "EAC|K. Auditor",
+        "game_id": 37,
+        "count": 1
+      },
+      {
+        "id": "MU|K. Sy",
+        "game_id": 39,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|A. Cristobal",
+        "game_id": 39,
+        "count": 1
+      },
+      {
+        "id": "MU|R. Relojo",
+        "game_id": 39,
+        "count": 1
+      },
+      {
+        "id": "LPU|K. Cordero",
+        "game_id": 40,
+        "count": 1
+      },
+      {
+        "id": "SSCR|J. Ramiso",
+        "game_id": 40,
+        "count": 1
+      },
+      {
+        "id": "LPU|J. Yonzon",
+        "game_id": 40,
+        "count": 1
+      },
+      {
+        "id": "LPU|S. Creus",
+        "game_id": 40,
+        "count": 1
+      },
+      {
+        "id": "SBU|M. Adong",
+        "game_id": 41,
+        "count": 1
+      },
+      {
+        "id": "CSB|J. Hizon",
+        "game_id": 43,
+        "count": 1
+      },
+      {
+        "id": "JRU|F. Candare III",
+        "game_id": 44,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|D. Rosales",
+        "game_id": 44,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|S. Roquid",
+        "game_id": 44,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|J. Saga",
+        "game_id": 44,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|V. Urdaneta",
+        "game_id": 44,
+        "count": 1
+      },
+      {
+        "id": "AU|T. Angeles",
+        "game_id": 45,
+        "count": 1
+      },
+      {
+        "id": "SSCR|J. Ramiso",
+        "game_id": 46,
+        "count": 1
+      },
+      {
+        "id": "CSJL|N. Garcia",
+        "game_id": 46,
+        "count": 1
+      },
+      {
+        "id": "LPU|A. Pena",
+        "game_id": 50,
+        "count": 1
+      },
+      {
+        "id": "SSCR|K. Humady",
+        "game_id": 56,
+        "count": 1
+      },
+      {
+        "id": "AU|Z. Dalaten",
+        "game_id": 56,
+        "count": 1
+      },
+      {
+        "id": "AU|T. Teoc",
+        "game_id": 56,
+        "count": 1
+      },
+      {
+        "id": "MU|K. Panganiban",
+        "game_id": 57,
+        "count": 1
+      },
+      {
+        "id": "JRU|L. Cinco",
+        "game_id": 57,
+        "count": 1
+      },
+      {
+        "id": "LPU|G. Conejo",
+        "game_id": 59,
+        "count": 1
+      },
+      {
+        "id": "LPU|S. Creus",
+        "game_id": 59,
+        "count": 1
+      },
+      {
+        "id": "SSCR|J. Ezenwa",
+        "game_id": 60,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|A. Cristobal",
+        "game_id": 60,
+        "count": 1
+      },
+      {
+        "id": "CSB|C. Jugo",
+        "game_id": 61,
+        "count": 1
+      },
+      {
+        "id": "CSB|J. Teodoro",
+        "game_id": 61,
+        "count": 1
+      },
+      {
+        "id": "LPU|D. Altamirano",
+        "game_id": 62,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|B. Orca",
+        "game_id": 64,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|L. Dulanas",
+        "game_id": 64,
+        "count": 1
+      },
+      {
+        "id": "CSB|J. Calo-oy",
+        "game_id": 65,
+        "count": 1
+      },
+      {
+        "id": "SBU|L. Marial",
+        "game_id": 65,
+        "count": 1
+      },
+      {
+        "id": "SBU|S. Reroma",
+        "game_id": 66,
+        "count": 1
+      },
+      {
+        "id": "SSCR|K. Castillo",
+        "game_id": 67,
+        "count": 1
+      },
+      {
+        "id": "AU|L. Pillas",
+        "game_id": 67,
+        "count": 1
+      },
+      {
+        "id": "LPU|J. Yonzon",
+        "game_id": 68,
+        "count": 1
+      },
+      {
+        "id": "CSJL|E. Aguas",
+        "game_id": 70,
+        "count": 1
+      },
+      {
+        "id": "CSB|J. Teodoro",
+        "game_id": 70,
+        "count": 1
+      },
+      {
+        "id": "CSJL|N. Garcia",
+        "game_id": 70,
+        "count": 1
+      },
+      {
+        "id": "CSJL|M. Lumague",
+        "game_id": 70,
+        "count": 1
+      },
+      {
+        "id": "SBU|M. Berdan",
+        "game_id": 71,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|K. Patalinghug",
+        "game_id": 71,
+        "count": 1
+      },
+      {
+        "id": "EAC|T. Allam",
+        "game_id": 73,
+        "count": 1
+      },
+      {
+        "id": "CSB|C. Jugo",
+        "game_id": 74,
+        "count": 1
+      }
+    ],
+    "missing_play_by_play": []
+  },
+  "ncaa102m": {
+    "source_base": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s",
+    "missing_cache": [
+      81,
+      82,
+      83,
+      84
+    ],
+    "penalties": [
+      {
+        "id": "CSB|J. Ancheta",
+        "game_id": 1,
+        "count": 1
+      },
+      {
+        "id": "CSJL|G. Diamante",
+        "game_id": 2,
+        "count": 1
+      },
+      {
+        "id": "AU|K. Anama",
+        "game_id": 5,
+        "count": 1
+      },
+      {
+        "id": "AU|K. Vinoya",
+        "game_id": 5,
+        "count": 1
+      },
+      {
+        "id": "SSCR|A. Alforque",
+        "game_id": 5,
+        "count": 1
+      },
+      {
+        "id": "MU|M. Cuenco",
+        "game_id": 6,
+        "count": 1
+      },
+      {
+        "id": "JRU|J. Palis",
+        "game_id": 6,
+        "count": 1
+      },
+      {
+        "id": "MU|J. Diaz",
+        "game_id": 6,
+        "count": 1
+      },
+      {
+        "id": "JRU|J. Garcia",
+        "game_id": 6,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|R. Cauguiran",
+        "game_id": 7,
+        "count": 1
+      },
+      {
+        "id": "LPU|N. Fuentes",
+        "game_id": 8,
+        "count": 1
+      },
+      {
+        "id": "LPU|I. Pallingayan",
+        "game_id": 8,
+        "count": 1
+      },
+      {
+        "id": "CSB|A. Podador",
+        "game_id": 8,
+        "count": 1
+      },
+      {
+        "id": "SSCR|A. Salvo",
+        "game_id": 10,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|A. Borja",
+        "game_id": 12,
+        "count": 1
+      },
+      {
+        "id": "SSCR|R. Gabat",
+        "game_id": 12,
+        "count": 1
+      },
+      {
+        "id": "AU|E. Geronimo",
+        "game_id": 14,
+        "count": 1
+      },
+      {
+        "id": "EAC|J. Bagay",
+        "game_id": 14,
+        "count": 1
+      },
+      {
+        "id": "EAC|J. Bagay",
+        "game_id": 16,
+        "count": 1
+      },
+      {
+        "id": "EAC|J. Nunag",
+        "game_id": 16,
+        "count": 1
+      },
+      {
+        "id": "CSJL|K. Santos",
+        "game_id": 16,
+        "count": 1
+      },
+      {
+        "id": "CSJL|D. Walker",
+        "game_id": 16,
+        "count": 1
+      },
+      {
+        "id": "MU|Y. Concepcion",
+        "game_id": 18,
+        "count": 1
+      },
+      {
+        "id": "JRU|L. Masiglat",
+        "game_id": 19,
+        "count": 1
+      },
+      {
+        "id": "MU|G. Mendoza",
+        "game_id": 20,
+        "count": 1
+      },
+      {
+        "id": "SBU|A. Ugaddan",
+        "game_id": 20,
+        "count": 2
+      },
+      {
+        "id": "MU|Y. Concepcion",
+        "game_id": 20,
+        "count": 1
+      },
+      {
+        "id": "AU|S. Valencia",
+        "game_id": 21,
+        "count": 2
+      },
+      {
+        "id": "JRU|J. Palis",
+        "game_id": 23,
+        "count": 1
+      },
+      {
+        "id": "MU|M. Nitura",
+        "game_id": 26,
+        "count": 2
+      },
+      {
+        "id": "EAC|J. Nunag",
+        "game_id": 28,
+        "count": 1
+      },
+      {
+        "id": "LPU|K. Caduyac",
+        "game_id": 28,
+        "count": 1
+      },
+      {
+        "id": "SSCR|A. Salvo",
+        "game_id": 29,
+        "count": 1
+      },
+      {
+        "id": "SSCR|R. Gabat",
+        "game_id": 29,
+        "count": 1
+      },
+      {
+        "id": "SSCR|V. Suico",
+        "game_id": 29,
+        "count": 2
+      },
+      {
+        "id": "SSCR|A. Alforque",
+        "game_id": 29,
+        "count": 1
+      },
+      {
+        "id": "SBU|L. Hawkins",
+        "game_id": 29,
+        "count": 1
+      },
+      {
+        "id": "SSCR|R. Gabat",
+        "game_id": 30,
+        "count": 1
+      },
+      {
+        "id": "SSCR|N. Muktimar",
+        "game_id": 30,
+        "count": 1
+      },
+      {
+        "id": "CSJL|K. Santos",
+        "game_id": 31,
+        "count": 1
+      },
+      {
+        "id": "JRU|L. Mangubat",
+        "game_id": 32,
+        "count": 1
+      },
+      {
+        "id": "MU|M. Cuenco",
+        "game_id": 33,
+        "count": 1
+      },
+      {
+        "id": "LPU|J. Almario",
+        "game_id": 34,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|A. Borja",
+        "game_id": 35,
+        "count": 1
+      },
+      {
+        "id": "SSCR|C. Ricio",
+        "game_id": 36,
+        "count": 1
+      },
+      {
+        "id": "CSB|J. Sanchez",
+        "game_id": 37,
+        "count": 1
+      },
+      {
+        "id": "CSB|S. Moore",
+        "game_id": 37,
+        "count": 1
+      },
+      {
+        "id": "AU|J. Hernal",
+        "game_id": 37,
+        "count": 1
+      },
+      {
+        "id": "CSJL|J. Estrada",
+        "game_id": 38,
+        "count": 1
+      },
+      {
+        "id": "EAC|S. Sealey",
+        "game_id": 39,
+        "count": 1
+      },
+      {
+        "id": "EAC|H. Raymundo",
+        "game_id": 39,
+        "count": 1
+      },
+      {
+        "id": "SBU|J. Lina",
+        "game_id": 41,
+        "count": 1
+      },
+      {
+        "id": "SBU|RC Calimag",
+        "game_id": 41,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|R. Maglupay",
+        "game_id": 44,
+        "count": 1
+      },
+      {
+        "id": "MU|M. Cuenco",
+        "game_id": 44,
+        "count": 1
+      },
+      {
+        "id": "EAC|J. Shanoda",
+        "game_id": 46,
+        "count": 1
+      },
+      {
+        "id": "EAC|J. Bagay",
+        "game_id": 46,
+        "count": 1
+      },
+      {
+        "id": "EAC|W. Oftana",
+        "game_id": 46,
+        "count": 1
+      },
+      {
+        "id": "EAC|K. Ochavo",
+        "game_id": 46,
+        "count": 1
+      },
+      {
+        "id": "CSJL|R. Muyuela",
+        "game_id": 48,
+        "count": 1
+      },
+      {
+        "id": "CSJL|K. Santos",
+        "game_id": 48,
+        "count": 2
+      },
+      {
+        "id": "CSJL|A. Buensalida",
+        "game_id": 48,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|J. Tulabut",
+        "game_id": 49,
+        "count": 1
+      },
+      {
+        "id": "JRU|J. Eligado",
+        "game_id": 52,
+        "count": 1
+      },
+      {
+        "id": "SBU|J. Bonzalida",
+        "game_id": 52,
+        "count": 1
+      },
+      {
+        "id": "SBU|K. Jamora",
+        "game_id": 52,
+        "count": 1
+      },
+      {
+        "id": "LPU|J. Daileg",
+        "game_id": 55,
+        "count": 1
+      },
+      {
+        "id": "JRU|N. Agemenyi",
+        "game_id": 55,
+        "count": 2
+      },
+      {
+        "id": "SSCR|A. Alforque",
+        "game_id": 56,
+        "count": 1
+      },
+      {
+        "id": "SBU|A. Torculas",
+        "game_id": 57,
+        "count": 1
+      },
+      {
+        "id": "MU|Y. Concepcion",
+        "game_id": 57,
+        "count": 1
+      },
+      {
+        "id": "CSB|R. Celis",
+        "game_id": 59,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|J. Tulabut",
+        "game_id": 60,
+        "count": 1
+      },
+      {
+        "id": "MU|Y. Concepcion",
+        "game_id": 62,
+        "count": 1
+      },
+      {
+        "id": "JRU|S. Salvador",
+        "game_id": 62,
+        "count": 1
+      },
+      {
+        "id": "JRU|L. Masiglat",
+        "game_id": 62,
+        "count": 1
+      },
+      {
+        "id": "SSCR|N. Castor",
+        "game_id": 65,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|A. Gelsano",
+        "game_id": 65,
+        "count": 1
+      },
+      {
+        "id": "CSB|A. Cajucom",
+        "game_id": 66,
+        "count": 1
+      },
+      {
+        "id": "JRU|L. Mangubat",
+        "game_id": 66,
+        "count": 1
+      },
+      {
+        "id": "CSB|A. Liwag",
+        "game_id": 66,
+        "count": 1
+      },
+      {
+        "id": "LPU|S. Penafiel",
+        "game_id": 67,
+        "count": 1
+      },
+      {
+        "id": "EAC|H. Raymundo",
+        "game_id": 68,
+        "count": 2
+      },
+      {
+        "id": "SBU|RC Calimag",
+        "game_id": 70,
+        "count": 2
+      },
+      {
+        "id": "CSB|S. Moore",
+        "game_id": 70,
+        "count": 1
+      },
+      {
+        "id": "CSB|J. Morales",
+        "game_id": 70,
+        "count": 1
+      },
+      {
+        "id": "MU|L. Nitura",
+        "game_id": 71,
+        "count": 1
+      },
+      {
+        "id": "MU|M. Cuenco",
+        "game_id": 71,
+        "count": 1
+      },
+      {
+        "id": "SSCR|N. Castor",
+        "game_id": 72,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|J. Corpuz",
+        "game_id": 72,
+        "count": 1
+      },
+      {
+        "id": "SBU|A. Ugaddan",
+        "game_id": 73,
+        "count": 1
+      },
+      {
+        "id": "UPHSD|S. Orgo",
+        "game_id": 73,
+        "count": 1
+      },
+      {
+        "id": "SBU|L. Hawkins",
+        "game_id": 73,
+        "count": 1
+      },
+      {
+        "id": "AU|A. Borromeo",
+        "game_id": 74,
+        "count": 2
+      },
+      {
+        "id": "AU|M. Langit",
+        "game_id": 74,
+        "count": 1
+      },
+      {
+        "id": "SBU|A. Ugaddan",
+        "game_id": 80,
+        "count": 1
+      },
+      {
+        "id": "EAC|C. Bonus",
+        "game_id": 80,
+        "count": 1
+      },
+      {
+        "id": "SBU|J. Bonzalida",
+        "game_id": 80,
+        "count": 1
+      }
+    ],
+    "missing_play_by_play": []
+  }
+}

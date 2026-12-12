@@ -1,0 +1,29 @@
+{
+  "notes": "Reviewed name variants within one NCAA division. Other links require identical full names and no same-season collision. Juniors and seniors remain separate careers.",
+  "links": [
+    {"ids": {"ncaa100m": "SSCR|R. Are", "ncaa101m": "SSCR|P. Are"}, "source": "https://www.gmanetwork.com/regionaltv/sports/104494/elbow-accident-bloodies-san-sebastian-scorer-paeng-are/story/"},
+    {"ids": {"ncaa100m": "AU|M. Vinoya", "ncaa101m": "AU|K. Vinoya", "ncaa102m": "AU|K. Vinoya"}, "source": "https://philsports.ph/ncaa/teams/arellano-chiefs-mens-basketball/"},
+    {"ids": {"ncaa100m": "SBU|Z. Jalbuena", "ncaa101m": "SBU|R. Jalbuena", "ncaa102m": "SBU|R. Jalbuena"}, "source": "https://www.ncaaph.com/sbu"},
+    {"ids": {"ncaa101m": "SSCR|O. Castor", "ncaa102m": "SSCR|N. Castor"}, "source": "https://en.wikipedia.org/wiki/NCAA_Season_101_basketball_tournaments#Squads", "note": "Published roster Niel Castor and official game reports Oneil Castor, both jersey 19."},
+    {"ids": {"ncaa100m": "CSB|G. Cometa", "ncaa101m": "CSB|G. Cometa"}},
+    {"ids": {"ncaa100m": "CSB|J. Cajucom", "ncaa101m": "CSB|J. Cajucom", "ncaa102m": "CSB|A. Cajucom"}, "source": "https://pinoybasketballmiscellany.blogspot.com/2025/10/"},
+    {"ids": {"ncaa100m": "CSB|J. Eusebio", "ncaa101m": "CSB|J. Eusebio"}, "source": "https://www.philstar.com/sports/2025/11/21/2488937/liwag-takes-over-blazers-stymie-generals"},
+    {"ids": {"ncaa101m": "LPU|N. Fuentes", "ncaa102m": "LPU|N. Fuentes"}},
+    {"ids": {"ncaa100m": "MU|E. Ryan", "ncaa101m": "MU|E. Ryan", "ncaa102m": "MU|E. Ryan III"}},
+    {"ids": {"ncaa100m": "MU|J. Recto", "ncaa101m": "MU|J. Recto"}},
+    {"ids": {"ncaa100m": "MU|M. Cuenco", "ncaa101m": "MU|M. Cuenco", "ncaa102m": "MU|M. Cuenco"}, "source": "https://peoplestaliba.com/mapua-tinanghal-na-aubc-champion/"},
+    {"ids": {"ncaa100m": "SBU|D. Celzo", "ncaa101m": "SBU|D. Celzo"}, "source": "https://thebedan.com/2025/09/16/andrada-sajonia-celzo-picked-in-50th-rookie-draft-begin-pba-journey/"},
+    {"ids": {"ncaa100m": "SBU|J. Bonzalida", "ncaa101m": "SBU|J. Bonzalida", "ncaa102m": "SBU|J. Bonzalida"}},
+    {"ids": {"ncaa100m": "SSCR|L. Velasco", "ncaa101m": "SSCR|L. Velasco", "ncaa102m": "SSCR|L. Velasco"}},
+    {"ids": {"ncaa100m": "UPHSD|J. Boral", "ncaa101m": "UPHSD|J. Boral"}},
+    {"ids": {"ncaa101m": "UPHSD|R. Maglupay", "ncaa102m": "UPHSD|R. Maglupay"}},
+    {"ids": {"ncaa100m": "EAC|K. Jacob", "ncaa101m": "EAC|M. Jacob"}, "source": "https://qa.philstar.com/sports/2024/05/24/2357582/stags-trample-altas-lead-ncaa-3x3-pool-b"},
+    {"ids": {"ncaa100m": "SBU|B. Sajonia", "ncaa101m": "SBU|J. Sajonia"}, "source": "https://thebedan.com/2025/09/16/andrada-sajonia-celzo-picked-in-50th-rookie-draft-begin-pba-journey/"},
+    {"ids": {"ncaa101m": "JRU|S. Garupil", "ncaa102m": "JRU|J. Garupil"}, "source": "https://www.ncaaph.com/jru"},
+    {"ids": {"ncaa100m": "LPU|N. Moralejo", "ncaa101m": "LPU|J. Moralejo"}, "source": "https://www.gmanetwork.com/regionaltv/sports/111169/ncaa-moralejo-shooting-masterclass-powers-lpu-upset-over-sbu/story/"},
+    {"ids": {"ncaa101m": "EAC|C. Shanoda", "ncaa102m": "EAC|J. Shanoda"}, "source": "https://pinoybasketballmiscellany.blogspot.com/2023/10/"},
+    {"ids": {"ncaa100m": "UPHSD|J. Manuel", "ncaa102m": "LPU|A. Manuel"}, "source": "https://www.pinoyliga.com/player/axljon-manuel/ppMTY0NDkyNDU%3D"},
+    {"ids": {"ncaa100m": "SBU|P. Estacio", "ncaa101m": "SBU|A. Estacio", "ncaa102m": "SBU|A. Estacio"}, "source": "https://en.wikipedia.org/wiki/San_Beda_Red_Lions_basketball#Current_roster"},
+    {"ids": {"ncaa100m": "LPU|L. Pallingayan", "ncaa101m": "LPU|L. Pallingayan", "ncaa102m": "LPU|I. Pallingayan"}, "source": "https://philsports.ph/ncaa/teams/lyceum-pirates-mens-basketball/"}
+  ]
+}

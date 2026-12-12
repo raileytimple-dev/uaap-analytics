@@ -1,0 +1,12856 @@
+{
+  "ncaa100j": {
+    "AU|A. Manansala": {
+      "Aaron Manansala": [
+        5,
+        11,
+        17,
+        22,
+        26,
+        29,
+        33,
+        40,
+        46
+      ]
+    },
+    "AU|A. Mendoza": {
+      "Axel Mendoza": [
+        5,
+        11,
+        17,
+        22,
+        26,
+        29,
+        33,
+        40,
+        46
+      ]
+    },
+    "AU|C. Dy": {
+      "Chris Dy": [
+        5,
+        11,
+        17,
+        22,
+        26,
+        29,
+        33,
+        40,
+        46
+      ]
+    },
+    "AU|D. Baluyot": {
+      "Denver Baluyot": [
+        5,
+        11,
+        17,
+        22,
+        26,
+        29,
+        33,
+        40,
+        46
+      ]
+    },
+    "AU|E. Tagorda": {
+      "Ezekiel Tagorda": [
+        5,
+        11,
+        26,
+        29,
+        33,
+        40,
+        46
+      ]
+    },
+    "AU|J. Distrito": {
+      "Jax Distrito": [
+        5,
+        11,
+        26,
+        29,
+        33,
+        40,
+        46
+      ]
+    },
+    "AU|J. Ferriols": {
+      "Jacob Ferriols": [
+        17,
+        22,
+        33,
+        46
+      ]
+    },
+    "AU|J. Guiral": {
+      "John Guiral": [
+        5,
+        11,
+        17,
+        33,
+        40
+      ]
+    },
+    "AU|J. Ladica": {
+      "Johnray Ladica": [
+        5,
+        11,
+        17,
+        22,
+        26,
+        29,
+        33,
+        40,
+        46
+      ]
+    },
+    "AU|J. Pascual": {
+      "Jereny Pascual": [
+        5,
+        11,
+        17,
+        22,
+        26
+      ],
+      "Jeremy Pascual": [
+        29,
+        33,
+        46
+      ]
+    },
+    "AU|K. Aurita": {
+      "Kint Aurita": [
+        5,
+        11,
+        17,
+        22,
+        26,
+        29,
+        33,
+        46
+      ]
+    },
+    "AU|L. Austria": {
+      "Luis Austria": [
+        17,
+        22,
+        26,
+        33,
+        40,
+        46
+      ]
+    },
+    "AU|L. Pillas": {
+      "Laurence Pillas": [
+        5,
+        11,
+        17,
+        22,
+        26,
+        29,
+        33,
+        40,
+        46
+      ]
+    },
+    "AU|M. Pangilinan": {
+      "Martin Pangilinan": [
+        5,
+        11,
+        17,
+        22,
+        26
+      ]
+    },
+    "AU|R. Yusi": {
+      "Ray Yusi": [
+        5,
+        11,
+        17,
+        22,
+        26,
+        29,
+        33,
+        40,
+        46
+      ]
+    },
+    "AU|S. Franco": {
+      "Sean Franco": [
+        5,
+        11,
+        17,
+        22,
+        26,
+        29
+      ]
+    },
+    "AU|S. Madridejos": {
+      "Shaun Madridejos": [
+        40,
+        46
+      ]
+    },
+    "AU|S. Vergara": {
+      "Shawn Vergara": [
+        5,
+        11,
+        17,
+        22,
+        26,
+        29,
+        33,
+        40,
+        46
+      ]
+    },
+    "CSB|A. Podador": {
+      "Arle Podador": [
+        6,
+        10,
+        14,
+        21,
+        24,
+        29,
+        36,
+        42,
+        45,
+        49,
+        50,
+        51,
+        55
+      ]
+    },
+    "CSB|B. Hachuela": {
+      "Bryan Hachuela": [
+        24,
+        29,
+        36,
+        42,
+        49,
+        54,
+        55
+      ]
+    },
+    "CSB|B. Yutuc": {
+      "Brandon Yutuc": [
+        6,
+        10,
+        14,
+        21,
+        24,
+        29,
+        36,
+        42,
+        45,
+        49,
+        50,
+        51,
+        54,
+        55
+      ]
+    },
+    "CSB|C. Abad": {
+      "Christian Abad": [
+        6,
+        10,
+        14,
+        21,
+        24,
+        29,
+        36,
+        42,
+        45,
+        49,
+        50,
+        51,
+        54,
+        55
+      ]
+    },
+    "CSB|D. Ortega": {
+      "Dale Ortega": [
+        6,
+        10,
+        14,
+        21,
+        24,
+        29,
+        36,
+        42,
+        45,
+        49,
+        50,
+        51,
+        54,
+        55
+      ]
+    },
+    "CSB|G. Gomez": {
+      "Gian Gomez": [
+        6,
+        10,
+        14,
+        21,
+        24,
+        29,
+        36,
+        42,
+        45,
+        49,
+        50,
+        51,
+        54,
+        55
+      ]
+    },
+    "CSB|G. Quines": {
+      "Guillian Quines": [
+        6,
+        10,
+        14,
+        21,
+        24,
+        29,
+        36,
+        42,
+        45,
+        50,
+        51,
+        54,
+        55
+      ]
+    },
+    "CSB|I. Tud": {
+      "Ivan Tud": [
+        6,
+        24
+      ],
+      "Nick Tud": [
+        55
+      ]
+    },
+    "CSB|J. Calanasan": {
+      "John Calanasan": [
+        36,
+        42
+      ]
+    },
+    "CSB|J. Hizon": {
+      "Jacob Hizon": [
+        14,
+        21,
+        24,
+        36,
+        42,
+        45,
+        49,
+        51,
+        54,
+        55
+      ]
+    },
+    "CSB|J. Ison": {
+      "James Ison": [
+        6,
+        10,
+        14,
+        21,
+        24,
+        29,
+        36,
+        42,
+        45,
+        49,
+        50,
+        51,
+        54,
+        55
+      ]
+    },
+    "CSB|J. Peralta": {
+      "Janiel Peralta": [
+        6,
+        10,
+        14,
+        21,
+        24,
+        29,
+        36,
+        42
+      ]
+    },
+    "CSB|J. Torres": {
+      "Joaquin Torres": [
+        10,
+        24,
+        36,
+        42,
+        55
+      ]
+    },
+    "CSB|M. Gonzales": {
+      "Michael Gonzales": [
+        6,
+        10,
+        14,
+        24,
+        36,
+        42,
+        49,
+        55
+      ]
+    },
+    "CSB|M. Osis": {
+      "Frank Osis": [
+        6,
+        10,
+        14,
+        21,
+        24
+      ],
+      "Migz Osis": [
+        29,
+        36,
+        42,
+        45,
+        49,
+        50,
+        51,
+        54,
+        55
+      ]
+    },
+    "CSB|R. Sharma": {
+      "Ram Sharma": [
+        6,
+        10,
+        14,
+        21,
+        24,
+        29,
+        36,
+        42,
+        45,
+        49,
+        50,
+        51,
+        54,
+        55
+      ]
+    },
+    "CSJL|A. Alforque": {
+      "Arwin Alforque": [
+        3,
+        9,
+        15,
+        21,
+        23,
+        31,
+        34,
+        40,
+        47,
+        49,
+        50,
+        52
+      ]
+    },
+    "CSJL|A. Quinones": {
+      "Adrian Quinones": [
+        3,
+        9,
+        15,
+        21,
+        23,
+        31,
+        34,
+        40,
+        47,
+        49,
+        50,
+        52
+      ]
+    },
+    "CSJL|A. Villanueva": {
+      "Alvin Villanueva": [
+        3,
+        9,
+        15,
+        21,
+        23,
+        31,
+        34,
+        40,
+        47,
+        49,
+        50,
+        52
+      ]
+    },
+    "CSJL|B. Reyes": {
+      "Basti Reyes": [
+        3,
+        9,
+        15
+      ]
+    },
+    "CSJL|C. Pico": {
+      "Clint Pico": [
+        34,
+        40,
+        47,
+        49,
+        50,
+        52
+      ]
+    },
+    "CSJL|D. Padilla": {
+      "Daniel Padilla": [
+        3,
+        9,
+        15,
+        21,
+        23,
+        31,
+        34,
+        40,
+        47,
+        49,
+        50,
+        52
+      ]
+    },
+    "CSJL|D. Paguio": {
+      "Dwyane Paguio": [
+        21,
+        23,
+        31,
+        47
+      ]
+    },
+    "CSJL|D. Quijada": {
+      "Daniel Quijada": [
+        3,
+        9,
+        15,
+        21,
+        23,
+        31,
+        34,
+        40,
+        47,
+        49,
+        50,
+        52
+      ]
+    },
+    "CSJL|D. Valdeavilla": {
+      "Daryl Valdeavilla": [
+        3,
+        9,
+        15,
+        21,
+        23,
+        31,
+        34,
+        40,
+        47,
+        49,
+        50,
+        52
+      ]
+    },
+    "CSJL|J. Cargo": {
+      "Justin Cargo": [
+        3,
+        9,
+        15,
+        21,
+        23,
+        31,
+        34,
+        40,
+        47,
+        49,
+        50,
+        52
+      ]
+    },
+    "CSJL|J. Dela Rama": {
+      "Jhuniel Dela Rama": [
+        3,
+        9,
+        15,
+        21,
+        23,
+        31,
+        34,
+        40,
+        47,
+        49,
+        52
+      ]
+    },
+    "CSJL|J. Hugo": {
+      "Justine Hugo": [
+        3,
+        9,
+        15,
+        21,
+        23,
+        31,
+        34,
+        40,
+        47,
+        49,
+        50,
+        52
+      ]
+    },
+    "CSJL|J. Lumague": {
+      "Jhello Lumague": [
+        3,
+        9,
+        15,
+        21,
+        23,
+        31,
+        34,
+        40,
+        47,
+        49,
+        50,
+        52
+      ]
+    },
+    "CSJL|Q. Magcale": {
+      "Qyntrell Magcale": [
+        3,
+        9,
+        15,
+        21,
+        23,
+        31,
+        34,
+        40,
+        52
+      ]
+    },
+    "CSJL|R. Danan": {
+      "Rei Danan": [
+        3,
+        21,
+        23,
+        31,
+        34,
+        40,
+        47,
+        49,
+        52
+      ]
+    },
+    "CSJL|S. Silorio": {
+      "Syrex Silorio": [
+        3,
+        9,
+        15,
+        21,
+        23,
+        31,
+        34,
+        40,
+        47,
+        49,
+        50,
+        52
+      ]
+    },
+    "CSJL|T. Cruz": {
+      "Tim Cruz": [
+        3,
+        9,
+        15,
+        21,
+        23,
+        31,
+        34,
+        40,
+        47,
+        49,
+        50,
+        52
+      ]
+    },
+    "EAC|A. Bautista": {
+      "Aron Bautista": [
+        7,
+        11,
+        13,
+        20,
+        23,
+        28,
+        35,
+        41,
+        45
+      ]
+    },
+    "EAC|A. Iraham": {
+      "Allan Iraham": [
+        7,
+        11,
+        13,
+        20,
+        23,
+        28
+      ]
+    },
+    "EAC|A. Lanceta": {
+      "Adrian Lanceta": [
+        7,
+        11,
+        13,
+        20,
+        23,
+        28,
+        35,
+        41,
+        45
+      ]
+    },
+    "EAC|A. Taganas": {
+      "Allen Taganas": [
+        7,
+        20,
+        23,
+        28,
+        35
+      ]
+    },
+    "EAC|C. Bonus": {
+      "Clint Bonus": [
+        7,
+        11,
+        13,
+        20,
+        23,
+        28,
+        35,
+        41,
+        45
+      ]
+    },
+    "EAC|E. Castillo": {
+      "EJ Castillo": [
+        7,
+        11,
+        28,
+        41,
+        45
+      ]
+    },
+    "EAC|F. Lumbo": {
+      "Franzis Lumbo": [
+        7,
+        11,
+        13,
+        23,
+        28,
+        35,
+        45
+      ]
+    },
+    "EAC|G. Luna": {
+      "Gedrick Luna": [
+        7,
+        11,
+        13,
+        20,
+        23,
+        28,
+        35,
+        41,
+        45
+      ]
+    },
+    "EAC|I. Cuajao": {
+      "Ian Cuajao": [
+        7,
+        11,
+        13,
+        20,
+        23,
+        28,
+        35,
+        41,
+        45
+      ]
+    },
+    "EAC|K. Coronel": {
+      "Kelly Coronel": [
+        7,
+        11,
+        13,
+        20,
+        23,
+        28,
+        35,
+        41,
+        45
+      ]
+    },
+    "EAC|L. Canonigo": {
+      "Lorenz Canonigo": [
+        7,
+        11,
+        13,
+        20,
+        23,
+        28,
+        35,
+        41,
+        45
+      ]
+    },
+    "EAC|L. Razo": {
+      "Lloyd Razo": [
+        7,
+        11,
+        13,
+        23,
+        28,
+        35,
+        41,
+        45
+      ]
+    },
+    "EAC|M. Jawali": {
+      "Mohammad Jawali": [
+        7,
+        13,
+        41
+      ]
+    },
+    "EAC|R. Asay": {
+      "Richard Asay": [
+        11,
+        28
+      ]
+    },
+    "EAC|R. Campana": {
+      "Rodonnel Campana": [
+        7,
+        11,
+        13,
+        20,
+        23,
+        35,
+        41,
+        45
+      ]
+    },
+    "EAC|S. Tecson": {
+      "Stephen Tecson": [
+        11,
+        13,
+        20,
+        23,
+        28,
+        35,
+        41,
+        45
+      ]
+    },
+    "EAC|Y. Muammilhalil": {
+      "Yzamhier Muammilhalil": [
+        11
+      ]
+    },
+    "JRU|A. Lacusong": {
+      "AJ Lacusong": [
+        5,
+        8,
+        15,
+        20,
+        37,
+        42,
+        44
+      ]
+    },
+    "JRU|A. Vocalan": {
+      "Andrei Vocalan": [
+        25
+      ]
+    },
+    "JRU|C. Satparam": {
+      "CJ Satparam": [
+        5,
+        8,
+        15,
+        20,
+        25,
+        30,
+        37,
+        42,
+        44
+      ]
+    },
+    "JRU|D. Ong": {
+      "Denzel Ong": [
+        15,
+        20,
+        25,
+        30,
+        37,
+        42
+      ]
+    },
+    "JRU|D. Pinzon": {
+      "Denzel Pinzon": [
+        5,
+        8,
+        15,
+        20,
+        30,
+        37,
+        42,
+        44
+      ]
+    },
+    "JRU|G. Quilban": {
+      "Gene Quilban": [
+        5,
+        8,
+        25,
+        42,
+        44
+      ]
+    },
+    "JRU|G. Tolworthy": {
+      "Gabriel Tolworthy": [
+        5,
+        8,
+        15,
+        30,
+        37
+      ]
+    },
+    "JRU|J. Almario": {
+      "James Almario": [
+        5,
+        8,
+        15,
+        20,
+        25,
+        30,
+        37,
+        42,
+        44
+      ]
+    },
+    "JRU|J. Armendez": {
+      "Jairus Armendez": [
+        25,
+        42
+      ]
+    },
+    "JRU|J. Castillo": {
+      "Jayson Castillo": [
+        5,
+        8,
+        15,
+        20,
+        25,
+        30,
+        37,
+        42,
+        44
+      ]
+    },
+    "JRU|J. Correa": {
+      "John Correa": [
+        5,
+        44
+      ]
+    },
+    "JRU|K. Taparan": {
+      "Khellian Taparan": [
+        5,
+        8,
+        15,
+        25,
+        37,
+        42,
+        44
+      ]
+    },
+    "JRU|L. Callueng": {
+      "Lexi Callueng": [
+        5,
+        8,
+        15,
+        20,
+        25,
+        30,
+        37,
+        42,
+        44
+      ]
+    },
+    "JRU|L. Marin": {
+      "Lee Marin": [
+        5,
+        8,
+        15,
+        20,
+        25,
+        30,
+        37,
+        42,
+        44
+      ]
+    },
+    "JRU|M. To": {
+      "Marcus To": [
+        5,
+        8,
+        15,
+        20,
+        25,
+        30,
+        37,
+        42,
+        44
+      ]
+    },
+    "JRU|N. Abequibel": {
+      "Neil Abequibel": [
+        5,
+        8,
+        15,
+        20,
+        25,
+        30,
+        37,
+        42,
+        44
+      ]
+    },
+    "JRU|N. Ferrer": {
+      "Nino Ferrer": [
+        5,
+        8,
+        15,
+        20,
+        25,
+        30,
+        37,
+        42
+      ]
+    },
+    "LPU|C. Conde": {
+      "Clint Conde": [
+        3,
+        8,
+        13,
+        19,
+        27,
+        32,
+        36,
+        39,
+        46
+      ]
+    },
+    "LPU|C. Dag-um": {
+      "Cleafford Dag-um": [
+        3,
+        8,
+        13,
+        19,
+        27,
+        32,
+        36,
+        39,
+        46
+      ]
+    },
+    "LPU|D. Altamirano": {
+      "Daniel Altamirano": [
+        32,
+        36,
+        39,
+        46
+      ]
+    },
+    "LPU|D. Melchor": {
+      "Dave Melchor": [
+        3,
+        8,
+        13,
+        19,
+        27,
+        32,
+        36,
+        39,
+        46
+      ]
+    },
+    "LPU|F. Omelio": {
+      "Florence Omelio": [
+        13,
+        32,
+        46
+      ]
+    },
+    "LPU|G. Julio": {
+      "Gemel Julio": [
+        3,
+        8,
+        13,
+        19,
+        27,
+        32,
+        36,
+        39,
+        46
+      ]
+    },
+    "LPU|J. Abrantes": {
+      "Jericho Abrantes": [
+        3,
+        8,
+        13,
+        19,
+        27,
+        32,
+        36,
+        39,
+        46
+      ]
+    },
+    "LPU|J. Lontok": {
+      "Jairus Lontok": [
+        3,
+        13,
+        19,
+        27,
+        32
+      ]
+    },
+    "LPU|J. Nolado": {
+      "James Nolado": [
+        13,
+        32
+      ]
+    },
+    "LPU|J. Poli": {
+      "Joss Poli": [
+        3,
+        8,
+        13,
+        19,
+        27,
+        32,
+        36,
+        39,
+        46
+      ]
+    },
+    "LPU|J. Yonzon": {
+      "Jesus Yonzon": [
+        46
+      ]
+    },
+    "LPU|L. Pelayo": {
+      "Lamarcus Pelayo": [
+        3,
+        8,
+        13,
+        19,
+        27,
+        36,
+        39,
+        46
+      ]
+    },
+    "LPU|L. Pena": {
+      "Lucas Pena": [
+        3,
+        8,
+        19,
+        27,
+        32,
+        36,
+        39,
+        46
+      ]
+    },
+    "LPU|P. Enguio": {
+      "Paul Enguio": [
+        3,
+        8,
+        13,
+        19,
+        27,
+        36,
+        39,
+        46
+      ]
+    },
+    "LPU|R. Araneta": {
+      "Romnick Araneta": [
+        19,
+        27,
+        32
+      ]
+    },
+    "LPU|S. Creus": {
+      "Steven Creus": [
+        3,
+        8,
+        13,
+        19,
+        27,
+        36,
+        39,
+        46
+      ]
+    },
+    "LPU|S. Mercado": {
+      "Simon Mercado": [
+        8,
+        13,
+        19,
+        27,
+        32,
+        36,
+        39,
+        46
+      ]
+    },
+    "LPU|Z. Panerio": {
+      "Zyren Panerio": [
+        3,
+        8,
+        13,
+        19,
+        27,
+        32,
+        36,
+        39,
+        46
+      ]
+    },
+    "MU|A. Laurenaria": {
+      "Allan Laurenaria": [
+        4,
+        9,
+        14,
+        18,
+        26,
+        32,
+        37,
+        41,
+        43
+      ]
+    },
+    "MU|A. Tolentino": {
+      "Aiden Tolentino": [
+        4,
+        32
+      ]
+    },
+    "MU|B. Catapang": {
+      "Benedict Catapang": [
+        4,
+        9,
+        14,
+        26,
+        32,
+        37,
+        41
+      ]
+    },
+    "MU|B. Loriaga": {
+      "Ben Loriaga": [
+        4,
+        9,
+        14,
+        32,
+        37,
+        41
+      ]
+    },
+    "MU|C. Rodriguez": {
+      "Carl Rodriguez": [
+        4,
+        9,
+        14,
+        18,
+        26,
+        32,
+        37,
+        41,
+        43
+      ]
+    },
+    "MU|D. Miranda": {
+      "Dwyne Miranda": [
+        4,
+        9,
+        14,
+        18,
+        26,
+        32,
+        37,
+        41,
+        43
+      ]
+    },
+    "MU|F. Reyes": {
+      "Froilan Reyes": [
+        4,
+        9,
+        14,
+        18,
+        26,
+        32,
+        37,
+        41,
+        43
+      ]
+    },
+    "MU|J. Bernabe": {
+      "Joseph Bernabe": [
+        4,
+        9,
+        18,
+        26,
+        32,
+        37,
+        41,
+        43
+      ]
+    },
+    "MU|J. Coronel": {
+      "Joaquin Coronel": [
+        9,
+        32,
+        37,
+        41,
+        43
+      ]
+    },
+    "MU|J. Tagocon": {
+      "John Tagocon": [
+        9,
+        18,
+        26,
+        32,
+        37,
+        41,
+        43
+      ]
+    },
+    "MU|L. Gragasin": {
+      "Lance Gragasin": [
+        4,
+        14,
+        43
+      ]
+    },
+    "MU|N. Banal": {
+      "Noah Banal": [
+        4,
+        9,
+        14,
+        18,
+        26,
+        32,
+        37
+      ]
+    },
+    "MU|R. Del Poso": {
+      "Ruzzel Del Poso": [
+        4,
+        9,
+        14,
+        18,
+        26,
+        32,
+        37,
+        41,
+        43
+      ]
+    },
+    "MU|S. Bagro": {
+      "Stephen Bagro": [
+        4,
+        9,
+        14,
+        18,
+        26,
+        37,
+        41,
+        43
+      ]
+    },
+    "MU|S. Dimafelix": {
+      "Sean Dimafelix": [
+        9,
+        32
+      ]
+    },
+    "MU|S. Salvador": {
+      "Sean Salvador": [
+        4,
+        9,
+        14,
+        18,
+        26,
+        32,
+        37,
+        41,
+        43
+      ]
+    },
+    "MU|Y. Duque": {
+      "Yuri Duque": [
+        4,
+        9,
+        14,
+        18,
+        26,
+        32,
+        37,
+        41,
+        43
+      ]
+    },
+    "SBU|A. Lago": {
+      "Ashton Lago": [
+        33
+      ]
+    },
+    "SBU|A. Ugaddan": {
+      "Andrei Ugaddan": [
+        7,
+        12,
+        18,
+        24,
+        31,
+        33,
+        39,
+        44,
+        48,
+        52
+      ]
+    },
+    "SBU|A. Winters": {
+      "Almarlon Winters": [
+        7,
+        12,
+        16,
+        18,
+        24,
+        31,
+        33,
+        39,
+        44,
+        48,
+        52
+      ]
+    },
+    "SBU|B. Agbayani": {
+      "Benedict Agbayani": [
+        24,
+        39
+      ]
+    },
+    "SBU|B. Reroma": {
+      "Benedict Reroma": [
+        7,
+        12,
+        16,
+        18,
+        24,
+        31,
+        33,
+        39,
+        44,
+        48,
+        52
+      ]
+    },
+    "SBU|B. Tauber": {
+      "Benedict Tauber": [
+        16,
+        18,
+        24,
+        31,
+        33,
+        39,
+        44,
+        48
+      ]
+    },
+    "SBU|B. Villanueva": {
+      "Basti Villanueva": [
+        39
+      ]
+    },
+    "SBU|C. Garcia": {
+      "Carlos Garcia": [
+        7,
+        12,
+        16,
+        18,
+        24,
+        31,
+        33,
+        39,
+        48,
+        52
+      ]
+    },
+    "SBU|C. Jomalesa": {
+      "Christian Jomalesa": [
+        7,
+        31
+      ]
+    },
+    "SBU|E. Feliciano": {
+      "Enrico Feliciano": [
+        7,
+        12,
+        24,
+        31,
+        33,
+        39
+      ]
+    },
+    "SBU|F. Dollente": {
+      "Francis Dollente": [
+        7,
+        12,
+        16,
+        18,
+        24,
+        31,
+        33,
+        39,
+        44,
+        48,
+        52
+      ]
+    },
+    "SBU|J. San Juan": {
+      "Juris San Juan": [
+        7,
+        12,
+        16,
+        18,
+        24,
+        31,
+        33,
+        39,
+        44,
+        48,
+        52
+      ]
+    },
+    "SBU|J. Wagan": {
+      "Joaquin Wagan": [
+        7,
+        12,
+        16,
+        18,
+        24,
+        31,
+        33,
+        39,
+        44,
+        48,
+        52
+      ]
+    },
+    "SBU|L. Batongbakal": {
+      "Laurence Batongbakal": [
+        7,
+        12,
+        16,
+        18,
+        24,
+        31,
+        33,
+        39,
+        44,
+        48,
+        52
+      ]
+    },
+    "SBU|M. Vailoces": {
+      "MJ Vailoces": [
+        7,
+        12,
+        16,
+        18,
+        24,
+        31,
+        33,
+        39,
+        44,
+        48,
+        52
+      ]
+    },
+    "SBU|R. Medroso": {
+      "Randaile Medroso": [
+        7,
+        12,
+        16,
+        18,
+        24,
+        31,
+        33,
+        39,
+        44,
+        48,
+        52
+      ]
+    },
+    "SBU|V. Mondigo": {
+      "Vincent Mondigo": [
+        7,
+        12,
+        16,
+        18,
+        31,
+        33,
+        39,
+        44,
+        48,
+        52
+      ]
+    },
+    "SBU|Z. Sahali": {
+      "Zubayr Sahali": [
+        18,
+        33,
+        52
+      ]
+    },
+    "SSCR|A. Hadji Casan": {
+      "Hadji Casan": [
+        6
+      ],
+      "Alinor Hadji Casan": [
+        12,
+        17,
+        19,
+        28,
+        34,
+        38,
+        43
+      ]
+    },
+    "SSCR|A. Rosales": {
+      "Axel Rosales": [
+        6,
+        12,
+        17,
+        19,
+        25,
+        28
+      ]
+    },
+    "SSCR|B. Jimenez": {
+      "Benedick Jimenez": [
+        6,
+        12,
+        17,
+        19,
+        25,
+        28,
+        34,
+        38,
+        43
+      ]
+    },
+    "SSCR|B. Marasigan": {
+      "Bienne Marasigan": [
+        6,
+        12,
+        17,
+        19,
+        25,
+        28,
+        34,
+        38,
+        43
+      ]
+    },
+    "SSCR|C. Rodriguez": {
+      "Chauncey Rodriguez": [
+        6,
+        17,
+        19,
+        25,
+        28,
+        43
+      ]
+    },
+    "SSCR|C. Ynot": {
+      "Carlo Ynot": [
+        6,
+        12,
+        17,
+        19,
+        25,
+        28,
+        34,
+        38,
+        43
+      ]
+    },
+    "SSCR|F. Candare": {
+      "Flaviano Candare": [
+        17,
+        25,
+        28,
+        34,
+        38,
+        43
+      ]
+    },
+    "SSCR|H. Herrera": {
+      "Harry Herrera": [
+        6,
+        12,
+        17,
+        19,
+        25,
+        28,
+        34,
+        38,
+        43
+      ]
+    },
+    "SSCR|J. Agojo": {
+      "John Agojo": [
+        38,
+        43
+      ]
+    },
+    "SSCR|J. Apostol": {
+      "Jozef Apostol": [
+        6,
+        12,
+        17,
+        19,
+        25
+      ],
+      "Sigfrid Apostol": [
+        28,
+        34,
+        38,
+        43
+      ]
+    },
+    "SSCR|J. Bautista": {
+      "Jhon Bautista": [
+        12,
+        19,
+        25,
+        28
+      ]
+    },
+    "SSCR|J. Melano": {
+      "Jhon Melano": [
+        6,
+        12,
+        17,
+        19,
+        25,
+        28,
+        34,
+        38,
+        43
+      ]
+    },
+    "SSCR|J. Velasquez": {
+      "Justin Velasquez": [
+        12,
+        17,
+        19,
+        38
+      ]
+    },
+    "SSCR|K. Bonus": {
+      "Kit Bonus": [
+        6
+      ]
+    },
+    "SSCR|L. Victoria": {
+      "Lordy Victoria": [
+        12,
+        17,
+        19,
+        25,
+        28,
+        34,
+        38,
+        43
+      ]
+    },
+    "SSCR|M. Gunting": {
+      "Muhammad Gunting": [
+        6,
+        12,
+        17,
+        25,
+        38
+      ]
+    },
+    "SSCR|M. Santos": {
+      "Marc Santos": [
+        12,
+        19,
+        34,
+        38,
+        43
+      ]
+    },
+    "SSCR|S. Penaverde": {
+      "Sanlea Penaverde": [
+        6,
+        12,
+        17,
+        19,
+        25,
+        28,
+        34,
+        38,
+        43
+      ]
+    },
+    "UPHSD|A. Borja": {
+      "Aries Borja": [
+        4,
+        10,
+        16,
+        22,
+        27,
+        30,
+        35,
+        38,
+        47,
+        48,
+        51,
+        54,
+        55
+      ]
+    },
+    "UPHSD|D. Dela Cruz": {
+      "Dan Dela Cruz": [
+        35,
+        38,
+        48,
+        55
+      ]
+    },
+    "UPHSD|D. Rosales": {
+      "Dan Rosales": [
+        4,
+        10,
+        16,
+        22,
+        27,
+        30,
+        35,
+        38,
+        47,
+        48,
+        51,
+        54,
+        55
+      ]
+    },
+    "UPHSD|E. Zamoras": {
+      "Ezekiel Zamoras": [
+        27,
+        35,
+        38
+      ]
+    },
+    "UPHSD|I. Callangan": {
+      "Icee Callangan": [
+        4,
+        10,
+        16,
+        22,
+        27,
+        30,
+        35,
+        38,
+        47,
+        48,
+        51,
+        54,
+        55
+      ]
+    },
+    "UPHSD|J. Corpuz": {
+      "Jim Corpuz": [
+        4,
+        10,
+        16,
+        22,
+        27,
+        30,
+        35,
+        38,
+        47,
+        48,
+        51,
+        54,
+        55
+      ]
+    },
+    "UPHSD|J. Cristino": {
+      "Jericho Cristino": [
+        4,
+        10,
+        16,
+        22,
+        27,
+        30,
+        35,
+        38,
+        47,
+        48,
+        51,
+        54,
+        55
+      ]
+    },
+    "UPHSD|J. Pagulayan": {
+      "Jan Pagulayan": [
+        4,
+        10,
+        16,
+        22,
+        27,
+        30,
+        35,
+        38,
+        47,
+        48,
+        51,
+        54,
+        55
+      ]
+    },
+    "UPHSD|J. Roluna": {
+      "Jan Roluna": [
+        4,
+        10,
+        16,
+        22,
+        27,
+        30,
+        35,
+        38,
+        47,
+        48,
+        51,
+        54,
+        55
+      ]
+    },
+    "UPHSD|K. Patalinghug": {
+      "Kurt Patalinghug": [
+        38
+      ]
+    },
+    "UPHSD|K. Velasquez": {
+      "Kurt Velasquez": [
+        4,
+        10,
+        16,
+        22,
+        27,
+        30,
+        48,
+        51,
+        54,
+        55
+      ]
+    },
+    "UPHSD|K. Zanoria": {
+      "Keanne Zanoria": [
+        10,
+        16,
+        22,
+        27,
+        35,
+        38,
+        47,
+        48,
+        51,
+        54,
+        55
+      ]
+    },
+    "UPHSD|L. Daep": {
+      "Lebron Daep": [
+        4,
+        10,
+        16,
+        22,
+        27,
+        30,
+        35,
+        38,
+        47,
+        48,
+        51,
+        54,
+        55
+      ]
+    },
+    "UPHSD|L. Nitura": {
+      "Lance Nitura": [
+        4,
+        22,
+        27,
+        30,
+        35,
+        38,
+        47,
+        48,
+        54,
+        55
+      ]
+    },
+    "UPHSD|R. Baldoria": {
+      "Rian Baldoria": [
+        4,
+        10,
+        16,
+        22,
+        27,
+        30,
+        35,
+        38,
+        47,
+        48,
+        51,
+        54,
+        55
+      ]
+    },
+    "UPHSD|R. Llupar": {
+      "Ryan Llupar": [
+        27,
+        55
+      ]
+    },
+    "UPHSD|T. Tabbuan": {
+      "TJ Tabbuan": [
+        4,
+        10,
+        16,
+        22,
+        27,
+        30,
+        35,
+        38,
+        47,
+        48,
+        51,
+        54,
+        55
+      ]
+    }
+  },
+  "ncaa100m": {},
+  "ncaa101j": {
+    "AU|A. Guance": {
+      "Aldanne Guance": [
+        5,
+        16,
+        24,
+        33
+      ]
+    },
+    "AU|A. Manansala": {
+      "Aaron Manansala": [
+        5,
+        9,
+        16,
+        19,
+        24,
+        28,
+        33,
+        38,
+        45,
+        50,
+        54,
+        61,
+        65,
+        69,
+        74,
+        77,
+        78,
+        81,
+        82
+      ]
+    },
+    "AU|A. Mendoza": {
+      "Axel Mendoza": [
+        5,
+        9,
+        16,
+        19,
+        24,
+        28,
+        33,
+        38,
+        45,
+        50,
+        54,
+        61,
+        65,
+        69,
+        74,
+        77,
+        78,
+        81,
+        82
+      ]
+    },
+    "AU|C. Dy": {
+      "Chris Dy": [
+        5,
+        9,
+        16,
+        19,
+        24,
+        28,
+        33,
+        38,
+        45,
+        50,
+        54,
+        61,
+        65,
+        69,
+        74,
+        77,
+        78,
+        81,
+        82
+      ]
+    },
+    "AU|E. Guiral": {
+      "Enrico Guiral": [
+        5,
+        9,
+        16,
+        24,
+        28,
+        33,
+        38,
+        45,
+        50,
+        54,
+        65,
+        69,
+        74,
+        77,
+        78
+      ]
+    },
+    "AU|I. Asay": {
+      "Ian Asay": [
+        5,
+        9,
+        19,
+        28,
+        33,
+        45,
+        65,
+        78
+      ]
+    },
+    "AU|J. Baluyot": {
+      "John Baluyot": [
+        9,
+        16,
+        19,
+        24,
+        28,
+        50,
+        54,
+        61,
+        65,
+        69,
+        77,
+        78,
+        81,
+        82
+      ]
+    },
+    "AU|J. Pascual": {
+      "Jeremy Pascual": [
+        5,
+        9,
+        16,
+        19,
+        24,
+        28,
+        33,
+        38,
+        45,
+        50,
+        54,
+        65,
+        74
+      ]
+    },
+    "AU|J. Sapo": {
+      "Jermaine Sapo": [
+        5,
+        9,
+        16,
+        19,
+        24,
+        28,
+        33,
+        38,
+        45,
+        50,
+        54,
+        61,
+        65,
+        69,
+        74,
+        77,
+        81,
+        82
+      ]
+    },
+    "AU|K. Aurita": {
+      "Kint Aurita": [
+        5,
+        9,
+        16,
+        19,
+        24,
+        28,
+        33,
+        38,
+        45,
+        50,
+        54,
+        61,
+        65,
+        69,
+        74,
+        77,
+        81
+      ]
+    },
+    "AU|L. Pillas": {
+      "Laurence Pillas": [
+        5,
+        9,
+        16,
+        19,
+        24,
+        28,
+        33,
+        38,
+        45,
+        50,
+        54,
+        61,
+        65,
+        69,
+        74,
+        77,
+        78,
+        81,
+        82
+      ]
+    },
+    "AU|M. Integro": {
+      "Matt Integro": [
+        19,
+        28,
+        50
+      ]
+    },
+    "AU|M. Pangilinan": {
+      "Martin Pangilinan": [
+        5,
+        9,
+        16,
+        19,
+        24,
+        28,
+        38,
+        45,
+        50,
+        74
+      ]
+    },
+    "AU|R. Ladica": {
+      "Ray Ladica": [
+        5,
+        9,
+        16,
+        19,
+        24,
+        28,
+        33,
+        38,
+        45,
+        50,
+        54,
+        61,
+        65,
+        69,
+        74,
+        77,
+        78,
+        81,
+        82
+      ]
+    },
+    "AU|S. Franco": {
+      "Sean Franco": [
+        5,
+        9,
+        16,
+        19,
+        24,
+        28,
+        33,
+        38,
+        45,
+        50,
+        54,
+        61,
+        65,
+        69,
+        74,
+        77,
+        78,
+        81,
+        82
+      ]
+    },
+    "AU|S. Vergara": {
+      "Shawn Vergara": [
+        5,
+        9,
+        16,
+        19,
+        24,
+        28,
+        33,
+        38,
+        50,
+        54,
+        61,
+        65,
+        69,
+        74,
+        77,
+        78,
+        81,
+        82
+      ]
+    },
+    "AU|Y. Tagorda": {
+      "Yan Tagorda": [
+        5,
+        9,
+        16,
+        19,
+        24,
+        28,
+        33,
+        38,
+        45,
+        50,
+        54,
+        61,
+        65,
+        69,
+        74,
+        77,
+        78,
+        81,
+        82
+      ]
+    },
+    "CSB|A. Bautista": {
+      "Andre Bautista": [
+        2,
+        6,
+        12,
+        17,
+        28,
+        31,
+        36,
+        40,
+        43,
+        47,
+        51,
+        57,
+        64,
+        69
+      ]
+    },
+    "CSB|A. Gacrama": {
+      "Allexi Gacrama": [
+        2,
+        6,
+        12,
+        17,
+        28,
+        31,
+        36,
+        40,
+        43,
+        47,
+        51,
+        57,
+        64,
+        69
+      ]
+    },
+    "CSB|A. Villavicencio": {
+      "Alfonso Villavicencio": [
+        40,
+        57
+      ]
+    },
+    "CSB|B. Yutuc": {
+      "Brandon Yutuc": [
+        2,
+        6,
+        12,
+        17,
+        28,
+        31,
+        36,
+        40,
+        43,
+        47,
+        51,
+        57,
+        64,
+        69
+      ]
+    },
+    "CSB|C. Jugo": {
+      "Camillo Jugo": [
+        2,
+        6,
+        12,
+        17,
+        28,
+        31,
+        36,
+        40,
+        43,
+        47,
+        51,
+        57,
+        64,
+        69
+      ]
+    },
+    "CSB|D. Paras": {
+      "Dean Paras": [
+        40,
+        57
+      ]
+    },
+    "CSB|D. Tuason": {
+      "Dominic Tuason": [
+        2,
+        6,
+        12,
+        40,
+        51,
+        57
+      ]
+    },
+    "CSB|J. Calanasan": {
+      "John Calanasan": [
+        2,
+        6,
+        12,
+        17,
+        28,
+        31,
+        36,
+        40,
+        43,
+        47,
+        51,
+        57,
+        64,
+        69
+      ]
+    },
+    "CSB|J. Calo-oy": {
+      "Josef Calo-oy": [
+        2,
+        6,
+        12,
+        17,
+        28,
+        31,
+        36,
+        40,
+        43,
+        47,
+        51,
+        57,
+        64,
+        69
+      ]
+    },
+    "CSB|J. Hizon": {
+      "Jaime Hizon": [
+        2,
+        6,
+        12,
+        28,
+        31,
+        36,
+        40,
+        43,
+        47,
+        51,
+        57,
+        64,
+        69
+      ]
+    },
+    "CSB|J. Teodoro": {
+      "Jaime Teodoro": [
+        2,
+        6,
+        12,
+        17,
+        28,
+        31,
+        36,
+        40,
+        43,
+        47,
+        51,
+        57,
+        64,
+        69
+      ]
+    },
+    "CSB|M. Arsic": {
+      "Mirkuel Arsic": [
+        17,
+        40,
+        57,
+        64
+      ]
+    },
+    "CSB|P. Pasinos": {
+      "Patrick Pasinos": [
+        2,
+        6,
+        12,
+        17,
+        28,
+        31,
+        36,
+        40,
+        43,
+        47,
+        51,
+        57,
+        64,
+        69
+      ]
+    },
+    "CSB|Z. Santos": {
+      "Zyle Santos": [
+        17,
+        40,
+        57,
+        64
+      ]
+    },
+    "CSB|Z. Victorioso": {
+      "Zedrick Victorioso": [
+        12,
+        17,
+        40,
+        51,
+        57,
+        64
+      ]
+    },
+    "CSJL|A. Villanueva": {
+      "Alvin Villanueva": [
+        4,
+        8,
+        12,
+        15,
+        22,
+        26,
+        29,
+        38,
+        41,
+        48,
+        53,
+        57,
+        62,
+        70,
+        73,
+        75,
+        76,
+        79,
+        81,
+        82
+      ]
+    },
+    "CSJL|D. Lumague": {
+      "Dhale Lumague": [
+        4,
+        8,
+        12,
+        15,
+        22,
+        26,
+        29,
+        38,
+        41,
+        53,
+        57,
+        62,
+        70,
+        73,
+        75,
+        76,
+        79,
+        81,
+        82
+      ]
+    },
+    "CSJL|D. Valdeavilla": {
+      "Don Valdeavilla": [
+        4,
+        8,
+        12,
+        15,
+        22,
+        26,
+        29,
+        38,
+        41,
+        48,
+        53,
+        57,
+        62,
+        70,
+        73,
+        75,
+        76,
+        79,
+        81,
+        82
+      ]
+    },
+    "CSJL|E. Dahino": {
+      "Earl Dahino": [
+        4,
+        8,
+        12,
+        15,
+        22,
+        26,
+        29,
+        38,
+        41,
+        48,
+        53,
+        57,
+        62,
+        70,
+        73,
+        75,
+        76,
+        79,
+        81,
+        82
+      ]
+    },
+    "CSJL|H. Macadangdang": {
+      "Harvey Macadangdang": [
+        4,
+        8,
+        12,
+        15,
+        22,
+        26,
+        38,
+        41,
+        48,
+        53,
+        57,
+        62,
+        70,
+        73,
+        75,
+        76,
+        79,
+        81,
+        82
+      ]
+    },
+    "CSJL|I. Chua": {
+      "Isiah Chua": [
+        4,
+        8,
+        12,
+        15,
+        22,
+        26,
+        29,
+        38,
+        41,
+        48,
+        53,
+        57,
+        62,
+        70,
+        73,
+        75,
+        76,
+        79,
+        81,
+        82
+      ]
+    },
+    "CSJL|J. Cargo": {
+      "Justin Cargo": [
+        4,
+        8,
+        12,
+        15,
+        22,
+        26,
+        29,
+        38,
+        41,
+        48,
+        53,
+        57,
+        62,
+        70,
+        73,
+        75,
+        76,
+        79,
+        81,
+        82
+      ]
+    },
+    "CSJL|J. Timbol": {
+      "Joshua Timbol": [
+        4,
+        8,
+        12,
+        15
+      ]
+    },
+    "CSJL|K. Barrieta": {
+      "Kyle Barrieta": [
+        4,
+        8,
+        12,
+        22,
+        26,
+        41,
+        48,
+        79
+      ]
+    },
+    "CSJL|K. Gabinete": {
+      "Kurt Gabinete": [
+        26,
+        29,
+        41,
+        48,
+        57,
+        81
+      ]
+    },
+    "CSJL|L. Gelin": {
+      "Lesly Gelin": [
+        4,
+        8,
+        22,
+        26,
+        29,
+        41,
+        48,
+        73
+      ]
+    },
+    "CSJL|M. Mesina": {
+      "Marvic Mesina": [
+        22,
+        26,
+        29,
+        38,
+        41,
+        53,
+        57,
+        73,
+        75,
+        76,
+        79,
+        81,
+        82
+      ]
+    },
+    "CSJL|M. Pascual": {
+      "Mico Pascual": [
+        4,
+        8,
+        12,
+        15,
+        22,
+        26,
+        29,
+        38,
+        41,
+        48,
+        53,
+        57,
+        62,
+        70,
+        73,
+        75,
+        76,
+        79,
+        81,
+        82
+      ]
+    },
+    "CSJL|N. Cabañero": {
+      "Nickson Cabañero": [
+        4,
+        8,
+        12,
+        15,
+        22,
+        26,
+        29,
+        53,
+        57,
+        70,
+        73,
+        75,
+        76,
+        79,
+        82
+      ]
+    },
+    "CSJL|N. Egea": {
+      "Nathan Egea": [
+        4,
+        8,
+        12,
+        15,
+        22,
+        26,
+        29,
+        38,
+        41,
+        48,
+        53,
+        57,
+        62,
+        70,
+        73,
+        75,
+        76,
+        79,
+        81,
+        82
+      ]
+    },
+    "CSJL|N. Garcia": {
+      "Neil Garcia": [
+        41,
+        48,
+        53,
+        57,
+        70,
+        73,
+        75,
+        76
+      ]
+    },
+    "CSJL|R. Someros": {
+      "Richmund Someros": [
+        48,
+        57
+      ]
+    },
+    "CSJL|T. Pascual": {
+      "Travis Pascual": [
+        4,
+        8,
+        12,
+        15,
+        22,
+        26,
+        29,
+        38,
+        41,
+        48,
+        53,
+        57,
+        62,
+        70,
+        73,
+        75,
+        76,
+        79,
+        81,
+        82
+      ]
+    },
+    "EAC|A. Cesar": {
+      "Alexander Cesar": [
+        6,
+        10,
+        15,
+        24,
+        27,
+        32,
+        35,
+        39,
+        51,
+        55,
+        62,
+        66,
+        76,
+        80
+      ]
+    },
+    "EAC|C. Bonus": {
+      "Clint Bonus": [
+        6,
+        10,
+        15,
+        20,
+        24,
+        27,
+        32,
+        35,
+        39,
+        51,
+        55,
+        62,
+        66,
+        72,
+        75,
+        76,
+        79,
+        80
+      ]
+    },
+    "EAC|D. Evangelista": {
+      "Dwayne Evangelista": [
+        27,
+        51
+      ]
+    },
+    "EAC|E. Carniyan": {
+      "Ethan Carniyan": [
+        6,
+        15,
+        20,
+        27,
+        35,
+        39,
+        51,
+        55,
+        72,
+        75,
+        76,
+        79,
+        80
+      ]
+    },
+    "EAC|E. Castillo": {
+      "Eyo Castillo": [
+        10,
+        15,
+        20,
+        27,
+        35,
+        51,
+        76,
+        79,
+        80
+      ]
+    },
+    "EAC|J. Castro": {
+      "James Castro": [
+        6,
+        10,
+        15,
+        20,
+        24,
+        27,
+        32,
+        35,
+        39,
+        51,
+        55,
+        62,
+        66,
+        72,
+        75,
+        76,
+        79,
+        80
+      ]
+    },
+    "EAC|J. Dela Cruz": {
+      "John Dela Cruz": [
+        6,
+        10,
+        15,
+        20,
+        24,
+        27,
+        32,
+        35,
+        39,
+        51,
+        55,
+        62,
+        66,
+        72,
+        75,
+        79,
+        80
+      ]
+    },
+    "EAC|J. Domingo": {
+      "Johari Domingo": [
+        6,
+        10,
+        15,
+        20,
+        24,
+        27,
+        32,
+        35,
+        39,
+        51,
+        55,
+        62,
+        66,
+        72,
+        75,
+        79,
+        80
+      ]
+    },
+    "EAC|J. Lucero": {
+      "Jun Marie Lucero": [
+        6,
+        10,
+        27,
+        39,
+        76,
+        79,
+        80
+      ]
+    },
+    "EAC|K. Auditor": {
+      "Kent Auditor": [
+        6,
+        10,
+        15,
+        20,
+        24,
+        27,
+        32,
+        51,
+        55,
+        75,
+        76,
+        80
+      ]
+    },
+    "EAC|K. Coronel": {
+      "Kelly Coronel": [
+        6,
+        10,
+        15,
+        20,
+        24,
+        27,
+        32,
+        35,
+        39,
+        51,
+        55,
+        62,
+        66,
+        72,
+        75,
+        76,
+        79,
+        80
+      ]
+    },
+    "EAC|K. Francisco": {
+      "Kyle Francisco": [
+        10,
+        55,
+        80
+      ]
+    },
+    "EAC|M. Jawali": {
+      "Mohammad Jawali": [
+        6,
+        62,
+        79
+      ]
+    },
+    "EAC|N. Lanceta": {
+      "Noel Lanceta": [
+        6,
+        10,
+        15,
+        20,
+        24,
+        27,
+        32,
+        35,
+        39,
+        51,
+        55,
+        62,
+        66,
+        72,
+        75,
+        76,
+        79,
+        80
+      ]
+    },
+    "EAC|P. Bercasio": {
+      "Peter Bercasio": [
+        10,
+        15,
+        20,
+        27
+      ]
+    },
+    "EAC|P. Taganas": {
+      "Prince Taganas": [
+        6,
+        10,
+        15,
+        20,
+        24,
+        27,
+        32,
+        35,
+        39,
+        51,
+        55,
+        62,
+        66,
+        72,
+        75,
+        76,
+        79,
+        80
+      ]
+    },
+    "EAC|T. Allam": {
+      "Tristan Allam": [
+        6,
+        10,
+        15,
+        20,
+        24,
+        27,
+        32,
+        35,
+        39,
+        51,
+        55,
+        62,
+        66,
+        72,
+        75,
+        76,
+        79,
+        80
+      ]
+    },
+    "EAC|X. Macahipay": {
+      "Xyriel Macahipay": [
+        20,
+        24,
+        27,
+        32,
+        35,
+        39,
+        51,
+        55,
+        62,
+        66,
+        72,
+        75,
+        76,
+        79,
+        80
+      ]
+    },
+    "JRU|A. Lumaking": {
+      "Andrei Lumaking": [
+        10
+      ]
+    },
+    "JRU|A. Ruedas": {
+      "Aethan Ruedas": [
+        4,
+        10,
+        14,
+        17,
+        21,
+        25,
+        30,
+        34,
+        45,
+        48,
+        55,
+        59,
+        64,
+        68
+      ]
+    },
+    "JRU|C. Caspe": {
+      "Charles Caspe": [
+        4,
+        10,
+        14,
+        30,
+        34,
+        45,
+        48,
+        59,
+        64
+      ]
+    },
+    "JRU|C. Satparam": {
+      "CJ Satparam": [
+        4,
+        10,
+        14,
+        17,
+        21,
+        25,
+        30,
+        34,
+        45,
+        48,
+        55,
+        59,
+        64,
+        68
+      ]
+    },
+    "JRU|D. Ong": {
+      "Denzel Ong": [
+        4,
+        10,
+        14,
+        17,
+        21,
+        25,
+        30,
+        48,
+        55,
+        59,
+        64,
+        68
+      ]
+    },
+    "JRU|D. Usop": {
+      "Datu Usop": [
+        17,
+        21,
+        25,
+        30,
+        34,
+        45,
+        48,
+        55,
+        59,
+        64,
+        68
+      ]
+    },
+    "JRU|H. Adajar": {
+      "Herbert Adajar": [
+        30
+      ]
+    },
+    "JRU|J. Laxamana": {
+      "Justine Laxamana": [
+        4,
+        10,
+        14,
+        21,
+        25,
+        30,
+        34,
+        45,
+        48,
+        59,
+        68
+      ]
+    },
+    "JRU|J. Palles": {
+      "Jasper Palles": [
+        4,
+        10,
+        17,
+        21,
+        25,
+        45,
+        48,
+        55,
+        59
+      ]
+    },
+    "JRU|J. Roales": {
+      "JC Roales": [
+        4,
+        10,
+        14,
+        17,
+        21,
+        25,
+        30,
+        34,
+        45,
+        55,
+        59,
+        64,
+        68
+      ]
+    },
+    "JRU|K. Taparan": {
+      "Khellian Taparan": [
+        4,
+        10,
+        14,
+        17,
+        21,
+        25,
+        30,
+        34,
+        45,
+        48,
+        55,
+        59,
+        64,
+        68
+      ]
+    },
+    "JRU|L. Callueng": {
+      "Lexi Callueng": [
+        4,
+        10,
+        14,
+        17,
+        21,
+        25,
+        30,
+        34,
+        45,
+        48,
+        55,
+        59,
+        64,
+        68
+      ]
+    },
+    "JRU|M. Estocapio": {
+      "MJ Estocapio": [
+        4,
+        10,
+        14,
+        17,
+        21,
+        25,
+        34,
+        45,
+        48,
+        55,
+        59,
+        64,
+        68
+      ]
+    },
+    "JRU|M. Tailan": {
+      "Melvin Tailan": [
+        4,
+        10,
+        14,
+        17,
+        21,
+        25,
+        30,
+        34,
+        45,
+        48,
+        55,
+        59,
+        64,
+        68
+      ]
+    },
+    "JRU|P. Loque": {
+      "Persist Loque": [
+        4,
+        10,
+        14,
+        17,
+        21,
+        25,
+        30,
+        34,
+        45,
+        48,
+        55,
+        59,
+        64,
+        68
+      ]
+    },
+    "JRU|P. Mallorca": {
+      "Prince Mallorca": [
+        4,
+        14,
+        17,
+        21,
+        25,
+        30,
+        34,
+        45,
+        48,
+        55,
+        59,
+        64,
+        68
+      ]
+    },
+    "JRU|R. Quilban": {
+      "RHOKO Quilban": [
+        34,
+        59,
+        64,
+        68
+      ],
+      "Rhoko Quilban": [
+        55
+      ]
+    },
+    "JRU|R. Quinday": {
+      "Rayver Quinday": [
+        64
+      ]
+    },
+    "LPU|A. Peña": {
+      "Aidan Peña": [
+        1,
+        7,
+        19,
+        26,
+        30,
+        35,
+        40,
+        44,
+        46,
+        52,
+        60,
+        65,
+        67
+      ]
+    },
+    "LPU|C. Olaes": {
+      "Chazmyr Olaes": [
+        30,
+        35,
+        40,
+        60
+      ]
+    },
+    "LPU|D. Altamirano": {
+      "Daniel Altamirano": [
+        7,
+        13,
+        26,
+        40,
+        52,
+        65,
+        67
+      ]
+    },
+    "LPU|F. Omelio": {
+      "Florence Omelio": [
+        7,
+        19,
+        26,
+        30,
+        40,
+        60,
+        67
+      ]
+    },
+    "LPU|H. Fabian": {
+      "Hurst Fabian": [
+        7,
+        13,
+        19,
+        26,
+        40
+      ]
+    },
+    "LPU|H. Turno": {
+      "Harvey Turno": [
+        1,
+        13,
+        19,
+        26,
+        30,
+        35,
+        40,
+        44,
+        46,
+        52,
+        60,
+        65,
+        67
+      ]
+    },
+    "LPU|J. Abrantes": {
+      "Jericho Abrantes": [
+        1,
+        13,
+        30,
+        35,
+        40,
+        44,
+        46,
+        52,
+        60,
+        65,
+        67
+      ]
+    },
+    "LPU|J. Nodalo": {
+      "James Nodalo": [
+        1,
+        7,
+        13,
+        19,
+        26,
+        30,
+        40,
+        44,
+        46,
+        52,
+        60,
+        65,
+        67
+      ]
+    },
+    "LPU|J. Yonzon": {
+      "Jesus II Yonzon": [
+        1,
+        7,
+        13,
+        19,
+        26,
+        35,
+        40,
+        44,
+        46,
+        52,
+        60,
+        65
+      ]
+    },
+    "LPU|K. Bo": {
+      "Ken Bo": [
+        1,
+        7,
+        13,
+        19,
+        26,
+        30,
+        35,
+        40,
+        44,
+        46,
+        52,
+        60,
+        65,
+        67
+      ]
+    },
+    "LPU|K. Panerio": {
+      "Khian Panerio": [
+        1,
+        7,
+        13,
+        19,
+        26,
+        30,
+        35,
+        40,
+        44,
+        46
+      ]
+    },
+    "LPU|L. Pelayo": {
+      "Lamarcus Pelayo": [
+        1,
+        7,
+        13,
+        19,
+        26,
+        30,
+        35,
+        40,
+        44,
+        46,
+        52,
+        60,
+        65,
+        67
+      ]
+    },
+    "LPU|R. Araneta": {
+      "Romnick Araneta": [
+        1,
+        7,
+        30,
+        35,
+        40,
+        44,
+        46,
+        52,
+        60,
+        67
+      ]
+    },
+    "LPU|S. Creus": {
+      "Steven Creus": [
+        1,
+        7,
+        13,
+        19,
+        26,
+        30,
+        35,
+        40,
+        44,
+        46,
+        52,
+        60,
+        65,
+        67
+      ]
+    },
+    "LPU|S. Mercado": {
+      "Simon Mercado": [
+        1,
+        7,
+        13,
+        19,
+        26,
+        30,
+        35,
+        40,
+        44,
+        46,
+        52,
+        60,
+        65,
+        67
+      ]
+    },
+    "MU|A. Docto III": {
+      "Anacito Docto III": [
+        1,
+        46,
+        58,
+        71,
+        74,
+        78,
+        80
+      ]
+    },
+    "MU|A. Scott": {
+      "Ashley Scott": [
+        23,
+        80
+      ]
+    },
+    "MU|C. Parame": {
+      "Chris Parame": [
+        1,
+        5,
+        11,
+        18,
+        23,
+        29,
+        34,
+        39,
+        43,
+        46,
+        50,
+        58,
+        63,
+        71,
+        74,
+        77,
+        78,
+        80
+      ]
+    },
+    "MU|C. Victolero": {
+      "Carlos Victolero": [
+        1,
+        5,
+        11,
+        23,
+        43,
+        58
+      ]
+    },
+    "MU|F. Reyes": {
+      "Froilan Reyes": [
+        1,
+        5,
+        11,
+        18,
+        23,
+        29,
+        34,
+        39,
+        43,
+        46,
+        50,
+        58,
+        63,
+        71,
+        74,
+        77,
+        78,
+        80
+      ]
+    },
+    "MU|G. Mercado": {
+      "Gabriel Mercado": [
+        1,
+        5,
+        11,
+        18,
+        23,
+        29,
+        34,
+        39,
+        43,
+        46,
+        50,
+        58,
+        63,
+        71,
+        74,
+        77,
+        78,
+        80
+      ]
+    },
+    "MU|J. Bagro": {
+      "John Bagro": [
+        1,
+        5,
+        11,
+        18,
+        23,
+        29,
+        34,
+        39,
+        43,
+        46,
+        58,
+        63,
+        71,
+        74,
+        77,
+        78
+      ]
+    },
+    "MU|J. Gemao": {
+      "Jhon Gemao": [
+        1,
+        5,
+        18,
+        23,
+        34,
+        43,
+        46,
+        50,
+        58,
+        63,
+        71,
+        74,
+        77,
+        78,
+        80
+      ]
+    },
+    "MU|J. Palis": {
+      "Jhillian Palis": [
+        1,
+        5,
+        11,
+        18,
+        23,
+        29,
+        34,
+        39,
+        43,
+        46,
+        50,
+        58,
+        63,
+        71,
+        74,
+        77,
+        80
+      ]
+    },
+    "MU|K. Castro": {
+      "Kent Castro": [
+        1,
+        5,
+        11,
+        18,
+        23,
+        29,
+        34,
+        39,
+        43,
+        46,
+        50,
+        58,
+        63,
+        71,
+        74,
+        77,
+        78,
+        80
+      ]
+    },
+    "MU|K. Dungca": {
+      "Kean Dungca": [
+        1,
+        5,
+        11,
+        18,
+        23,
+        29,
+        34,
+        39,
+        43,
+        46,
+        50,
+        58,
+        63,
+        71,
+        74,
+        77,
+        78,
+        80
+      ]
+    },
+    "MU|K. Villavicencio": {
+      "Kenneth Villavicencio": [
+        5,
+        23,
+        78
+      ]
+    },
+    "MU|M. Bernabe": {
+      "Mj Bernabe": [
+        1,
+        5,
+        11,
+        18,
+        23,
+        29,
+        34,
+        39,
+        43,
+        46,
+        50,
+        58,
+        63,
+        71,
+        74,
+        77,
+        78,
+        80
+      ]
+    },
+    "MU|R. Ortencio": {
+      "Ryoji Ortencio": [
+        46,
+        50,
+        58,
+        71
+      ]
+    },
+    "MU|R. Relojo": {
+      "Ray Relojo": [
+        18,
+        23,
+        29,
+        34,
+        39,
+        43,
+        50,
+        58,
+        63,
+        71,
+        74,
+        77,
+        78,
+        80
+      ]
+    },
+    "MU|R. Sigua": {
+      "Reuben Sigua": [
+        11,
+        18,
+        23,
+        29,
+        34,
+        39,
+        43,
+        50,
+        58,
+        71,
+        74,
+        77,
+        78,
+        80
+      ]
+    },
+    "MU|R. Uy": {
+      "Rey Uy": [
+        1,
+        11,
+        23,
+        58,
+        71,
+        80
+      ]
+    },
+    "SBU|A. Lago": {
+      "Ashton Lago": [
+        14,
+        23,
+        33,
+        44,
+        66
+      ]
+    },
+    "SBU|A. Larosa": {
+      "Adiam Larosa": [
+        2,
+        8,
+        14,
+        20,
+        23,
+        33,
+        37,
+        42,
+        44,
+        47,
+        53,
+        59,
+        66,
+        68,
+        71
+      ]
+    },
+    "SBU|A. Ugaddan": {
+      "Andrei Ugaddan": [
+        2,
+        8,
+        14,
+        20,
+        23,
+        37,
+        42,
+        44,
+        47,
+        53,
+        59,
+        66,
+        68,
+        71
+      ]
+    },
+    "SBU|B. Agbayani": {
+      "Benedict Agbayani": [
+        2,
+        8,
+        14,
+        20,
+        23,
+        33,
+        37,
+        42,
+        44,
+        47,
+        53,
+        59,
+        66,
+        68,
+        71
+      ]
+    },
+    "SBU|B. Gravador": {
+      "Bill Gravador": [
+        2,
+        8,
+        14,
+        20,
+        23,
+        33,
+        37,
+        42,
+        44,
+        47,
+        53,
+        59,
+        66,
+        68,
+        71
+      ]
+    },
+    "SBU|B. Tauber": {
+      "Benedict Tauber": [
+        2,
+        8,
+        14,
+        20,
+        23,
+        33,
+        37,
+        42,
+        44,
+        47,
+        53,
+        59,
+        66,
+        68,
+        71
+      ]
+    },
+    "SBU|D. Nonato": {
+      "Dwayne Nonato": [
+        2,
+        8,
+        14,
+        20,
+        23,
+        37,
+        42,
+        44,
+        47,
+        53,
+        59,
+        66,
+        68,
+        71
+      ]
+    },
+    "SBU|E. Bonzalida": {
+      "Edlex Bonzalida": [
+        2,
+        8,
+        14,
+        20,
+        23,
+        33
+      ]
+    },
+    "SBU|E. Feliciano": {
+      "Enrico Feliciano": [
+        2,
+        8,
+        14,
+        20,
+        23,
+        33,
+        37,
+        42,
+        44,
+        47,
+        53,
+        59,
+        66,
+        68,
+        71
+      ]
+    },
+    "SBU|J. Jomalesa": {
+      "Jose Jomalesa": [
+        2,
+        8,
+        14,
+        20,
+        23,
+        33,
+        37,
+        42,
+        44,
+        47,
+        53,
+        59,
+        66,
+        68,
+        71
+      ]
+    },
+    "SBU|J. San Juan": {
+      "Juris San Juan": [
+        2,
+        8,
+        14,
+        20,
+        33,
+        37,
+        42,
+        44,
+        47,
+        53,
+        59,
+        66,
+        68,
+        71
+      ]
+    },
+    "SBU|J. Villanueva": {
+      "Jan Leon Villanueva": [
+        2,
+        8,
+        20,
+        23,
+        33,
+        37,
+        42,
+        44,
+        47,
+        53,
+        59,
+        66,
+        68,
+        71
+      ]
+    },
+    "SBU|J. Wagan": {
+      "Joaquin Wagan": [
+        2,
+        8,
+        14,
+        20,
+        23,
+        33,
+        37,
+        42,
+        44,
+        47,
+        53,
+        59,
+        66,
+        68,
+        71
+      ]
+    },
+    "SBU|M. Del Rosario": {
+      "Marco Del Rosario": [
+        59
+      ]
+    },
+    "SBU|M. Mejia": {
+      "Martin Mejia": [
+        2,
+        8,
+        14,
+        20,
+        23,
+        33,
+        37,
+        42,
+        44,
+        47,
+        53,
+        59,
+        66,
+        68,
+        71
+      ]
+    },
+    "SBU|M. San Buenaventura": {
+      "Mark San Buenaventura": [
+        2,
+        8,
+        14,
+        20,
+        23,
+        33,
+        42,
+        44,
+        47,
+        53,
+        59,
+        66,
+        68,
+        71
+      ]
+    },
+    "SBU|R. Bautista": {
+      "Raphael Bautista": [
+        2,
+        8,
+        14,
+        20,
+        23,
+        33,
+        37,
+        42,
+        53,
+        68,
+        71
+      ]
+    },
+    "SBU|S. Reroma": {
+      "Sean Reroma": [
+        33,
+        42,
+        44,
+        47,
+        53,
+        59,
+        66,
+        68,
+        71
+      ]
+    },
+    "SSCR|A. Aninipot": {
+      "Angelo Aninipot": [
+        3,
+        9,
+        13,
+        18,
+        21,
+        27,
+        31,
+        37,
+        41,
+        49,
+        54,
+        60,
+        63,
+        67,
+        72
+      ]
+    },
+    "SSCR|B. Tepan": {
+      "Browyn Tepan": [
+        3,
+        9,
+        13,
+        18,
+        21,
+        27,
+        37,
+        41,
+        49,
+        54,
+        60,
+        63,
+        67,
+        72
+      ]
+    },
+    "SSCR|C. Victoria": {
+      "Charles Victoria": [
+        3,
+        9,
+        13,
+        27,
+        31,
+        37,
+        41,
+        49,
+        54,
+        60,
+        63,
+        67,
+        72
+      ]
+    },
+    "SSCR|D. Dela Cruz": {
+      "Don Eduard Dela Cruz": [
+        3,
+        9,
+        13,
+        18,
+        21,
+        27,
+        37,
+        41,
+        49,
+        54,
+        60,
+        63,
+        67,
+        72
+      ]
+    },
+    "SSCR|J. Agojo": {
+      "Jhon Agojo": [
+        9,
+        13,
+        31,
+        41
+      ]
+    },
+    "SSCR|J. Ramiso": {
+      "Jhon Ramiso": [
+        3,
+        9,
+        13,
+        18,
+        21,
+        27,
+        31,
+        37,
+        41,
+        49,
+        54,
+        60,
+        63,
+        67,
+        72
+      ]
+    },
+    "SSCR|J. Scott": {
+      "Joshua Scott": [
+        3,
+        9,
+        13,
+        18,
+        21,
+        27,
+        31,
+        37,
+        41,
+        49,
+        54,
+        60,
+        63,
+        72
+      ]
+    },
+    "SSCR|J. Ynot": {
+      "Jhon Ynot": [
+        3,
+        9,
+        13,
+        18,
+        21,
+        27,
+        31,
+        37,
+        41,
+        49,
+        54,
+        60,
+        63,
+        67,
+        72
+      ]
+    },
+    "SSCR|K. Castillo": {
+      "Khaizer Castillo": [
+        3,
+        9,
+        13,
+        18,
+        21,
+        27,
+        31,
+        37,
+        41,
+        54,
+        60,
+        63,
+        67,
+        72
+      ]
+    },
+    "SSCR|K. Gaviola": {
+      "Kent Gaviola": [
+        3,
+        9,
+        13,
+        27,
+        41
+      ]
+    },
+    "SSCR|K. Humady": {
+      "Knas Humady": [
+        18,
+        27,
+        31,
+        37,
+        41,
+        49,
+        60,
+        63
+      ]
+    },
+    "SSCR|K. Urbina": {
+      "Kobe Urbina": [
+        3,
+        13,
+        18,
+        21,
+        27,
+        31,
+        37,
+        41,
+        49,
+        54,
+        60,
+        63,
+        67
+      ]
+    },
+    "SSCR|M. Andrada": {
+      "Mark Andrada": [
+        9
+      ]
+    },
+    "SSCR|M. Esperanza": {
+      "Mark Esperanza": [
+        18,
+        21,
+        27,
+        31,
+        37,
+        41,
+        49,
+        54,
+        60,
+        63,
+        67,
+        72
+      ]
+    },
+    "SSCR|M. Gutierrez": {
+      "Mark Gutierrez": [
+        3,
+        9,
+        13,
+        18,
+        21,
+        27,
+        31,
+        37,
+        41,
+        49,
+        54,
+        60,
+        67
+      ]
+    },
+    "SSCR|P. Canillo": {
+      "Paul Canillo": [
+        3,
+        13,
+        63,
+        72
+      ]
+    },
+    "SSCR|R. Rizano": {
+      "Ralf Rizano": [
+        3,
+        9,
+        49
+      ]
+    },
+    "SSCR|Y. Pacheco": {
+      "Yuan Pacheco": [
+        3,
+        18,
+        27,
+        31,
+        37,
+        41,
+        49,
+        54,
+        60,
+        63,
+        67
+      ]
+    },
+    "UPHSD|A. Cristobal": {
+      "Arkin Cristobal": [
+        3,
+        7,
+        11,
+        16,
+        22,
+        25,
+        32,
+        36,
+        42,
+        49,
+        52,
+        58,
+        61,
+        70,
+        73
+      ]
+    },
+    "UPHSD|C. Castillejo": {
+      "Cee Jay Castillejo": [
+        58
+      ]
+    },
+    "UPHSD|C. Ferrer": {
+      "CJ Ferrer": [
+        3
+      ],
+      "Cristito Ferrer": [
+        7,
+        11,
+        16,
+        22,
+        25,
+        32,
+        36,
+        42,
+        49,
+        52,
+        58
+      ]
+    },
+    "UPHSD|D. Rosales": {
+      "Don Rosales": [
+        3,
+        7,
+        11,
+        16,
+        22,
+        25,
+        32,
+        36,
+        42,
+        49,
+        52,
+        58,
+        61,
+        70,
+        73
+      ]
+    },
+    "UPHSD|E. Zamoras": {
+      "Ezekiel Zamoras": [
+        3,
+        7,
+        11,
+        16,
+        22,
+        25,
+        32,
+        36,
+        42,
+        49,
+        52,
+        58,
+        61,
+        70,
+        73
+      ]
+    },
+    "UPHSD|F. Rosales": {
+      "Francis Rosales": [
+        7,
+        11,
+        25,
+        52
+      ]
+    },
+    "UPHSD|H. Llupar": {
+      "Hanz Llupar": [
+        3,
+        7,
+        11,
+        16,
+        22,
+        25,
+        32,
+        36,
+        42,
+        49,
+        52,
+        58,
+        61,
+        70,
+        73
+      ]
+    },
+    "UPHSD|J. Corpuz": {
+      "Jim Corpuz": [
+        3,
+        7,
+        11,
+        16,
+        22,
+        25,
+        32,
+        36,
+        42,
+        49,
+        52,
+        58,
+        61,
+        70,
+        73
+      ]
+    },
+    "UPHSD|J. Ignacio": {
+      "Jowitzki Ignacio": [
+        3,
+        11,
+        16,
+        25,
+        32,
+        36,
+        42,
+        49,
+        52,
+        58,
+        61
+      ]
+    },
+    "UPHSD|J. Restificar": {
+      "John Restificar": [
+        7,
+        11,
+        16,
+        22,
+        25,
+        32,
+        42,
+        49,
+        52,
+        73
+      ]
+    },
+    "UPHSD|K. Patalinghug": {
+      "Kurt Patalinghug": [
+        3,
+        7,
+        11,
+        16,
+        22,
+        25,
+        32,
+        36,
+        42,
+        49,
+        52,
+        58,
+        61,
+        70,
+        73
+      ]
+    },
+    "UPHSD|K. Velasquez": {
+      "Kurt Velasquez": [
+        3,
+        7,
+        11,
+        16,
+        22,
+        25,
+        32,
+        36,
+        42,
+        49,
+        52,
+        58,
+        61,
+        70,
+        73
+      ]
+    },
+    "UPHSD|L. Dulanas": {
+      "Lord Dulanas": [
+        3,
+        7,
+        11,
+        22,
+        25,
+        32,
+        36,
+        42,
+        49,
+        58,
+        61,
+        70,
+        73
+      ]
+    },
+    "UPHSD|L. Nitura": {
+      "Lance Nitura": [
+        3,
+        7,
+        11,
+        16,
+        22,
+        25,
+        32,
+        36,
+        42,
+        49,
+        52,
+        58,
+        61,
+        70,
+        73
+      ]
+    },
+    "UPHSD|P. Binagatan": {
+      "Pertjude Binagatan": [
+        3,
+        7,
+        11,
+        16,
+        22,
+        25,
+        32,
+        36,
+        42,
+        49,
+        52,
+        58,
+        61,
+        70,
+        73
+      ]
+    },
+    "UPHSD|R. Zanoria": {
+      "Renzo Zanoria": [
+        3,
+        7,
+        11,
+        16,
+        22,
+        25,
+        32,
+        36,
+        42,
+        49,
+        58,
+        61,
+        70,
+        73
+      ]
+    },
+    "UPHSD|S. Villaruel": {
+      "Sam Villaruel": [
+        3,
+        7,
+        16,
+        22,
+        52,
+        58,
+        61
+      ]
+    },
+    "UPHSD|V. Urdaneta": {
+      "Vandolf Urdaneta": [
+        52,
+        70
+      ]
+    }
+  },
+  "ncaa101m": {
+    "AU|A. Acop": {
+      "Andrei Acop": [
+        5,
+        16,
+        19,
+        23,
+        38,
+        50,
+        54,
+        60,
+        64,
+        73
+      ]
+    },
+    "AU|A. Borromeo": {
+      "Anthony Borromeo": [
+        5,
+        9,
+        16,
+        19,
+        23,
+        28,
+        33,
+        38,
+        45,
+        50,
+        54,
+        60,
+        64,
+        68,
+        73
+      ]
+    },
+    "AU|A. Cabotaje": {
+      "Anjord Cabotaje": [
+        5,
+        9,
+        16,
+        19,
+        23,
+        28,
+        33,
+        38,
+        45,
+        50,
+        54,
+        60,
+        64,
+        68,
+        73
+      ]
+    },
+    "AU|C. Libang": {
+      "Charles Libang": [
+        5,
+        9,
+        16,
+        19,
+        23,
+        28,
+        33,
+        38,
+        45,
+        50,
+        54,
+        60,
+        64,
+        68,
+        73
+      ]
+    },
+    "AU|E. Geronimo": {
+      "Ernest Geronimo": [
+        5,
+        9,
+        16,
+        19,
+        23,
+        28,
+        33,
+        38,
+        45,
+        50,
+        54,
+        60,
+        64,
+        68,
+        73
+      ]
+    },
+    "AU|G. Demetria": {
+      "Girbaud Demetria": [
+        5,
+        9,
+        33,
+        38,
+        45,
+        50,
+        54,
+        60,
+        64,
+        68,
+        73
+      ]
+    },
+    "AU|J. Espiritu Jr.": {
+      "Joseph Espiritu Jr.": [
+        9,
+        19
+      ]
+    },
+    "AU|J. Hernal": {
+      "Joseph Hernal": [
+        5,
+        9,
+        16,
+        19,
+        23,
+        28,
+        33,
+        38,
+        45,
+        50,
+        54,
+        60,
+        64,
+        68,
+        73
+      ]
+    },
+    "AU|K. Anama": {
+      "Kyle Anama": [
+        9,
+        16,
+        23,
+        28,
+        33,
+        54,
+        64
+      ]
+    },
+    "AU|K. Vinoya": {
+      "KIng Vinoya": [
+        5,
+        9,
+        16,
+        19,
+        23,
+        28,
+        33,
+        38,
+        45,
+        50,
+        54,
+        60,
+        64,
+        68,
+        73
+      ]
+    },
+    "AU|L. Buenaventura": {
+      "Leyton Buenaventura": [
+        5,
+        9,
+        16,
+        19,
+        23,
+        28,
+        38,
+        45,
+        50,
+        54,
+        60,
+        64,
+        68
+      ]
+    },
+    "AU|M. Langit": {
+      "Matthew Langit": [
+        9,
+        16,
+        19,
+        23,
+        33,
+        45,
+        50,
+        54,
+        60,
+        64
+      ]
+    },
+    "AU|R. Abiera": {
+      "Renzo Abiera": [
+        5,
+        9,
+        16,
+        19,
+        23,
+        28,
+        33,
+        38,
+        45,
+        50,
+        54,
+        60,
+        64,
+        68,
+        73
+      ]
+    },
+    "AU|S. Valencia": {
+      "Sebastian Valencia": [
+        5,
+        9,
+        16,
+        19,
+        23,
+        28,
+        33,
+        38,
+        45,
+        50,
+        54,
+        60,
+        64,
+        68,
+        73
+      ]
+    },
+    "AU|T. Ongotan": {
+      "T-Mc Ongotan": [
+        5,
+        16,
+        19,
+        23,
+        28,
+        33,
+        38,
+        45,
+        50,
+        54,
+        60,
+        64,
+        68,
+        73
+      ]
+    },
+    "AU|W. Miller": {
+      "Will Miller": [
+        5,
+        9,
+        19,
+        38,
+        45
+      ]
+    },
+    "AU|Y. Camay": {
+      "Yuan Camay": [
+        5,
+        9,
+        16,
+        19,
+        23,
+        28,
+        33,
+        38,
+        45,
+        50,
+        54,
+        60,
+        64,
+        68,
+        73
+      ]
+    },
+    "CSB|A. Liwag": {
+      "Allen Liwag": [
+        2,
+        6,
+        31,
+        36,
+        40,
+        43,
+        51,
+        69,
+        72,
+        75,
+        76,
+        78
+      ]
+    },
+    "CSB|B. Daja": {
+      "Bonn Daja": [
+        2,
+        6,
+        31,
+        51,
+        80
+      ]
+    },
+    "CSB|G. Cometa": {
+      "Gabriel Cometa": [
+        2,
+        6,
+        28,
+        31,
+        40,
+        43,
+        47,
+        51,
+        56,
+        63,
+        69,
+        75,
+        76,
+        78,
+        80
+      ]
+    },
+    "CSB|I. Galas": {
+      "Irele Galas": [
+        6,
+        12,
+        17,
+        28,
+        31,
+        47,
+        51,
+        63,
+        76,
+        80
+      ]
+    },
+    "CSB|I. Torres": {
+      "Ian Torres": [
+        2,
+        6,
+        12,
+        28,
+        31,
+        36,
+        40,
+        43,
+        47,
+        56,
+        63,
+        69,
+        72,
+        75,
+        76,
+        78,
+        80
+      ]
+    },
+    "CSB|J. Ancheta": {
+      "Jhommel Ancheta": [
+        2,
+        6,
+        12,
+        17,
+        28,
+        31,
+        36,
+        40,
+        43,
+        47,
+        51,
+        56,
+        63,
+        69,
+        72,
+        75,
+        76,
+        78,
+        80
+      ]
+    },
+    "CSB|J. Cajucom": {
+      "Josh Cajucom": [
+        2,
+        6,
+        17,
+        28,
+        36,
+        40,
+        43,
+        47,
+        51,
+        56,
+        63,
+        69,
+        72,
+        75,
+        76,
+        78
+      ]
+    },
+    "CSB|J. Eusebio": {
+      "Jose Eusebio": [
+        2,
+        6,
+        12,
+        17,
+        28,
+        36,
+        40,
+        43,
+        47,
+        51,
+        56,
+        63,
+        69,
+        75,
+        80
+      ]
+    },
+    "CSB|J. Gaspay": {
+      "Jake Gaspay": [
+        2,
+        6,
+        12,
+        17,
+        28,
+        31,
+        36,
+        40,
+        47,
+        51,
+        56,
+        63,
+        69,
+        72,
+        75,
+        76,
+        78,
+        80
+      ]
+    },
+    "CSB|J. Gonzaga": {
+      "Jio Gonzaga": [
+        31,
+        51,
+        75,
+        80
+      ]
+    },
+    "CSB|J. Jalalon": {
+      "Jericho Jalalon": [
+        17,
+        51,
+        80
+      ]
+    },
+    "CSB|J. Morales": {
+      "John Morales": [
+        2,
+        6,
+        12,
+        17,
+        28,
+        31,
+        36,
+        40,
+        43,
+        47,
+        51,
+        56,
+        63,
+        69,
+        72,
+        75,
+        76,
+        78
+      ]
+    },
+    "CSB|J. Sanchez": {
+      "Justine Sanchez": [
+        2,
+        6,
+        12,
+        17,
+        28,
+        31,
+        36,
+        40,
+        43,
+        47,
+        56,
+        63,
+        69,
+        72,
+        75,
+        76,
+        78,
+        80
+      ]
+    },
+    "CSB|M. Oli": {
+      "Matthew Oli": [
+        2,
+        6,
+        12,
+        17,
+        28,
+        31,
+        36,
+        40,
+        43,
+        47,
+        51,
+        56,
+        63,
+        69,
+        72,
+        75,
+        76,
+        80
+      ]
+    },
+    "CSB|R. Celis": {
+      "Raffy Celis": [
+        2,
+        6,
+        12,
+        17,
+        28,
+        31,
+        36,
+        40,
+        43,
+        47,
+        51,
+        56,
+        63,
+        69,
+        72,
+        76,
+        78,
+        80
+      ]
+    },
+    "CSB|S. Moore": {
+      "Saentis Moore": [
+        2,
+        6,
+        12,
+        17,
+        28,
+        31,
+        36,
+        40,
+        43,
+        47,
+        51,
+        63,
+        69,
+        75,
+        80
+      ]
+    },
+    "CSB|S. Umali": {
+      "Shawn Umali": [
+        2,
+        6,
+        12,
+        17,
+        28,
+        31,
+        36,
+        40,
+        43,
+        47,
+        56,
+        63,
+        69,
+        72,
+        75,
+        76,
+        78,
+        80
+      ]
+    },
+    "CSB|W. Ynot": {
+      "Winston Ynot": [
+        12,
+        17,
+        28,
+        31,
+        36,
+        40,
+        43,
+        47,
+        56,
+        63,
+        69,
+        72,
+        75,
+        76,
+        78
+      ]
+    },
+    "CSJL|A. Buensalida": {
+      "Aaron Buensalida": [
+        4,
+        8,
+        12,
+        15,
+        22,
+        26,
+        29,
+        38,
+        41,
+        48,
+        53,
+        56,
+        61,
+        68,
+        73,
+        74,
+        77,
+        79,
+        81
+      ]
+    },
+    "CSJL|A. Gazzingan": {
+      "Alexandrei Gazzingan": [
+        8,
+        12,
+        15,
+        22,
+        26,
+        29,
+        48,
+        61,
+        79
+      ]
+    },
+    "CSJL|C. Gammad": {
+      "Chad Gammad": [
+        4,
+        8,
+        12,
+        15,
+        22,
+        26,
+        29,
+        38,
+        41,
+        48,
+        53,
+        56,
+        61,
+        68,
+        73,
+        74,
+        77,
+        79
+      ]
+    },
+    "CSJL|D. Cuajao": {
+      "Deo Cuajao": [
+        8,
+        12,
+        15,
+        22,
+        26,
+        29,
+        38,
+        41,
+        48,
+        53,
+        56,
+        61,
+        68,
+        73,
+        74,
+        77,
+        79,
+        81
+      ]
+    },
+    "CSJL|E. Yusi": {
+      "Elijah Yusi": [
+        4,
+        12,
+        29,
+        38,
+        48,
+        56,
+        79
+      ]
+    },
+    "CSJL|J. Alejandro": {
+      "John Alejandro": [
+        53
+      ]
+    },
+    "CSJL|J. Baliling": {
+      "Jovel Baliling": [
+        4
+      ]
+    },
+    "CSJL|J. Estrada": {
+      "Jimboy Estrada": [
+        4,
+        8,
+        15,
+        22,
+        26,
+        29,
+        38,
+        41,
+        48,
+        53,
+        56,
+        61,
+        68,
+        73,
+        74,
+        77,
+        79,
+        81
+      ]
+    },
+    "CSJL|J. Manalili": {
+      "Jonathan Manalili": [
+        4,
+        8,
+        12,
+        15,
+        22,
+        26,
+        29,
+        38,
+        41,
+        48,
+        53,
+        56,
+        61,
+        68,
+        73,
+        74,
+        77,
+        79,
+        81
+      ]
+    },
+    "CSJL|J. Roque": {
+      "June Roque": [
+        4,
+        8,
+        38,
+        41,
+        48,
+        53,
+        56,
+        61,
+        68,
+        73,
+        74,
+        77,
+        79,
+        81
+      ]
+    },
+    "CSJL|K. Santos": {
+      "Kevin Santos": [
+        4,
+        8,
+        12,
+        15,
+        22,
+        26,
+        29,
+        38,
+        41,
+        48,
+        53,
+        56,
+        61,
+        68,
+        73,
+        74,
+        77,
+        79,
+        81
+      ]
+    },
+    "CSJL|L. Tapenio": {
+      "Luiz Tapenio": [
+        4,
+        8,
+        12,
+        15,
+        22,
+        26,
+        29,
+        38,
+        41,
+        48,
+        53,
+        56,
+        61,
+        68,
+        74,
+        77,
+        79,
+        81
+      ]
+    },
+    "CSJL|M. Omega": {
+      "Mark Omega": [
+        4,
+        8,
+        12,
+        15,
+        22,
+        26,
+        29,
+        38,
+        41,
+        48,
+        53,
+        56,
+        61,
+        68,
+        73,
+        74,
+        77,
+        79,
+        81
+      ]
+    },
+    "CSJL|N. Montecillo": {
+      "Nathaniel Montecillo": [
+        48,
+        53,
+        56,
+        61,
+        68,
+        73,
+        74,
+        77,
+        79,
+        81
+      ]
+    },
+    "CSJL|P. Rosillo": {
+      "Peter Rosilio": [
+        4,
+        8,
+        12,
+        22,
+        26,
+        29,
+        38,
+        41,
+        48,
+        56,
+        68,
+        79
+      ],
+      "Peter Rosillo": [
+        15
+      ]
+    },
+    "CSJL|S. Silorio": {
+      "Syrex Silorio": [
+        4,
+        12,
+        48,
+        53,
+        56
+      ]
+    },
+    "EAC|A. Doria": {
+      "Adam Doria": [
+        10,
+        15,
+        20,
+        35,
+        39,
+        55
+      ]
+    },
+    "EAC|A. Lucero": {
+      "Aldeo Lucero": [
+        6,
+        10,
+        15,
+        23,
+        27,
+        32,
+        35,
+        39,
+        51,
+        55,
+        61,
+        65,
+        67
+      ]
+    },
+    "EAC|B. Angeles": {
+      "Brianne Angeles": [
+        6,
+        10,
+        15,
+        20,
+        23,
+        27,
+        32,
+        35,
+        39,
+        51,
+        55,
+        61,
+        65,
+        67
+      ]
+    },
+    "EAC|C. Shanoda": {
+      "Cris Shanoda": [
+        6,
+        10,
+        15,
+        20,
+        23,
+        27,
+        32,
+        35,
+        39,
+        51,
+        55,
+        61,
+        65,
+        67
+      ]
+    },
+    "EAC|E. Castillo": {
+      "EJ Castillo": [
+        6,
+        10,
+        15,
+        20,
+        23,
+        27,
+        32,
+        35,
+        39,
+        51,
+        55,
+        61,
+        65,
+        67
+      ]
+    },
+    "EAC|F. Villarente": {
+      "Felix Villarente": [
+        6,
+        10,
+        20,
+        23,
+        27,
+        39,
+        55,
+        65
+      ]
+    },
+    "EAC|G. Loristo": {
+      "Gelo Loristo": [
+        6,
+        10,
+        15,
+        20,
+        23,
+        27,
+        32,
+        35,
+        39,
+        51,
+        55,
+        61,
+        65,
+        67
+      ]
+    },
+    "EAC|J. Bacud": {
+      "Jethro Bacud": [
+        6,
+        10,
+        15,
+        23,
+        27,
+        32,
+        35,
+        39,
+        51,
+        55,
+        65,
+        67
+      ]
+    },
+    "EAC|J. Bagay": {
+      "Jude Bagay": [
+        6,
+        10,
+        15,
+        20,
+        23,
+        27,
+        32,
+        35,
+        39,
+        51,
+        55,
+        61,
+        65,
+        67
+      ]
+    },
+    "EAC|J. Devara": {
+      "Joshua Devara": [
+        15,
+        20,
+        23,
+        27,
+        51
+      ]
+    },
+    "EAC|J. Omandac": {
+      "Jearolan Omandac": [
+        6,
+        10,
+        15,
+        20,
+        23,
+        27,
+        32,
+        35,
+        39,
+        51,
+        55,
+        61,
+        67
+      ]
+    },
+    "EAC|J. Tolentino": {
+      "Joshua Tolentino": [
+        6,
+        10,
+        15,
+        20,
+        23,
+        27,
+        32,
+        35,
+        39,
+        51,
+        55,
+        65
+      ]
+    },
+    "EAC|K. Ochavo": {
+      "Kyle Ochavo": [
+        6,
+        10,
+        15,
+        20,
+        23,
+        27,
+        32,
+        35,
+        39,
+        51,
+        55,
+        61,
+        65,
+        67
+      ]
+    },
+    "EAC|M. Jacob": {
+      "Mac Jacob": [
+        10,
+        15,
+        35,
+        51,
+        55,
+        65,
+        67
+      ]
+    },
+    "EAC|N. Quinal": {
+      "Nico Quinal": [
+        6,
+        10,
+        15,
+        20,
+        23,
+        27,
+        32,
+        35,
+        39,
+        51,
+        55,
+        61,
+        65,
+        67
+      ]
+    },
+    "EAC|R. Dominguez": {
+      "Ruzzelle Dominguez": [
+        6,
+        20,
+        39,
+        51,
+        65
+      ]
+    },
+    "EAC|R. Postanes": {
+      "Rico Postanes": [
+        6,
+        20,
+        23,
+        27,
+        35,
+        39,
+        51,
+        65,
+        67
+      ]
+    },
+    "EAC|W. Oftana": {
+      "Wilmar Oftana": [
+        6,
+        10,
+        15,
+        20,
+        23,
+        27,
+        32,
+        35,
+        55,
+        61,
+        65,
+        67
+      ]
+    },
+    "JRU|A. Casinillo": {
+      "Allister Casinillo": [
+        48
+      ]
+    },
+    "JRU|A. Laurenaria": {
+      "Allan Laurenaria": [
+        4,
+        10,
+        14,
+        17,
+        21,
+        25,
+        30,
+        34,
+        45,
+        48,
+        55,
+        58,
+        63,
+        67,
+        70
+      ]
+    },
+    "JRU|H. Herrera": {
+      "Harry Herrera": [
+        4,
+        10,
+        14,
+        17,
+        21,
+        30,
+        34,
+        45,
+        48,
+        55,
+        58,
+        63,
+        67,
+        70
+      ]
+    },
+    "JRU|I. Panapanaan": {
+      "Ivan Panapanaan": [
+        4,
+        10,
+        14,
+        17,
+        21,
+        25,
+        30,
+        34,
+        45,
+        48,
+        55,
+        58,
+        63,
+        67,
+        70
+      ]
+    },
+    "JRU|J. Canoza": {
+      "Jd Canoza": [
+        48
+      ]
+    },
+    "JRU|J. Castillo": {
+      "Jayson Castillo": [
+        4,
+        14,
+        17,
+        21,
+        25,
+        30,
+        34,
+        45,
+        48,
+        55,
+        58,
+        63,
+        67,
+        70
+      ]
+    },
+    "JRU|J. Lozano": {
+      "Justin Lozano": [
+        4,
+        10,
+        14,
+        17,
+        21,
+        25,
+        30,
+        34,
+        63,
+        67,
+        70
+      ]
+    },
+    "JRU|K. Catapang": {
+      "Kian Catapang": [
+        30,
+        55,
+        58
+      ]
+    },
+    "JRU|L. Benitez": {
+      "Lance Benitez": [
+        4,
+        10,
+        14,
+        17,
+        21,
+        25,
+        30,
+        34,
+        45,
+        48,
+        55,
+        58,
+        63,
+        67,
+        70
+      ]
+    },
+    "JRU|S. Argente": {
+      "Shawn Argente": [
+        4,
+        10,
+        14,
+        17,
+        25,
+        30,
+        34,
+        45,
+        48,
+        55,
+        58,
+        63,
+        67,
+        70
+      ]
+    },
+    "JRU|S. Garupil": {
+      "Stephen Garupil": [
+        4,
+        10,
+        14,
+        17,
+        21,
+        25,
+        30,
+        34,
+        45,
+        48,
+        55,
+        58,
+        63,
+        67,
+        70
+      ]
+    },
+    "JRU|S. Peñaverde": {
+      "Sanlea Peñaverde": [
+        4,
+        10,
+        14,
+        17,
+        21,
+        25,
+        30,
+        34,
+        45,
+        48,
+        58,
+        63,
+        67
+      ]
+    },
+    "JRU|S. Salvador": {
+      "Sean Salvador": [
+        4,
+        10,
+        14,
+        17,
+        21,
+        25,
+        30,
+        34,
+        45,
+        48,
+        55,
+        58,
+        63,
+        67,
+        70
+      ]
+    },
+    "JRU|V. Sarmiento": {
+      "Vince Sarmiento": [
+        4,
+        10,
+        14,
+        17,
+        21,
+        25,
+        30,
+        34,
+        45,
+        48,
+        55,
+        58,
+        63,
+        67,
+        70
+      ]
+    },
+    "JRU|Y. Duque": {
+      "Yuri Duque": [
+        4,
+        10,
+        14,
+        17,
+        21,
+        25,
+        30,
+        34,
+        45,
+        48,
+        55,
+        58,
+        63,
+        67,
+        70
+      ]
+    },
+    "JRU|Y. Esguerra": {
+      "Yen Esguerra": [
+        4,
+        30,
+        63
+      ]
+    },
+    "LPU|C. Dural": {
+      "Charles Dural": [
+        13,
+        26
+      ]
+    },
+    "LPU|D. Paulo": {
+      "Dave Paulo": [
+        7,
+        19,
+        30,
+        35,
+        52,
+        64,
+        71
+      ]
+    },
+    "LPU|G. Aviles": {
+      "Genesis Aviles": [
+        1,
+        7,
+        13,
+        19,
+        26,
+        30,
+        35,
+        40,
+        44,
+        46,
+        52,
+        59,
+        64,
+        66,
+        71
+      ]
+    },
+    "LPU|G. Montaño": {
+      "Gyle Montaño": [
+        1,
+        7,
+        13,
+        19,
+        26,
+        30,
+        35,
+        40,
+        44,
+        46,
+        52,
+        59,
+        64,
+        66,
+        71
+      ]
+    },
+    "LPU|J. Abregana": {
+      "Jovan Abregana": [
+        13,
+        19,
+        46,
+        52,
+        64,
+        66,
+        71
+      ]
+    },
+    "LPU|J. Barba": {
+      "John Barba": [
+        1,
+        7,
+        13,
+        19,
+        26,
+        30,
+        35,
+        44,
+        46,
+        52,
+        59,
+        64,
+        66,
+        71
+      ]
+    },
+    "LPU|J. Daileg": {
+      "Jonathan Daileg": [
+        1,
+        7,
+        13,
+        19,
+        26,
+        30,
+        35,
+        40,
+        44,
+        46,
+        52,
+        59,
+        64,
+        66,
+        71
+      ]
+    },
+    "LPU|J. Matienzo": {
+      "Jasper Matienzo": [
+        1,
+        7,
+        35,
+        44,
+        46,
+        52,
+        59,
+        64,
+        66,
+        71
+      ]
+    },
+    "LPU|J. Moralejo": {
+      "Joshua Moralejo": [
+        1,
+        7,
+        13,
+        19,
+        26,
+        30,
+        35,
+        40,
+        44,
+        46,
+        52,
+        59,
+        64,
+        66,
+        71
+      ]
+    },
+    "LPU|J. Reyes": {
+      "Jethro Reyes": [
+        19,
+        52
+      ]
+    },
+    "LPU|L. Aurigue": {
+      "Lance Aurigue": [
+        1,
+        7,
+        13,
+        19,
+        26,
+        35,
+        40,
+        44,
+        46,
+        52,
+        64,
+        71
+      ]
+    },
+    "LPU|L. Pallingayan": {
+      "Lyon Pallingayan": [
+        1,
+        7,
+        13,
+        19,
+        30,
+        35,
+        40,
+        44,
+        46,
+        52,
+        59,
+        64,
+        66,
+        71
+      ]
+    },
+    "LPU|M. Versoza": {
+      "Michael Versoza": [
+        1,
+        7,
+        13,
+        19,
+        26,
+        30,
+        40,
+        44,
+        46,
+        52,
+        59,
+        64,
+        66,
+        71
+      ]
+    },
+    "LPU|N. Fuentes": {
+      "Nathaniel Fuentes": [
+        26,
+        40,
+        44,
+        46,
+        66
+      ]
+    },
+    "LPU|O. Gordon": {
+      "Omar Gordon": [
+        1,
+        7,
+        13,
+        19,
+        30,
+        40,
+        44,
+        46,
+        59,
+        64,
+        71
+      ]
+    },
+    "LPU|R. Casiño": {
+      "Richmond Casiño": [
+        7,
+        13,
+        26,
+        30,
+        35,
+        44,
+        52,
+        59,
+        64,
+        66,
+        71
+      ]
+    },
+    "LPU|R. Villegas": {
+      "Renz Villegas": [
+        1,
+        7,
+        13,
+        19,
+        26,
+        30,
+        35,
+        40,
+        44,
+        46,
+        52,
+        59,
+        64,
+        66,
+        71
+      ]
+    },
+    "LPU|S. Peñafiel": {
+      "Simon Peñafiel": [
+        1,
+        7,
+        13,
+        19,
+        26,
+        30,
+        35,
+        40,
+        44,
+        46,
+        52,
+        59,
+        64,
+        66,
+        71
+      ]
+    },
+    "MU|C. Escamis": {
+      "Clint Escamis": [
+        1,
+        5,
+        11,
+        18,
+        24,
+        29,
+        34,
+        39,
+        43,
+        46,
+        50,
+        57,
+        62,
+        69,
+        72
+      ]
+    },
+    "MU|C. Gonzales": {
+      "Cyril Gonzales": [
+        1,
+        5,
+        11,
+        18,
+        24,
+        29,
+        34,
+        39,
+        43,
+        46,
+        50,
+        57,
+        62,
+        69,
+        72
+      ]
+    },
+    "MU|D. Delos Reyes": {
+      "Drex Delos Reyes": [
+        1,
+        5,
+        11,
+        18,
+        24,
+        29,
+        34,
+        39,
+        46,
+        50,
+        57,
+        62,
+        69,
+        72
+      ]
+    },
+    "MU|E. Ryan": {
+      "Edward Ryan": [
+        1,
+        5,
+        11,
+        18,
+        39,
+        43,
+        50,
+        57
+      ]
+    },
+    "MU|E. Sapasap": {
+      "Earl Sapasap": [
+        1,
+        5,
+        11,
+        18,
+        24,
+        29,
+        34,
+        39,
+        43,
+        46,
+        50,
+        57,
+        62,
+        69,
+        72
+      ]
+    },
+    "MU|I. Callangan": {
+      "Icee Callangan": [
+        11,
+        18,
+        34,
+        39,
+        43,
+        46,
+        50,
+        57,
+        62
+      ]
+    },
+    "MU|I. Lazarte": {
+      "Ivan Lazarte": [
+        1,
+        5,
+        11,
+        18,
+        24,
+        29,
+        34,
+        39,
+        43,
+        46,
+        50,
+        57,
+        62,
+        69,
+        72
+      ]
+    },
+    "MU|J. Gulapa": {
+      "Jeomakio Gulapa": [
+        1,
+        5,
+        11,
+        18,
+        24,
+        29,
+        43,
+        57
+      ]
+    },
+    "MU|J. Recto": {
+      "John Recto": [
+        1,
+        5,
+        11,
+        18,
+        24,
+        29,
+        34,
+        39,
+        43,
+        46,
+        50,
+        57,
+        62,
+        69,
+        72
+      ]
+    },
+    "MU|M. Cuenco": {
+      "Marc Cuenco": [
+        1,
+        5,
+        11,
+        18,
+        24,
+        29,
+        34,
+        39,
+        43,
+        46,
+        50,
+        57,
+        62,
+        69,
+        72
+      ]
+    },
+    "MU|M. Igliane": {
+      "Marc Igliane": [
+        1,
+        5,
+        18,
+        24,
+        29,
+        34,
+        39,
+        43,
+        46,
+        50,
+        57,
+        62,
+        69,
+        72
+      ]
+    },
+    "MU|M. Nitura": {
+      "Marcus Nitura": [
+        1,
+        5,
+        11,
+        18,
+        24
+      ],
+      "Cyrus Nitura": [
+        29,
+        34,
+        39,
+        43,
+        46,
+        50,
+        57,
+        62,
+        69,
+        72
+      ]
+    },
+    "MU|S. Abdulla": {
+      "Sherfrazkhan Abdulla": [
+        1,
+        18,
+        57,
+        72
+      ]
+    },
+    "MU|S. Reyes": {
+      "Sebastian Reyes": [
+        1,
+        5,
+        11,
+        18,
+        43,
+        46,
+        57,
+        62,
+        69,
+        72
+      ]
+    },
+    "MU|Y. Concepcion": {
+      "Yam Concepcion": [
+        1,
+        5,
+        11,
+        18,
+        24,
+        29,
+        34,
+        39,
+        43,
+        46,
+        50,
+        57,
+        62,
+        69,
+        72
+      ]
+    },
+    "SBU|A. Estacio": {
+      "Anfernee Estacio": [
+        2,
+        8,
+        14,
+        20,
+        24,
+        33,
+        37,
+        42,
+        44,
+        47,
+        53,
+        58,
+        65,
+        71,
+        76,
+        78,
+        79,
+        81
+      ]
+    },
+    "SBU|A. Miller": {
+      "Agjanti Miller": [
+        2,
+        8,
+        14,
+        20,
+        24,
+        33,
+        37,
+        42,
+        44,
+        47,
+        53,
+        58,
+        65,
+        71,
+        75,
+        78,
+        79
+      ]
+    },
+    "SBU|B. Lina": {
+      "John Lina": [
+        2,
+        8,
+        14,
+        20
+      ],
+      "Bismark Lina": [
+        24,
+        33,
+        37,
+        42,
+        44,
+        47,
+        53,
+        58,
+        65,
+        71,
+        75,
+        76,
+        78,
+        79,
+        81
+      ]
+    },
+    "SBU|D. Celzo": {
+      "Daniel Celzo": [
+        2,
+        8,
+        14,
+        20,
+        24,
+        33,
+        37,
+        42,
+        44,
+        47,
+        53,
+        58,
+        65,
+        71,
+        75,
+        76,
+        78,
+        79,
+        81
+      ]
+    },
+    "SBU|I. Culdora": {
+      "Ismael Culdora": [
+        2,
+        8,
+        14,
+        24,
+        33,
+        37,
+        42,
+        44,
+        47,
+        53,
+        58,
+        65,
+        71
+      ]
+    },
+    "SBU|J. Bonzalida": {
+      "John Bonzalida": [
+        2,
+        8,
+        14,
+        33,
+        37,
+        44,
+        47,
+        53,
+        58,
+        65,
+        71,
+        75,
+        76
+      ]
+    },
+    "SBU|J. Puno": {
+      "Jomel Puno": [
+        8,
+        14,
+        20,
+        24,
+        33,
+        37,
+        42,
+        47,
+        75,
+        76,
+        78,
+        79,
+        81
+      ]
+    },
+    "SBU|J. Reyes": {
+      "Jimuel Reyes": [
+        2,
+        8,
+        14,
+        20,
+        24,
+        33,
+        37,
+        42,
+        44,
+        47,
+        53,
+        58,
+        65,
+        71,
+        75,
+        76,
+        78,
+        79,
+        81
+      ]
+    },
+    "SBU|J. Sajonia": {
+      "John Sajonia": [
+        2,
+        8,
+        14,
+        20,
+        24,
+        42,
+        44,
+        47,
+        58,
+        65,
+        71,
+        75,
+        76,
+        78,
+        79,
+        81
+      ]
+    },
+    "SBU|K. Jamora": {
+      "Kyle Jamora": [
+        33,
+        65,
+        71,
+        75
+      ]
+    },
+    "SBU|M. Songcuya": {
+      "Menard Songcuya": [
+        8,
+        14,
+        20,
+        53,
+        58,
+        71,
+        78
+      ]
+    },
+    "SBU|M. Vailoces": {
+      "Mj Vailoces": [
+        14,
+        20,
+        33,
+        37,
+        44,
+        58
+      ]
+    },
+    "SBU|N. Gonzales": {
+      "Nygel Gonzales": [
+        2,
+        8,
+        14,
+        20,
+        24,
+        33,
+        37,
+        42,
+        44,
+        47,
+        53,
+        58,
+        65,
+        71,
+        75,
+        76,
+        78,
+        79,
+        81
+      ]
+    },
+    "SBU|R. Jalbuena": {
+      "Rafael Jalbuena": [
+        8,
+        14,
+        33,
+        44,
+        71
+      ]
+    },
+    "SBU|R. Tolentino": {
+      "Ronrei Tolentino": [
+        37
+      ]
+    },
+    "SBU|RC Calimag": {
+      "Recaredo Calimag": [
+        2,
+        14,
+        20,
+        24,
+        33,
+        37,
+        42,
+        47,
+        53,
+        58,
+        65,
+        71,
+        75,
+        76,
+        79,
+        81
+      ]
+    },
+    "SBU|Y. Andrada": {
+      "Yukien Andrada": [
+        2,
+        20,
+        24,
+        33,
+        37,
+        42,
+        44,
+        47,
+        53,
+        58,
+        65,
+        71,
+        75,
+        76,
+        78,
+        79,
+        81
+      ]
+    },
+    "SBU|Z. Etulle": {
+      "Zedjay Etulle": [
+        2,
+        8,
+        14,
+        20,
+        24,
+        33,
+        37,
+        42,
+        44,
+        47,
+        53,
+        58,
+        65,
+        71,
+        75,
+        76,
+        78,
+        79,
+        81
+      ]
+    },
+    "SSCR|C. Cruz": {
+      "Clarence Cruz": [
+        21,
+        27
+      ]
+    },
+    "SSCR|C. Ricio": {
+      "Christian Ricio": [
+        9,
+        13,
+        18,
+        21,
+        27,
+        31,
+        37,
+        49,
+        54,
+        59,
+        62,
+        66
+      ]
+    },
+    "SSCR|G. Nepacena": {
+      "Gabriel Nepacena": [
+        9,
+        13,
+        18,
+        21,
+        27,
+        31,
+        37,
+        41,
+        49,
+        62,
+        66
+      ]
+    },
+    "SSCR|I. Cuajao": {
+      "Ian Cuajao": [
+        9,
+        13,
+        18,
+        21,
+        27,
+        31,
+        37,
+        41,
+        49,
+        54,
+        59,
+        62,
+        66
+      ]
+    },
+    "SSCR|J. Cabilla": {
+      "Jerover Cabilla": [
+        9,
+        13,
+        21,
+        37,
+        54,
+        59,
+        66
+      ]
+    },
+    "SSCR|J. Dela Rama": {
+      "Jhuniel Dela Rama": [
+        9,
+        13,
+        18,
+        21,
+        27,
+        31,
+        37,
+        41,
+        49,
+        54,
+        59,
+        62,
+        66
+      ]
+    },
+    "SSCR|J. Gomez de Liaño": {
+      "Jaime Gomez de Liaño": [
+        9,
+        18,
+        21,
+        31,
+        59
+      ]
+    },
+    "SSCR|J. Lumanag": {
+      "Jose Lumanag": [
+        9,
+        13,
+        18,
+        27,
+        31,
+        37,
+        41,
+        49,
+        54,
+        59,
+        62,
+        66
+      ]
+    },
+    "SSCR|J. Segovia": {
+      "Jurix Segovia": [
+        18,
+        31,
+        37,
+        49,
+        54,
+        59,
+        62
+      ]
+    },
+    "SSCR|L. Velasco": {
+      "Leo Velasco": [
+        9,
+        13,
+        18,
+        21,
+        27,
+        31,
+        37
+      ]
+    },
+    "SSCR|M. Acosta": {
+      "Matt Acosta": [
+        49
+      ]
+    },
+    "SSCR|M. Dimaunahan": {
+      "Markus Dimaunahan": [
+        9,
+        13,
+        18,
+        21,
+        31,
+        37,
+        41,
+        49,
+        54,
+        59,
+        62,
+        66
+      ]
+    },
+    "SSCR|O. Castor": {
+      "Oneil Castor": [
+        9,
+        13,
+        18,
+        21,
+        27,
+        31,
+        37,
+        41,
+        49,
+        54,
+        59,
+        62,
+        66
+      ]
+    },
+    "SSCR|P. Are": {
+      "Paeng Are": [
+        9,
+        13
+      ]
+    },
+    "SSCR|R. Gabat": {
+      "Ralph Gabat": [
+        9,
+        13,
+        18,
+        21,
+        27,
+        31,
+        37,
+        41,
+        49,
+        54,
+        59,
+        62,
+        66
+      ]
+    },
+    "SSCR|T. Felebrico": {
+      "TS Felebrico": [
+        9,
+        13,
+        18,
+        27,
+        31,
+        37,
+        41,
+        49,
+        54
+      ],
+      "Tj Felebrico": [
+        66
+      ]
+    },
+    "UPHSD|A. Borja": {
+      "Aries Borja": [
+        42,
+        52
+      ]
+    },
+    "UPHSD|A. Gelsano": {
+      "Angelo Gelsano": [
+        3,
+        7,
+        11,
+        25,
+        32,
+        42,
+        52,
+        70,
+        74,
+        80
+      ]
+    },
+    "UPHSD|E. Pizzaro": {
+      "Emmanuel Pizzaro": [
+        25,
+        36,
+        42,
+        49,
+        60,
+        80
+      ]
+    },
+    "UPHSD|J. Abis": {
+      "John Abis": [
+        3,
+        7,
+        11,
+        16,
+        22,
+        25,
+        32,
+        36,
+        42,
+        49,
+        52,
+        57,
+        60,
+        70,
+        74,
+        77,
+        80
+      ]
+    },
+    "UPHSD|J. Alcantara": {
+      "Josiah Alcantara": [
+        3,
+        7,
+        11,
+        16,
+        22,
+        25,
+        32,
+        36,
+        42,
+        49,
+        52,
+        57,
+        60,
+        70,
+        74,
+        77,
+        80
+      ]
+    },
+    "UPHSD|J. Boral": {
+      "John Boral": [
+        3,
+        7,
+        11,
+        16,
+        22,
+        25,
+        32,
+        36,
+        42,
+        49,
+        52,
+        57,
+        60,
+        70,
+        74,
+        77,
+        80
+      ]
+    },
+    "UPHSD|J. Nunez": {
+      "Jearico Nunez": [
+        3,
+        7,
+        11,
+        16,
+        22,
+        25,
+        32,
+        36,
+        42,
+        49,
+        52,
+        57,
+        60,
+        70,
+        74,
+        77,
+        80
+      ]
+    },
+    "UPHSD|J. Pagulayan": {
+      "Jan Pagulayan": [
+        3,
+        11,
+        16,
+        22,
+        32,
+        57,
+        70,
+        80
+      ]
+    },
+    "UPHSD|J. Roluna": {
+      "Jan Roluna": [
+        7,
+        52
+      ]
+    },
+    "UPHSD|J. Tulabut": {
+      "Juan Tulabut": [
+        3,
+        7,
+        11,
+        16,
+        22,
+        25,
+        32,
+        49,
+        52,
+        57,
+        60,
+        70,
+        74,
+        77,
+        80
+      ]
+    },
+    "UPHSD|K. Duremdes": {
+      "Kenji Duremdes": [
+        3,
+        7,
+        22,
+        32,
+        49,
+        52,
+        57,
+        60,
+        70,
+        74,
+        80
+      ]
+    },
+    "UPHSD|K. Guibao": {
+      "Kevin Guibao": [
+        16,
+        57,
+        80
+      ]
+    },
+    "UPHSD|K. Magdangal": {
+      "Kylle Magdangal": [
+        52
+      ]
+    },
+    "UPHSD|L. Casinilio": {
+      "Leobert Casinilio": [
+        3,
+        7,
+        11,
+        16,
+        22,
+        25,
+        32,
+        36,
+        42,
+        49,
+        52,
+        57,
+        60,
+        70,
+        74,
+        77,
+        80
+      ]
+    },
+    "UPHSD|M. Gojo Cruz": {
+      "Mark Gojo Cruz": [
+        3,
+        7,
+        11,
+        16,
+        22,
+        25,
+        32,
+        36,
+        42,
+        49,
+        52,
+        57,
+        60,
+        70,
+        74,
+        77,
+        80
+      ]
+    },
+    "UPHSD|P. Sleat": {
+      "Patrick Sleat": [
+        3,
+        7,
+        11,
+        16,
+        22,
+        25,
+        32,
+        36,
+        42,
+        49,
+        52,
+        57,
+        60,
+        70,
+        74,
+        77,
+        80
+      ]
+    },
+    "UPHSD|R. Maglupay": {
+      "Ray Maglupay": [
+        3,
+        7,
+        11,
+        16,
+        22,
+        25,
+        32,
+        36,
+        42,
+        49,
+        52,
+        57,
+        60,
+        70,
+        74,
+        77
+      ]
+    },
+    "UPHSD|S. Orgo": {
+      "Shawn Orgo": [
+        3,
+        7,
+        11,
+        16,
+        22,
+        25,
+        32,
+        36,
+        42,
+        49,
+        52,
+        57,
+        60,
+        70,
+        74,
+        77,
+        80
+      ]
+    }
+  },
+  "ncaa102j": {
+    "AU|A. Cabantac": {
+      "Angelo Cabantac": [
+        12,
+        18,
+        27,
+        32,
+        36,
+        49,
+        53,
+        56,
+        63,
+        67,
+        69
+      ]
+    },
+    "AU|A. Lugo": {
+      "Angelo Lugo": [
+        1,
+        18,
+        21,
+        27,
+        45,
+        53,
+        56,
+        67,
+        69
+      ]
+    },
+    "AU|D. Langit": {
+      "Derrek Langit": [
+        1,
+        15,
+        21,
+        32,
+        36,
+        45,
+        49,
+        53,
+        56,
+        63,
+        69
+      ]
+    },
+    "AU|H. Castro": {
+      "Hance Castro": [
+        1,
+        12,
+        15,
+        18,
+        21,
+        27,
+        32,
+        45,
+        49,
+        53,
+        63,
+        67,
+        69
+      ]
+    },
+    "AU|H. Ferriols": {
+      "Hugo Ferriols": [
+        1,
+        12,
+        15,
+        18,
+        21,
+        27,
+        45,
+        49,
+        53,
+        56,
+        63,
+        67,
+        69
+      ]
+    },
+    "AU|I. Asay": {
+      "Ian Asay": [
+        1,
+        12,
+        15,
+        18,
+        21,
+        27,
+        32,
+        36,
+        45,
+        49,
+        67,
+        69
+      ]
+    },
+    "AU|J. Sapo": {
+      "Jermaine Sapo": [
+        1,
+        12,
+        15,
+        18,
+        21,
+        27,
+        32,
+        36,
+        45,
+        49,
+        53,
+        56,
+        63,
+        67,
+        69
+      ]
+    },
+    "AU|K. Barinque": {
+      "Kin Barinque": [
+        1,
+        12,
+        15,
+        18,
+        21,
+        27,
+        32,
+        36,
+        45,
+        49,
+        53,
+        56,
+        63,
+        67,
+        69
+      ]
+    },
+    "AU|K. Garing": {
+      "Kyle Garing": [
+        1,
+        12,
+        15,
+        18,
+        27,
+        32,
+        45,
+        49,
+        63,
+        67,
+        69
+      ]
+    },
+    "AU|K. Trinos": {
+      "Kyle Trinos": [
+        1,
+        21,
+        27,
+        32,
+        36,
+        45,
+        49,
+        53,
+        56,
+        63,
+        67
+      ]
+    },
+    "AU|L. Pillas": {
+      "Laurence Pillas": [
+        1,
+        12,
+        15,
+        21,
+        27,
+        32,
+        36,
+        45,
+        49,
+        53,
+        56,
+        63,
+        67,
+        69
+      ]
+    },
+    "AU|M. Acain": {
+      "Mathew Acain": [
+        12,
+        15,
+        27,
+        32,
+        36,
+        53,
+        56,
+        63
+      ]
+    },
+    "AU|M. Mabbayad": {
+      "Mathaniel Mabbayad": [
+        12,
+        18,
+        21,
+        32,
+        36,
+        45,
+        53,
+        56,
+        63,
+        67,
+        69
+      ]
+    },
+    "AU|P. Tan": {
+      "Prince Tan": [
+        1,
+        12,
+        15,
+        18,
+        21,
+        27,
+        32,
+        36,
+        45,
+        49,
+        53,
+        56,
+        63,
+        67,
+        69
+      ]
+    },
+    "AU|R. Garan": {
+      "Ronie Garan": [
+        1,
+        12,
+        15,
+        18,
+        21,
+        27
+      ]
+    },
+    "AU|T. Angeles": {
+      "Thadeus Angeles": [
+        1,
+        12,
+        15,
+        18,
+        21,
+        27,
+        32,
+        36,
+        45,
+        49,
+        53,
+        56,
+        63,
+        67,
+        69
+      ]
+    },
+    "AU|T. Teoc": {
+      "Tristan Teoc": [
+        1,
+        12,
+        15,
+        18,
+        21,
+        32,
+        36,
+        45,
+        49,
+        53,
+        56,
+        63,
+        67,
+        69
+      ]
+    },
+    "AU|Z. Dalaten": {
+      "Zaqueo Dalaten": [
+        1,
+        12,
+        15,
+        18,
+        21,
+        27,
+        32,
+        36,
+        45,
+        49,
+        53,
+        56,
+        63,
+        67,
+        69
+      ]
+    },
+    "CSB|A. Gacrama": {
+      "Allexi Gacrama": [
+        3,
+        6,
+        11,
+        16,
+        22,
+        25,
+        32,
+        37,
+        43,
+        48,
+        54,
+        61,
+        65,
+        70
+      ]
+    },
+    "CSB|A. Villavicencio": {
+      "Alfonso Villavicencio": [
+        3,
+        6,
+        11,
+        22,
+        25,
+        32,
+        54,
+        70,
+        74
+      ]
+    },
+    "CSB|C. Jugo": {
+      "Camilo Jugo": [
+        3,
+        6,
+        11,
+        16,
+        22,
+        25,
+        32,
+        37,
+        43,
+        48,
+        54,
+        61,
+        65,
+        70,
+        74
+      ]
+    },
+    "CSB|D. Natividad": {
+      "Dylon Natividad": [
+        3,
+        22,
+        32,
+        54
+      ]
+    },
+    "CSB|D. Tuason": {
+      "Dominic Tuason": [
+        3,
+        6,
+        22,
+        25,
+        32,
+        65,
+        70,
+        74
+      ]
+    },
+    "CSB|E. Gonzales": {
+      "Eduardo Gonzales": [
+        6,
+        25,
+        54
+      ]
+    },
+    "CSB|F. Jones": {
+      "Francis Jones": [
+        3,
+        6,
+        11,
+        16,
+        22,
+        25,
+        32,
+        37,
+        43,
+        48,
+        54,
+        65,
+        70,
+        74
+      ]
+    },
+    "CSB|J. Calanasan": {
+      "John Calanasan": [
+        3,
+        6,
+        11,
+        16,
+        22,
+        25,
+        32,
+        37,
+        43,
+        48,
+        54,
+        61,
+        65,
+        70,
+        74
+      ]
+    },
+    "CSB|J. Calo-oy": {
+      "Josef Calo-oy": [
+        3,
+        6,
+        11,
+        16,
+        22,
+        25,
+        32,
+        37,
+        43,
+        48,
+        54,
+        61,
+        65,
+        70,
+        74
+      ]
+    },
+    "CSB|J. De Leon": {
+      "Joaquin De Leon": [
+        3,
+        6,
+        11,
+        16,
+        22,
+        25,
+        32,
+        37,
+        43,
+        48,
+        65,
+        70,
+        74
+      ]
+    },
+    "CSB|J. Hizon": {
+      "Jaime Hizon": [
+        3,
+        6,
+        11,
+        16,
+        22,
+        25,
+        32,
+        37,
+        43,
+        48,
+        54,
+        61,
+        65,
+        70,
+        74
+      ]
+    },
+    "CSB|J. Teodoro": {
+      "Jaime Teodoro": [
+        3,
+        43,
+        48,
+        54,
+        61,
+        65,
+        70,
+        74
+      ]
+    },
+    "CSB|M. Arsic": {
+      "Mirkuel Arsic": [
+        3,
+        6,
+        11,
+        16,
+        22,
+        25,
+        32,
+        37,
+        43,
+        48,
+        54,
+        61,
+        65,
+        70,
+        74
+      ]
+    },
+    "CSB|P. Pasinos": {
+      "Patrick Pasinos": [
+        3,
+        6,
+        11,
+        16,
+        22,
+        25,
+        32,
+        37,
+        43,
+        48,
+        54,
+        61,
+        65,
+        70,
+        74
+      ]
+    },
+    "CSB|S. Esomchi": {
+      "Samuel Esomchi": [
+        3,
+        6,
+        11,
+        16,
+        22,
+        25,
+        32,
+        37,
+        43,
+        48,
+        54,
+        61,
+        65,
+        70,
+        74
+      ]
+    },
+    "CSB|S. Maranan": {
+      "Sander Maranan": [
+        25
+      ]
+    },
+    "CSB|S. Paras": {
+      "Sam Paras": [
+        6,
+        11,
+        16,
+        22,
+        25,
+        32,
+        37,
+        43,
+        54,
+        65,
+        70,
+        74
+      ]
+    },
+    "CSB|Z. Santos": {
+      "Zyle Santos": [
+        3,
+        6,
+        11,
+        16,
+        22,
+        32,
+        37,
+        43,
+        48,
+        61,
+        70,
+        74
+      ]
+    },
+    "CSJL|B. Copada": {
+      "Bench Copada": [
+        18,
+        26,
+        29,
+        33,
+        38,
+        43,
+        46,
+        53,
+        58,
+        64,
+        70
+      ]
+    },
+    "CSJL|E. Aguas": {
+      "Ethan Aguas": [
+        4,
+        8,
+        14,
+        18,
+        26,
+        29,
+        33,
+        38,
+        43,
+        53,
+        58,
+        64,
+        70
+      ]
+    },
+    "CSJL|E. Braga": {
+      "Eoin Braga": [
+        4,
+        8,
+        14,
+        18,
+        26,
+        29,
+        33,
+        38,
+        43,
+        46,
+        53,
+        58,
+        70
+      ]
+    },
+    "CSJL|K. Barrieta": {
+      "Kyle Barrieta": [
+        4,
+        8,
+        14,
+        18,
+        26,
+        29,
+        33,
+        38,
+        43,
+        46,
+        53,
+        58
+      ]
+    },
+    "CSJL|L. Isidro": {
+      "Leonard Isidro": [
+        4,
+        8,
+        18,
+        46,
+        64,
+        70
+      ]
+    },
+    "CSJL|L. Luna": {
+      "Lawrence Luna": [
+        4,
+        8,
+        14,
+        18,
+        26,
+        33,
+        38,
+        43,
+        46,
+        53,
+        58,
+        64,
+        70
+      ]
+    },
+    "CSJL|M. Abellar": {
+      "Mhico Abellar": [
+        8,
+        14,
+        18,
+        26,
+        29,
+        33,
+        38,
+        43,
+        46,
+        53,
+        58,
+        64,
+        70
+      ]
+    },
+    "CSJL|M. Leonor": {
+      "Marki Leonor": [
+        4,
+        8,
+        14,
+        18,
+        26,
+        29,
+        33,
+        38,
+        43,
+        46,
+        53,
+        58,
+        64,
+        70
+      ]
+    },
+    "CSJL|M. Lumague": {
+      "Mhale Lumague": [
+        4,
+        8,
+        14,
+        18,
+        26,
+        29,
+        33,
+        38,
+        43,
+        46,
+        53,
+        58,
+        64,
+        70
+      ]
+    },
+    "CSJL|M. Perdigon": {
+      "Mark Perdigon": [
+        4,
+        8,
+        14,
+        18,
+        29,
+        38,
+        46
+      ]
+    },
+    "CSJL|N. Garcia": {
+      "Neil Garcia": [
+        4,
+        14,
+        18,
+        26,
+        29,
+        33,
+        38,
+        43,
+        46,
+        53,
+        58,
+        64,
+        70
+      ]
+    },
+    "CSJL|R. Sidhu": {
+      "Raj Sidhu": [
+        4,
+        8,
+        14,
+        18,
+        26,
+        29,
+        33,
+        38,
+        43,
+        46,
+        53,
+        58,
+        64,
+        70
+      ]
+    },
+    "CSJL|R. Someros": {
+      "Richmund Someros": [
+        4,
+        8,
+        14,
+        18,
+        26,
+        29,
+        33,
+        38,
+        43,
+        46,
+        53,
+        58
+      ]
+    },
+    "CSJL|S. Salang": {
+      "Sebastian Salang": [
+        4,
+        8,
+        18
+      ]
+    },
+    "CSJL|T. Pascual": {
+      "Travis Pascual": [
+        4,
+        8,
+        14,
+        18,
+        26,
+        29,
+        33,
+        38,
+        43,
+        53,
+        58,
+        64,
+        70
+      ]
+    },
+    "EAC|A. Castro": {
+      "Andrey Castro": [
+        5,
+        12,
+        14,
+        19,
+        23,
+        28,
+        34,
+        37,
+        41,
+        51,
+        55,
+        58,
+        63,
+        72,
+        73
+      ]
+    },
+    "EAC|B. Baniqued": {
+      "Benie Baniqued": [
+        5,
+        12,
+        14,
+        19,
+        23,
+        28,
+        34,
+        37
+      ]
+    },
+    "EAC|B. Tangonan": {
+      "Brighton Tangonan": [
+        41,
+        63
+      ]
+    },
+    "EAC|D. Ferrer": {
+      "Dwayne Ferrer": [
+        5,
+        14,
+        19,
+        23,
+        34,
+        51,
+        63,
+        72
+      ]
+    },
+    "EAC|E. Malanday": {
+      "Edrian Malanday": [
+        14,
+        28,
+        41
+      ]
+    },
+    "EAC|G. Llabres": {
+      "Glenn Llabres": [
+        5,
+        12,
+        19,
+        41
+      ]
+    },
+    "EAC|J. Castro": {
+      "James Castro": [
+        5,
+        12,
+        14,
+        19,
+        23,
+        28,
+        34,
+        37,
+        41,
+        51,
+        55,
+        58,
+        63,
+        72,
+        73
+      ]
+    },
+    "EAC|J. Cernias": {
+      "Johnrussel Cernias": [
+        5,
+        12,
+        14,
+        19,
+        23,
+        28,
+        34,
+        37,
+        51,
+        55,
+        58,
+        63,
+        72,
+        73
+      ]
+    },
+    "EAC|J. Dela Cruz": {
+      "John Dela Cruz": [
+        5,
+        12,
+        14,
+        19,
+        23,
+        28,
+        34,
+        37,
+        41,
+        51,
+        55,
+        58,
+        63,
+        72,
+        73
+      ]
+    },
+    "EAC|J. Quilala": {
+      "John Quilala": [
+        12,
+        63
+      ]
+    },
+    "EAC|J. Ramos": {
+      "Jairus Ramos": [
+        5,
+        12,
+        14,
+        19,
+        23,
+        28,
+        34,
+        41,
+        55
+      ]
+    },
+    "EAC|K. Auditor": {
+      "Kent Auditor": [
+        5,
+        12,
+        14,
+        19,
+        23,
+        28,
+        34,
+        37,
+        41,
+        51,
+        55,
+        58,
+        63,
+        72,
+        73
+      ]
+    },
+    "EAC|M. Lacambra": {
+      "Mark Lacambra": [
+        5,
+        12,
+        14,
+        19,
+        23,
+        28,
+        34,
+        37,
+        41,
+        51,
+        55,
+        58,
+        63,
+        72,
+        73
+      ]
+    },
+    "EAC|P. Taganas": {
+      "Prince Taganas": [
+        5,
+        12,
+        14,
+        19,
+        23,
+        28,
+        34,
+        37,
+        41,
+        51,
+        55,
+        58,
+        63,
+        72,
+        73
+      ]
+    },
+    "EAC|R. Labordo": {
+      "Ron Labordo": [
+        5,
+        12,
+        14,
+        19,
+        23,
+        28,
+        34,
+        37,
+        41,
+        51,
+        55,
+        58,
+        63,
+        72,
+        73
+      ]
+    },
+    "EAC|T. Allam": {
+      "Tristan Allam": [
+        5,
+        12,
+        14,
+        19,
+        23,
+        28,
+        34,
+        37,
+        41,
+        51,
+        55,
+        58,
+        63,
+        72,
+        73
+      ]
+    },
+    "EAC|T. Sipat": {
+      "Tristan Sipat": [
+        19,
+        37,
+        41,
+        63
+      ]
+    },
+    "EAC|X. Macahipay": {
+      "Xyriel Macahipay": [
+        5,
+        12,
+        14,
+        19,
+        23,
+        28,
+        34,
+        37,
+        41,
+        51,
+        55,
+        58,
+        63,
+        72,
+        73
+      ]
+    },
+    "JRU|A. Callueng": {
+      "Azariah Callueng": [
+        2,
+        7,
+        11,
+        20,
+        27,
+        44,
+        47,
+        50,
+        69,
+        73
+      ]
+    },
+    "JRU|A. Gamboa": {
+      "Andre Gamboa": [
+        31
+      ]
+    },
+    "JRU|C. Manuel": {
+      "Christoffer Manuel": [
+        2,
+        7,
+        20,
+        27,
+        31,
+        50,
+        57,
+        69,
+        73
+      ]
+    },
+    "JRU|E. Garcia": {
+      "Emilio Garcia": [
+        2,
+        7,
+        20,
+        27,
+        31,
+        34,
+        38,
+        44,
+        47,
+        50,
+        57,
+        61,
+        69,
+        73
+      ]
+    },
+    "JRU|F. Candare III": {
+      "Flaviano Candare III": [
+        2,
+        7,
+        20,
+        27,
+        31,
+        34,
+        38,
+        44,
+        47,
+        50,
+        69,
+        73
+      ]
+    },
+    "JRU|J. Abubo": {
+      "Jayden Abubo": [
+        31,
+        38
+      ]
+    },
+    "JRU|J. Armendez": {
+      "Jairus Armendez": [
+        2,
+        7,
+        11
+      ]
+    },
+    "JRU|J. Coronel": {
+      "Juan Coronel": [
+        2,
+        7,
+        11,
+        20,
+        27,
+        31,
+        34,
+        38,
+        44,
+        47,
+        50,
+        57,
+        69,
+        73
+      ]
+    },
+    "JRU|J. Cruz": {
+      "Johnlord Cruz": [
+        2,
+        7,
+        11,
+        20,
+        27,
+        31,
+        34,
+        38,
+        44,
+        47,
+        50,
+        57,
+        61,
+        69,
+        73
+      ]
+    },
+    "JRU|J. Manlapaz": {
+      "James Manlapaz": [
+        7,
+        11,
+        20,
+        27,
+        31,
+        34,
+        38,
+        44,
+        47,
+        50,
+        57,
+        61,
+        69,
+        73
+      ]
+    },
+    "JRU|J. Paras": {
+      "Jan Paras": [
+        7,
+        20,
+        47,
+        50
+      ]
+    },
+    "JRU|J. Santos": {
+      "Justine Santos": [
+        2,
+        7,
+        11,
+        20,
+        27,
+        31,
+        34,
+        38,
+        44,
+        47,
+        50,
+        57,
+        61,
+        69,
+        73
+      ]
+    },
+    "JRU|J. Zapata": {
+      "Jansen Zapata": [
+        2,
+        7,
+        11,
+        20,
+        27,
+        31,
+        34,
+        38,
+        44,
+        47,
+        50,
+        57,
+        61,
+        69,
+        73
+      ]
+    },
+    "JRU|L. Cinco": {
+      "Lorenz Cinco": [
+        2,
+        7,
+        11,
+        20,
+        27,
+        31,
+        34,
+        38,
+        44,
+        47,
+        50,
+        57,
+        61,
+        69,
+        73
+      ]
+    },
+    "JRU|L. Lugtu": {
+      "Luis Lugtu": [
+        2,
+        7,
+        11,
+        20,
+        27,
+        31,
+        34,
+        38,
+        44,
+        47,
+        50,
+        57,
+        61,
+        69,
+        73
+      ]
+    },
+    "JRU|M. Sanchez": {
+      "Mark Sanchez": [
+        2,
+        7,
+        11,
+        20,
+        27,
+        31,
+        34,
+        38,
+        44,
+        47,
+        50,
+        57,
+        61,
+        69,
+        73
+      ]
+    },
+    "JRU|P. Navera": {
+      "Paul Navera": [
+        2,
+        7,
+        11,
+        20,
+        27,
+        31,
+        34,
+        38,
+        44,
+        47,
+        50,
+        57,
+        61,
+        69,
+        73
+      ]
+    },
+    "JRU|V. Lee": {
+      "Voltaire Lee": [
+        20,
+        27,
+        31,
+        50
+      ]
+    },
+    "LPU|A. Pena": {
+      "Aidan Pena": [
+        6,
+        9,
+        13,
+        29,
+        35,
+        45,
+        50,
+        54,
+        59,
+        62,
+        66,
+        68
+      ]
+    },
+    "LPU|A. Tabora": {
+      "Andre Tabora": [
+        6,
+        9,
+        20,
+        23,
+        29,
+        35,
+        40,
+        45,
+        50,
+        54,
+        59,
+        62,
+        66
+      ]
+    },
+    "LPU|C. Escoto": {
+      "Czar Escoto": [
+        13,
+        20,
+        23,
+        29,
+        35,
+        59
+      ]
+    },
+    "LPU|D. Altamirano": {
+      "Daniel Altamirano": [
+        6,
+        9,
+        13,
+        20,
+        23,
+        29,
+        35,
+        40,
+        45,
+        50,
+        59,
+        62,
+        66,
+        68
+      ]
+    },
+    "LPU|E. Guevarra": {
+      "Enzo Guevarra": [
+        6,
+        9,
+        13,
+        20,
+        23,
+        29,
+        35,
+        40,
+        45,
+        50,
+        54,
+        59,
+        62,
+        66,
+        68
+      ]
+    },
+    "LPU|G. Conejo": {
+      "Gabriel Conejo": [
+        6,
+        9,
+        13,
+        20,
+        23,
+        29,
+        35,
+        40,
+        45,
+        50,
+        54,
+        59
+      ]
+    },
+    "LPU|G. Odchina": {
+      "Gabe Odchina": [
+        6,
+        9,
+        13,
+        20,
+        23,
+        29,
+        35,
+        40,
+        45,
+        50,
+        54,
+        59,
+        62,
+        66,
+        68
+      ]
+    },
+    "LPU|J. Fabian": {
+      "Jacob Fabian": [
+        6,
+        9,
+        13,
+        20,
+        23,
+        29,
+        35,
+        40,
+        45,
+        50,
+        54,
+        59,
+        62,
+        66,
+        68
+      ]
+    },
+    "LPU|J. Flores": {
+      "Jieroz Flores": [
+        6,
+        13,
+        29,
+        35,
+        45,
+        50,
+        62,
+        68
+      ]
+    },
+    "LPU|J. Juan": {
+      "Jovany Juan": [
+        6,
+        13,
+        20,
+        23,
+        29,
+        35,
+        40,
+        45,
+        50,
+        54,
+        59,
+        66,
+        68
+      ]
+    },
+    "LPU|J. Rose": {
+      "Johnelijah Rose": [
+        6,
+        9,
+        20,
+        23,
+        29,
+        35,
+        40,
+        45,
+        50,
+        54,
+        59,
+        62,
+        66,
+        68
+      ]
+    },
+    "LPU|J. Yonzon": {
+      "Jesus Yonzon": [
+        6,
+        9,
+        20,
+        23,
+        29,
+        40,
+        45,
+        50,
+        54,
+        59,
+        62,
+        66,
+        68
+      ]
+    },
+    "LPU|K. Cordero": {
+      "King Cordero": [
+        9,
+        40,
+        50,
+        62,
+        66,
+        68
+      ]
+    },
+    "LPU|L. Pelayo": {
+      "Lamarcus Pelayo": [
+        6,
+        9,
+        13,
+        20,
+        23,
+        29,
+        35,
+        40,
+        45,
+        50,
+        54,
+        59,
+        66,
+        68
+      ]
+    },
+    "LPU|M. Ronato": {
+      "Mark Ronato": [
+        62,
+        68
+      ]
+    },
+    "LPU|P. Caparroso": {
+      "Prince Caparroso": [
+        9,
+        35,
+        50,
+        62,
+        68
+      ]
+    },
+    "LPU|R. Garcia": {
+      "Romer Garcia": [
+        9,
+        13,
+        20,
+        35,
+        54,
+        62
+      ]
+    },
+    "LPU|S. Creus": {
+      "Steven Creus": [
+        6,
+        9,
+        13,
+        20,
+        23,
+        29,
+        35,
+        40,
+        45,
+        50,
+        54,
+        59,
+        62,
+        66,
+        68
+      ]
+    },
+    "MU|A. Docto III": {
+      "Anacito Docto III": [
+        2,
+        9,
+        16,
+        17,
+        21,
+        28,
+        33,
+        39,
+        42,
+        48,
+        52,
+        57,
+        62,
+        72
+      ]
+    },
+    "MU|A. Vargas": {
+      "Ardee Vargas": [
+        2,
+        9,
+        16,
+        21,
+        33,
+        39,
+        62
+      ]
+    },
+    "MU|C. Parame": {
+      "Chris Parame": [
+        2,
+        9,
+        16,
+        17,
+        21,
+        28,
+        33,
+        39,
+        42,
+        48,
+        52,
+        57,
+        62,
+        72
+      ]
+    },
+    "MU|C. Victolero": {
+      "Carlos Victolero": [
+        2,
+        9,
+        16,
+        17,
+        21,
+        28,
+        33,
+        39,
+        42,
+        48,
+        52,
+        57,
+        62,
+        72
+      ]
+    },
+    "MU|F. Isidro": {
+      "Franz Isidro": [
+        2,
+        21,
+        62
+      ]
+    },
+    "MU|G. Gimony": {
+      "Gerald Gimony": [
+        9,
+        17,
+        42,
+        48,
+        52,
+        57,
+        72
+      ]
+    },
+    "MU|J. Alanza": {
+      "Jade Alanza": [
+        2,
+        9,
+        16,
+        17,
+        21,
+        28,
+        33,
+        39,
+        42,
+        62,
+        72
+      ]
+    },
+    "MU|J. Ali": {
+      "John Ali": [
+        9,
+        21,
+        62
+      ]
+    },
+    "MU|J. Vitug": {
+      "Joshricson Vitug": [
+        2,
+        9,
+        16,
+        17,
+        21,
+        28,
+        33,
+        39,
+        42,
+        48,
+        52,
+        57,
+        62,
+        72
+      ]
+    },
+    "MU|K. Luneta": {
+      "Khian Luneta": [
+        2,
+        9,
+        16,
+        17,
+        21,
+        28,
+        33,
+        39,
+        42,
+        52,
+        57,
+        62,
+        72
+      ]
+    },
+    "MU|K. Panganiban": {
+      "Kiefer Panganiban": [
+        33,
+        39,
+        42,
+        48,
+        52,
+        57,
+        62,
+        72
+      ]
+    },
+    "MU|K. Sy": {
+      "Khyle Sy": [
+        2,
+        9,
+        16,
+        17,
+        21,
+        28,
+        33,
+        39,
+        42,
+        48,
+        52,
+        57,
+        72
+      ]
+    },
+    "MU|R. Catalan": {
+      "Ron Catalan": [
+        2,
+        9,
+        16,
+        17,
+        21,
+        28,
+        33,
+        39,
+        42,
+        48,
+        52,
+        57,
+        62,
+        72
+      ]
+    },
+    "MU|R. Relojo": {
+      "Ray Relojo": [
+        2,
+        9,
+        16,
+        17,
+        21,
+        28,
+        33,
+        39,
+        42,
+        48,
+        52,
+        57,
+        62,
+        72
+      ]
+    },
+    "MU|T. Orbista": {
+      "Tobby Orbista": [
+        2,
+        9,
+        16,
+        17,
+        21,
+        28,
+        33,
+        39,
+        42,
+        48,
+        52,
+        57,
+        62,
+        72
+      ]
+    },
+    "MU|Y. Pena": {
+      "Yujin Pena": [
+        2,
+        9,
+        16,
+        17,
+        21,
+        28,
+        33,
+        39,
+        42,
+        48,
+        52,
+        57,
+        62,
+        72
+      ]
+    },
+    "MU|Z. Judilla": {
+      "Zack Judilla": [
+        2,
+        9,
+        16,
+        17,
+        21,
+        28,
+        39,
+        62,
+        72
+      ]
+    },
+    "SBU|C. Dy": {
+      "Christian Dy": [
+        3,
+        13,
+        24,
+        41,
+        59,
+        68,
+        71
+      ]
+    },
+    "SBU|D. Hernandez": {
+      "Daniel Hernandez": [
+        3,
+        7,
+        13,
+        17,
+        24,
+        26,
+        30
+      ]
+    },
+    "SBU|D. Nonato": {
+      "Dwayne Nonato": [
+        3,
+        7,
+        13,
+        17,
+        24,
+        26,
+        30,
+        36,
+        41,
+        47,
+        52,
+        59,
+        65,
+        66,
+        68,
+        71
+      ]
+    },
+    "SBU|E. Bonzalida": {
+      "Edlex Bonzalida": [
+        3,
+        7,
+        13,
+        17,
+        24,
+        26,
+        30,
+        36,
+        41,
+        47,
+        52,
+        59,
+        65,
+        66,
+        68,
+        71
+      ]
+    },
+    "SBU|G. Zapues": {
+      "Gabriel Zapues": [
+        13,
+        24,
+        41,
+        59,
+        65
+      ]
+    },
+    "SBU|H. Gerobin": {
+      "Harvvey Gerobin": [
+        24,
+        26,
+        30,
+        36,
+        41,
+        59,
+        65,
+        66,
+        68,
+        71
+      ]
+    },
+    "SBU|J. Barrion": {
+      "Jan Barrion": [
+        3,
+        7,
+        13,
+        17,
+        24,
+        26,
+        30,
+        36,
+        41,
+        47,
+        52,
+        59,
+        65,
+        66,
+        68,
+        71
+      ]
+    },
+    "SBU|J. Jomalesa": {
+      "Jose Jomalesa": [
+        3,
+        7,
+        13,
+        17,
+        24,
+        26,
+        30,
+        36,
+        47,
+        52,
+        59,
+        65,
+        66,
+        68,
+        71
+      ]
+    },
+    "SBU|K. Benitez": {
+      "Kurt Benitez": [
+        3,
+        7,
+        13,
+        17,
+        24,
+        26,
+        30,
+        36,
+        41,
+        47,
+        52
+      ]
+    },
+    "SBU|L. Marial": {
+      "Lairam Marial": [
+        3,
+        7,
+        13,
+        17,
+        24,
+        26,
+        30,
+        36,
+        41,
+        47,
+        52,
+        59,
+        65,
+        66,
+        68,
+        71
+      ]
+    },
+    "SBU|L. Salcedo": {
+      "Lance Salcedo": [
+        3,
+        7,
+        17,
+        30,
+        41,
+        47,
+        52,
+        59,
+        65,
+        66,
+        68,
+        71
+      ]
+    },
+    "SBU|M. Adong": {
+      "Mahatma Adong": [
+        3,
+        7,
+        17,
+        24,
+        26,
+        30,
+        36,
+        41,
+        47,
+        59,
+        65,
+        66,
+        68,
+        71
+      ]
+    },
+    "SBU|M. Berdan": {
+      "Marl Berdan": [
+        3,
+        7,
+        13,
+        17,
+        24,
+        26,
+        30,
+        36,
+        41,
+        47,
+        52,
+        59,
+        65,
+        66,
+        68,
+        71
+      ]
+    },
+    "SBU|M. Bonus": {
+      "Michael Bonus": [
+        7,
+        13,
+        17,
+        30,
+        47,
+        59,
+        65,
+        66,
+        68,
+        71
+      ]
+    },
+    "SBU|M. Del Rosario": {
+      "Marco Del Rosario": [
+        3,
+        7,
+        13,
+        17,
+        24,
+        26,
+        30,
+        36,
+        41,
+        47,
+        52,
+        59,
+        65,
+        66,
+        68,
+        71
+      ]
+    },
+    "SBU|M. San Buenaventura": {
+      "Mark San Buenaventura": [
+        3,
+        7,
+        13,
+        17,
+        24,
+        26,
+        30,
+        36,
+        41,
+        47,
+        52,
+        59,
+        65,
+        66,
+        68,
+        71
+      ]
+    },
+    "SBU|R. Basillo": {
+      "Renz Basillo": [
+        3,
+        7,
+        13,
+        17,
+        26,
+        30,
+        36,
+        47,
+        52,
+        65,
+        68,
+        71
+      ]
+    },
+    "SBU|S. Reroma": {
+      "Sean Reroma": [
+        3,
+        7,
+        13,
+        17,
+        24,
+        26,
+        36,
+        41,
+        47,
+        52,
+        59,
+        65,
+        66,
+        68,
+        71
+      ]
+    },
+    "SSCR|A. Aninipot": {
+      "Angelou Aninipot": [
+        1,
+        8,
+        10,
+        19,
+        24,
+        25,
+        31,
+        40,
+        42,
+        46,
+        51,
+        56,
+        67
+      ]
+    },
+    "SSCR|D. Cuya": {
+      "Dan Cuya": [
+        1,
+        8,
+        10,
+        24,
+        25,
+        31,
+        46,
+        56,
+        60,
+        67
+      ]
+    },
+    "SSCR|D. Dela Cruz": {
+      "Don Dela Cruz": [
+        10
+      ]
+    },
+    "SSCR|E. Whittaker": {
+      "Edwin Whittaker": [
+        1,
+        8,
+        24,
+        25,
+        31,
+        40,
+        42,
+        46,
+        51,
+        56,
+        67
+      ]
+    },
+    "SSCR|J. Ezenwa": {
+      "Joel Ezenwa": [
+        1,
+        10,
+        24,
+        25,
+        31,
+        40,
+        56,
+        60,
+        67
+      ]
+    },
+    "SSCR|J. Flores": {
+      "Justine Flores": [
+        1,
+        8,
+        19,
+        24,
+        25,
+        31,
+        40,
+        42,
+        46,
+        51,
+        56,
+        60,
+        67
+      ]
+    },
+    "SSCR|J. Lazaro": {
+      "Jed Lazaro": [
+        1,
+        8,
+        40,
+        42,
+        46,
+        51,
+        56,
+        60,
+        67
+      ]
+    },
+    "SSCR|J. Ramiso": {
+      "John Ramiso": [
+        1,
+        8,
+        10,
+        19,
+        24,
+        25,
+        31,
+        40,
+        42,
+        46,
+        51,
+        56,
+        60,
+        67
+      ]
+    },
+    "SSCR|J. Tepan": {
+      "Jaf Tepan": [
+        1,
+        10,
+        19,
+        24,
+        25,
+        31,
+        40,
+        42,
+        46,
+        51,
+        56,
+        60,
+        67
+      ]
+    },
+    "SSCR|K. Castillo": {
+      "Khaizer Castillo": [
+        1,
+        8,
+        10,
+        19,
+        24,
+        25,
+        31,
+        40,
+        42,
+        46,
+        51,
+        56,
+        60,
+        67
+      ]
+    },
+    "SSCR|K. Gaviola": {
+      "Keith Gaviola": [
+        1,
+        8,
+        10,
+        19,
+        24,
+        25,
+        31,
+        40,
+        42,
+        56,
+        60,
+        67
+      ]
+    },
+    "SSCR|K. Humady": {
+      "Knas Humady": [
+        1,
+        8,
+        10,
+        19,
+        24,
+        25,
+        31,
+        40,
+        42,
+        46,
+        51,
+        56,
+        60,
+        67
+      ]
+    },
+    "SSCR|M. Gutierrez": {
+      "Marc Gutierrez": [
+        1,
+        8,
+        10,
+        19,
+        24,
+        25,
+        31,
+        40,
+        42,
+        46,
+        51,
+        56,
+        60,
+        67
+      ]
+    },
+    "SSCR|P. Allado": {
+      "Prince Allado": [
+        10,
+        60
+      ]
+    },
+    "SSCR|P. Canillo": {
+      "Paul Canillo": [
+        8,
+        10,
+        25,
+        31,
+        60
+      ]
+    },
+    "SSCR|S. Serrano": {
+      "Steven Serrano": [
+        1,
+        8,
+        10,
+        19,
+        24,
+        25,
+        31,
+        40,
+        42,
+        46,
+        51,
+        56,
+        60,
+        67
+      ]
+    },
+    "SSCR|T. Pineda": {
+      "Tracy Pineda": [
+        1,
+        8,
+        10,
+        19,
+        24,
+        25,
+        31,
+        42,
+        46,
+        51,
+        56,
+        60,
+        67
+      ]
+    },
+    "SSCR|Y. Pacheco": {
+      "Yuan Pacheco": [
+        1,
+        8,
+        10,
+        19,
+        24,
+        25,
+        31,
+        40,
+        42,
+        46,
+        51,
+        56,
+        60,
+        67
+      ]
+    },
+    "UPHSD|A. Cristobal": {
+      "Arkin Cristobal": [
+        4,
+        5,
+        10,
+        15,
+        22,
+        30,
+        35,
+        39,
+        44,
+        49,
+        55,
+        60,
+        64,
+        71,
+        74
+      ]
+    },
+    "UPHSD|B. Orca": {
+      "Brian Orca": [
+        4,
+        5,
+        10,
+        15,
+        22,
+        30,
+        35,
+        39,
+        44,
+        49,
+        55,
+        60,
+        64,
+        71,
+        74
+      ]
+    },
+    "UPHSD|D. Okeowo": {
+      "Daniel Okeowo": [
+        10,
+        15,
+        22,
+        30,
+        35,
+        60,
+        64,
+        74
+      ]
+    },
+    "UPHSD|D. Rosales": {
+      "Don Rosales": [
+        4,
+        5,
+        10,
+        15,
+        22,
+        30,
+        35,
+        39,
+        44,
+        49,
+        55,
+        60,
+        64,
+        71,
+        74
+      ]
+    },
+    "UPHSD|E. Zamoras": {
+      "Ezekiel Zamoras": [
+        4,
+        5,
+        10,
+        15,
+        22,
+        39,
+        44,
+        49,
+        55,
+        60,
+        64,
+        71,
+        74
+      ]
+    },
+    "UPHSD|F. Rosales": {
+      "Francis Rosales": [
+        4,
+        5,
+        10,
+        15,
+        22,
+        30,
+        35,
+        39,
+        44,
+        49,
+        55,
+        60,
+        64,
+        71,
+        74
+      ]
+    },
+    "UPHSD|G. Tan": {
+      "Gabe Tan": [
+        60
+      ]
+    },
+    "UPHSD|J. Belan": {
+      "John Belan": [
+        35
+      ]
+    },
+    "UPHSD|J. Restificar": {
+      "John Restificar": [
+        4,
+        5,
+        10,
+        15,
+        22,
+        30,
+        35,
+        49,
+        55,
+        60,
+        64,
+        71,
+        74
+      ]
+    },
+    "UPHSD|J. Saga": {
+      "Josh Saga": [
+        5,
+        10,
+        22,
+        30,
+        35,
+        44,
+        49,
+        60,
+        64,
+        71,
+        74
+      ]
+    },
+    "UPHSD|K. Patalinghug": {
+      "Kurt Patalinghug": [
+        4,
+        5,
+        10,
+        15,
+        22,
+        30,
+        35,
+        39,
+        44,
+        49,
+        55,
+        60,
+        64,
+        71,
+        74
+      ]
+    },
+    "UPHSD|K. Sabuco": {
+      "Keith Sabuco": [
+        5
+      ]
+    },
+    "UPHSD|L. Dulanas": {
+      "Lord Dulanas": [
+        4,
+        5,
+        10,
+        15,
+        22,
+        30,
+        35,
+        39,
+        44,
+        49,
+        55,
+        60,
+        64,
+        71,
+        74
+      ]
+    },
+    "UPHSD|M. Maurice": {
+      "Max Maurice": [
+        10,
+        22,
+        35,
+        60,
+        64,
+        71,
+        74
+      ]
+    },
+    "UPHSD|R. Madaya": {
+      "Raymark Madaya": [
+        4,
+        5,
+        10,
+        15,
+        22,
+        30,
+        35,
+        39,
+        44,
+        49,
+        55,
+        60,
+        64,
+        71,
+        74
+      ]
+    },
+    "UPHSD|S. Roquid": {
+      "Sizco Roquid": [
+        4,
+        5,
+        10,
+        15,
+        22,
+        30,
+        35,
+        39,
+        44,
+        49,
+        55,
+        60,
+        71,
+        74
+      ]
+    },
+    "UPHSD|S. Villaruel": {
+      "Sam Villaruel": [
+        4,
+        5,
+        10,
+        15,
+        22,
+        30,
+        35,
+        39,
+        44,
+        49,
+        55,
+        60,
+        64,
+        71,
+        74
+      ]
+    },
+    "UPHSD|V. Urdaneta": {
+      "Vandolf Urdaneta": [
+        4,
+        5,
+        10,
+        15,
+        22,
+        30,
+        35,
+        39,
+        44,
+        49,
+        55,
+        64,
+        71,
+        74
+      ]
+    }
+  },
+  "ncaa102m": {
+    "AU|A. Borromeo": {
+      "Anthony Borromeo": [
+        5,
+        14,
+        17,
+        21,
+        26,
+        32,
+        37,
+        41,
+        50,
+        54,
+        58,
+        61,
+        68,
+        74
+      ]
+    },
+    "AU|A. Cabotaje": {
+      "Anjord Cabotaje": [
+        5,
+        14,
+        17,
+        21,
+        26,
+        32,
+        37,
+        41,
+        50,
+        54,
+        58,
+        61,
+        68,
+        74
+      ]
+    },
+    "AU|A. Manansala": {
+      "Aaron Dywane Manansala": [
+        5,
+        14,
+        17,
+        21,
+        26,
+        37,
+        41,
+        50,
+        54,
+        58,
+        61,
+        68,
+        74
+      ]
+    },
+    "AU|C. Libang": {
+      "Charles Libang": [
+        5,
+        14,
+        17,
+        21,
+        74
+      ]
+    },
+    "AU|E. Geronimo": {
+      "Ernest Geronimo": [
+        5,
+        14,
+        17,
+        21,
+        26,
+        32,
+        37,
+        41,
+        50,
+        54,
+        58,
+        61,
+        68,
+        74
+      ]
+    },
+    "AU|J. Hernal": {
+      "Joseph Hernal": [
+        5,
+        14,
+        17,
+        26,
+        32,
+        37,
+        41,
+        50,
+        54,
+        58,
+        61,
+        68,
+        74
+      ]
+    },
+    "AU|K. Anama": {
+      "Kyle Anama": [
+        5,
+        17,
+        26,
+        50,
+        54,
+        58,
+        74
+      ]
+    },
+    "AU|K. Flores": {
+      "Karl Flores": [
+        5,
+        14,
+        17,
+        21,
+        26,
+        32,
+        37,
+        41,
+        50,
+        54,
+        58,
+        61,
+        68,
+        74
+      ]
+    },
+    "AU|K. Vinoya": {
+      "King Vinoya": [
+        5,
+        14,
+        17,
+        21,
+        26,
+        32,
+        37,
+        41,
+        50,
+        54,
+        58,
+        61,
+        68,
+        74
+      ]
+    },
+    "AU|L. Buenaventura": {
+      "Leyton Buenaventura": [
+        5,
+        14,
+        17,
+        21,
+        26,
+        32,
+        37,
+        41,
+        50,
+        54,
+        58,
+        61,
+        68,
+        74
+      ]
+    },
+    "AU|M. Langit": {
+      "Matthew Langit": [
+        5,
+        14,
+        17,
+        26,
+        32,
+        37,
+        41,
+        50,
+        54,
+        58,
+        61,
+        68,
+        74
+      ]
+    },
+    "AU|P. Barraca": {
+      "Prince Barraca": [
+        41,
+        50,
+        61,
+        74
+      ]
+    },
+    "AU|R. Abiera": {
+      "Renzo Abiera": [
+        5,
+        14,
+        17,
+        21,
+        26,
+        32,
+        37,
+        41,
+        50,
+        54,
+        58,
+        61,
+        68,
+        74
+      ]
+    },
+    "AU|S. Valencia": {
+      "Sebastian Valencia": [
+        5,
+        14,
+        17,
+        21,
+        32,
+        37,
+        41,
+        50,
+        54,
+        58,
+        61,
+        68
+      ]
+    },
+    "AU|T. Ongotan": {
+      "T-MC Ongatan": [
+        5
+      ],
+      "T-MC Ongotan": [
+        14,
+        17,
+        21,
+        26,
+        32,
+        37,
+        41,
+        54,
+        58,
+        61,
+        68,
+        74
+      ]
+    },
+    "AU|Y. Camay": {
+      "Yuan Camay": [
+        5,
+        14,
+        17,
+        21,
+        26,
+        32,
+        37,
+        41,
+        50,
+        54,
+        58,
+        61,
+        68,
+        74
+      ]
+    },
+    "CSB|A. Cajucom": {
+      "Alaine Cajucom": [
+        1,
+        8,
+        13,
+        27,
+        30,
+        37,
+        42,
+        48,
+        53,
+        59,
+        66,
+        70,
+        76
+      ]
+    },
+    "CSB|A. Liwag": {
+      "Allen Liwag": [
+        66,
+        70,
+        76
+      ]
+    },
+    "CSB|A. Podador": {
+      "Arle Podador": [
+        1,
+        8,
+        13,
+        18,
+        27,
+        37,
+        42,
+        48,
+        53,
+        59,
+        66,
+        70,
+        76
+      ]
+    },
+    "CSB|B. Daja": {
+      "Bonn Daja": [
+        1,
+        8,
+        13,
+        18,
+        30,
+        37,
+        42,
+        59
+      ]
+    },
+    "CSB|I. Galas": {
+      "Irele Galas": [
+        1,
+        8,
+        13,
+        48,
+        53,
+        59,
+        66,
+        70
+      ]
+    },
+    "CSB|I. Torres": {
+      "Ian Torres": [
+        1,
+        8,
+        13,
+        18,
+        27,
+        30,
+        37,
+        42,
+        48,
+        53,
+        59,
+        66,
+        70,
+        76
+      ]
+    },
+    "CSB|J. Ancheta": {
+      "Jhommel Ancheta": [
+        1,
+        8,
+        13,
+        18,
+        27,
+        30,
+        37,
+        42,
+        48,
+        53,
+        59,
+        66,
+        70,
+        76
+      ]
+    },
+    "CSB|J. Arciaga": {
+      "Jesseray Arciaga": [
+        1,
+        8,
+        13,
+        18,
+        27,
+        30,
+        37,
+        42,
+        48,
+        70,
+        76
+      ]
+    },
+    "CSB|J. Gonzaga": {
+      "Jio Gonzaga": [
+        13,
+        48,
+        59
+      ]
+    },
+    "CSB|J. Morales": {
+      "John Morales": [
+        1,
+        8,
+        13,
+        18,
+        27,
+        30,
+        37,
+        42,
+        48,
+        53,
+        59,
+        66,
+        70,
+        76
+      ]
+    },
+    "CSB|J. Sanchez": {
+      "Justine Sanchez": [
+        1,
+        8,
+        13,
+        18,
+        27,
+        30,
+        37,
+        42,
+        48,
+        53,
+        59,
+        66,
+        70,
+        76
+      ]
+    },
+    "CSB|M. Jucom": {
+      "Matthew Jucom": [
+        1,
+        8,
+        37,
+        42,
+        48,
+        53,
+        59,
+        66,
+        70,
+        76
+      ]
+    },
+    "CSB|N. Lorenzo": {
+      "Nicholas Lorenzo": [
+        8,
+        18,
+        27,
+        30,
+        37,
+        42,
+        48,
+        53,
+        59,
+        66,
+        70
+      ]
+    },
+    "CSB|R. Baliquig": {
+      "Ralph Baliquig": [
+        8,
+        13,
+        18,
+        30,
+        48
+      ]
+    },
+    "CSB|R. Celis": {
+      "Raffy Celis": [
+        1,
+        48,
+        53,
+        59,
+        66,
+        70,
+        76
+      ]
+    },
+    "CSB|R. Go": {
+      "Ronjie Go": [
+        1,
+        13,
+        18,
+        27,
+        37,
+        42,
+        53
+      ]
+    },
+    "CSB|S. Moore": {
+      "Saentis Moore": [
+        1,
+        8,
+        13,
+        18,
+        27,
+        30,
+        37,
+        42,
+        48,
+        53,
+        59,
+        66,
+        70,
+        76
+      ]
+    },
+    "CSB|Z. Jarque": {
+      "Zenric Jarque": [
+        8,
+        13,
+        18,
+        27,
+        30,
+        37,
+        42,
+        70
+      ]
+    },
+    "CSJL|A. Buensalida": {
+      "Aaron Buensalida": [
+        2,
+        10,
+        16,
+        21,
+        31,
+        34,
+        38,
+        43,
+        48,
+        51,
+        58,
+        63,
+        69,
+        75,
+        78,
+        79
+      ]
+    },
+    "CSJL|A. Villanueva": {
+      "Alvin Villanueva": [
+        10,
+        34,
+        43,
+        48,
+        58,
+        69,
+        78
+      ]
+    },
+    "CSJL|C. Gammad": {
+      "Lorge Gammad": [
+        2,
+        10
+      ],
+      "Chad Gammad": [
+        16,
+        21,
+        31,
+        34,
+        38,
+        43,
+        48,
+        51,
+        58,
+        63,
+        69,
+        75,
+        78,
+        79
+      ]
+    },
+    "CSJL|D. Valdeavilla": {
+      "Don Valdeavilla": [
+        10,
+        16,
+        21,
+        58,
+        69
+      ]
+    },
+    "CSJL|D. Walker": {
+      "Denzil Walker": [
+        2,
+        10,
+        16,
+        21,
+        31,
+        34,
+        38,
+        43,
+        48,
+        51,
+        58,
+        63,
+        69,
+        75,
+        78,
+        79
+      ]
+    },
+    "CSJL|F. Reyes": {
+      "Froilan Reyes": [
+        2,
+        10,
+        16,
+        21,
+        31,
+        34,
+        38,
+        43,
+        48,
+        51,
+        58,
+        63,
+        69,
+        79
+      ]
+    },
+    "CSJL|G. Diamante": {
+      "George Diamante": [
+        2,
+        10,
+        16,
+        21,
+        48,
+        51,
+        58,
+        75,
+        78,
+        79
+      ]
+    },
+    "CSJL|J. Cargo": {
+      "Justin Cargo": [
+        2,
+        10,
+        16,
+        21,
+        31,
+        34,
+        38,
+        43,
+        48,
+        51,
+        58,
+        63,
+        69,
+        75,
+        78,
+        79
+      ]
+    },
+    "CSJL|J. Estrada": {
+      "John Estrada": [
+        2,
+        10,
+        16,
+        21,
+        31,
+        34,
+        38,
+        43,
+        48,
+        51,
+        58
+      ],
+      "Jimboy Estrada": [
+        63,
+        69,
+        75,
+        78,
+        79
+      ]
+    },
+    "CSJL|J. Hugo": {
+      "Justine Hugo": [
+        2,
+        10,
+        21,
+        31,
+        34,
+        38,
+        43,
+        48,
+        51,
+        58,
+        63,
+        69,
+        75,
+        78
+      ]
+    },
+    "CSJL|J. Manalili": {
+      "Jonathan Manalili": [
+        2,
+        10,
+        16,
+        31,
+        34,
+        63,
+        69,
+        75,
+        78,
+        79
+      ]
+    },
+    "CSJL|K. Santos": {
+      "Kevin Santos": [
+        2,
+        10,
+        16,
+        21,
+        31,
+        34,
+        38,
+        43,
+        48,
+        58,
+        63,
+        69,
+        75,
+        78,
+        79
+      ]
+    },
+    "CSJL|L. Siena": {
+      "Lance Siena": [
+        10,
+        16
+      ]
+    },
+    "CSJL|M. Borrero": {
+      "Mark Borrero": [
+        48,
+        51
+      ]
+    },
+    "CSJL|N. Montecillo": {
+      "Nathaniel Montecillo": [
+        2,
+        10,
+        16,
+        21,
+        31,
+        34,
+        38,
+        43,
+        48,
+        51,
+        58,
+        63,
+        69,
+        75,
+        78,
+        79
+      ]
+    },
+    "CSJL|R. Muyuela": {
+      "Ranz Muyuela": [
+        10,
+        34,
+        48,
+        58
+      ]
+    },
+    "EAC|C. Bonus": {
+      "Clint Bonus": [
+        7,
+        14,
+        16,
+        22,
+        28,
+        33,
+        39,
+        42,
+        46,
+        56,
+        60,
+        63,
+        68,
+        76,
+        77,
+        80
+      ]
+    },
+    "EAC|E. Castillo": {
+      "EJ Castillo": [
+        7,
+        14,
+        16,
+        22,
+        28,
+        33,
+        39,
+        42,
+        46,
+        56,
+        60,
+        63,
+        68,
+        76,
+        77,
+        80
+      ]
+    },
+    "EAC|E. Mundas": {
+      "Edmund Mundas": [
+        7,
+        14,
+        28,
+        56,
+        60,
+        68,
+        76
+      ]
+    },
+    "EAC|G. Luna": {
+      "Gedric Luna": [
+        7,
+        22,
+        39,
+        42,
+        46
+      ]
+    },
+    "EAC|H. Raymundo": {
+      "Harvae Raymundo": [
+        7,
+        14,
+        16,
+        22,
+        28,
+        33,
+        39,
+        42,
+        46,
+        56,
+        60,
+        63,
+        68,
+        77,
+        80
+      ]
+    },
+    "EAC|J. Bagay": {
+      "Jude Bagay": [
+        7,
+        14,
+        16,
+        22,
+        28,
+        33,
+        39,
+        42,
+        46,
+        56,
+        60,
+        63,
+        68,
+        76,
+        77,
+        80
+      ]
+    },
+    "EAC|J. Baniqued": {
+      "Jinryl Baniqued": [
+        14,
+        28,
+        39,
+        56,
+        60,
+        68,
+        76
+      ]
+    },
+    "EAC|J. Namoro": {
+      "Jeffrey Namoro": [
+        14,
+        16,
+        46
+      ]
+    },
+    "EAC|J. Nunag": {
+      "Joseph Nunag": [
+        7,
+        14,
+        16,
+        22,
+        28,
+        33,
+        39,
+        42,
+        46,
+        56,
+        60,
+        63,
+        68,
+        76,
+        77,
+        80
+      ]
+    },
+    "EAC|J. Shanoda": {
+      "Jacob Shanoda": [
+        7,
+        14,
+        16,
+        22,
+        28,
+        33,
+        39,
+        42,
+        46,
+        56,
+        60,
+        63,
+        68,
+        76,
+        77,
+        80
+      ]
+    },
+    "EAC|K. Buen": {
+      "Kyle Buen": [
+        22,
+        28,
+        56,
+        68
+      ]
+    },
+    "EAC|K. Coronel": {
+      "Kelly Coronel": [
+        7,
+        14,
+        16,
+        22,
+        28,
+        33,
+        39,
+        42,
+        46,
+        56,
+        60,
+        63,
+        68,
+        76,
+        77
+      ]
+    },
+    "EAC|K. Ochavo": {
+      "Kyle Ochavo": [
+        7,
+        14,
+        16,
+        22,
+        28,
+        33,
+        39,
+        42,
+        46,
+        56,
+        60,
+        63,
+        68,
+        76,
+        77,
+        80
+      ]
+    },
+    "EAC|M. Raymundo": {
+      "Mj Raymundo": [
+        7,
+        14,
+        16,
+        22,
+        28,
+        33,
+        39,
+        42,
+        46,
+        56,
+        60,
+        63,
+        68,
+        76,
+        77,
+        80
+      ]
+    },
+    "EAC|N. Lanceta": {
+      "Noel Lanceta": [
+        14,
+        16,
+        39,
+        56,
+        63,
+        68,
+        76
+      ]
+    },
+    "EAC|S. Sealey": {
+      "Shannon Sealey": [
+        7,
+        16,
+        22,
+        28,
+        33,
+        39,
+        42,
+        46,
+        56,
+        60,
+        63,
+        68,
+        76,
+        77
+      ]
+    },
+    "EAC|W. Oftana": {
+      "Wilmar Oftana": [
+        7,
+        14,
+        16,
+        22,
+        28,
+        33,
+        39,
+        42,
+        46,
+        60,
+        63,
+        68,
+        76,
+        77,
+        80
+      ]
+    },
+    "JRU|A. Laurenaria": {
+      "Allan Laurenaria": [
+        6,
+        13,
+        19,
+        32,
+        36,
+        39,
+        43,
+        49,
+        52,
+        55,
+        62,
+        66,
+        74,
+        78,
+        79
+      ]
+    },
+    "JRU|C. Hubilla": {
+      "Chris Hubilla": [
+        6,
+        13,
+        19,
+        23,
+        32,
+        36,
+        39,
+        43,
+        49,
+        52,
+        78,
+        79
+      ]
+    },
+    "JRU|H. Herrera": {
+      "Harry Herrera": [
+        6,
+        13,
+        23,
+        32,
+        36,
+        39,
+        43,
+        55,
+        62
+      ]
+    },
+    "JRU|I. Panapanaan": {
+      "Ivan Panapanaan": [
+        23,
+        32,
+        36,
+        39,
+        43,
+        49,
+        52,
+        55,
+        62,
+        66,
+        74,
+        78,
+        79
+      ]
+    },
+    "JRU|J. Bagro": {
+      "John Bagro": [
+        19,
+        23,
+        36,
+        49,
+        52,
+        55,
+        74
+      ]
+    },
+    "JRU|J. Castillo": {
+      "Jayson Castillo": [
+        13,
+        36,
+        52,
+        62
+      ]
+    },
+    "JRU|J. Eligado": {
+      "Jamhir Eligado": [
+        6,
+        13,
+        19,
+        23,
+        32,
+        36,
+        39,
+        43,
+        49,
+        52,
+        55,
+        62,
+        66,
+        74,
+        78,
+        79
+      ]
+    },
+    "JRU|J. Garcia": {
+      "Jalen Garcia": [
+        6,
+        13,
+        19,
+        23,
+        32,
+        36,
+        39,
+        43,
+        49,
+        52,
+        55,
+        62,
+        79
+      ]
+    },
+    "JRU|J. Garupil": {
+      "Jay Garupil": [
+        6,
+        13,
+        19,
+        23,
+        32,
+        36,
+        39,
+        43,
+        49,
+        52,
+        62,
+        66,
+        74,
+        78,
+        79
+      ]
+    },
+    "JRU|J. Lozano": {
+      "Justin Lozano": [
+        6
+      ]
+    },
+    "JRU|J. Palis": {
+      "Jhillian Palis": [
+        6,
+        13,
+        19,
+        23,
+        32,
+        36,
+        39,
+        43,
+        49,
+        52,
+        55,
+        62,
+        66,
+        74,
+        78,
+        79
+      ]
+    },
+    "JRU|L. Mangubat": {
+      "Lawrence Mangubat": [
+        6,
+        13,
+        19,
+        23,
+        32,
+        36,
+        39,
+        43,
+        49,
+        55,
+        62,
+        66,
+        74,
+        78,
+        79
+      ]
+    },
+    "JRU|L. Masiglat": {
+      "Lance Masiglat": [
+        6,
+        13,
+        19,
+        23,
+        39,
+        43,
+        49,
+        52,
+        55,
+        62,
+        66,
+        74,
+        78,
+        79
+      ]
+    },
+    "JRU|N. Agemenyi": {
+      "Noel Agemenyi": [
+        6,
+        13,
+        19,
+        36,
+        55,
+        66,
+        74,
+        78
+      ]
+    },
+    "JRU|R. Mejia": {
+      "Ring Gold Mejia": [
+        23,
+        39
+      ]
+    },
+    "JRU|S. Penaverde": {
+      "Sanlea Penaverde": [
+        13,
+        23,
+        32,
+        36,
+        39,
+        43,
+        49,
+        52,
+        55,
+        62,
+        66,
+        74,
+        79
+      ]
+    },
+    "JRU|S. Salvador": {
+      "Sean Salvador": [
+        6,
+        13,
+        19,
+        23,
+        32,
+        36,
+        39,
+        43,
+        49,
+        52,
+        55,
+        62,
+        66,
+        74,
+        78,
+        79
+      ]
+    },
+    "JRU|Y. Duque": {
+      "Yuri Duque": [
+        19,
+        23,
+        32,
+        36,
+        39,
+        43,
+        49,
+        52,
+        55,
+        62,
+        74,
+        78,
+        79
+      ]
+    },
+    "LPU|A. Manuel": {
+      "Axl Manuel": [
+        8,
+        11,
+        15,
+        23,
+        28,
+        34,
+        40,
+        45,
+        50,
+        55,
+        59,
+        64,
+        67,
+        71
+      ]
+    },
+    "LPU|C. Nocum": {
+      "Carl Nocum": [
+        15,
+        23,
+        34,
+        40,
+        45,
+        50,
+        55,
+        59,
+        64,
+        67,
+        71
+      ]
+    },
+    "LPU|G. Aviles": {
+      "Genesis Aviles": [
+        8,
+        15,
+        23,
+        28,
+        34,
+        40,
+        45
+      ]
+    },
+    "LPU|I. Cardinas": {
+      "Iven Cardinas": [
+        8,
+        11,
+        15,
+        23,
+        28,
+        40,
+        45,
+        55,
+        59,
+        64,
+        67,
+        71
+      ]
+    },
+    "LPU|I. Pallingayan": {
+      "Iyon Pallingayan": [
+        8,
+        23,
+        28,
+        34,
+        50,
+        55,
+        59,
+        64,
+        67,
+        71
+      ]
+    },
+    "LPU|J. Almario": {
+      "James Almario": [
+        8,
+        11,
+        15,
+        34,
+        40,
+        45,
+        55,
+        59
+      ]
+    },
+    "LPU|J. Daileg": {
+      "Jonathan Daileg": [
+        8,
+        11,
+        15,
+        23,
+        28,
+        34,
+        40,
+        45,
+        50,
+        55,
+        59,
+        64,
+        71
+      ]
+    },
+    "LPU|J. Matienzo": {
+      "Jasper Matienzo": [
+        8,
+        11,
+        15,
+        23,
+        28,
+        34,
+        40,
+        45,
+        50,
+        55,
+        59,
+        64,
+        67,
+        71
+      ]
+    },
+    "LPU|J. Panelo": {
+      "JD Panelo": [
+        8,
+        11,
+        23,
+        28,
+        50,
+        59,
+        64,
+        67
+      ]
+    },
+    "LPU|K. Caduyac": {
+      "Khen Caduyac": [
+        11,
+        15,
+        28,
+        50,
+        55,
+        64,
+        67,
+        71
+      ]
+    },
+    "LPU|L. Aurigue": {
+      "Lance Aurigue": [
+        8,
+        11,
+        15,
+        23,
+        28,
+        34,
+        40,
+        45,
+        50,
+        55,
+        59,
+        64,
+        67,
+        71
+      ]
+    },
+    "LPU|M. Guadana": {
+      "Mclaude Guadana": [
+        8,
+        11,
+        15,
+        23,
+        28,
+        34,
+        40,
+        45,
+        50,
+        55,
+        59,
+        64,
+        71
+      ]
+    },
+    "LPU|M. Rubico": {
+      "Matthew Rubico": [
+        8,
+        11,
+        15,
+        23,
+        28,
+        34,
+        40,
+        45,
+        50,
+        55,
+        59,
+        64,
+        67,
+        71
+      ]
+    },
+    "LPU|N. Fuentes": {
+      "Nath Fuentes": [
+        8,
+        23,
+        28,
+        34,
+        40,
+        45,
+        50,
+        55,
+        59,
+        64,
+        67,
+        71
+      ]
+    },
+    "LPU|O. Gordon": {
+      "Omar Gordon": [
+        11,
+        15,
+        40,
+        45,
+        50,
+        55,
+        59
+      ]
+    },
+    "LPU|R. Ondoa": {
+      "Roger Ondoa": [
+        8,
+        11,
+        15,
+        23,
+        28,
+        34,
+        40,
+        45,
+        50,
+        64,
+        67,
+        71
+      ]
+    },
+    "LPU|R. Villegas": {
+      "Renz Villegas": [
+        8,
+        11,
+        15,
+        28,
+        34,
+        40,
+        45,
+        50,
+        55,
+        59,
+        64,
+        71
+      ]
+    },
+    "LPU|S. Penafiel": {
+      "Simon Penafiel": [
+        8,
+        11,
+        15,
+        23,
+        28,
+        34,
+        40,
+        45,
+        50,
+        55,
+        59,
+        64,
+        67,
+        71
+      ]
+    },
+    "MU|E. Ryan III": {
+      "Edward Ryan III": [
+        6,
+        18,
+        26,
+        44,
+        47,
+        57,
+        67,
+        71,
+        75
+      ]
+    },
+    "MU|G. Mendoza": {
+      "Gian Mendoza": [
+        11,
+        20,
+        38,
+        47,
+        53,
+        57,
+        62,
+        67,
+        71
+      ]
+    },
+    "MU|I. Lazarte": {
+      "Ivan Lazarte": [
+        6,
+        11,
+        18,
+        26,
+        33,
+        38,
+        44,
+        47,
+        53,
+        57,
+        62,
+        71,
+        75
+      ]
+    },
+    "MU|J. Diaz": {
+      "Jamal Diaz": [
+        6,
+        11,
+        18,
+        20,
+        26,
+        33,
+        38,
+        44,
+        47,
+        53,
+        57,
+        62,
+        67,
+        71,
+        75
+      ]
+    },
+    "MU|K. Bo": {
+      "Ken Bo": [
+        67
+      ]
+    },
+    "MU|K. Dones": {
+      "Ken Dones": [
+        20,
+        26,
+        33,
+        38,
+        44,
+        47,
+        53,
+        57,
+        62,
+        67,
+        71
+      ]
+    },
+    "MU|K. Timbol": {
+      "Kyle Timbol": [
+        44,
+        47,
+        67,
+        71,
+        75
+      ]
+    },
+    "MU|L. Nitura": {
+      "Lance Nitura": [
+        6,
+        11,
+        18,
+        20,
+        26,
+        33,
+        38,
+        44,
+        47,
+        53,
+        57,
+        62,
+        67,
+        71,
+        75
+      ]
+    },
+    "MU|L. Razon": {
+      "Louis Razon": [
+        6,
+        11,
+        18,
+        20,
+        26,
+        33,
+        38,
+        44,
+        47,
+        53,
+        57,
+        62,
+        67,
+        71,
+        75
+      ]
+    },
+    "MU|M. Bernabe": {
+      "Mackenzie Bernabe": [
+        18,
+        33,
+        38,
+        44,
+        47,
+        53,
+        57,
+        67
+      ]
+    },
+    "MU|M. Cuenco": {
+      "Marc Cuenco": [
+        6,
+        11,
+        18,
+        20,
+        26,
+        33,
+        38,
+        44,
+        47,
+        53,
+        57,
+        62,
+        71,
+        75
+      ]
+    },
+    "MU|M. Igliane": {
+      "Marc Igliane": [
+        6,
+        11,
+        18,
+        20,
+        26,
+        33,
+        38,
+        44,
+        47,
+        53,
+        57,
+        62,
+        67,
+        71,
+        75
+      ]
+    },
+    "MU|M. Nitura": {
+      "Marcus Nitura": [
+        6,
+        11,
+        18,
+        20,
+        26,
+        38,
+        44,
+        47,
+        53,
+        57,
+        71,
+        75
+      ]
+    },
+    "MU|R. Liwanag": {
+      "Russel Liwanag": [
+        6,
+        11,
+        18,
+        20,
+        26,
+        33,
+        38,
+        44,
+        47,
+        53,
+        62,
+        67,
+        71,
+        75
+      ]
+    },
+    "MU|S. Reyes": {
+      "Sebastian Reyes": [
+        6,
+        11,
+        18,
+        20,
+        26,
+        33,
+        38,
+        44,
+        47,
+        53,
+        57,
+        62,
+        67
+      ]
+    },
+    "MU|Y. Concepcion": {
+      "Yam Concepcion": [
+        6,
+        11,
+        18,
+        20,
+        26,
+        33,
+        38,
+        44,
+        47,
+        53,
+        57,
+        62,
+        67,
+        71,
+        75
+      ]
+    },
+    "SBU|A. Estacio": {
+      "Anfernee Estacio": [
+        1,
+        15,
+        19,
+        20,
+        29,
+        31,
+        41,
+        52,
+        64,
+        70,
+        73,
+        80
+      ]
+    },
+    "SBU|A. Torculas": {
+      "Sean Torculas": [
+        1,
+        15,
+        19,
+        20,
+        29
+      ],
+      "Aldous Torculas": [
+        31,
+        35,
+        41,
+        46,
+        52,
+        57,
+        64,
+        70,
+        73,
+        77,
+        80
+      ]
+    },
+    "SBU|A. Ugaddan": {
+      "Andrei Ugaddan": [
+        1,
+        19,
+        20,
+        31,
+        35,
+        52,
+        57,
+        64,
+        70,
+        73,
+        77,
+        80
+      ]
+    },
+    "SBU|D. Marcelo": {
+      "Daniel Marcelo": [
+        1,
+        15,
+        19,
+        20,
+        29,
+        31,
+        35,
+        41,
+        46,
+        52,
+        57,
+        64,
+        70,
+        73,
+        77,
+        80
+      ]
+    },
+    "SBU|D. Sarigumba": {
+      "Dominic Sarigumba": [
+        1,
+        15,
+        20,
+        29,
+        31,
+        46,
+        57,
+        64,
+        73,
+        77,
+        80
+      ]
+    },
+    "SBU|F. Dabao": {
+      "Francisco Dabao": [
+        29,
+        41,
+        46,
+        70
+      ]
+    },
+    "SBU|J. Bonzalida": {
+      "John Bonzalida": [
+        1,
+        15,
+        19,
+        20,
+        29,
+        31,
+        35,
+        46,
+        52,
+        57,
+        64,
+        70,
+        73,
+        77,
+        80
+      ]
+    },
+    "SBU|J. Lina": {
+      "John Lina": [
+        1,
+        15,
+        19,
+        20,
+        29,
+        31,
+        35,
+        41,
+        46,
+        52,
+        57,
+        64,
+        70,
+        73,
+        77,
+        80
+      ]
+    },
+    "SBU|J. Puno": {
+      "Jomel Puno": [
+        15,
+        19,
+        20,
+        29,
+        31,
+        35,
+        41,
+        46,
+        52,
+        57,
+        64,
+        70
+      ]
+    },
+    "SBU|J. Reyes": {
+      "Jimuel Reyes": [
+        1,
+        15,
+        19,
+        20,
+        29,
+        31,
+        35,
+        41,
+        46,
+        52,
+        64,
+        70,
+        73,
+        77,
+        80
+      ]
+    },
+    "SBU|K. Efron": {
+      "Kaimana Efron": [
+        31,
+        35,
+        41,
+        64
+      ]
+    },
+    "SBU|K. Jamora": {
+      "Kyle Jamora": [
+        15,
+        19,
+        20,
+        35,
+        41,
+        46,
+        52,
+        57,
+        64,
+        70,
+        73,
+        77,
+        80
+      ]
+    },
+    "SBU|L. Hawkins": {
+      "Lawrence Hawkins": [
+        1,
+        15,
+        19,
+        20,
+        29,
+        31,
+        35,
+        41,
+        46,
+        52,
+        57,
+        64,
+        70,
+        73,
+        77,
+        80
+      ]
+    },
+    "SBU|M. Songcuya": {
+      "Menard Songcuya": [
+        1,
+        15,
+        19,
+        20,
+        35,
+        41
+      ]
+    },
+    "SBU|R. Jalbuena": {
+      "Rafael Jalbuena": [
+        1,
+        29,
+        31,
+        41,
+        46,
+        57,
+        64,
+        70,
+        73,
+        77,
+        80
+      ]
+    },
+    "SBU|RC Calimag": {
+      "Recaredo Christian Calimag": [
+        15,
+        19,
+        20
+      ],
+      "RC Calimag": [
+        31,
+        41,
+        46,
+        52,
+        64,
+        70,
+        77
+      ]
+    },
+    "SBU|Richi Calimag": {
+      "Recaredo JR. Calimag": [
+        73
+      ]
+    },
+    "SBU|Z. Etulle": {
+      "Zedjay Etulle": [
+        1,
+        15,
+        19,
+        20,
+        29,
+        31,
+        35,
+        41,
+        46,
+        52,
+        57,
+        64,
+        70,
+        73,
+        77,
+        80
+      ]
+    },
+    "SSCR|A. Alforque": {
+      "Arwin Alforque": [
+        5,
+        10,
+        12,
+        22,
+        29,
+        30,
+        36,
+        45,
+        47,
+        51,
+        56,
+        65,
+        72
+      ]
+    },
+    "SSCR|A. Kitane": {
+      "Axcel Kitane": [
+        29,
+        30,
+        47,
+        51,
+        56,
+        61,
+        65,
+        72
+      ]
+    },
+    "SSCR|A. Salvo": {
+      "Aethon Salvo": [
+        5,
+        10,
+        12,
+        29,
+        56,
+        61,
+        65,
+        72
+      ]
+    },
+    "SSCR|C. Bacani": {
+      "Caesleyh Bacani": [
+        5,
+        10,
+        12,
+        22,
+        29,
+        30,
+        36,
+        45,
+        47,
+        51,
+        56,
+        61,
+        65,
+        72
+      ]
+    },
+    "SSCR|C. Cruz": {
+      "Clarence Cruz": [
+        5,
+        10,
+        22,
+        36,
+        47
+      ]
+    },
+    "SSCR|C. Ricio": {
+      "Christian Ricio": [
+        5,
+        10,
+        12,
+        22,
+        29,
+        30,
+        36,
+        45,
+        47,
+        51,
+        65,
+        72
+      ]
+    },
+    "SSCR|D. Cuya": {
+      "Dash Cuya": [
+        5,
+        10,
+        12,
+        22,
+        29,
+        30,
+        36,
+        45,
+        47,
+        51,
+        56,
+        61,
+        65,
+        72
+      ]
+    },
+    "SSCR|F. Chuidian": {
+      "Franz Chuidian": [
+        5,
+        10,
+        29,
+        36,
+        47,
+        56
+      ]
+    },
+    "SSCR|J. Ynot": {
+      "John Ynot": [
+        5,
+        10,
+        12,
+        22,
+        30,
+        36,
+        45,
+        47,
+        51,
+        56
+      ]
+    },
+    "SSCR|K. Barroga": {
+      "Khit Barroga": [
+        10,
+        12,
+        22,
+        29,
+        30,
+        36,
+        45,
+        47,
+        56,
+        61,
+        65
+      ]
+    },
+    "SSCR|L. Velasco": {
+      "Leonardo Velasco": [
+        5,
+        10,
+        12,
+        22,
+        29,
+        30,
+        36,
+        45,
+        47,
+        51,
+        56,
+        61,
+        65,
+        72
+      ]
+    },
+    "SSCR|M. Acosta": {
+      "Matt Acosta": [
+        5,
+        10,
+        12,
+        22
+      ]
+    },
+    "SSCR|M. Dimaunahan": {
+      "Markus Dimaunahan": [
+        5,
+        22,
+        36,
+        45,
+        51,
+        65,
+        72
+      ]
+    },
+    "SSCR|N. Castor": {
+      "Niel Castor": [
+        5,
+        10,
+        12,
+        22,
+        29,
+        30,
+        36,
+        45,
+        47,
+        51,
+        56,
+        61,
+        65,
+        72
+      ]
+    },
+    "SSCR|N. Muktimar": {
+      "Nurben Muktimar": [
+        5,
+        10,
+        12,
+        22,
+        29,
+        30,
+        36,
+        45,
+        47,
+        51,
+        56,
+        61,
+        65,
+        72
+      ]
+    },
+    "SSCR|R. Gabat": {
+      "Ralph Gabat": [
+        5,
+        10,
+        12,
+        22,
+        29,
+        30,
+        36,
+        45,
+        47,
+        51,
+        56,
+        61,
+        65,
+        72
+      ]
+    },
+    "SSCR|V. Segovia": {
+      "Vincent Segovia": [
+        5,
+        10,
+        12,
+        22,
+        29,
+        36,
+        45,
+        47,
+        51,
+        56,
+        65,
+        72
+      ]
+    },
+    "SSCR|V. Suico": {
+      "Vince Suico": [
+        12,
+        29,
+        36,
+        45,
+        47,
+        51,
+        56,
+        61,
+        65
+      ]
+    },
+    "UPHSD|A. Borja": {
+      "Aries Borja": [
+        2,
+        7,
+        12,
+        17,
+        27,
+        35,
+        40,
+        44,
+        49,
+        54,
+        60,
+        65,
+        69,
+        72,
+        73
+      ]
+    },
+    "UPHSD|A. Gelsano": {
+      "Angelo Gelsano": [
+        2,
+        7,
+        12,
+        17,
+        27,
+        35,
+        40,
+        44,
+        49,
+        54,
+        60,
+        65,
+        69,
+        72,
+        73
+      ]
+    },
+    "UPHSD|H. Montemayor": {
+      "Henry Montemayor": [
+        7,
+        17,
+        60,
+        65,
+        69,
+        72
+      ]
+    },
+    "UPHSD|I. Yuhico": {
+      "Isaac Yuhico": [
+        65
+      ]
+    },
+    "UPHSD|J. Corpuz": {
+      "Jim Corpuz": [
+        2,
+        7,
+        12,
+        17,
+        27,
+        35,
+        40,
+        44,
+        49,
+        54,
+        60,
+        65,
+        69,
+        72,
+        73
+      ]
+    },
+    "UPHSD|J. Cristino": {
+      "Jericho Cristino": [
+        2,
+        7,
+        12,
+        17,
+        35,
+        40,
+        44,
+        54,
+        60,
+        65,
+        69,
+        72,
+        73
+      ]
+    },
+    "UPHSD|J. Pagulayan": {
+      "Jan Pagulayan": [
+        2,
+        7
+      ]
+    },
+    "UPHSD|J. Roluna": {
+      "Jan Roluna": [
+        2,
+        12,
+        17,
+        27,
+        40,
+        54,
+        60,
+        65,
+        69,
+        72,
+        73
+      ]
+    },
+    "UPHSD|J. Thompson": {
+      "Justin Thompson": [
+        17
+      ]
+    },
+    "UPHSD|J. Tulabut": {
+      "Juan Tulabut": [
+        2,
+        7,
+        12,
+        17,
+        27,
+        35,
+        40,
+        44,
+        49,
+        54,
+        60,
+        65,
+        69,
+        72,
+        73
+      ]
+    },
+    "UPHSD|K. Duremdes": {
+      "Kenji Duremdes": [
+        2,
+        7,
+        12,
+        17,
+        27,
+        35,
+        40,
+        44,
+        49,
+        54,
+        60,
+        65,
+        69,
+        72,
+        73
+      ]
+    },
+    "UPHSD|K. Velasquez": {
+      "Kurt Velasquez": [
+        7,
+        12
+      ]
+    },
+    "UPHSD|L. Casinillo": {
+      "Leobert Casinillo": [
+        2,
+        7,
+        12,
+        17,
+        27,
+        35,
+        40,
+        44,
+        49,
+        54,
+        60,
+        65,
+        69,
+        72,
+        73
+      ]
+    },
+    "UPHSD|M. Gojo Cruz": {
+      "Mark Gojo Cruz": [
+        2,
+        7,
+        12,
+        17,
+        27,
+        35,
+        40,
+        44,
+        49,
+        54,
+        60,
+        65,
+        69,
+        72,
+        73
+      ]
+    },
+    "UPHSD|R. Cauguiran": {
+      "Ralph Cauguiran": [
+        2,
+        7,
+        12,
+        35,
+        40,
+        60,
+        65,
+        72
+      ]
+    },
+    "UPHSD|R. Maglupay": {
+      "Rey Maglupay": [
+        2,
+        7,
+        12,
+        17,
+        27,
+        35,
+        40,
+        44,
+        49,
+        54,
+        60,
+        65,
+        69,
+        72,
+        73
+      ]
+    },
+    "UPHSD|S. Orgo": {
+      "Shawn Orgo": [
+        2,
+        7,
+        12,
+        17,
+        27,
+        35,
+        40,
+        44,
+        49,
+        54,
+        60,
+        65,
+        69,
+        72,
+        73
+      ]
+    }
+  }
+}

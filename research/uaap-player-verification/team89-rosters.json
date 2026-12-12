@@ -1,0 +1,965 @@
+{
+  "ADU": {
+    "url": "https://en.wikipedia.org/wiki/Adamson_Soaring_Falcons_men%27s_basketball",
+    "rows": [
+      [
+        "C",
+        "1",
+        "Lance Mangaron",
+        "6'0\"",
+        "1st",
+        "–"
+      ],
+      [
+        "G",
+        "3",
+        "Mathew Montebon",
+        "6'0\"",
+        "5th",
+        "Newark Memorial High School"
+      ],
+      [
+        "F/C",
+        "5",
+        "Jonah Precious",
+        "6'8\"",
+        "1st",
+        "–"
+      ],
+      [
+        "F",
+        "6",
+        "Noah Miles Pacquiao",
+        "6'3\"",
+        "1st",
+        "–"
+      ],
+      [
+        "F/C",
+        "8",
+        "Henjz Gabriel Demisana",
+        "6'8\"",
+        "2nd",
+        "UP Integrated School"
+      ],
+      [
+        "F/C",
+        "9",
+        "Louis Allen Perez",
+        "6'7\"",
+        "5th",
+        "Adamson High School"
+      ],
+      [
+        "F",
+        "11",
+        "Joshua Barcelona",
+        "6'6\"",
+        "5th",
+        "Adamson High School"
+      ],
+      [
+        "F/C",
+        "13",
+        "Hunter Cruz-Dumont",
+        "6'8\"",
+        "1st",
+        "Vancouver College"
+      ],
+      [
+        "SG",
+        "16",
+        "Ray Allen Torres",
+        "6'0\"",
+        "5th",
+        "UP Integrated School"
+      ],
+      [
+        "G",
+        "18",
+        "John Mattroven N. Erolon",
+        "6'2\"",
+        "5th",
+        "Adamson High School"
+      ],
+      [
+        "SF",
+        "20",
+        "Emmanuel Anabo",
+        "6'4\"",
+        "5th",
+        "Colegio de San Juan de Letran"
+      ],
+      [
+        "SG",
+        "21",
+        "John Earl Medina",
+        "6'2\"",
+        "1st",
+        "Adamson High School"
+      ],
+      [
+        "F/C",
+        "23",
+        "Mudiaga Ojarikre",
+        "6'118\"",
+        "4th",
+        "Federal University of Technology Minna"
+      ],
+      [
+        "PG",
+        "24",
+        "Mahathir Edding",
+        "6'1\"",
+        "1st",
+        "Adamson High School"
+      ],
+      [
+        "G",
+        "25",
+        "Kenji Cañete",
+        "6'2\"",
+        "4th",
+        "Colegio de San Juan de Letran"
+      ],
+      [
+        "F",
+        "27",
+        "AJ Fransman",
+        "6'3\"",
+        "3rd",
+        "Enderun College"
+      ],
+      [
+        "C",
+        "33",
+        "Jireh Tumaneng",
+        "6'8\"",
+        "2nd",
+        "Westlake Boys High School"
+      ]
+    ]
+  },
+  "ADMU": {
+    "url": "https://en.wikipedia.org/wiki/Ateneo_Blue_Eagles_men%27s_basketball",
+    "rows": [
+      [
+        "G",
+        "1",
+        "Kieffer Alas",
+        "6'2\"",
+        "1st",
+        "De La Salle Santiago Zobel School"
+      ],
+      [
+        "G/F",
+        "3",
+        "Andrew Bongo",
+        "6'4\"",
+        "4th",
+        "Charter Oak High School"
+      ],
+      [
+        "G",
+        "4",
+        "Michael Asoro",
+        "6'0\"",
+        "2nd",
+        "Sacred Heart School-Ateneo de Cebu"
+      ],
+      [
+        "G/F",
+        "5",
+        "Travis Roberts",
+        "6'6\"",
+        "GS",
+        "Alcorn State University"
+      ],
+      [
+        "G",
+        "7",
+        "Ian Espinosa",
+        "5'10\"",
+        "4th",
+        "Ateneo High School"
+      ],
+      [
+        "G",
+        "9",
+        "Jared Bahay",
+        "5'10\"",
+        "3rd",
+        "Sacred Heart School-Ateneo de Cebu"
+      ],
+      [
+        "F",
+        "10",
+        "Shawn Tuano",
+        "6'3\"",
+        "4th",
+        "Villanova Preparatory School"
+      ],
+      [
+        "G/F",
+        "11",
+        "Matthew De Luna",
+        "6'3\"",
+        "3rd",
+        "West Torrance High School"
+      ],
+      [
+        "F",
+        "12",
+        "Jay-M Leal",
+        "6'7\"",
+        "1st",
+        "Ateneo High School"
+      ],
+      [
+        "G",
+        "13",
+        "Grayson Rogers",
+        "6'3\"",
+        "1st",
+        "Ritenour High School"
+      ],
+      [
+        "G",
+        "17",
+        "Chris Urbina",
+        "5'9\"",
+        "1st",
+        "Ateneo High School"
+      ],
+      [
+        "G/F",
+        "19",
+        "Waki Espina",
+        "6'2\"",
+        "3rd",
+        "De La Salle Santiago Zobel School"
+      ],
+      [
+        "G/F",
+        "25",
+        "Alden Cainglet",
+        "6'3\"",
+        "2nd",
+        "Sacred Heart School-Ateneo de Cebu"
+      ],
+      [
+        "F",
+        "30",
+        "EJ Kapihe",
+        "6'6\"",
+        "GS",
+        "College of Wooster"
+      ],
+      [
+        "F",
+        "34",
+        "Sam Reyes",
+        "6'4\"",
+        "2nd",
+        "UST High School"
+      ],
+      [
+        "C",
+        "37",
+        "Sultan Baruwa",
+        "6'10\"",
+        "1st",
+        "Topfield College, Nigeria"
+      ]
+    ]
+  },
+  "DLSU": {
+    "url": "https://en.wikipedia.org/wiki/De_La_Salle_Green_Archers_basketball",
+    "rows": [
+      [
+        "G",
+        "0",
+        "Guillian Quines",
+        "6'0\"",
+        "2nd",
+        "La Salle Green Hills"
+      ],
+      [
+        "G/F",
+        "1",
+        "Jan Clement Macalalag",
+        "6'2\"",
+        "5th",
+        "La Salle Green Hills"
+      ],
+      [
+        "G/F",
+        "2",
+        "Vhoris Marasigan",
+        "6'2\"",
+        "3rd",
+        "San Beda University"
+      ],
+      [
+        "G",
+        "3",
+        "Kyle Sardon",
+        "5'10\"",
+        "1st",
+        "St. Roberts International College"
+      ],
+      [
+        "C",
+        "6",
+        "Moses Mandiria Kulang",
+        "6'10\"",
+        "1st",
+        "St. Clare College"
+      ],
+      [
+        "G/F",
+        "7",
+        "Earl Jared Abadam",
+        "6'4\"",
+        "5th",
+        "Westfield Sports High School"
+      ],
+      [
+        "F",
+        "8",
+        "Ram Sharma",
+        "6'6\"",
+        "1st",
+        "La Salle Green Hills"
+      ],
+      [
+        "PF/C",
+        "9",
+        "Luis Pablo",
+        "6'8\"",
+        "4th",
+        "La Salle Green Hills"
+      ],
+      [
+        "G",
+        "11",
+        "Jacob Cortez",
+        "5'11\"",
+        "5th",
+        "La Salle Green Hills"
+      ],
+      [
+        "C",
+        "12",
+        "Henry Agunanne",
+        "6'11\"",
+        "5th",
+        "Centro Escolar University"
+      ],
+      [
+        "G",
+        "13",
+        "Joaquin Tovera",
+        "5'10\"",
+        "1st",
+        "Chino Hills High School"
+      ],
+      [
+        "G/F",
+        "19",
+        "Andrei Dungo",
+        "6'3\"",
+        "3rd",
+        "University of Santo Tomas"
+      ],
+      [
+        "PF/C",
+        "21",
+        "Mason Amos",
+        "6'7\"",
+        "5th",
+        "Brisbane State High School"
+      ],
+      [
+        "G",
+        "30",
+        "Michael Cortez",
+        "5'11\"",
+        "1st",
+        "St. Anthony High School"
+      ],
+      [
+        "F",
+        "34",
+        "Lebron Daep",
+        "6'7\"",
+        "2nd",
+        "University of Perpetual Help System DALTA"
+      ],
+      [
+        "C",
+        "77",
+        "Seven Gagate",
+        "6'8\"",
+        "3rd",
+        "La Salle Green Hills"
+      ],
+      [
+        "G",
+        "99",
+        "Gian Gomez",
+        "5'6\"",
+        "2nd",
+        "La Salle Green Hills"
+      ]
+    ]
+  },
+  "FEU": {
+    "url": "https://en.wikipedia.org/wiki/FEU_Tamaraws_basketball",
+    "rows": [
+      [
+        "G",
+        "3",
+        "Jorick Kyle Bautista",
+        "5'11\"",
+        "5th",
+        "Far Eastern University-Diliman"
+      ],
+      [
+        "G/F",
+        "4",
+        "Aicen Macapagal",
+        "6'5\"",
+        "2nd",
+        "Far Eastern University-Diliman"
+      ],
+      [
+        "G",
+        "5",
+        "Jedrick Dennis Daa",
+        "6'2\"",
+        "3rd",
+        "Far Eastern University-Diliman"
+      ],
+      [
+        "F",
+        "6",
+        "Wilhalm Lawrence Cabonilas",
+        "6'5\"",
+        "1st",
+        "Far Eastern University-Diliman"
+      ],
+      [
+        "G",
+        "9",
+        "Kier Paolo Galvez",
+        "5'11\"",
+        "2nd",
+        "St. Jerome School of Novaliches"
+      ],
+      [
+        "G/F",
+        "10",
+        "Rojan Montemayor",
+        "6'3\"",
+        "5th",
+        "University of Santo Tomas"
+      ],
+      [
+        "G",
+        "13",
+        "Janrey Pasaol",
+        "5'11\"",
+        "4th",
+        "Far Eastern University-Diliman"
+      ],
+      [
+        "G",
+        "18",
+        "Elias Gish",
+        "6'6\"",
+        "1st",
+        "Monterey High School"
+      ],
+      [
+        "G",
+        "21",
+        "Adam Nakai",
+        "6'3\"",
+        "3rd",
+        "Santa Teresa High School"
+      ],
+      [
+        "F",
+        "25",
+        "Mark Burgos",
+        "6'5\"",
+        "1st",
+        "Gerona Junior College"
+      ],
+      [
+        "G",
+        "27",
+        "Yosef Rañeses",
+        "6'0\"",
+        "1st",
+        "Hope Christian High School"
+      ],
+      [
+        "G/F",
+        "31",
+        "Kirby Mongcopa",
+        "6'4\"",
+        "2nd",
+        "Far Eastern University-Diliman"
+      ],
+      [
+        "C",
+        "33",
+        "Montell Anthony Shelton",
+        "6'9\"",
+        "1st",
+        "North Harbour High School"
+      ],
+      [
+        "C",
+        "35",
+        "Mohamed Konateh",
+        "6'10\"",
+        "4th",
+        "Senegal"
+      ],
+      [
+        "F",
+        "41",
+        "Sam Hall",
+        "5'11\"",
+        "1st",
+        "Far Eastern University-Diliman"
+      ],
+      [
+        "G/F",
+        "72",
+        "Luke Felipe",
+        "6'4\"",
+        "2nd",
+        "Far Eastern University-Diliman"
+      ],
+      [
+        "G/F",
+        "77",
+        "Stephen Cabigting",
+        "6'1\"",
+        "1st",
+        "Desert Oasis High School"
+      ]
+    ]
+  },
+  "NU": {
+    "url": "https://en.wikipedia.org/wiki/NU_Bulldogs_basketball",
+    "rows": [
+      [
+        "C",
+        "1",
+        "Dennis Julen Laconsay",
+        "6'4\"",
+        "1st",
+        "MCU"
+      ],
+      [
+        "G",
+        "2",
+        "Dwyne James Miranda",
+        "5'11\"",
+        "1st",
+        "Mapùa"
+      ],
+      [
+        "F",
+        "4",
+        "Nathaniel Tulabut",
+        "6'1\"",
+        "5th",
+        "NUNS"
+      ],
+      [
+        "F",
+        "5",
+        "Poul Justine Palacielo",
+        "6'6\"",
+        "5th",
+        "NUNS"
+      ],
+      [
+        "G",
+        "7",
+        "Paul John Francisco",
+        "6'2\"",
+        "3rd",
+        "Ateneo de Cebu"
+      ],
+      [
+        "C",
+        "8",
+        "Johnkurl Ruiz Figueroa",
+        "6'4\"",
+        "1st",
+        "NUNS"
+      ],
+      [
+        "G",
+        "9",
+        "Chad Ernest Cartel",
+        "6'2\"",
+        "1st",
+        "NUNS"
+      ],
+      [
+        "G",
+        "12",
+        "Reinhard Jumamoy",
+        "5'11\"",
+        "5th",
+        "NUNS"
+      ],
+      [
+        "C",
+        "14",
+        "Sean Jedric Solomon",
+        "6'8\"",
+        "2nd",
+        "NUNS"
+      ],
+      [
+        "G",
+        "19",
+        "Carl Maxi Alfanta",
+        "6'0\"",
+        "1st",
+        "NUNS"
+      ],
+      [
+        "C",
+        "21",
+        "Kurt Edward",
+        "6'7\"",
+        "1st",
+        "NUNS"
+      ],
+      [
+        "G",
+        "24",
+        "Justine Kyle Garcia",
+        "5'11\"",
+        "3nd",
+        "Adamson"
+      ],
+      [
+        "G",
+        "25",
+        "John Vincent Reyes",
+        "6'3\"",
+        "2nd",
+        "Adamson"
+      ],
+      [
+        "C",
+        "30",
+        "Mohamed Diassana",
+        "6'9\"",
+        "2nd",
+        "–"
+      ],
+      [
+        "F/C",
+        "63",
+        "Edson Serrano",
+        "6'5\"",
+        "5th",
+        "Benilde"
+      ],
+      [
+        "F",
+        "77",
+        "Kenshin Padrones",
+        "6'5\"",
+        "5th",
+        "NUNS"
+      ]
+    ]
+  },
+  "UE": {
+    "url": "https://en.wikipedia.org/wiki/UE_Red_Warriors_basketball",
+    "rows": [
+      [
+        "F",
+        "0",
+        "Nurjadden Datumalim",
+        "6'3\"",
+        "2nd",
+        "–"
+      ],
+      [
+        "G/F",
+        "1",
+        "Cole Cruz-Dumont",
+        "6'4\"",
+        "2nd",
+        "Vancouver College"
+      ],
+      [
+        "G",
+        "2",
+        "Mariano Tañedo",
+        "5'10\"",
+        "2nd",
+        "–"
+      ],
+      [
+        "G",
+        "4",
+        "Kristopher Lagat",
+        "6'0\"",
+        "2nd",
+        "–"
+      ],
+      [
+        "G",
+        "7",
+        "Axle Javier",
+        "6'0\"",
+        "1st",
+        "–"
+      ],
+      [
+        "F",
+        "8",
+        "Daryll Robles",
+        "6'6\"",
+        "3rd",
+        "Father Dueñas Memorial School"
+      ],
+      [
+        "G/F",
+        "9",
+        "Kyle Perez",
+        "6'4\"",
+        "1st",
+        "–"
+      ],
+      [
+        "F",
+        "12",
+        "Edoukok Assouan",
+        "6'1\"",
+        "1st",
+        "–"
+      ],
+      [
+        "G",
+        "14",
+        "Gene Carllo",
+        "6'1\"",
+        "1st",
+        "–"
+      ],
+      [
+        "F/C",
+        "16",
+        "John Dexter Santos",
+        "6'5\"",
+        "1st",
+        "–"
+      ],
+      [
+        "G/F",
+        "19",
+        "Jozef Sigfrid Apostol",
+        "6'3\"",
+        "1st",
+        "–"
+      ],
+      [
+        "C",
+        "24",
+        "Drew Jimenez",
+        "6'9\"",
+        "5th",
+        "Arellano University"
+      ],
+      [
+        "PF",
+        "29",
+        "Kean Dungca",
+        "6'4\"",
+        "1st",
+        "–"
+      ],
+      [
+        "G",
+        "30",
+        "Colby Vazquez",
+        "6'1\"",
+        "5th",
+        "–"
+      ],
+      [
+        "C",
+        "34",
+        "Ajani Olamilekan",
+        "6'8\"",
+        "1st",
+        "–"
+      ],
+      [
+        "G",
+        "54",
+        "Lance Sabroso",
+        "5'10\"",
+        "2nd",
+        "–"
+      ]
+    ]
+  },
+  "UP": {
+    "url": "https://en.wikipedia.org/wiki/UP_Fighting_Maroons_men%27s_basketball",
+    "rows": [
+      [
+        "G/F",
+        "2",
+        "Elliot Carl Dimaculangan",
+        "6'4\"",
+        "4th",
+        "Toronto Basketball Academy"
+      ],
+      [
+        "G",
+        "3",
+        "Seann Kionel Franco",
+        "6'2\"",
+        "1st",
+        "Arellano University High School"
+      ],
+      [
+        "G/F",
+        "8",
+        "Jacob Bayla",
+        "6'6\"",
+        "3rd",
+        "Valley Christian High School"
+      ],
+      [
+        "F/C",
+        "9",
+        "Francis Nnoruka",
+        "6'9\"",
+        "2nd",
+        "NU Nazareth School"
+      ],
+      [
+        "G",
+        "11",
+        "Russell Ogana",
+        "6'2\"",
+        "3rd",
+        "EAC High School"
+      ],
+      [
+        "F",
+        "15",
+        "Francis Veejay Pre",
+        "6'5\"",
+        "3rd",
+        "FEU-Diliman"
+      ],
+      [
+        "G",
+        "16",
+        "Rey-Adrian Remogat",
+        "5'11\"",
+        "5th",
+        "FEU-Diliman"
+      ],
+      [
+        "F",
+        "17",
+        "Juancho Miguel Palanca",
+        "6'7\"",
+        "1st",
+        "NU Nazareth School"
+      ],
+      [
+        "G",
+        "18",
+        "James Payosing",
+        "6'2\"",
+        "4th",
+        "Jose Maria College - High School"
+      ],
+      [
+        "G",
+        "23",
+        "Rainer Maga",
+        "6'0\"",
+        "4th",
+        "San Beda High School"
+      ],
+      [
+        "F",
+        "27",
+        "L.A. John Andres",
+        "6'7\"",
+        "5th",
+        "St. Mary of the Woods School"
+      ],
+      [
+        "F",
+        "30",
+        "Miguel Alfredo Yniguez",
+        "6'6\"",
+        "2nd",
+        "Canyon Crest Academy"
+      ],
+      [
+        "C",
+        "33",
+        "Sean Stark Alter",
+        "6'9\"",
+        "4th",
+        "Volcano Vista High School"
+      ],
+      [
+        "F/C",
+        "55",
+        "Jalen Isagani Stevens",
+        "6'8\"",
+        "4th",
+        "North Community High School"
+      ],
+      [
+        "F",
+        "77",
+        "Lowell Francis Jr. Briones",
+        "6'7\"",
+        "4th",
+        "Sierra Vista High School"
+      ],
+      [
+        "C",
+        "88",
+        "Kingsley Onyedikachi Ududo",
+        "6'9\"",
+        "1st",
+        "Guang Ming College"
+      ],
+      [
+        "G",
+        "92",
+        "Arvie Jay Poyos",
+        "5'10\"",
+        "3rd",
+        "Notre Dame of Kidapawan High School"
+      ]
+    ]
+  }
+}

@@ -57,3 +57,5 @@ season,game_id,date,time,venue,team_a,score_a,team_b,score_b,winner
 89,57,11/28/26,05:00 PM,Smart Araneta Coliseum,NU,67,UP,77,UP
 89,59,12/02/26,06:00 PM,Philsports Arena,DLSU,94,UST,87,DLSU
 89,60,12/02/26,02:30 PM,Philsports Arena,FEU,82,NU,78,FEU
+89,61,12/06/26,02:30 PM,Smart Araneta Coliseum,UP,71,DLSU,69,UP
+89,62,12/06/26,06:00 PM,Smart Araneta Coliseum,NU,74,FEU,77,FEU

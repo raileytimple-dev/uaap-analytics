@@ -7,6 +7,38 @@ Standings, box scores, league leaders, awards and Final Four brackets for UAAP m
 2. `build_site_data.py` splits UAAP games into the **1st Round** (games 1–7), **2nd Round** (games 8–14), **Regular Season** (both), and **Final Four** (semifinals and Finals). Seeding tiebreakers appear under **Extra Games** and count only toward seeding. The builder computes averages, standings, league ranks and Statistical Points, and writes `site/data/s<N>.json` plus `site/data/seasons.json`.
 3. `site/` is a static website (HTML/CSS/JS, no build step) that reads those files.
 
+NCAA full player names and their source URLs are stored separately from statistical
+IDs in `data/ncaa_player_names.json`. The builder includes those names in player
+profiles; lists use initial-and-surname labels and profile headings use full names.
+`outputs/reconcile_ncaa_names.py` audits cached official play-by-play reports,
+including substitution names. Its `--write` option reconciles the audit with
+`data/ncaa_player_name_review.json` and the published Season 100 roster in
+`data/ncaa100m/roster_names.json`. Conflicting names require an explicit review
+entry. These files do not rename or merge statistical records.
+
+Player cards include season history and career totals for UAAP Seasons 84–89
+and NCAA Seasons 100–102. NCAA links use identical full names or reviewed entries
+in `data/ncaa_history_links.json`; `ncaa_history.py` rejects conflicting same-season
+or cross-division links. NCAA seniors and juniors have separate histories.
+
+The **Stat Against Team** section uses original box-score totals for season and
+career averages, including shooting percentages calculated from combined makes
+and attempts. Opponent, stage and player-team filters share the same underlying
+appearances. Selecting a season shows that season's game log and box-score links.
+DNPs and seeding tiebreakers are excluded from averages. Both player game logs
+include completed team games with DNP status, round, result and box-score link.
+Missing box scores have a separate unavailable status and are excluded from
+opponent averages.
+
+Award titles link to `#/awards/<award>` histories for the selected league and
+division. Histories list recorded winners by season, team, elimination-stage
+SP/PAV and linked player cards, with a winning-team filter. Champion and Finals
+MVP histories omit SP/PAV. Champion history shows finalists, series score and
+Finals MVP; Finals MVP history shows the player's Finals averages instead of
+the finalists column. Finals statistics use only Finals box scores,
+with recorded Finals averages as a fallback. Unannounced or unrecorded awards are not filled from projections.
+Season 89 MVP, ROY and Mythical Five records are sourced in `data/s89/season.json`.
+
 ## Run it
 ```
 pip install requests beautifulsoup4 pandas
@@ -21,6 +53,141 @@ For an existing dataset, run `python scrape_uaap.py --refresh` after the games.
 It checks the current UAAP scoreboard, imports new games marked Final with
 matching player box scores, and rebuilds the site data. Close the CSV files in
 Excel before refreshing if Excel has locked them.
+
+## UAAP player bio captions
+
+`scrape_player_profiles.py` reads captions from Basketball Zone's
+[UAAP Player Profile album](https://www.facebook.com/media/set/?vanity=gwapogibasketballzone&set=a.206289988417092).
+It uses the Python 3.9+ standard library and matches players against the generated
+UAAP and NCAA rosters. It writes only its own cache and bio exports.
+
+For the live album, use an authorized Meta app and token. The script reads
+`/{album_id}/photos?fields=id,name,link` through the [Graph API](https://developers.facebook.com/docs/graph-api/reference/album/photos/).
+Meta documents [photo field access](https://developers.facebook.com/docs/graph-api/reference/photo/)
+and [Page Public Content Access](https://developers.facebook.com/documentation/development/features-reference/page-public-content-access/).
+Access to the page, album, and photo fields depends on the app's approved
+features and token permissions. The public Facebook link alone does not grant
+API access. Supply the token as `FACEBOOK_ACCESS_TOKEN` in your local environment
+and use the Graph version enabled for your app.
+
+```powershell
+python scrape_player_profiles.py --graph --graph-version v25.0
+python scrape_player_profiles.py --graph --graph-version v25.0 --refresh
+```
+
+Use your app's version in place of the example. Each Graph page is checkpointed
+under `cache/player_profiles/`. Run the same Graph command after an interruption
+to resume. The completed cache is reused until `--refresh`, and a refresh keeps
+the last completed cache available until the new scan finishes.
+
+If Meta access is unavailable, save captions you can access locally and import
+them. Each caption needs its individual photo or post URL. A TXT file holds one
+caption and begins with `Source URL: https://www.facebook.com/.../posts/...`.
+JSON expects an array of objects, JSONL takes one object per line, and CSV uses
+`source_url,caption` headers with multiline captions quoted. For example:
+
+```json
+[
+  {
+    "source_url": "https://www.facebook.com/gwapogibasketballzone/posts/758571213188964/",
+    "caption": "Name: Aaron James Buensalida\nBirthday: June 14, 2002"
+  }
+]
+```
+
+```powershell
+python scrape_player_profiles.py --import-captions captions.jsonl
+python scrape_player_profiles.py --cached
+```
+
+The script merges matching profiles into `data/player_bio.csv` and sends
+unmatched, ambiguous, and malformed profile entries to `data/player_bio_unmatched.csv`.
+Both exports preserve individual sources. A matching name and a source-reported
+birthday have separate statuses. Conflicting values and their sources are kept
+in `conflicts_json` for review. Incomplete birthdays stay in `birthday_raw`.
+Only a complete, nonconflicting birthday produces ages. Later imports fill
+empty fields. If a source disagrees with a saved value, the export keeps the
+saved value and records the alternatives and their sources for review.
+
+Current age is calculated as of the run date in Manila. Historical ages use the
+league's opening day and can be calculated for any player with a full birthday.
+These ages measure age at opening and do not determine league eligibility.
+
+| Season | Opening date |
+| --- | --- |
+| 84 (2021–22) | [2022-03-26](https://www.ust.edu.ph/wp-content/uploads/2022/03/CI43-UAAP-Season-84.pdf) |
+| 85 (2022–23) | [2022-10-01](https://www.ust.edu.ph/wp-content/uploads/2022/09/CI16-UAAP-Season-85-Kick-Off-Ceremonies.pdf) |
+| 86 (2023–24) | [2023-09-30](https://www.ust.edu.ph/wp-content/uploads/2023/09/CI10-UAAP-Season-86-Kickoff-Activities.pdf) |
+| 87 (2024–25) | [2024-09-07](https://www.ust.edu.ph/wp-content/uploads/2024/09/CI04-UAAP-Season-87-Kickoff-Activities.pdf) |
+| 88 (2025–26) | [2025-09-19](https://www.ust.edu.ph/wp-content/uploads/2025/09/C11-UAAP-SEASON-88-KICKOFF-ACTIVITIES-AND-OPENING-CEREMONIES.pdf) |
+| 89 (2026–27) | [2026-09-12](https://www.feu.edu.ph/the-golden-tamaraw-that-carried-vice-ganda/) |
+
+## FIBA player profiles
+
+`scrape_fiba_profiles.py` discovers IDs from Philippine competition rosters
+and player listings. It checks names against both leagues before fetching
+profiles. A unique documented alias can match a player. Initial-only and
+ambiguous matches go to review. Use `--fields birthday` to restrict collection
+to missing or incomplete birthdays. The default looks for gaps in birthday,
+height, position, school, or nationality.
+
+If you have permission to collect and cache the selected pages, enable live
+HTTP with `--authorized-web`. Review the [FIBA site terms](https://www.fiba.basketball/en/terms-and-conditions)
+and any competition-specific terms before enabling it. FIBA also offers a
+[subscription data API](https://gdap-portal.fiba.basketball/documentation).
+Live collection checks robots.txt, uses one rate-limited Requests session,
+and stops on access or rate-limit responses. IDs come from actual links in
+rosters and listings. FIBA redirected the known numeric URL `/en/players/386297`
+to its named profile. The collector uses the full profile links discovered from
+rosters and listings.
+
+~~~powershell
+python -m pip install requests beautifulsoup4
+python scrape_fiba_profiles.py --authorized-web --fields birthday --benchmark 5
+python scrape_fiba_profiles.py --authorized-web --fields birthday
+~~~
+
+Use `--roster-url URL` to select a permitted competition listing. Run the
+benchmark with the same options as the full run. It reports the first pass and
+the repeat pass using the same cache, without changing the bio exports. The
+first pass can reuse earlier cache entries.
+
+For offline use, supply a manifest with HTML you are authorized to save. Paths
+are relative to the manifest. A profile's FIBA ID comes from its URL. The
+manifest can combine roster pages with individual saved profiles.
+
+~~~json
+{
+  "rosters": [
+    {
+      "url": "https://www.fiba.basketball/en/events/fiba-u18-asiacup-2024/teams/philippines",
+      "path": "philippines-u18.html"
+    }
+  ],
+  "profiles": [
+    {
+      "url": "https://www.fiba.basketball/en/players/364431-marc-daniel-javier-burgos",
+      "path": "marc-burgos.html",
+      "name": "Marc Daniel Javier Burgos"
+    }
+  ]
+}
+~~~
+
+~~~powershell
+python scrape_fiba_profiles.py --manifest fiba-pages.json --benchmark 5
+python scrape_fiba_profiles.py --manifest fiba-pages.json
+python scrape_player_profiles.py --import-captions data/player_bio_sources.json --cached
+~~~
+
+The SQLite cache in `cache/player_profiles/fiba.sqlite3` stores HTML and
+parsed facts by profile ID. Running the same command resumes using the saved
+pages. Use `--refresh` to reread selected pages or replace them with newly saved
+HTML. Rendered HTML saved through an authorized browser or TinyFish fallback
+uses the same manifest. The exports include the local player ID, source player
+IDs, source URLs, and verification status. Check `data/player_bio_unmatched.csv`
+for unmatched imported profiles and `cache/player_profiles/fiba-roster-review.json`
+for ambiguous roster links.
 
 ## Historical UAAP seasons
 The current LiveStats website only lists Season 87 onward. The schedule for Seasons 84–86 was built from these sources:
@@ -62,7 +229,12 @@ Formats, set in each `season.json`:
 
 NCAA rules differ from the UAAP:
 - **No FSAs** (banned since NCAA Season 96), so FSA tags, filters and Best FSA are hidden.
-- **MVP and Mythical Five go by PAV** (Player Average Value), not SPs. The NCAA doesn't publish the PAV formula, and no clean formula reproduces the published values from the LiveStats box scores. The site's PAV is an **estimate**: `(PTS + 2×REB + AST + 2×STL + BLK − TO + 16 × wins) ÷ games`, fitted to the nine published Season 100 PAVs. It comes within about 1.4 points of each, and is labelled "estimated" on the site. The published official PAVs are listed with the awards.
+- **MVP and Mythical Five go by PAV** (Player Average Value), not SPs. The formula is `(PTS + 2×REB + 2×AST + 2×STL + 2×BLK − 2×TO + 15×wins − 5×player technical/flagrant fouls) ÷ games`, cut to two decimals. It reproduces all five published Season 102 Mythical Five PAVs with independently recorded penalty fouls. Published official PAVs still take precedence, while `calculated_sp` preserves the computed result for verification and Most Improved comparisons.
+- Player technical/flagrant foul records extracted from cached LiveStats play-by-play are in `data/ncaa_penalty_fouls.json`, with the source tournament URL and game IDs. Coach/team fouls are excluded. Missing cached games and games without play-by-play are recorded as coverage gaps, not proof of zero fouls. Season 100 men's cached pages lack play-by-play, and four Season 102 men's playoff pages are missing; affected calculated PAVs may omit deductions.
+- NCAA averages and shooting percentages are recomputed from box-score totals to two decimal places, and the interface displays two decimal places (for example, `17.08`, not `17.1`). Game counts and counting totals stay integers. Run `python outputs/verify_ncaa_stats.py` and `node outputs/verify_ncaa_ui.cjs` to check the generated averages, PAV provenance and award ladders.
+- Reviewed spelling and initial variants live in `data/ncaa_player_aliases.json`. The build merges these names before computing player totals, qualification, rankings, game logs, trends and rookie evidence; raw CSVs remain unchanged. Review candidates with `python outputs/audit_ncaa_names.py`; validate merges with `python outputs/verify_ncaa_aliases.py`. Shared surnames alone do not establish a match: reviewed pairs have matching teams and jerseys and never appear together in a game.
+- `data/ncaa_player_disambiguations.json` separates different players sharing the same source abbreviation, using their jersey numbers. This distinguishes RC and Richi Calimag and the two Season 100 juniors EAC Castillos. The unconfirmed name of EAC #10 remains `E. Castillo (#10)` instead of inventing a full name.
+- Season 102 Freshman of the Year covers first-college-season players from high school. Unambiguous Season 101 NCAA juniors appearing in Season 102 seniors are confirmed freshman/rookie candidates; players from other high-school systems can be added through sourced reviews in `data/ncaa102m/award_eligibility.json`. All freshmen also enter the Rookie of the Year pool. First-time NCAA seniors players with prior college experience elsewhere, including overseas colleges, enter only the rookie pool. Returning NCAA seniors do not become rookies after transferring schools. Unverified newcomers remain explicitly flagged, and the games-played requirement still applies. Run `python outputs/verify_ncaa_eligibility.py` to validate these rules.
 - Official awards (MVP, Rookie of the Year, Freshman of the Year, Finals MVP, Mythical Five, Defensive Player of the Year, All-Defensive Team, Most Improved Player) and the Players of the Week come from the Wikipedia [Season 100](https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments), [101](https://en.wikipedia.org/wiki/NCAA_Season_101_basketball_tournaments) and [102](https://en.wikipedia.org/wiki/NCAA_Season_102_basketball_tournaments) pages. Give them with `full_name` and `team`; the build matches each name to the box score. Only Season 100 gives Player of the Week dates. For Seasons 101-102, each week is the game days since the previous announcement.
 - Juniors' teams use their school's code on LiveStats (CSB's juniors are La Salle Green Hills). Team logos are from NCAA LiveStats.
 
@@ -99,6 +271,8 @@ Add one row per foreign student-athlete to `data/s<N>/fsa.csv` (`team,player`, s
 ## Player profiles
 
 Season 84 roster cards use the full names and listed years in `data/s84/roster.json`. Each `short_name` is the roster label and is unique within its team. The optional `history_ids` map links the roster entry to later box-score IDs, including transfers and name changes.
+
+`data/uaap_player_names.json` is the canonical display-name registry for Seasons 84–89. It is keyed by season and `TEAM|Box-score name`, including documented aliases, and the build requires every UAAP player profile to have an entry so a player keeps the same verified full name across seasons.
 
 Edit `data/s89/player_profiles.json` to update the names, heights, and Season 89 playing years shown on player pages. Each entry uses the same `TEAM|Box-score name` ID as the game stats. Run `python build_site_data.py` after making changes.
 

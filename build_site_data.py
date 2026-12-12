@@ -32,6 +32,7 @@ import json
 import math
 import os
 import re
+import unicodedata
 from datetime import datetime
 
 import pandas as pd
@@ -118,17 +119,13 @@ PENALTY_FOUL_POINTS = 5  # per technical / unsportsmanlike / disqualifying foul
 WIN_BONUS = 15           # per team win the player played in
 
 # ---- NCAA Player Average Value (PAV, the NCAA MVP race) ----
-# The NCAA doesn't publish its PAV formula, and no clean formula reproduces the
-# published values from the LiveStats box scores. This is an ESTIMATE, fitted to
-# the nine published Season 100 PAVs (Liwag 52.38, Escamis 41.44, Barba 40.83,
-# Ynot 39.64, Felebrico 39.50; juniors Daep 51.88, Penaverde 47.44,
-# Roluna 46.44, Dela Rama 45.44): it lands within about 1.4 of each and ranks
-# both MVPs first. The site labels it as an estimate.
-PAV_STAT_WEIGHTS = {"pts": 1, "reb": 2, "ast": 1, "stl": 2, "blk": 1}
+# Formula supplied by the user; verified against all five published Season 102
+# Mythical Five PAVs using recorded technical/flagrant fouls from play-by-play.
+PAV_STAT_WEIGHTS = {"pts": 1, "reb": 2, "ast": 2, "stl": 2, "blk": 2}
 PAV_MULTIPLIER = 1
-PAV_TOV = 1
-PAV_PENALTY_FOUL_POINTS = 0
-PAV_WIN_BONUS = 16
+PAV_TOV = 2
+PAV_PENALTY_FOUL_POINTS = 5
+PAV_WIN_BONUS = 15
 
 RATING = "sp"  # "sp" (UAAP) or "pav" (NCAA), set per tournament in build_season()
 
@@ -174,11 +171,11 @@ TEAM_CATS = {
 
 
 def r1(x):
-    return None if x is None or (isinstance(x, float) and math.isnan(x)) else round(float(x), 1)
+    return None if x is None or (isinstance(x, float) and math.isnan(x)) else round(float(x), 2 if RATING == "pav" else 1)
 
 
 def pct(m, a):
-    return round(m / a * 100, 1) if a else None
+    return round(m / a * 100, 2 if RATING == "pav" else 1) if a else None
 
 
 def rank_values(values, higher_better, eligible):
@@ -206,8 +203,13 @@ def load(rounds=(7, 7), player_aliases=None, *, score_archive=False, listed_fsas
     pgs = pd.DataFrame(columns=["game_id", "team", "player", "date", "opponent", "jersey", "starter",
                                 "dnp", "fouls_drawn", "penalty_fouls"] + COUNT_COLS) if not has_box_scores \
         else pd.read_csv(pgs_path)
+    if RATING == "pav" and has_box_scores:
+        rules = ncaa_player_disambiguations(os.path.basename(DATA))
+        jersey = pgs["jersey"].astype(str).str.replace(r"\.0$", "", regex=True)
+        names = (pgs["team"] + "|" + pgs["player"] + "|" + jersey).map(rules).astype("string")
+        pgs["player"] = names.fillna(pgs["player"])
     if player_aliases and has_box_scores:
-        aliases = (pgs["team"] + "|" + pgs["player"]).map(player_aliases)
+        aliases = (pgs["team"] + "|" + pgs["player"]).map(player_aliases).astype("string")
         pgs["player"] = aliases.fillna(pgs["player"])
         if (aliases.notna() & pgs.duplicated(["game_id", "team", "player"], keep=False)).any():
             raise ValueError("Player alias creates duplicate box-score rows")
@@ -380,9 +382,9 @@ def player_stats(pgs_stage, tg_stage, fsa):
         row["fg3_pct"] = pct(s["fg3m"], s["fg3a"])
         row["ft_pct"] = pct(s["ftm"], s["fta"])
         tsa = 2 * (s["fga"] + 0.44 * s["fta"])
-        row["ts_pct"] = round(s["pts"] / tsa * 100, 1) if tsa else None
+        row["ts_pct"] = r1(s["pts"] / tsa * 100) if tsa else None
         row["efg_pct"] = pct(s["fgm"] + 0.5 * s["fg3m"], s["fga"])
-        row["totals"] = {c: (round(float(s[c]), 1) if c == "min" else int(s[c]))
+        row["totals"] = {c: (r1(s[c]) if c == "min" else int(s[c]))
                          for c in ["min", "pts", "reb", "ast", "stl", "blk", "tov",
                                    "pf", "plus_minus", "fgm", "fga", "fg3m", "fg3a",
                                    "ftm", "fta"]}
@@ -446,7 +448,7 @@ def player_records(pgs_stage, tg_stage):
             gp=("game_id", "nunique"),
             value=(key, "mean"),
         ).reset_index()
-        rows["value"] = rows["value"].round(1)
+        rows["value"] = rows["value"].round(2 if RATING == "pav" else 1)
         rows = rows[
             rows.apply(
                 lambda r: r["gp"] >= math.ceil(team_gp.get(r["team"], 0) * MIN_GAMES_SHARE),
@@ -676,7 +678,7 @@ def box_scores(pgs):
     count_fields = (
         "pts", "fgm", "fga", "fg2m", "fg2a", "fg3m", "fg3a", "ftm", "fta",
         "oreb", "dreb", "reb", "ast", "tov", "stl", "blk", "pf", "fouls_drawn",
-        "plus_minus",
+        "plus_minus", "penalty_fouls",
     )
     scores = {}
     for row in pgs.itertuples(index=False):
@@ -1061,7 +1063,126 @@ def uaap_display_names(season):
     return names
 
 
+def apply_canonical_uaap_names(season, profiles):
+    """Give every UAAP player profile its verified, season-independent name."""
+    path = os.path.join(DATA_ROOT, "uaap_player_names.json")
+    with open(path, encoding="utf-8") as f:
+        names = json.load(f).get(str(season), {})
+    missing = sorted(player_id for player_id in profiles if player_id not in names)
+    if missing:
+        raise ValueError(
+            f"Season {season}: canonical names missing for {', '.join(missing)}"
+        )
+    for player_id, profile in profiles.items():
+        profile["full_name"] = names[player_id]
+
+
+def apply_canonical_ncaa_names(key, profiles, pgs):
+    """Keep sourced full names separate from stable box-score player IDs."""
+    path = os.path.join(DATA_ROOT, "ncaa_player_names.json")
+    with open(path, encoding="utf-8") as f:
+        names = json.load(f).get(key, {})
+    from ncaa_history import player_history_ids
+    histories = player_history_ids()
+    player_ids = {f"{team}|{player}" for team, player in zip(pgs["team"], pgs["player"])}
+    for player_id in player_ids:
+        entry = names.get(player_id)
+        if not entry:
+            continue
+        profiles.setdefault(player_id, {}).update(
+            full_name=entry["full_name"], full_name_source=entry["source"],
+            history_ids=histories.get((key, player_id), {}))
+
+
 # ---------- build ----------
+
+def ncaa_player_disambiguations(key):
+    """Separate distinct players with identical source initials and surnames."""
+    path = os.path.join(DATA_ROOT, "ncaa_player_disambiguations.json")
+    with open(path, encoding="utf-8") as f:
+        return json.load(f).get(key, {})
+
+
+def ncaa_player_aliases(key):
+    """Reviewed source-name variants, applied before any player aggregation."""
+    path = os.path.join(DATA_ROOT, "ncaa_player_aliases.json")
+    if not os.path.exists(path):
+        return {}
+    with open(path, encoding="utf-8") as f:
+        return json.load(f).get(key, {})
+
+
+def ncaa_candidate_audit(config, pgs):
+    rookies = dict(config.get("rookie_candidates", {}))
+    freshmen = dict(config.get("freshman_candidates", {}))
+    if "rookie_audit_exclusions" not in config:
+        return rookies, freshmen
+
+    def name_key(name):
+        return re.sub(r"[^a-z0-9]", "", unicodedata.normalize("NFKD", name.casefold()))
+
+    def archived_roster(key):
+        path = os.path.join(DATA_ROOT, key, "player_game_stats.csv")
+        roster = pd.read_csv(path, usecols=["team", "player", "jersey", "game_id"])
+        jersey = roster["jersey"].astype(str).str.replace(r"\.0$", "", regex=True)
+        names = (roster["team"] + "|" + roster["player"] + "|" + jersey).map(ncaa_player_disambiguations(key)).astype("string")
+        roster["player"] = names.fillna(roster["player"])
+        aliases = (roster["team"] + "|" + roster["player"]).map(ncaa_player_aliases(key)).astype("string")
+        roster["player"] = aliases.fillna(roster["player"])
+        return roster[["team", "player", "game_id"]].drop_duplicates(["team", "player"])
+
+    prior_seniors = {name_key(name) for key in ("ncaa100m", "ncaa101m")
+                     for name in archived_roster(key)["player"]}
+    junior_roster = archived_roster("ncaa101j")
+    prior_juniors = junior_roster["player"].map(name_key).value_counts().to_dict()
+    exclusions = config["rookie_audit_exclusions"]
+    for team, player in pgs.loc[~pgs["dnp"], ["team", "player"]].drop_duplicates().itertuples(index=False):
+        player_id = f"{team}|{player}"
+        name = name_key(player)
+        if player_id in exclusions or name in prior_seniors:
+            rookies.pop(player_id, None)
+            freshmen.pop(player_id, None)
+            continue
+        if prior_juniors.get(name) == 1:
+            junior = junior_roster[junior_roster["player"].map(name_key).eq(name)].iloc[0]
+            entry = {**freshmen.get(player_id, {}), "evidence": "ncaa_juniors", "confirmed": True,
+                     "basis": "ncaa_juniors", "previous_school": f"{junior['team']} NCAA Season 101 juniors",
+                     "previous_id": f"{junior['team']}|{junior['player']}",
+                     "reason": "Present in Season 101 NCAA juniors and Season 102 seniors, with no earlier NCAA seniors record.",
+                     "source": f"https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id={junior['game_id']}"}
+            freshmen[player_id] = entry
+            rookies[player_id] = {**rookies.get(player_id, {}), **entry}
+        rookies.setdefault(player_id, freshmen.get(player_id, {"evidence": "roster"}))
+
+    # Reviewed high-school recruits need not appear in NCAA juniors. College
+    # transfers from other leagues (including overseas) are rookies only.
+    review_path = os.path.join(DATA, "award_eligibility.json")
+    reviewed = {}
+    if os.path.exists(review_path):
+        with open(review_path, encoding="utf-8") as f:
+            reviewed = json.load(f)
+    active_ids = set(pgs.loc[~pgs["dnp"], "team"] + "|" + pgs.loc[~pgs["dnp"], "player"])
+    for player_id, decision in reviewed.items():
+        if decision.get("freshman") and not decision.get("rookie"):
+            raise ValueError(f"A freshman must also be an NCAA rookie: {player_id}")
+        if player_id not in active_ids:
+            raise ValueError(f"Reviewed eligibility has no senior appearance: {player_id}")
+        if not decision.get("rookie"):
+            rookies.pop(player_id, None)
+            freshmen.pop(player_id, None)
+            continue
+        entry = {**decision, "confirmed": True, "evidence": "documented"}
+        rookies[player_id] = entry
+        if decision.get("freshman"):
+            freshmen[player_id] = entry
+        else:
+            freshmen.pop(player_id, None)
+
+    for player_id, entry in freshmen.items():
+        entry.setdefault("confirmed", not bool(entry.get("evidence")))
+        rookies[player_id] = {**rookies.get(player_id, {}), **entry}
+    return rookies, freshmen
+
 
 def build_season(key):
     global DATA, RATING, SP_ASSIST_STEAL_WEIGHT
@@ -1076,6 +1197,8 @@ def build_season(key):
     if os.path.exists(config_path):
         with open(config_path, encoding="utf-8") as f:
             config = json.load(f)
+    if ncaa:
+        config["player_aliases"] = {**ncaa_player_aliases(key), **config.get("player_aliases", {})}
     roster_path = os.path.join(DATA, "roster.json")
     published_roster = None
     if os.path.exists(roster_path):
@@ -1095,6 +1218,16 @@ def build_season(key):
             raise ValueError(f"Season {season}: expected one played box-score row for {foul}")
         # Reports can confirm a foul already counted in the play-by-play.
         pgs.loc[match, "penalty_fouls"] = pgs.loc[match, "penalty_fouls"].clip(lower=foul["count"])
+    if ncaa:
+        foul_path = os.path.join(DATA_ROOT, "ncaa_penalty_fouls.json")
+        with open(foul_path, encoding="utf-8") as f:
+            foul_data = json.load(f).get(key, {})
+        for foul in foul_data.get("penalties", []):
+            team, player = foul["id"].split("|", 1)
+            match = pgs["game_id"].eq(foul["game_id"]) & pgs["team"].eq(team) & pgs["player"].eq(player) & ~pgs["dnp"]
+            if match.sum() != 1:
+                raise ValueError(f"{key}: expected one played row for cached penalty foul {foul}")
+            pgs.loc[match, "penalty_fouls"] = pgs.loc[match, "penalty_fouls"].clip(lower=foul["count"])
     box_score_archive = bool(archive_source and not pgs.empty)
     missing_box_scores = sorted(set(games["game_id"]) - set(pgs["game_id"])) if not pgs.empty else []
     if box_score_archive:
@@ -1115,6 +1248,8 @@ def build_season(key):
         player_id: f"{player_id.split('|', 1)[0]}|{name}"
         for player_id, name in config.get("player_aliases", {}).items()
     }
+    if ncaa and any(name == "RC Calimag" for name in ncaa_player_disambiguations(key).values()):
+        player_aliases["SBU|R. Calimag"] = "SBU|RC Calimag"
     display_names = uaap_display_names(season) if not ncaa else {}
     display_names = {player_aliases.get(player_id, player_id): name
                      for player_id, name in display_names.items()}
@@ -1141,6 +1276,9 @@ def build_season(key):
             positions = json.load(f)["seasons"].get(str(season), {})
         for player_id, position in positions.items():
             profiles.setdefault(player_id, {})["position"] = position
+        apply_canonical_uaap_names(season, profiles)
+    else:
+        apply_canonical_ncaa_names(key, profiles, pgs)
     leaders_path = os.path.join(DATA, "game_leaders.json")
     game_leaders = {}
     if os.path.exists(leaders_path):
@@ -1260,38 +1398,49 @@ def build_season(key):
             return {"id": None, "team": info.get("team"), "full_name": info.get("full_name") or info.get("player"),
                     "player": info.get("player") or info.get("full_name")}
         out = {"id": p["id"], "player": p["player"], "team": p["team"]}
-        if info.get("full_name"):  # players who aren't on a Season 89 roster
-            profiles.setdefault(p["id"], {}).setdefault("full_name", info["full_name"])
-            out["full_name"] = info["full_name"]
+        canonical_name = profiles.get(p["id"], {}).get("full_name")
+        if info.get("full_name") or canonical_name:
+            # Canonical profile names take priority over season-specific award labels.
+            profiles.setdefault(p["id"], {}).setdefault("full_name", info.get("full_name"))
+            out["full_name"] = canonical_name or info["full_name"]
         if "fsa" in info:
             out["fsa"] = info["fsa"]
         return out
 
-    official = {k: config[k] for k in ("fsa", "fsa_note", "sp_leaders", "sp_leaders_note",
+    official = {k: config[k] for k in ("fsa", "fsa_note", "sp_leaders", "sp_leaders_note", "sp_leaders_source",
                                        "stat_leaders", "stat_leaders_note", "stat_leaders_source", "rating_note",
                                        "archived_player_stats") if k in config}
     for list_name in ("fsa", "sp_leaders", "stat_leaders"):
         for entry in official.get(list_name, []):
+            canonical_name = profiles.get(entry.get("id"), {}).get("full_name")
+            if canonical_name:
+                entry["full_name"] = canonical_name
             if limited:
                 if entry.get("id") and entry["id"] not in profiles:
                     raise ValueError(f"Season {season}: official listing has no profile for {entry['id']}")
                 continue
-            if ncaa or entry.get("id") or not entry.get("full_name"):
+            if entry.get("id") or not entry.get("full_name"):
                 continue
             name = box_name(entry["full_name"], entry["team"])
             if name:
                 entry["id"] = f"{entry['team']}|{name}"
+                canonical_name = profiles.get(entry["id"], {}).get("full_name")
+                if canonical_name:
+                    entry["full_name"] = canonical_name
 
     published_sp = {}
-    if config.get("use_published_regular_season_sp"):
+    if config.get("use_published_regular_season_sp") or ncaa:
         players = stages["season"]["players"]
         players_by_id = {player["id"]: player for player in players}
-        for entry in official["sp_leaders"]:
+        for entry in official.get("sp_leaders", []):
             player = players_by_id[entry["id"]]
+            if ncaa:
+                player["calculated_sp"] = player["sp"]
             published_sp[entry["id"]] = player["sp"] = entry["value"]
             player["published_sp"] = True
             # Reported averages are rounded, but at this precision only one whole-point total fits.
-            player["totals"]["sp"] = round(entry["value"] * player["gp"])
+            if not ncaa:
+                player["totals"]["sp"] = round(entry["value"] * player["gp"])
         ranks = rank_values([p["sp"] for p in players], True, [p["qualified"] for p in players])
         for player, rank in zip(players, ranks):
             player["ranks"]["sp"] = rank
@@ -1304,6 +1453,21 @@ def build_season(key):
             awards[akey] = [resolve(x) for x in entry]
             continue
         awards[akey] = resolve(entry)
+
+    # Limited archive seasons keep their published award objects instead of
+    # resolving them through box scores. Normalize any linked players anyway.
+    def canonicalize_linked_name(entry):
+        if not isinstance(entry, dict):
+            return entry
+        player_id = entry.get("id")
+        canonical_name = profiles.get(player_id, {}).get("full_name") if player_id else None
+        return {**entry, **({"full_name": canonical_name} if canonical_name else {})}
+
+    awards = {
+        award: ([canonicalize_linked_name(item) for item in entry]
+                if isinstance(entry, list) else canonicalize_linked_name(entry))
+        for award, entry in awards.items()
+    }
 
     finals_mvp = awards.get("finals_mvp")
     finals_games = ((bracket or {}).get("finals") or {}).get("games", [])
@@ -1330,8 +1494,10 @@ def build_season(key):
         name = box_name(pick["full_name"], pick["team"])
         if not name:
             print(f"  ! {key}: Player of the Week {pick['full_name']} ({pick['team']}) not found in the box scores")
+        player_id = f"{pick['team']}|{name}" if name else None
         entry = {"week": pick["week"], "dates": pick.get("dates"), "team": pick["team"],
-                 "full_name": pick["full_name"], "id": f"{pick['team']}|{name}" if name else None}
+                 "full_name": profiles.get(player_id, {}).get("full_name", pick["full_name"]),
+                 "id": player_id}
         if name:
             profiles.setdefault(entry["id"], {}).setdefault("full_name", pick["full_name"])
         if name and pick.get("start"):
@@ -1350,6 +1516,7 @@ def build_season(key):
                 print(f"  ! {key}: {pick['full_name']} has no games {pick['start']} to {pick['end']}")
         weekly.append(entry)
 
+    rookie_candidates, freshman_candidates = ncaa_candidate_audit(config, pgs)
     out = {
         "meta": {
             "season": season,
@@ -1365,20 +1532,24 @@ def build_season(key):
                        **({"check": rating_note} if rating_note else {}),
                        **({"published_regular_season": True} if published_sp else {})} if RATING == "sp" else {
                 "key": RATING, "label": "PAV", "name": "Player Average Value", "decimals": 2,
-                "estimated": True, "stats_label": "Stats", "stats_title": "PTS + 2×REB + AST + 2×STL + BLK, per game",
-                "steps": ["<code>PTS + (REB × 2) + AST + (STL × 2) + BLK</code>",
-                          "Subtract <strong>turnovers</strong>",
+                **({"published_regular_season": True} if published_sp else {}),
+                "estimated": False, "stats_label": "Stats", "stats_title": "PTS + 2×REB + 2×AST + 2×STL + 2×BLK, per game",
+                "steps": ["<code>PTS + 2×REB + 2×AST + 2×STL + 2×BLK</code>",
+                          "Subtract <strong>2 × turnovers</strong>",
+                          "Subtract <strong>5 points</strong> for each recorded player technical or flagrant foul",
                           f"Add <strong>{PAV_WIN_BONUS} bonus points</strong> for each team win he played in",
                           "Divide by <strong>games played</strong> (cut to two decimals, like the official PAV)"],
-                "check": ("The NCAA doesn't publish how PAV is calculated, so this is an estimate fitted to the nine published "
-                          "Season 100 PAVs (Liwag 52.38, Daep 51.88, Escamis 41.44 and others). It comes within about 1.4 points "
-                          "of each one. Official PAVs, where published, are listed with the awards.")},
+                "check": ("Calculated from box-score totals, wins and recorded player technical/flagrant fouls. "
+                          "This formula reproduces all five published Season 102 Mythical Five PAVs. "
+                          "Published values take precedence where available. Missing foul records can affect calculated PAVs.")},
             "updated": datetime.now().strftime("%b %d, %Y %I:%M %p"),
             "games_played": len(games),
+            **({"pav_foul_coverage": {"missing_games": foul_data.get("missing_cache", []),
+                                      "missing_play_by_play": foul_data.get("missing_play_by_play", [])}} if ncaa else {}),
             **({"missing_box_scores": missing_box_scores} if missing_box_scores else {}),
             "complete": complete,
             "stages": stage_list,
-            "player_cats": {k: "PAV (estimated)" if k == "sp" and RATING == "pav" else v[0]
+            "player_cats": {k: "PAV" if k == "sp" and RATING == "pav" else v[0]
                             for k, v in PLAYER_CATS.items()},
             "team_cats": {k: {"label": v[0], "higher_better": v[1]} for k, v in TEAM_CATS.items()},
             "rules": {
@@ -1408,18 +1579,21 @@ def build_season(key):
         "awards": awards,
         **({"award_disqualifications": config["award_disqualifications"]} if "award_disqualifications" in config else {}),
         **({"rookie_eligibility": config["rookie_eligibility"]} if "rookie_eligibility" in config else {}),
-        "rookie_candidates": config.get("rookie_candidates", {}),
-        "freshman_candidates": config.get("freshman_candidates", {}),
+        "rookie_candidates": rookie_candidates,
+        "freshman_candidates": freshman_candidates,
         "player_of_the_week": weekly,
         "player_of_the_week_source": config.get("player_of_the_week_source"),
         "box_scores": box_scores(pgs),
         "logs": game_logs(pgs[pgs["stage"] != "extra"], tg, exact_time=box_score_archive),
     }
 
-    if not limited and (not ncaa or season == 102):
+    if not limited:
         out["sp_trends"] = sp_trends(pgs, tg)
         for player_id, value in published_sp.items():
-            out["sp_trends"][player_id][-1].update(average=value, published_sp=True)
+            final_point = out["sp_trends"][player_id][-1]
+            if ncaa:
+                final_point["calculated_average"] = final_point["average"]
+            final_point.update(average=value, published_sp=True)
 
     os.makedirs(SITE_DATA, exist_ok=True)
     path = os.path.join(SITE_DATA, f"{info['folder']}.json")

@@ -1,0 +1,4170 @@
+{
+  "ncaa100j": {
+    "AU|A. Manansala": {
+      "full_name": "Aaron Manansala",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=5"
+    },
+    "AU|A. Mendoza": {
+      "full_name": "Axel Mendoza",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=5"
+    },
+    "AU|C. Dy": {
+      "full_name": "Chris Dy",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=5"
+    },
+    "AU|D. Baluyot": {
+      "full_name": "Denver Baluyot",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=5"
+    },
+    "AU|E. Tagorda": {
+      "full_name": "Ezekiel Tagorda",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=5"
+    },
+    "AU|J. Distrito": {
+      "full_name": "Jax Distrito",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=5"
+    },
+    "AU|J. Ferriols": {
+      "full_name": "Jacob Ferriols",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=17"
+    },
+    "AU|J. Guiral": {
+      "full_name": "John Guiral",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=5"
+    },
+    "AU|J. Ladica": {
+      "full_name": "Johnray Ladica",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=5"
+    },
+    "AU|J. Pascual": {
+      "full_name": "Jeremy Pascual",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=5"
+    },
+    "AU|K. Aurita": {
+      "full_name": "Kint Aurita",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=5"
+    },
+    "AU|L. Austria": {
+      "full_name": "Luis Austria",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=17"
+    },
+    "AU|L. Pillas": {
+      "full_name": "Laurence Pillas",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=5"
+    },
+    "AU|M. Pangilinan": {
+      "full_name": "Martin Pangilinan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=5"
+    },
+    "AU|R. Yusi": {
+      "full_name": "Ray Yusi",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=5"
+    },
+    "AU|S. Franco": {
+      "full_name": "Sean Franco",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=5"
+    },
+    "AU|S. Madridejos": {
+      "full_name": "Shaun Madridejos",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=40"
+    },
+    "AU|S. Vergara": {
+      "full_name": "Shawn Vergara",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=5"
+    },
+    "CSB|A. Podador": {
+      "full_name": "Arle Podador",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=6"
+    },
+    "CSB|B. Hachuela": {
+      "full_name": "Bryan Hachuela",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=24"
+    },
+    "CSB|B. Yutuc": {
+      "full_name": "Brandon Yutuc",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=6"
+    },
+    "CSB|C. Abad": {
+      "full_name": "Christian Abad",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=6"
+    },
+    "CSB|D. Ortega": {
+      "full_name": "Dale Ortega",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=6"
+    },
+    "CSB|G. Gomez": {
+      "full_name": "Gian Gomez",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=6"
+    },
+    "CSB|G. Quines": {
+      "full_name": "Guillian Quines",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=6"
+    },
+    "CSB|I. Tud": {
+      "full_name": "Ivan Tud",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=6"
+    },
+    "CSB|J. Calanasan": {
+      "full_name": "John Calanasan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=36"
+    },
+    "CSB|J. Hizon": {
+      "full_name": "Jacob Hizon",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=14"
+    },
+    "CSB|J. Ison": {
+      "full_name": "James Ison",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=6"
+    },
+    "CSB|J. Peralta": {
+      "full_name": "Janiel Peralta",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=6"
+    },
+    "CSB|J. Torres": {
+      "full_name": "Joaquin Torres",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=10"
+    },
+    "CSB|M. Gonzales": {
+      "full_name": "Michael Gonzales",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=6"
+    },
+    "CSB|M. Osis": {
+      "full_name": "Migz Osis",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=29"
+    },
+    "CSB|R. Sharma": {
+      "full_name": "Ram Sharma",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=6"
+    },
+    "CSJL|A. Alforque": {
+      "full_name": "Arwin Alforque",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=3"
+    },
+    "CSJL|A. Quinones": {
+      "full_name": "Adrian Quinones",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=3"
+    },
+    "CSJL|A. Villanueva": {
+      "full_name": "Alvin Villanueva",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=3"
+    },
+    "CSJL|B. Reyes": {
+      "full_name": "Basti Reyes",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=3"
+    },
+    "CSJL|C. Pico": {
+      "full_name": "Clint Pico",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=34"
+    },
+    "CSJL|D. Padilla": {
+      "full_name": "Daniel Padilla",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=3"
+    },
+    "CSJL|D. Paguio": {
+      "full_name": "Dwyane Paguio",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=21"
+    },
+    "CSJL|D. Quijada": {
+      "full_name": "Daniel Quijada",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=3"
+    },
+    "CSJL|D. Valdeavilla": {
+      "full_name": "Daryl Valdeavilla",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=3"
+    },
+    "CSJL|J. Cargo": {
+      "full_name": "Justin Cargo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=3"
+    },
+    "CSJL|J. Dela Rama": {
+      "full_name": "Jhuniel Dela Rama",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=3"
+    },
+    "CSJL|J. Hugo": {
+      "full_name": "Justine Hugo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=3"
+    },
+    "CSJL|J. Lumague": {
+      "full_name": "Jhello Lumague",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=3"
+    },
+    "CSJL|Q. Magcale": {
+      "full_name": "Qyntrell Magcale",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=3"
+    },
+    "CSJL|R. Danan": {
+      "full_name": "Rei Danan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=3"
+    },
+    "CSJL|S. Silorio": {
+      "full_name": "Syrex Silorio",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=3"
+    },
+    "CSJL|T. Cruz": {
+      "full_name": "Tim Cruz",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=3"
+    },
+    "EAC|A. Bautista": {
+      "full_name": "Aron Bautista",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=7"
+    },
+    "EAC|A. Iraham": {
+      "full_name": "Allan Iraham",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=7"
+    },
+    "EAC|A. Lanceta": {
+      "full_name": "Adrian Lanceta",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=7"
+    },
+    "EAC|A. Taganas": {
+      "full_name": "Allen Taganas",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=7"
+    },
+    "EAC|C. Bonus": {
+      "full_name": "Clint Bonus",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=7"
+    },
+    "EAC|E. Castillo": {
+      "full_name": "EJ Castillo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=13"
+    },
+    "EAC|E. Castillo (#10)": {
+      "full_name": "Eyo Castillo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=13"
+    },
+    "EAC|F. Lumbo": {
+      "full_name": "Franzis Lumbo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=7"
+    },
+    "EAC|G. Luna": {
+      "full_name": "Gedrick Luna",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=7"
+    },
+    "EAC|I. Cuajao": {
+      "full_name": "Ian Cuajao",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=7"
+    },
+    "EAC|K. Coronel": {
+      "full_name": "Kelly Coronel",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=7"
+    },
+    "EAC|L. Canonigo": {
+      "full_name": "Lorenz Canonigo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=7"
+    },
+    "EAC|L. Razo": {
+      "full_name": "Lloyd Razo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=7"
+    },
+    "EAC|M. Jawali": {
+      "full_name": "Mohammad Jawali",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=7"
+    },
+    "EAC|R. Asay": {
+      "full_name": "Richard Asay",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=11"
+    },
+    "EAC|R. Campana": {
+      "full_name": "Rodonnel Campana",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=7"
+    },
+    "EAC|S. Tecson": {
+      "full_name": "Stephen Tecson",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=11"
+    },
+    "EAC|Y. Muammilhalil": {
+      "full_name": "Yzamhier Muammilhalil",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=11"
+    },
+    "JRU|A. Lacusong": {
+      "full_name": "AJ Lacusong",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=5"
+    },
+    "JRU|A. Vocalan": {
+      "full_name": "Andrei Vocalan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=25"
+    },
+    "JRU|C. Satparam": {
+      "full_name": "CJ Satparam",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=5"
+    },
+    "JRU|D. Ong": {
+      "full_name": "Denzel Ong",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=15"
+    },
+    "JRU|D. Pinzon": {
+      "full_name": "Denzel Pinzon",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=5"
+    },
+    "JRU|G. Quilban": {
+      "full_name": "Gene Quilban",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=5"
+    },
+    "JRU|G. Tolworthy": {
+      "full_name": "Gabriel Tolworthy",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=5"
+    },
+    "JRU|J. Almario": {
+      "full_name": "James Almario",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=5"
+    },
+    "JRU|J. Armendez": {
+      "full_name": "Jairus Armendez",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=25"
+    },
+    "JRU|J. Castillo": {
+      "full_name": "Jayson Castillo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=5"
+    },
+    "JRU|J. Correa": {
+      "full_name": "John Correa",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=5"
+    },
+    "JRU|K. Taparan": {
+      "full_name": "Khellian Taparan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=5"
+    },
+    "JRU|L. Callueng": {
+      "full_name": "Lexi Callueng",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=5"
+    },
+    "JRU|L. Marin": {
+      "full_name": "Lee Marin",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=5"
+    },
+    "JRU|M. To": {
+      "full_name": "Marcus To",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=5"
+    },
+    "JRU|N. Abequibel": {
+      "full_name": "Neil Abequibel",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=5"
+    },
+    "JRU|N. Ferrer": {
+      "full_name": "Nino Ferrer",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=5"
+    },
+    "LPU|C. Conde": {
+      "full_name": "Clint Conde",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=3"
+    },
+    "LPU|C. Dag-um": {
+      "full_name": "Cleafford Dag-um",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=3"
+    },
+    "LPU|D. Altamirano": {
+      "full_name": "Daniel Altamirano",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=32"
+    },
+    "LPU|D. Melchor": {
+      "full_name": "Dave Melchor",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=3"
+    },
+    "LPU|F. Omelio": {
+      "full_name": "Florence Omelio",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=13"
+    },
+    "LPU|G. Julio": {
+      "full_name": "Gemel Julio",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=3"
+    },
+    "LPU|J. Abrantes": {
+      "full_name": "Jericho Abrantes",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=3"
+    },
+    "LPU|J. Lontok": {
+      "full_name": "Jairus Lontok",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=3"
+    },
+    "LPU|J. Nolado": {
+      "full_name": "James Nolado",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=13"
+    },
+    "LPU|J. Poli": {
+      "full_name": "Joss Poli",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=3"
+    },
+    "LPU|J. Yonzon": {
+      "full_name": "Jesus Yonzon",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=46"
+    },
+    "LPU|L. Pelayo": {
+      "full_name": "Lamarcus Pelayo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=3"
+    },
+    "LPU|L. Pena": {
+      "full_name": "Lucas Pena",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=3"
+    },
+    "LPU|P. Enguio": {
+      "full_name": "Paul Enguio",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=3"
+    },
+    "LPU|R. Araneta": {
+      "full_name": "Romnick Araneta",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=19"
+    },
+    "LPU|S. Creus": {
+      "full_name": "Steven Creus",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=3"
+    },
+    "LPU|S. Mercado": {
+      "full_name": "Simon Mercado",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=8"
+    },
+    "LPU|Z. Panerio": {
+      "full_name": "Zyren Panerio",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=3"
+    },
+    "MU|A. Laurenaria": {
+      "full_name": "Allan Laurenaria",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=4"
+    },
+    "MU|A. Tolentino": {
+      "full_name": "Aiden Tolentino",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=4"
+    },
+    "MU|B. Catapang": {
+      "full_name": "Benedict Catapang",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=4"
+    },
+    "MU|B. Loriaga": {
+      "full_name": "Ben Loriaga",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=4"
+    },
+    "MU|C. Rodriguez": {
+      "full_name": "Carl Rodriguez",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=4"
+    },
+    "MU|D. Miranda": {
+      "full_name": "Dwyne Miranda",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=4"
+    },
+    "MU|F. Reyes": {
+      "full_name": "Froilan Reyes",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=4"
+    },
+    "MU|J. Bernabe": {
+      "full_name": "Joseph Bernabe",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=4"
+    },
+    "MU|J. Coronel": {
+      "full_name": "Joaquin Coronel",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=9"
+    },
+    "MU|J. Tagocon": {
+      "full_name": "John Tagocon",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=9"
+    },
+    "MU|L. Gragasin": {
+      "full_name": "Lance Gragasin",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=4"
+    },
+    "MU|N. Banal": {
+      "full_name": "Noah Banal",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=4"
+    },
+    "MU|R. Del Poso": {
+      "full_name": "Ruzzel Del Poso",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=4"
+    },
+    "MU|S. Bagro": {
+      "full_name": "Stephen Bagro",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=4"
+    },
+    "MU|S. Dimafelix": {
+      "full_name": "Sean Dimafelix",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=9"
+    },
+    "MU|S. Salvador": {
+      "full_name": "Sean Salvador",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=4"
+    },
+    "MU|Y. Duque": {
+      "full_name": "Yuri Duque",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=4"
+    },
+    "SBU|A. Lago": {
+      "full_name": "Ashton Lago",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=33"
+    },
+    "SBU|A. Ugaddan": {
+      "full_name": "Andrei Ugaddan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=7"
+    },
+    "SBU|A. Winters": {
+      "full_name": "Almarlon Winters",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=7"
+    },
+    "SBU|B. Agbayani": {
+      "full_name": "Benedict Agbayani",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=24"
+    },
+    "SBU|B. Reroma": {
+      "full_name": "Benedict Reroma",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=7"
+    },
+    "SBU|B. Tauber": {
+      "full_name": "Benedict Tauber",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=16"
+    },
+    "SBU|B. Villanueva": {
+      "full_name": "Basti Villanueva",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=39"
+    },
+    "SBU|C. Garcia": {
+      "full_name": "Carlos Garcia",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=7"
+    },
+    "SBU|C. Jomalesa": {
+      "full_name": "Christian Jomalesa",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=7"
+    },
+    "SBU|E. Feliciano": {
+      "full_name": "Enrico Feliciano",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=7"
+    },
+    "SBU|F. Dollente": {
+      "full_name": "Francis Dollente",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=7"
+    },
+    "SBU|J. San Juan": {
+      "full_name": "Juris San Juan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=7"
+    },
+    "SBU|J. Wagan": {
+      "full_name": "Joaquin Wagan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=7"
+    },
+    "SBU|L. Batongbakal": {
+      "full_name": "Laurence Batongbakal",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=7"
+    },
+    "SBU|M. Vailoces": {
+      "full_name": "MJ Vailoces",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=7"
+    },
+    "SBU|R. Medroso": {
+      "full_name": "Randaile Medroso",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=7"
+    },
+    "SBU|V. Mondigo": {
+      "full_name": "Vincent Mondigo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=7"
+    },
+    "SBU|Z. Sahali": {
+      "full_name": "Zubayr Sahali",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=18"
+    },
+    "SSCR|A. Hadji Casan": {
+      "full_name": "Alinor Hadji Casan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=12"
+    },
+    "SSCR|A. Rosales": {
+      "full_name": "Axel Rosales",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=6"
+    },
+    "SSCR|B. Jimenez": {
+      "full_name": "Benedick Jimenez",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=6"
+    },
+    "SSCR|B. Marasigan": {
+      "full_name": "Bienne Marasigan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=6"
+    },
+    "SSCR|C. Rodriguez": {
+      "full_name": "Chauncey Rodriguez",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=6"
+    },
+    "SSCR|C. Ynot": {
+      "full_name": "Carlo Ynot",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=6"
+    },
+    "SSCR|F. Candare": {
+      "full_name": "Flaviano Candare",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=17"
+    },
+    "SSCR|H. Herrera": {
+      "full_name": "Harry Herrera",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=6"
+    },
+    "SSCR|J. Agojo": {
+      "full_name": "John Agojo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=38"
+    },
+    "SSCR|J. Apostol": {
+      "full_name": "Jozef Sigfrid Apostol",
+      "source": "https://en.wikipedia.org/wiki/UE_Red_Warriors_basketball#Current_roster"
+    },
+    "SSCR|J. Bautista": {
+      "full_name": "Jhon Bautista",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=12"
+    },
+    "SSCR|J. Melano": {
+      "full_name": "Jhon Melano",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=6"
+    },
+    "SSCR|J. Velasquez": {
+      "full_name": "Justin Velasquez",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=12"
+    },
+    "SSCR|K. Bonus": {
+      "full_name": "Kit Bonus",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=6"
+    },
+    "SSCR|L. Victoria": {
+      "full_name": "Lordy Victoria",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=12"
+    },
+    "SSCR|M. Gunting": {
+      "full_name": "Muhammad Gunting",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=6"
+    },
+    "SSCR|M. Santos": {
+      "full_name": "Marc Santos",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=12"
+    },
+    "SSCR|S. Penaverde": {
+      "full_name": "Sanlea Penaverde",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=6"
+    },
+    "UPHSD|A. Borja": {
+      "full_name": "Aries Borja",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=4"
+    },
+    "UPHSD|D. Dela Cruz": {
+      "full_name": "Dan Dela Cruz",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=35"
+    },
+    "UPHSD|D. Rosales": {
+      "full_name": "Dan Rosales",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=4"
+    },
+    "UPHSD|E. Zamoras": {
+      "full_name": "Ezekiel Zamoras",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=27"
+    },
+    "UPHSD|I. Callangan": {
+      "full_name": "Icee Callangan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=4"
+    },
+    "UPHSD|J. Corpuz": {
+      "full_name": "Jim Corpuz",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=4"
+    },
+    "UPHSD|J. Cristino": {
+      "full_name": "Jericho Cristino",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=4"
+    },
+    "UPHSD|J. Pagulayan": {
+      "full_name": "Jan Pagulayan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=4"
+    },
+    "UPHSD|J. Roluna": {
+      "full_name": "Jan Roluna",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=4"
+    },
+    "UPHSD|K. Patalinghug": {
+      "full_name": "Kurt Patalinghug",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=38"
+    },
+    "UPHSD|K. Velasquez": {
+      "full_name": "Kurt Velasquez",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=4"
+    },
+    "UPHSD|K. Zanoria": {
+      "full_name": "Keanne Zanoria",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=10"
+    },
+    "UPHSD|L. Daep": {
+      "full_name": "Lebron Daep",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=4"
+    },
+    "UPHSD|L. Nitura": {
+      "full_name": "Lance Nitura",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=4"
+    },
+    "UPHSD|R. Baldoria": {
+      "full_name": "Rian Baldoria",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=4"
+    },
+    "UPHSD|R. Llupar": {
+      "full_name": "Ryan Llupar",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=27"
+    },
+    "UPHSD|T. Tabbuan": {
+      "full_name": "TJ Tabbuan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-100-juniors?game_id=4"
+    }
+  },
+  "ncaa100m": {
+    "AU|A. Acop": {
+      "full_name": "Andrei Acop",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "AU|A. De Leon": {
+      "full_name": "Andrei de Leon",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "AU|B. Rosalin": {
+      "full_name": "Bryan Rosalin",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "AU|C. Hernal": {
+      "full_name": "Joseph Hernal",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "AU|E. Geronimo": {
+      "full_name": "Ernest Geronimo",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "AU|G. Borromeo": {
+      "full_name": "Anthony Borromeo",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "AU|J. Camay": {
+      "full_name": "Yuan Camay",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "AU|J. Dela Cruz": {
+      "full_name": "Joshua dela Cruz",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "AU|J. Espiritu": {
+      "full_name": "Joseph Espiritu",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "AU|J. Libang": {
+      "full_name": "Charles Libang",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "AU|K. Flores": {
+      "full_name": "Karl Flores",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "AU|L. Capulong": {
+      "full_name": "JL Capulong",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "AU|M. Vinoya": {
+      "full_name": "Maverick Vinoya",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "AU|R. Abiera": {
+      "full_name": "Renzo Abiera",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "AU|T. Ongotan": {
+      "full_name": "T-Mc Ongotan",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "AU|T. Valencia": {
+      "full_name": "Sebastian Valencia",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "AU|W. Miller": {
+      "full_name": "Will Miller",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "AU|X. Estacio": {
+      "full_name": "Xander Estacio",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSB|A. Liwag": {
+      "full_name": "Allen Liwag",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSB|A. Turco": {
+      "full_name": "Paul Turco",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSB|E. Serrano": {
+      "full_name": "Edson Serrano",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSB|G. Carillo": {
+      "full_name": "Gene Carillo",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSB|G. Cometa": {
+      "full_name": "Gab Cometa",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSB|I. Galas": {
+      "full_name": "Irele Galas",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSB|I. Torres": {
+      "full_name": "Ian Torres",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSB|J. Ancheta": {
+      "full_name": "Jhommel Ancheta",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSB|J. Arciaga": {
+      "full_name": "Jesseray Arciaga",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSB|J. Cajucom": {
+      "full_name": "Joseph Cajucom",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSB|J. Eusebio": {
+      "full_name": "Anton Eusebio",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSB|J. Morales": {
+      "full_name": "John Morales",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSB|J. Sanchez": {
+      "full_name": "Justine Sanchez",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSB|M. Oli": {
+      "full_name": "Matthew Oli",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSB|M. Sangco": {
+      "full_name": "Mark Sangco",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSB|R. Ondoa": {
+      "full_name": "Roger Ondoa",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSB|W. Ynot": {
+      "full_name": "Winston Ynot",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSB|Z. Jarque": {
+      "full_name": "Zenric Jarque",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSJL|C. Delfino": {
+      "full_name": "CJ Delfino",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSJL|C. Dimaano": {
+      "full_name": "Charles Dimaano",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSJL|E. Galoy": {
+      "full_name": "Edzel Galoy",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSJL|J. Baliling": {
+      "full_name": "Jovel Baliling",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSJL|J. Estrada": {
+      "full_name": "Jimboy Estrada",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSJL|J. Jumao-os": {
+      "full_name": "James Jumao-as",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSJL|J. Miller": {
+      "full_name": "Jace Miller",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSJL|J. Nunag": {
+      "full_name": "Joseph Nunag",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSJL|J. Pradella": {
+      "full_name": "James Pradella",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSJL|K. Monje": {
+      "full_name": "Kobe Monje",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSJL|K. Santos": {
+      "full_name": "Kevin Santos",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSJL|K. Tagotongan": {
+      "full_name": "Klein Tagotongan",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSJL|M. Sarza": {
+      "full_name": "Mark Sarza",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSJL|N. Montecillo": {
+      "full_name": "Nathaniel Montecillo",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSJL|P. Javillonar": {
+      "full_name": "Paolo Javillonar",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSJL|R. Go": {
+      "full_name": "Rafael Go",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "CSJL|V. Cuajao": {
+      "full_name": "Vince Cuajao",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "EAC|A. Doromal": {
+      "full_name": "Axel Doromal",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "EAC|B. Angeles": {
+      "full_name": "Brianne Angeles",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "EAC|D. Ednilag": {
+      "full_name": "Dave Ednilag",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "EAC|E. Umpad": {
+      "full_name": "Erlan Umpad",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "EAC|G. Loristo": {
+      "full_name": "Gelo Loristo",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "EAC|G. Quinal": {
+      "full_name": "Nico Quinal",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "EAC|H. Pagsanjan": {
+      "full_name": "Harvey Pagsanjan",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "EAC|J. Bacud": {
+      "full_name": "Jethro Bacud",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "EAC|J. Devera": {
+      "full_name": "Joshua Devara",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "EAC|J. Luciano": {
+      "full_name": "JC Luciano",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "EAC|J. Manacho": {
+      "full_name": "Jherald Manacho",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "EAC|K. Gurtiza": {
+      "full_name": "King Gurtiza",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "EAC|K. Jacob": {
+      "full_name": "Mac Chester Jacob",
+      "source": "https://qa.philstar.com/sports/2024/05/24/2357582/stags-trample-altas-lead-ncaa-3x3-pool-b"
+    },
+    "EAC|N. Lucero": {
+      "full_name": "Aldeo Lucero",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "EAC|N. Ochavo": {
+      "full_name": "Kyle Ochavo",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "EAC|P. Bagay": {
+      "full_name": "Jude Bagay",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "EAC|R. Postanes": {
+      "full_name": "Rico Postanes",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "EAC|W. Oftana": {
+      "full_name": "Wilmar Oftana",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "JRU|C. Ferrer": {
+      "full_name": "Cyrus Ferrer",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "JRU|D. Garcia": {
+      "full_name": "Darrel Garcia",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "JRU|I. Panapanaan": {
+      "full_name": "Ivan Panapanaan",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "JRU|J. Guiab": {
+      "full_name": "Joshua Guiab",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "JRU|J. Lozano": {
+      "full_name": "Justin Lozano",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "JRU|J. Medina": {
+      "full_name": "Jonathan Medina",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "JRU|J. Pangilinan": {
+      "full_name": "Joseph Pangilinan",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "JRU|K. De Jesus": {
+      "full_name": "Karl de Jesus",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "JRU|L. Benitez": {
+      "full_name": "Lance Benitez",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "JRU|M. Barrera": {
+      "full_name": "Mart Barrera",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "JRU|M. De Leon": {
+      "full_name": "Marj de Leon",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "JRU|M. Raymundo": {
+      "full_name": "Marvin Raymundo",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "JRU|P. Ramos": {
+      "full_name": "Patrick Ramos",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "JRU|R. Bernardo": {
+      "full_name": "Renz Bernardo",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "JRU|R. Samontanes": {
+      "full_name": "Ralph Samontanes",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "JRU|S. Argente": {
+      "full_name": "Shawn Argente",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "JRU|S. Mosqueda": {
+      "full_name": "Sidney Mosqueda",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "JRU|V. Sarmiento": {
+      "full_name": "Vince Sarmiento",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "LPU|D. Culanay": {
+      "full_name": "JD Culanay",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "LPU|D. Paulo": {
+      "full_name": "Dave Paulo",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "LPU|G. Aviles": {
+      "full_name": "Genesis Aviles",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "LPU|G. Montano": {
+      "full_name": "Gyle Montano",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "LPU|J. Barba": {
+      "full_name": "John Barba",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "LPU|J. Bravo": {
+      "full_name": "JM Bravo",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "LPU|J. Daileg": {
+      "full_name": "Jonathan Daileg",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "LPU|J. Panelo": {
+      "full_name": "JD Panelo",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "LPU|K. Caduyac": {
+      "full_name": "Khen Caduyac",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "LPU|L. Pallingayan": {
+      "full_name": "Lyon Pallingayan",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "LPU|M. Guadana": {
+      "full_name": "Mclaude Guadana",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "LPU|M. Versoza": {
+      "full_name": "Michael Versoza",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "LPU|N. Moralejo": {
+      "full_name": "Neil Moralejo",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "LPU|O. Gordon": {
+      "full_name": "Omar Gordon",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "LPU|R. Colian": {
+      "full_name": "Ronald Colian Jr.",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "LPU|R. Villegas": {
+      "full_name": "Renz Villegas",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "LPU|S. Penafiel": {
+      "full_name": "Simon Penafiel",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "LPU|V. Cunanan": {
+      "full_name": "Greg Cunanan",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "MU|A. Fermin": {
+      "full_name": "Aaron Fermin",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "MU|A. Pantaleon": {
+      "full_name": "Arjay Pantaleon",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "MU|B. Reyno": {
+      "full_name": "Brix Reyno",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "MU|C. Escamis": {
+      "full_name": "Clint Escamis",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "MU|C. Hubilla": {
+      "full_name": "Chris Hubilla",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "MU|E. Ryan": {
+      "full_name": "Edward Ryan III",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "MU|J. Bancale": {
+      "full_name": "Jeco Bancale",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "MU|J. Garcia": {
+      "full_name": "Joaquin Garcia",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "MU|J. Jabonete": {
+      "full_name": "John Jabonete",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "MU|J. Recto": {
+      "full_name": "JC Recto",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "MU|L. Mangubat": {
+      "full_name": "Lawrence Mangubat",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "MU|M. Cuenco": {
+      "full_name": "Marc Cyrus Cuenco",
+      "source": "https://peoplestaliba.com/mapua-tinanghal-na-aubc-champion/"
+    },
+    "MU|M. Igliane": {
+      "full_name": "Marc Igliane",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "MU|N. Agemenyi": {
+      "full_name": "Noel Agemenyi",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "MU|S. Abdulla": {
+      "full_name": "Sherfrazkhan Abdulla",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "MU|Y. Concepcion": {
+      "full_name": "Yam Concepcion",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SBU|A. Sollano": {
+      "full_name": "Adrian Sollano",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SBU|B. Lina": {
+      "full_name": "John Bismarck Lina",
+      "source": "https://basketball.realgm.com/player/John-Bismarck-Lina/Summary/151475"
+    },
+    "SBU|B. Sajonia": {
+      "full_name": "Bryan Sajonia",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SBU|D. Celzo": {
+      "full_name": "Joe Celzo",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SBU|E. Tagle": {
+      "full_name": "Emmanuel Tagle",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SBU|I. Culdora": {
+      "full_name": "Ismael Culdora",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SBU|J. Bonzalida": {
+      "full_name": "JC Bonzalida",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SBU|J. Payosing": {
+      "full_name": "James Payosing",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SBU|J. Puno": {
+      "full_name": "Jomel Puno",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SBU|J. Royo": {
+      "full_name": "AJ Royo",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SBU|J. Tagala": {
+      "full_name": "Joshua Tagala",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SBU|M. Songcuya": {
+      "full_name": "Menard Songcuya",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SBU|N. Gonzales": {
+      "full_name": "Nygel Gonzales",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SBU|P. Estacio": {
+      "full_name": "Penny Estacio",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SBU|RC Calimag": {
+      "full_name": "Recaredo Christian Calimag",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=15"
+    },
+    "SBU|Richi Calimag": {
+      "full_name": "Recaredo Calimag Jr.",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=73"
+    },
+    "SBU|Y. Andrada": {
+      "full_name": "Yukien Andrada",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SBU|Z. Jalbuena": {
+      "full_name": "Zane Jalbuena",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SSCR|A. Aguilar": {
+      "full_name": "Nikko Aguilar",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SSCR|C. Cruz": {
+      "full_name": "Clarence Cruz",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SSCR|F. Chuidian": {
+      "full_name": "Franz Chuidian",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SSCR|H. Ricio": {
+      "full_name": "Christian Ricio",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SSCR|J. Lintol": {
+      "full_name": "Jelo Lintol",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SSCR|J. Maliwat": {
+      "full_name": "James Maliwat",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SSCR|J. Pascual": {
+      "full_name": "Migs Pascual",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SSCR|K. Barroga": {
+      "full_name": "Khit Barroga",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SSCR|K. Ramilo": {
+      "full_name": "Kyle Ramilo",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SSCR|L. Gabat": {
+      "full_name": "Reggz Gabat",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SSCR|L. Velasco": {
+      "full_name": "Leonardo Velasco",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SSCR|R. Are": {
+      "full_name": "Rafael Are",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SSCR|R. Escobido": {
+      "full_name": "Raymart Escobido",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SSCR|R. Gabat": {
+      "full_name": "Ralph Gabat",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SSCR|T. Felebrico": {
+      "full_name": "Tristan Felebrico",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "SSCR|V. Suico": {
+      "full_name": "Vince Suico",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "UPHSD|A. Gelsano": {
+      "full_name": "Angelo Gelsano",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "UPHSD|A. Javier": {
+      "full_name": "Axlrose Javier",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "UPHSD|B. Manuel": {
+      "full_name": "Bryan Manuel",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "UPHSD|C. Pagaran": {
+      "full_name": "Christian Pagaran",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "UPHSD|E. Pizarro": {
+      "full_name": "Emmanuel Pizarro",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "UPHSD|H. Montemayor": {
+      "full_name": "Henry Montemayor",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "UPHSD|J. Abis": {
+      "full_name": "John Abis",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "UPHSD|J. Boral": {
+      "full_name": "JP Boral",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "UPHSD|J. Manuel": {
+      "full_name": "Axl Jon Manuel",
+      "source": "https://qa.philstar.com/sports/2024/08/30/2381552/altas-raring-pull-surprises"
+    },
+    "UPHSD|J. Nunez": {
+      "full_name": "Jearico Nunez",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "UPHSD|J. Thompson": {
+      "full_name": "Justin Thompson",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "UPHSD|M. Gojo Cruz": {
+      "full_name": "Mark Gojo Cruz",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "UPHSD|N. Sevilla": {
+      "full_name": "Nathaniel Sevilla",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "UPHSD|R. Cauguiran": {
+      "full_name": "Ralph Cauguiran",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "UPHSD|R. Danag": {
+      "full_name": "Ruvic Danag",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "UPHSD|R. Movida": {
+      "full_name": "Richard Movida",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "UPHSD|S. Orgo": {
+      "full_name": "Shawn Orgo",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    }
+  },
+  "ncaa101j": {
+    "AU|A. Guance": {
+      "full_name": "Aldanne Guance",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=5"
+    },
+    "AU|A. Manansala": {
+      "full_name": "Aaron Manansala",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=5"
+    },
+    "AU|A. Mendoza": {
+      "full_name": "Axel Mendoza",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=5"
+    },
+    "AU|C. Dy": {
+      "full_name": "Chris Dy",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=5"
+    },
+    "AU|E. Guiral": {
+      "full_name": "Enrico Guiral",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=5"
+    },
+    "AU|I. Asay": {
+      "full_name": "Ian Asay",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=5"
+    },
+    "AU|J. Baluyot": {
+      "full_name": "John Baluyot",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=9"
+    },
+    "AU|J. Pascual": {
+      "full_name": "Jeremy Pascual",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=5"
+    },
+    "AU|J. Sapo": {
+      "full_name": "Jermaine Sapo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=5"
+    },
+    "AU|K. Aurita": {
+      "full_name": "Kint Aurita",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=5"
+    },
+    "AU|L. Pillas": {
+      "full_name": "Laurence Pillas",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=5"
+    },
+    "AU|M. Integro": {
+      "full_name": "Matt Integro",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=19"
+    },
+    "AU|M. Pangilinan": {
+      "full_name": "Martin Pangilinan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=5"
+    },
+    "AU|R. Ladica": {
+      "full_name": "Ray Ladica",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=5"
+    },
+    "AU|S. Franco": {
+      "full_name": "Sean Franco",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=5"
+    },
+    "AU|S. Vergara": {
+      "full_name": "Shawn Vergara",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=5"
+    },
+    "AU|Y. Tagorda": {
+      "full_name": "Yan Tagorda",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=5"
+    },
+    "CSB|A. Bautista": {
+      "full_name": "Andre Bautista",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=2"
+    },
+    "CSB|A. Gacrama": {
+      "full_name": "Allexi Gacrama",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=2"
+    },
+    "CSB|A. Villavicencio": {
+      "full_name": "Alfonso Villavicencio",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=40"
+    },
+    "CSB|B. Yutuc": {
+      "full_name": "Brandon Yutuc",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=2"
+    },
+    "CSB|C. Jugo": {
+      "full_name": "Camillo Jugo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=2"
+    },
+    "CSB|D. Paras": {
+      "full_name": "Dean Paras",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=40"
+    },
+    "CSB|D. Tuason": {
+      "full_name": "Dominic Tuason",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=2"
+    },
+    "CSB|J. Calanasan": {
+      "full_name": "John Calanasan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=2"
+    },
+    "CSB|J. Calo-oy": {
+      "full_name": "Josef Calo-oy",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=2"
+    },
+    "CSB|J. Hizon": {
+      "full_name": "Jaime Hizon",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=2"
+    },
+    "CSB|J. Teodoro": {
+      "full_name": "Jaime Teodoro",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=2"
+    },
+    "CSB|M. Arsic": {
+      "full_name": "Mirkuel Arsic",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=17"
+    },
+    "CSB|P. Pasinos": {
+      "full_name": "Patrick Pasinos",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=2"
+    },
+    "CSB|Z. Santos": {
+      "full_name": "Zyle Santos",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=17"
+    },
+    "CSB|Z. Victorioso": {
+      "full_name": "Zedrick Victorioso",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=12"
+    },
+    "CSJL|A. Villanueva": {
+      "full_name": "Alvin Villanueva",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=4"
+    },
+    "CSJL|D. Lumague": {
+      "full_name": "Dhale Lumague",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=4"
+    },
+    "CSJL|D. Valdeavilla": {
+      "full_name": "Don Valdeavilla",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=4"
+    },
+    "CSJL|E. Dahino": {
+      "full_name": "Earl Dahino",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=4"
+    },
+    "CSJL|H. Macadangdang": {
+      "full_name": "Harvey Macadangdang",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=4"
+    },
+    "CSJL|I. Chua": {
+      "full_name": "Isiah Chua",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=4"
+    },
+    "CSJL|J. Cargo": {
+      "full_name": "Justin Cargo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=4"
+    },
+    "CSJL|J. Timbol": {
+      "full_name": "Joshua Timbol",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=4"
+    },
+    "CSJL|K. Barrieta": {
+      "full_name": "Kyle Barrieta",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=4"
+    },
+    "CSJL|K. Gabinete": {
+      "full_name": "Kurt Gabinete",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=26"
+    },
+    "CSJL|L. Gelin": {
+      "full_name": "Lesly Gelin",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=4"
+    },
+    "CSJL|M. Mesina": {
+      "full_name": "Marvic Mesina",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=22"
+    },
+    "CSJL|M. Pascual": {
+      "full_name": "Mico Pascual",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=4"
+    },
+    "CSJL|N. Cabañero": {
+      "full_name": "Nickson Cabañero",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=4"
+    },
+    "CSJL|N. Egea": {
+      "full_name": "Nathan Egea",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=4"
+    },
+    "CSJL|N. Garcia": {
+      "full_name": "Neil Garcia",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=41"
+    },
+    "CSJL|R. Someros": {
+      "full_name": "Richmund Someros",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=48"
+    },
+    "CSJL|T. Pascual": {
+      "full_name": "Travis Pascual",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=4"
+    },
+    "EAC|A. Cesar": {
+      "full_name": "Alexander Cesar",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=6"
+    },
+    "EAC|C. Bonus": {
+      "full_name": "Clint Bonus",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=6"
+    },
+    "EAC|D. Evangelista": {
+      "full_name": "Dwayne Evangelista",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=27"
+    },
+    "EAC|E. Carniyan": {
+      "full_name": "Ethan Carniyan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=6"
+    },
+    "EAC|E. Castillo": {
+      "full_name": "Eyo Castillo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=10"
+    },
+    "EAC|J. Castro": {
+      "full_name": "James Castro",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=6"
+    },
+    "EAC|J. Dela Cruz": {
+      "full_name": "John Dela Cruz",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=6"
+    },
+    "EAC|J. Domingo": {
+      "full_name": "Johari Domingo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=6"
+    },
+    "EAC|J. Lucero": {
+      "full_name": "Jun Marie Lucero",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=6"
+    },
+    "EAC|K. Auditor": {
+      "full_name": "Kent Auditor",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=6"
+    },
+    "EAC|K. Coronel": {
+      "full_name": "Kelly Coronel",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=6"
+    },
+    "EAC|K. Francisco": {
+      "full_name": "Kyle Francisco",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=10"
+    },
+    "EAC|M. Jawali": {
+      "full_name": "Mohammad Jawali",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=6"
+    },
+    "EAC|N. Lanceta": {
+      "full_name": "Noel Lanceta",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=6"
+    },
+    "EAC|P. Bercasio": {
+      "full_name": "Peter Bercasio",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=10"
+    },
+    "EAC|P. Taganas": {
+      "full_name": "Prince Taganas",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=6"
+    },
+    "EAC|T. Allam": {
+      "full_name": "Tristan Allam",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=6"
+    },
+    "EAC|X. Macahipay": {
+      "full_name": "Xyriel Macahipay",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=20"
+    },
+    "JRU|A. Lumaking": {
+      "full_name": "Andrei Lumaking",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=10"
+    },
+    "JRU|A. Ruedas": {
+      "full_name": "Aethan Ruedas",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=4"
+    },
+    "JRU|C. Caspe": {
+      "full_name": "Charles Caspe",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=4"
+    },
+    "JRU|C. Satparam": {
+      "full_name": "CJ Satparam",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=4"
+    },
+    "JRU|D. Ong": {
+      "full_name": "Denzel Ong",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=4"
+    },
+    "JRU|D. Usop": {
+      "full_name": "Datu Usop",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=17"
+    },
+    "JRU|H. Adajar": {
+      "full_name": "Herbert Adajar",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=30"
+    },
+    "JRU|J. Laxamana": {
+      "full_name": "Justine Laxamana",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=4"
+    },
+    "JRU|J. Palles": {
+      "full_name": "Jasper Palles",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=4"
+    },
+    "JRU|J. Roales": {
+      "full_name": "JC Roales",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=4"
+    },
+    "JRU|K. Taparan": {
+      "full_name": "Khellian Taparan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=4"
+    },
+    "JRU|L. Callueng": {
+      "full_name": "Lexi Callueng",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=4"
+    },
+    "JRU|M. Estocapio": {
+      "full_name": "MJ Estocapio",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=4"
+    },
+    "JRU|M. Tailan": {
+      "full_name": "Melvin Tailan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=4"
+    },
+    "JRU|P. Loque": {
+      "full_name": "Persist Loque",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=4"
+    },
+    "JRU|P. Mallorca": {
+      "full_name": "Prince Mallorca",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=4"
+    },
+    "JRU|R. Quilban": {
+      "full_name": "Rhoko Quilban",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=55"
+    },
+    "JRU|R. Quinday": {
+      "full_name": "Rayver Quinday",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=64"
+    },
+    "LPU|A. Peña": {
+      "full_name": "Aidan Peña",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=1"
+    },
+    "LPU|C. Olaes": {
+      "full_name": "Chazmyr Olaes",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=30"
+    },
+    "LPU|D. Altamirano": {
+      "full_name": "Daniel Altamirano",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=7"
+    },
+    "LPU|F. Omelio": {
+      "full_name": "Florence Omelio",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=7"
+    },
+    "LPU|H. Fabian": {
+      "full_name": "Hurst Fabian",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=7"
+    },
+    "LPU|H. Turno": {
+      "full_name": "Harvey Turno",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=1"
+    },
+    "LPU|J. Abrantes": {
+      "full_name": "Jericho Abrantes",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=1"
+    },
+    "LPU|J. Nodalo": {
+      "full_name": "James Nodalo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=1"
+    },
+    "LPU|J. Yonzon": {
+      "full_name": "Jesus II Yonzon",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=1"
+    },
+    "LPU|K. Bo": {
+      "full_name": "Ken Bo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=1"
+    },
+    "LPU|K. Panerio": {
+      "full_name": "Khian Panerio",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=1"
+    },
+    "LPU|L. Pelayo": {
+      "full_name": "Lamarcus Pelayo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=1"
+    },
+    "LPU|R. Araneta": {
+      "full_name": "Romnick Araneta",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=1"
+    },
+    "LPU|S. Creus": {
+      "full_name": "Steven Creus",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=1"
+    },
+    "LPU|S. Mercado": {
+      "full_name": "Simon Mercado",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=1"
+    },
+    "MU|A. Docto III": {
+      "full_name": "Anacito Docto III",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=1"
+    },
+    "MU|A. Scott": {
+      "full_name": "Ashley Scott",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=23"
+    },
+    "MU|C. Parame": {
+      "full_name": "Chris Parame",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=1"
+    },
+    "MU|C. Victolero": {
+      "full_name": "Carlos Victolero",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=1"
+    },
+    "MU|F. Reyes": {
+      "full_name": "Froilan Reyes",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=1"
+    },
+    "MU|G. Mercado": {
+      "full_name": "Gabriel Mercado",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=1"
+    },
+    "MU|J. Bagro": {
+      "full_name": "John Bagro",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=1"
+    },
+    "MU|J. Gemao": {
+      "full_name": "Jhon Gemao",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=1"
+    },
+    "MU|J. Palis": {
+      "full_name": "Jhillian Palis",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=1"
+    },
+    "MU|K. Castro": {
+      "full_name": "Kent Castro",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=1"
+    },
+    "MU|K. Dungca": {
+      "full_name": "Kean Dungca",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=1"
+    },
+    "MU|K. Villavicencio": {
+      "full_name": "Kenneth Villavicencio",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=5"
+    },
+    "MU|M. Bernabe": {
+      "full_name": "Mj Bernabe",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=1"
+    },
+    "MU|R. Ortencio": {
+      "full_name": "Ryoji Ortencio",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=46"
+    },
+    "MU|R. Relojo": {
+      "full_name": "Ray Relojo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=18"
+    },
+    "MU|R. Sigua": {
+      "full_name": "Reuben Sigua",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=11"
+    },
+    "MU|R. Uy": {
+      "full_name": "Rey Uy",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=1"
+    },
+    "SBU|A. Lago": {
+      "full_name": "Ashton Lago",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=14"
+    },
+    "SBU|A. Larosa": {
+      "full_name": "Adiam Larosa",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=2"
+    },
+    "SBU|A. Ugaddan": {
+      "full_name": "Andrei Ugaddan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=2"
+    },
+    "SBU|B. Agbayani": {
+      "full_name": "Benedict Agbayani",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=2"
+    },
+    "SBU|B. Gravador": {
+      "full_name": "Bill Gravador",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=2"
+    },
+    "SBU|B. Tauber": {
+      "full_name": "Benedict Tauber",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=2"
+    },
+    "SBU|D. Nonato": {
+      "full_name": "Dwayne Nonato",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=2"
+    },
+    "SBU|E. Bonzalida": {
+      "full_name": "Edlex Bonzalida",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=2"
+    },
+    "SBU|E. Feliciano": {
+      "full_name": "Enrico Feliciano",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=2"
+    },
+    "SBU|J. Jomalesa": {
+      "full_name": "Jose Jomalesa",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=2"
+    },
+    "SBU|J. San Juan": {
+      "full_name": "Juris San Juan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=2"
+    },
+    "SBU|J. Villanueva": {
+      "full_name": "Jan Leon Villanueva",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=2"
+    },
+    "SBU|J. Wagan": {
+      "full_name": "Joaquin Wagan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=2"
+    },
+    "SBU|M. Del Rosario": {
+      "full_name": "Marco Del Rosario",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=59"
+    },
+    "SBU|M. Mejia": {
+      "full_name": "Martin Mejia",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=2"
+    },
+    "SBU|M. San Buenaventura": {
+      "full_name": "Mark San Buenaventura",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=2"
+    },
+    "SBU|R. Bautista": {
+      "full_name": "Raphael Bautista",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=2"
+    },
+    "SBU|S. Reroma": {
+      "full_name": "Sean Reroma",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=33"
+    },
+    "SSCR|A. Aninipot": {
+      "full_name": "Angelo Aninipot",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=3"
+    },
+    "SSCR|B. Tepan": {
+      "full_name": "Browyn Tepan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=3"
+    },
+    "SSCR|C. Victoria": {
+      "full_name": "Charles Victoria",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=3"
+    },
+    "SSCR|D. Dela Cruz": {
+      "full_name": "Don Eduard Dela Cruz",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=3"
+    },
+    "SSCR|J. Agojo": {
+      "full_name": "Jhon Agojo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=9"
+    },
+    "SSCR|J. Ramiso": {
+      "full_name": "Jhon Ramiso",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=3"
+    },
+    "SSCR|J. Scott": {
+      "full_name": "Joshua Scott",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=3"
+    },
+    "SSCR|J. Ynot": {
+      "full_name": "Jhon Ynot",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=3"
+    },
+    "SSCR|K. Castillo": {
+      "full_name": "Khaizer Castillo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=3"
+    },
+    "SSCR|K. Gaviola": {
+      "full_name": "Kent Gaviola",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=3"
+    },
+    "SSCR|K. Humady": {
+      "full_name": "Knas Humady",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=18"
+    },
+    "SSCR|K. Urbina": {
+      "full_name": "Kobe Urbina",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=3"
+    },
+    "SSCR|M. Andrada": {
+      "full_name": "Mark Andrada",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=9"
+    },
+    "SSCR|M. Esperanza": {
+      "full_name": "Mark Esperanza",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=18"
+    },
+    "SSCR|M. Gutierrez": {
+      "full_name": "Mark Gutierrez",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=3"
+    },
+    "SSCR|P. Canillo": {
+      "full_name": "Paul Canillo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=3"
+    },
+    "SSCR|R. Rizano": {
+      "full_name": "Ralf Rizano",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=3"
+    },
+    "SSCR|Y. Pacheco": {
+      "full_name": "Yuan Pacheco",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=3"
+    },
+    "UPHSD|A. Cristobal": {
+      "full_name": "Arkin Cristobal",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=3"
+    },
+    "UPHSD|C. Castillejo": {
+      "full_name": "Cee Jay Castillejo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=58"
+    },
+    "UPHSD|C. Ferrer": {
+      "full_name": "Cristito Ferrer",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=7"
+    },
+    "UPHSD|D. Rosales": {
+      "full_name": "Don Rosales",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=3"
+    },
+    "UPHSD|E. Zamoras": {
+      "full_name": "Ezekiel Zamoras",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=3"
+    },
+    "UPHSD|F. Rosales": {
+      "full_name": "Francis Rosales",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=7"
+    },
+    "UPHSD|H. Llupar": {
+      "full_name": "Hanz Llupar",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=3"
+    },
+    "UPHSD|J. Corpuz": {
+      "full_name": "Jim Corpuz",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=3"
+    },
+    "UPHSD|J. Ignacio": {
+      "full_name": "Jowitzki Ignacio",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=3"
+    },
+    "UPHSD|J. Restificar": {
+      "full_name": "John Restificar",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=7"
+    },
+    "UPHSD|K. Patalinghug": {
+      "full_name": "Kurt Patalinghug",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=3"
+    },
+    "UPHSD|K. Velasquez": {
+      "full_name": "Kurt Velasquez",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=3"
+    },
+    "UPHSD|L. Dulanas": {
+      "full_name": "Lord Dulanas",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=3"
+    },
+    "UPHSD|L. Nitura": {
+      "full_name": "Lance Nitura",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=3"
+    },
+    "UPHSD|P. Binagatan": {
+      "full_name": "Pertjude Binagatan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=3"
+    },
+    "UPHSD|R. Zanoria": {
+      "full_name": "Renzo Zanoria",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=3"
+    },
+    "UPHSD|S. Villaruel": {
+      "full_name": "Sam Villaruel",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=3"
+    },
+    "UPHSD|V. Urdaneta": {
+      "full_name": "Vandolf Urdaneta",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-juniors?game_id=52"
+    }
+  },
+  "ncaa101m": {
+    "AU|A. Acop": {
+      "full_name": "Andrei Acop",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=5"
+    },
+    "AU|A. Borromeo": {
+      "full_name": "Anthony Borromeo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=5"
+    },
+    "AU|A. Cabotaje": {
+      "full_name": "Anjord Cabotaje",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=5"
+    },
+    "AU|C. Libang": {
+      "full_name": "Charles Libang",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=5"
+    },
+    "AU|E. Geronimo": {
+      "full_name": "Ernest Geronimo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=5"
+    },
+    "AU|G. Demetria": {
+      "full_name": "Girbaud Demetria",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=5"
+    },
+    "AU|J. Espiritu Jr.": {
+      "full_name": "Joseph Espiritu Jr.",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=9"
+    },
+    "AU|J. Hernal": {
+      "full_name": "Joseph Hernal",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=5"
+    },
+    "AU|K. Anama": {
+      "full_name": "Kyle Anama",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=9"
+    },
+    "AU|K. Vinoya": {
+      "full_name": "KIng Vinoya",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=5"
+    },
+    "AU|L. Buenaventura": {
+      "full_name": "Leyton Buenaventura",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=5"
+    },
+    "AU|M. Langit": {
+      "full_name": "Matthew Langit",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=9"
+    },
+    "AU|R. Abiera": {
+      "full_name": "Renzo Abiera",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=5"
+    },
+    "AU|S. Valencia": {
+      "full_name": "Sebastian Valencia",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=5"
+    },
+    "AU|T. Ongotan": {
+      "full_name": "T-Mc Ongotan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=5"
+    },
+    "AU|W. Miller": {
+      "full_name": "Will Miller",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=5"
+    },
+    "AU|Y. Camay": {
+      "full_name": "Yuan Camay",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=5"
+    },
+    "CSB|A. Liwag": {
+      "full_name": "Allen Liwag",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=2"
+    },
+    "CSB|B. Daja": {
+      "full_name": "Bonn Daja",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=2"
+    },
+    "CSB|G. Cometa": {
+      "full_name": "Gabriel Cometa",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=2"
+    },
+    "CSB|I. Galas": {
+      "full_name": "Irele Galas",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=6"
+    },
+    "CSB|I. Torres": {
+      "full_name": "Ian Torres",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=2"
+    },
+    "CSB|J. Ancheta": {
+      "full_name": "Jhommel Ancheta",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=2"
+    },
+    "CSB|J. Cajucom": {
+      "full_name": "Josh Cajucom",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=2"
+    },
+    "CSB|J. Eusebio": {
+      "full_name": "Jose Eusebio",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=2"
+    },
+    "CSB|J. Gaspay": {
+      "full_name": "Jake Gaspay",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=2"
+    },
+    "CSB|J. Gonzaga": {
+      "full_name": "Jio Gonzaga",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=31"
+    },
+    "CSB|J. Jalalon": {
+      "full_name": "Jericho Jalalon",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=17"
+    },
+    "CSB|J. Morales": {
+      "full_name": "John Morales",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=2"
+    },
+    "CSB|J. Sanchez": {
+      "full_name": "Justine Sanchez",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=2"
+    },
+    "CSB|M. Oli": {
+      "full_name": "Matthew Oli",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=2"
+    },
+    "CSB|R. Celis": {
+      "full_name": "Raffy Celis",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=2"
+    },
+    "CSB|S. Moore": {
+      "full_name": "Saentis Moore",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=2"
+    },
+    "CSB|S. Umali": {
+      "full_name": "Shawn Umali",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=2"
+    },
+    "CSB|W. Ynot": {
+      "full_name": "Winston Ynot",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=12"
+    },
+    "CSJL|A. Buensalida": {
+      "full_name": "Aaron Buensalida",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=4"
+    },
+    "CSJL|A. Gazzingan": {
+      "full_name": "Alexandrei Gazzingan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=8"
+    },
+    "CSJL|C. Gammad": {
+      "full_name": "Chad Gammad",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=4"
+    },
+    "CSJL|D. Cuajao": {
+      "full_name": "Deo Cuajao",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=8"
+    },
+    "CSJL|E. Yusi": {
+      "full_name": "Elijah Yusi",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=4"
+    },
+    "CSJL|J. Alejandro": {
+      "full_name": "John Alejandro",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=53"
+    },
+    "CSJL|J. Baliling": {
+      "full_name": "Jovel Baliling",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_101_basketball_tournaments#Squads"
+    },
+    "CSJL|J. Estrada": {
+      "full_name": "Jimboy Estrada",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=4"
+    },
+    "CSJL|J. Manalili": {
+      "full_name": "Jonathan Manalili",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=4"
+    },
+    "CSJL|J. Roque": {
+      "full_name": "June Roque",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=4"
+    },
+    "CSJL|K. Santos": {
+      "full_name": "Kevin Santos",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=4"
+    },
+    "CSJL|L. Tapenio": {
+      "full_name": "Luiz Tapenio",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=4"
+    },
+    "CSJL|M. Omega": {
+      "full_name": "Mark Omega",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=4"
+    },
+    "CSJL|N. Montecillo": {
+      "full_name": "Nathaniel Montecillo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=48"
+    },
+    "CSJL|P. Rosillo": {
+      "full_name": "Peter Rosillo",
+      "source": "https://tiebreakertimes.com.ph/tbt/peter-rosillo-transfers-from-mapua-to-letran/293867"
+    },
+    "CSJL|S. Silorio": {
+      "full_name": "Syrex Silorio",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=4"
+    },
+    "EAC|A. Doria": {
+      "full_name": "Adam Doria",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=10"
+    },
+    "EAC|A. Lucero": {
+      "full_name": "Aldeo Lucero",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=6"
+    },
+    "EAC|B. Angeles": {
+      "full_name": "Brianne Angeles",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=6"
+    },
+    "EAC|C. Shanoda": {
+      "full_name": "Cris Shanoda",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=6"
+    },
+    "EAC|E. Castillo": {
+      "full_name": "EJ Castillo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=6"
+    },
+    "EAC|F. Villarente": {
+      "full_name": "Felix Villarente",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=6"
+    },
+    "EAC|G. Loristo": {
+      "full_name": "Gelo Loristo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=6"
+    },
+    "EAC|J. Bacud": {
+      "full_name": "Jethro Bacud",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=6"
+    },
+    "EAC|J. Bagay": {
+      "full_name": "Jude Bagay",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=6"
+    },
+    "EAC|J. Devara": {
+      "full_name": "Joshua Devara",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=15"
+    },
+    "EAC|J. Omandac": {
+      "full_name": "Jearolan Omandac",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=6"
+    },
+    "EAC|J. Tolentino": {
+      "full_name": "Joshua Tolentino",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=6"
+    },
+    "EAC|K. Ochavo": {
+      "full_name": "Kyle Ochavo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=6"
+    },
+    "EAC|M. Jacob": {
+      "full_name": "Mac Jacob",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=10"
+    },
+    "EAC|N. Quinal": {
+      "full_name": "Nico Quinal",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=6"
+    },
+    "EAC|R. Dominguez": {
+      "full_name": "Ruzzelle Dominguez",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=6"
+    },
+    "EAC|R. Postanes": {
+      "full_name": "Rico Postanes",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=6"
+    },
+    "EAC|W. Oftana": {
+      "full_name": "Wilmar Oftana",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=6"
+    },
+    "JRU|A. Casinillo": {
+      "full_name": "Allister Casinillo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=48"
+    },
+    "JRU|A. Laurenaria": {
+      "full_name": "Allan Laurenaria",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=4"
+    },
+    "JRU|H. Herrera": {
+      "full_name": "Harry Herrera",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=4"
+    },
+    "JRU|I. Panapanaan": {
+      "full_name": "Ivan Panapanaan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=4"
+    },
+    "JRU|J. Canoza": {
+      "full_name": "John Canoza",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_101_basketball_tournaments#Squads"
+    },
+    "JRU|J. Castillo": {
+      "full_name": "Jayson Castillo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=4"
+    },
+    "JRU|J. Lozano": {
+      "full_name": "Justin Lozano",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=4"
+    },
+    "JRU|K. Catapang": {
+      "full_name": "Kian Catapang",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=30"
+    },
+    "JRU|L. Benitez": {
+      "full_name": "Lance Benitez",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=4"
+    },
+    "JRU|S. Argente": {
+      "full_name": "Shawn Argente",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=4"
+    },
+    "JRU|S. Garupil": {
+      "full_name": "Stephen Garupil",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=4"
+    },
+    "JRU|S. Peñaverde": {
+      "full_name": "Sanlea Peñaverde",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=4"
+    },
+    "JRU|S. Salvador": {
+      "full_name": "Sean Salvador",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=4"
+    },
+    "JRU|V. Sarmiento": {
+      "full_name": "Vince Sarmiento",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=4"
+    },
+    "JRU|Y. Duque": {
+      "full_name": "Yuri Duque",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=4"
+    },
+    "JRU|Y. Esguerra": {
+      "full_name": "Yen Esguerra",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=4"
+    },
+    "LPU|C. Dural": {
+      "full_name": "Charles Dural",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=13"
+    },
+    "LPU|D. Paulo": {
+      "full_name": "Dave Paulo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=7"
+    },
+    "LPU|G. Aviles": {
+      "full_name": "Genesis Aviles",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=1"
+    },
+    "LPU|G. Montaño": {
+      "full_name": "Gyle Montaño",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=1"
+    },
+    "LPU|J. Abregana": {
+      "full_name": "Jovan Abregana",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=13"
+    },
+    "LPU|J. Barba": {
+      "full_name": "John Barba",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=1"
+    },
+    "LPU|J. Daileg": {
+      "full_name": "Jonathan Daileg",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=1"
+    },
+    "LPU|J. Matienzo": {
+      "full_name": "Jasper Matienzo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=1"
+    },
+    "LPU|J. Moralejo": {
+      "full_name": "Joshua Moralejo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=1"
+    },
+    "LPU|J. Reyes": {
+      "full_name": "Jethro Reyes",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=19"
+    },
+    "LPU|L. Aurigue": {
+      "full_name": "Lance Aurigue",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=1"
+    },
+    "LPU|L. Pallingayan": {
+      "full_name": "Lyon Pallingayan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=1"
+    },
+    "LPU|M. Versoza": {
+      "full_name": "Michael Versoza",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=1"
+    },
+    "LPU|N. Fuentes": {
+      "full_name": "Nathaniel Fuentes",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=26"
+    },
+    "LPU|O. Gordon": {
+      "full_name": "Omar Gordon",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=1"
+    },
+    "LPU|R. Casiño": {
+      "full_name": "Richmond Casiño",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=7"
+    },
+    "LPU|R. Villegas": {
+      "full_name": "Renz Villegas",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=1"
+    },
+    "LPU|S. Peñafiel": {
+      "full_name": "Simon Peñafiel",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=1"
+    },
+    "MU|C. Escamis": {
+      "full_name": "Clint Escamis",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=1"
+    },
+    "MU|C. Gonzales": {
+      "full_name": "Cyril Gonzales",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=1"
+    },
+    "MU|D. Delos Reyes": {
+      "full_name": "Drex Delos Reyes",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=1"
+    },
+    "MU|E. Ryan": {
+      "full_name": "Edward Ryan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=1"
+    },
+    "MU|E. Sapasap": {
+      "full_name": "Earl Sapasap",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=1"
+    },
+    "MU|I. Callangan": {
+      "full_name": "Icee Callangan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=11"
+    },
+    "MU|I. Lazarte": {
+      "full_name": "Ivan Lazarte",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=1"
+    },
+    "MU|J. Gulapa": {
+      "full_name": "Jeomakio Gulapa",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=1"
+    },
+    "MU|J. Recto": {
+      "full_name": "John Recto",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=1"
+    },
+    "MU|M. Cuenco": {
+      "full_name": "Marc Cuenco",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=1"
+    },
+    "MU|M. Igliane": {
+      "full_name": "Marc Igliane",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=1"
+    },
+    "MU|M. Nitura": {
+      "full_name": "Marcus Cyrus Nitura",
+      "source": "https://www.pna.gov.ph/articles/1265157"
+    },
+    "MU|S. Abdulla": {
+      "full_name": "Sherfrazkhan Abdulla",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=1"
+    },
+    "MU|S. Reyes": {
+      "full_name": "Sebastian Reyes",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=1"
+    },
+    "MU|Y. Concepcion": {
+      "full_name": "Yam Concepcion",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=1"
+    },
+    "SBU|A. Estacio": {
+      "full_name": "Anfernee Estacio",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=2"
+    },
+    "SBU|A. Miller": {
+      "full_name": "Agjanti Miller",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=2"
+    },
+    "SBU|B. Lina": {
+      "full_name": "John Bismarck Lina",
+      "source": "https://basketball.realgm.com/player/John-Bismarck-Lina/Summary/151475"
+    },
+    "SBU|D. Celzo": {
+      "full_name": "Daniel Celzo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=2"
+    },
+    "SBU|I. Culdora": {
+      "full_name": "Ismael Culdora",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=2"
+    },
+    "SBU|J. Bonzalida": {
+      "full_name": "John Bonzalida",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=2"
+    },
+    "SBU|J. Puno": {
+      "full_name": "Jomel Puno",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=8"
+    },
+    "SBU|J. Reyes": {
+      "full_name": "Jimuel Reyes",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=2"
+    },
+    "SBU|J. Sajonia": {
+      "full_name": "John Sajonia",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=2"
+    },
+    "SBU|K. Jamora": {
+      "full_name": "Kyle Jamora",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=33"
+    },
+    "SBU|M. Songcuya": {
+      "full_name": "Menard Songcuya",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=8"
+    },
+    "SBU|M. Vailoces": {
+      "full_name": "Mj Vailoces",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=14"
+    },
+    "SBU|N. Gonzales": {
+      "full_name": "Nygel Gonzales",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=2"
+    },
+    "SBU|R. Jalbuena": {
+      "full_name": "Rafael Jalbuena",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=8"
+    },
+    "SBU|R. Tolentino": {
+      "full_name": "Ronrei Tolentino",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=37"
+    },
+    "SBU|RC Calimag": {
+      "full_name": "Recaredo Christian Calimag",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=15"
+    },
+    "SBU|Y. Andrada": {
+      "full_name": "Yukien Andrada",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=2"
+    },
+    "SBU|Z. Etulle": {
+      "full_name": "Zedjay Etulle",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=2"
+    },
+    "SSCR|C. Cruz": {
+      "full_name": "Clarence Cruz",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=21"
+    },
+    "SSCR|C. Ricio": {
+      "full_name": "Christian Ricio",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=9"
+    },
+    "SSCR|G. Nepacena": {
+      "full_name": "Gabriel Nepacena",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=9"
+    },
+    "SSCR|I. Cuajao": {
+      "full_name": "Ian Cuajao",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=9"
+    },
+    "SSCR|J. Cabilla": {
+      "full_name": "Jerover Cabilla",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=9"
+    },
+    "SSCR|J. Dela Rama": {
+      "full_name": "Jhuniel Dela Rama",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=9"
+    },
+    "SSCR|J. Gomez de Liaño": {
+      "full_name": "Jaime Gomez de Liaño",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=9"
+    },
+    "SSCR|J. Lumanag": {
+      "full_name": "Jose Lumanag",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=9"
+    },
+    "SSCR|J. Segovia": {
+      "full_name": "Jurix Segovia",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=18"
+    },
+    "SSCR|L. Velasco": {
+      "full_name": "Leo Velasco",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=9"
+    },
+    "SSCR|M. Acosta": {
+      "full_name": "Matt Acosta",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=49"
+    },
+    "SSCR|M. Dimaunahan": {
+      "full_name": "Markus Dimaunahan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=9"
+    },
+    "SSCR|O. Castor": {
+      "full_name": "Oneil Castor",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=9"
+    },
+    "SSCR|P. Are": {
+      "full_name": "Paeng Are",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=9"
+    },
+    "SSCR|R. Gabat": {
+      "full_name": "Ralph Gabat",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=9"
+    },
+    "SSCR|T. Felebrico": {
+      "full_name": "Tristan Felebrico",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads"
+    },
+    "UPHSD|A. Borja": {
+      "full_name": "Aries Borja",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=42"
+    },
+    "UPHSD|A. Gelsano": {
+      "full_name": "Angelo Gelsano",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=3"
+    },
+    "UPHSD|E. Pizzaro": {
+      "full_name": "Emmanuel Pizzaro",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=25"
+    },
+    "UPHSD|J. Abis": {
+      "full_name": "John Abis",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=3"
+    },
+    "UPHSD|J. Alcantara": {
+      "full_name": "Josiah Alcantara",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=3"
+    },
+    "UPHSD|J. Boral": {
+      "full_name": "John Boral",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=3"
+    },
+    "UPHSD|J. Nunez": {
+      "full_name": "Jearico Nunez",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=3"
+    },
+    "UPHSD|J. Pagulayan": {
+      "full_name": "Jan Pagulayan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=3"
+    },
+    "UPHSD|J. Roluna": {
+      "full_name": "Jan Roluna",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=7"
+    },
+    "UPHSD|J. Tulabut": {
+      "full_name": "Juan Tulabut",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=3"
+    },
+    "UPHSD|K. Duremdes": {
+      "full_name": "Kenji Duremdes",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=3"
+    },
+    "UPHSD|K. Guibao": {
+      "full_name": "Kevin Guibao",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=16"
+    },
+    "UPHSD|K. Magdangal": {
+      "full_name": "Kylle Magdangal",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=52"
+    },
+    "UPHSD|L. Casinilio": {
+      "full_name": "Leobert Casinilio",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=3"
+    },
+    "UPHSD|M. Gojo Cruz": {
+      "full_name": "Mark Gojo Cruz",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=3"
+    },
+    "UPHSD|P. Sleat": {
+      "full_name": "Patrick Sleat",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=3"
+    },
+    "UPHSD|R. Maglupay": {
+      "full_name": "Ray Maglupay",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=3"
+    },
+    "UPHSD|S. Orgo": {
+      "full_name": "Shawn Orgo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-101-men-s?game_id=3"
+    }
+  },
+  "ncaa102j": {
+    "AU|A. Cabantac": {
+      "full_name": "Angelo Cabantac",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=12"
+    },
+    "AU|A. Lugo": {
+      "full_name": "Angelo Lugo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "AU|D. Langit": {
+      "full_name": "Derrek Langit",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "AU|H. Castro": {
+      "full_name": "Hance Castro",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "AU|H. Ferriols": {
+      "full_name": "Hugo Ferriols",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "AU|I. Asay": {
+      "full_name": "Ian Asay",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "AU|J. Sapo": {
+      "full_name": "Jermaine Sapo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "AU|K. Barinque": {
+      "full_name": "Kin Barinque",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "AU|K. Garing": {
+      "full_name": "Kyle Garing",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "AU|K. Trinos": {
+      "full_name": "Kyle Trinos",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "AU|L. Pillas": {
+      "full_name": "Laurence Pillas",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "AU|M. Acain": {
+      "full_name": "Mathew Acain",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=12"
+    },
+    "AU|M. Mabbayad": {
+      "full_name": "Mathaniel Mabbayad",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=12"
+    },
+    "AU|P. Tan": {
+      "full_name": "Prince Tan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "AU|R. Garan": {
+      "full_name": "Ronie Garan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "AU|T. Angeles": {
+      "full_name": "Thadeus Angeles",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "AU|T. Teoc": {
+      "full_name": "Tristan Teoc",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "AU|Z. Dalaten": {
+      "full_name": "Zaqueo Dalaten",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "CSB|A. Gacrama": {
+      "full_name": "Allexi Gacrama",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "CSB|A. Villavicencio": {
+      "full_name": "Alfonso Villavicencio",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "CSB|C. Jugo": {
+      "full_name": "Camilo Jugo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "CSB|D. Natividad": {
+      "full_name": "Dylon Natividad",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "CSB|D. Tuason": {
+      "full_name": "Dominic Tuason",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "CSB|E. Gonzales": {
+      "full_name": "Eduardo Gonzales",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=6"
+    },
+    "CSB|F. Jones": {
+      "full_name": "Francis Jones",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "CSB|J. Calanasan": {
+      "full_name": "John Calanasan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "CSB|J. Calo-oy": {
+      "full_name": "Josef Calo-oy",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "CSB|J. De Leon": {
+      "full_name": "Joaquin De Leon",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "CSB|J. Hizon": {
+      "full_name": "Jaime Hizon",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "CSB|J. Teodoro": {
+      "full_name": "Jaime Teodoro",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "CSB|M. Arsic": {
+      "full_name": "Mirkuel Arsic",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "CSB|P. Pasinos": {
+      "full_name": "Patrick Pasinos",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "CSB|S. Esomchi": {
+      "full_name": "Samuel Esomchi",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "CSB|S. Maranan": {
+      "full_name": "Sander Maranan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=25"
+    },
+    "CSB|S. Paras": {
+      "full_name": "Sam Paras",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=6"
+    },
+    "CSB|Z. Santos": {
+      "full_name": "Zyle Santos",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "CSJL|B. Copada": {
+      "full_name": "Bench Copada",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=18"
+    },
+    "CSJL|E. Aguas": {
+      "full_name": "Ethan Aguas",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=4"
+    },
+    "CSJL|E. Braga": {
+      "full_name": "Eoin Braga",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=4"
+    },
+    "CSJL|K. Barrieta": {
+      "full_name": "Kyle Barrieta",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=4"
+    },
+    "CSJL|L. Isidro": {
+      "full_name": "Leonard Isidro",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=4"
+    },
+    "CSJL|L. Luna": {
+      "full_name": "Lawrence Luna",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=4"
+    },
+    "CSJL|M. Abellar": {
+      "full_name": "Mhico Abellar",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=8"
+    },
+    "CSJL|M. Leonor": {
+      "full_name": "Marki Leonor",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=4"
+    },
+    "CSJL|M. Lumague": {
+      "full_name": "Mhale Lumague",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=4"
+    },
+    "CSJL|M. Perdigon": {
+      "full_name": "Mark Perdigon",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=4"
+    },
+    "CSJL|N. Garcia": {
+      "full_name": "Neil Garcia",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=4"
+    },
+    "CSJL|R. Sidhu": {
+      "full_name": "Raj Sidhu",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=4"
+    },
+    "CSJL|R. Someros": {
+      "full_name": "Richmund Someros",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=4"
+    },
+    "CSJL|S. Salang": {
+      "full_name": "Sebastian Salang",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=4"
+    },
+    "CSJL|T. Pascual": {
+      "full_name": "Travis Pascual",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=4"
+    },
+    "EAC|A. Castro": {
+      "full_name": "Andrey Castro",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=5"
+    },
+    "EAC|B. Baniqued": {
+      "full_name": "Benie Baniqued",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=5"
+    },
+    "EAC|B. Tangonan": {
+      "full_name": "Brighton Tangonan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=41"
+    },
+    "EAC|D. Ferrer": {
+      "full_name": "Dwayne Ferrer",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=5"
+    },
+    "EAC|E. Malanday": {
+      "full_name": "Edrian Malanday",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=14"
+    },
+    "EAC|G. Llabres": {
+      "full_name": "Glenn Llabres",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=5"
+    },
+    "EAC|J. Castro": {
+      "full_name": "James Castro",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=5"
+    },
+    "EAC|J. Cernias": {
+      "full_name": "Johnrussel Cernias",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=5"
+    },
+    "EAC|J. Dela Cruz": {
+      "full_name": "John Dela Cruz",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=5"
+    },
+    "EAC|J. Quilala": {
+      "full_name": "John Quilala",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=12"
+    },
+    "EAC|J. Ramos": {
+      "full_name": "Jairus Ramos",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=5"
+    },
+    "EAC|K. Auditor": {
+      "full_name": "Kent Auditor",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=5"
+    },
+    "EAC|M. Lacambra": {
+      "full_name": "Mark Lacambra",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=5"
+    },
+    "EAC|P. Taganas": {
+      "full_name": "Prince Taganas",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=5"
+    },
+    "EAC|R. Labordo": {
+      "full_name": "Ron Labordo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=5"
+    },
+    "EAC|T. Allam": {
+      "full_name": "Tristan Allam",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=5"
+    },
+    "EAC|T. Sipat": {
+      "full_name": "Tristan Sipat",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=19"
+    },
+    "EAC|X. Macahipay": {
+      "full_name": "Xyriel Macahipay",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=5"
+    },
+    "JRU|A. Callueng": {
+      "full_name": "Azariah Callueng",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
+    },
+    "JRU|A. Gamboa": {
+      "full_name": "Andre Gamboa",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=31"
+    },
+    "JRU|C. Manuel": {
+      "full_name": "Christoffer Manuel",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
+    },
+    "JRU|E. Garcia": {
+      "full_name": "Emilio Garcia",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
+    },
+    "JRU|F. Candare III": {
+      "full_name": "Flaviano Candare III",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
+    },
+    "JRU|J. Abubo": {
+      "full_name": "Jayden Abubo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=31"
+    },
+    "JRU|J. Armendez": {
+      "full_name": "Jairus Armendez",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
+    },
+    "JRU|J. Coronel": {
+      "full_name": "Juan Coronel",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
+    },
+    "JRU|J. Cruz": {
+      "full_name": "Johnlord Cruz",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
+    },
+    "JRU|J. Manlapaz": {
+      "full_name": "James Manlapaz",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=7"
+    },
+    "JRU|J. Paras": {
+      "full_name": "Jan Paras",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=7"
+    },
+    "JRU|J. Santos": {
+      "full_name": "Justine Santos",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
+    },
+    "JRU|J. Zapata": {
+      "full_name": "Jansen Zapata",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
+    },
+    "JRU|L. Cinco": {
+      "full_name": "Lorenz Cinco",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
+    },
+    "JRU|L. Lugtu": {
+      "full_name": "Luis Lugtu",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
+    },
+    "JRU|M. Sanchez": {
+      "full_name": "Mark Sanchez",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
+    },
+    "JRU|P. Navera": {
+      "full_name": "Paul Navera",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
+    },
+    "JRU|V. Lee": {
+      "full_name": "Voltaire Lee",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=20"
+    },
+    "LPU|A. Pena": {
+      "full_name": "Aidan Pena",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=6"
+    },
+    "LPU|A. Tabora": {
+      "full_name": "Andre Tabora",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=6"
+    },
+    "LPU|C. Escoto": {
+      "full_name": "Czar Escoto",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=13"
+    },
+    "LPU|D. Altamirano": {
+      "full_name": "Daniel Altamirano",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=6"
+    },
+    "LPU|E. Guevarra": {
+      "full_name": "Enzo Guevarra",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=6"
+    },
+    "LPU|G. Conejo": {
+      "full_name": "Gabriel Conejo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=6"
+    },
+    "LPU|G. Odchina": {
+      "full_name": "Gabe Odchina",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=6"
+    },
+    "LPU|J. Fabian": {
+      "full_name": "Jacob Fabian",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=6"
+    },
+    "LPU|J. Flores": {
+      "full_name": "Jieroz Flores",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=6"
+    },
+    "LPU|J. Juan": {
+      "full_name": "Jovany Juan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=6"
+    },
+    "LPU|J. Rose": {
+      "full_name": "Johnelijah Rose",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=6"
+    },
+    "LPU|J. Yonzon": {
+      "full_name": "Jesus Yonzon",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=6"
+    },
+    "LPU|K. Cordero": {
+      "full_name": "King Cordero",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=9"
+    },
+    "LPU|L. Pelayo": {
+      "full_name": "Lamarcus Pelayo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=6"
+    },
+    "LPU|M. Ronato": {
+      "full_name": "Mark Ronato",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=62"
+    },
+    "LPU|P. Caparroso": {
+      "full_name": "Prince Caparroso",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=9"
+    },
+    "LPU|R. Garcia": {
+      "full_name": "Romer Garcia",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=9"
+    },
+    "LPU|S. Creus": {
+      "full_name": "Steven Creus",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=6"
+    },
+    "MU|A. Docto III": {
+      "full_name": "Anacito Docto III",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
+    },
+    "MU|A. Vargas": {
+      "full_name": "Ardee Vargas",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
+    },
+    "MU|C. Parame": {
+      "full_name": "Chris Parame",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
+    },
+    "MU|C. Victolero": {
+      "full_name": "Carlos Victolero",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
+    },
+    "MU|F. Isidro": {
+      "full_name": "Franz Isidro",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
+    },
+    "MU|G. Gimony": {
+      "full_name": "Gerald Gimony",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=9"
+    },
+    "MU|J. Alanza": {
+      "full_name": "Jade Alanza",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
+    },
+    "MU|J. Ali": {
+      "full_name": "John Ali",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=9"
+    },
+    "MU|J. Vitug": {
+      "full_name": "Joshricson Vitug",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
+    },
+    "MU|K. Luneta": {
+      "full_name": "Khian Luneta",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
+    },
+    "MU|K. Panganiban": {
+      "full_name": "Kiefer Panganiban",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=33"
+    },
+    "MU|K. Sy": {
+      "full_name": "Khyle Sy",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
+    },
+    "MU|R. Catalan": {
+      "full_name": "Ron Catalan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
+    },
+    "MU|R. Relojo": {
+      "full_name": "Ray Relojo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
+    },
+    "MU|T. Orbista": {
+      "full_name": "Tobby Orbista",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
+    },
+    "MU|Y. Pena": {
+      "full_name": "Yujin Pena",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
+    },
+    "MU|Z. Judilla": {
+      "full_name": "Zack Judilla",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
+    },
+    "SBU|C. Dy": {
+      "full_name": "Christian Dy",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "SBU|D. Hernandez": {
+      "full_name": "Daniel Hernandez",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "SBU|D. Nonato": {
+      "full_name": "Dwayne Nonato",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "SBU|E. Bonzalida": {
+      "full_name": "Edlex Bonzalida",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "SBU|G. Zapues": {
+      "full_name": "Gabriel Zapues",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=13"
+    },
+    "SBU|H. Gerobin": {
+      "full_name": "Harvvey Gerobin",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=24"
+    },
+    "SBU|J. Barrion": {
+      "full_name": "Jan Barrion",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "SBU|J. Jomalesa": {
+      "full_name": "Jose Jomalesa",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "SBU|K. Benitez": {
+      "full_name": "Kurt Benitez",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "SBU|L. Marial": {
+      "full_name": "Lairam Marial",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "SBU|L. Salcedo": {
+      "full_name": "Lance Salcedo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "SBU|M. Adong": {
+      "full_name": "Mahatma Adong",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "SBU|M. Berdan": {
+      "full_name": "Marl Berdan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "SBU|M. Bonus": {
+      "full_name": "Michael Bonus",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=7"
+    },
+    "SBU|M. Del Rosario": {
+      "full_name": "Marco Del Rosario",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "SBU|M. San Buenaventura": {
+      "full_name": "Mark San Buenaventura",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "SBU|R. Basillo": {
+      "full_name": "Renz Basillo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "SBU|S. Reroma": {
+      "full_name": "Sean Reroma",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=3"
+    },
+    "SSCR|A. Aninipot": {
+      "full_name": "Angelou Aninipot",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "SSCR|D. Cuya": {
+      "full_name": "Dan Cuya",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "SSCR|D. Dela Cruz": {
+      "full_name": "Don Dela Cruz",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=10"
+    },
+    "SSCR|E. Whittaker": {
+      "full_name": "Edwin Whittaker",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "SSCR|J. Ezenwa": {
+      "full_name": "Joel Ezenwa",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "SSCR|J. Flores": {
+      "full_name": "Justine Flores",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "SSCR|J. Lazaro": {
+      "full_name": "Jed Lazaro",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "SSCR|J. Ramiso": {
+      "full_name": "John Ramiso",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "SSCR|J. Tepan": {
+      "full_name": "Jaf Tepan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "SSCR|K. Castillo": {
+      "full_name": "Khaizer Castillo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "SSCR|K. Gaviola": {
+      "full_name": "Keith Gaviola",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "SSCR|K. Humady": {
+      "full_name": "Knas Humady",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "SSCR|M. Gutierrez": {
+      "full_name": "Marc Gutierrez",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "SSCR|P. Allado": {
+      "full_name": "Prince Allado",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=10"
+    },
+    "SSCR|P. Canillo": {
+      "full_name": "Paul Canillo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=8"
+    },
+    "SSCR|S. Serrano": {
+      "full_name": "Steven Serrano",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "SSCR|T. Pineda": {
+      "full_name": "Tracy Pineda",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "SSCR|Y. Pacheco": {
+      "full_name": "Yuan Pacheco",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=1"
+    },
+    "UPHSD|A. Cristobal": {
+      "full_name": "Arkin Cristobal",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=4"
+    },
+    "UPHSD|B. Orca": {
+      "full_name": "Brian Orca",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=4"
+    },
+    "UPHSD|D. Okeowo": {
+      "full_name": "Daniel Okeowo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=10"
+    },
+    "UPHSD|D. Rosales": {
+      "full_name": "Don Rosales",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=4"
+    },
+    "UPHSD|E. Zamoras": {
+      "full_name": "Ezekiel Zamoras",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=4"
+    },
+    "UPHSD|F. Rosales": {
+      "full_name": "Francis Rosales",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=4"
+    },
+    "UPHSD|G. Tan": {
+      "full_name": "Gabe Tan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=60"
+    },
+    "UPHSD|J. Belan": {
+      "full_name": "John Belan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=35"
+    },
+    "UPHSD|J. Restificar": {
+      "full_name": "John Restificar",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=4"
+    },
+    "UPHSD|J. Saga": {
+      "full_name": "Josh Saga",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=5"
+    },
+    "UPHSD|K. Patalinghug": {
+      "full_name": "Kurt Patalinghug",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=4"
+    },
+    "UPHSD|K. Sabuco": {
+      "full_name": "Keith Sabuco",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=5"
+    },
+    "UPHSD|L. Dulanas": {
+      "full_name": "Lord Dulanas",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=4"
+    },
+    "UPHSD|M. Maurice": {
+      "full_name": "Max Maurice",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=10"
+    },
+    "UPHSD|R. Madaya": {
+      "full_name": "Raymark Madaya",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=4"
+    },
+    "UPHSD|S. Roquid": {
+      "full_name": "Sizco Roquid",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=4"
+    },
+    "UPHSD|S. Villaruel": {
+      "full_name": "Sam Villaruel",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=4"
+    },
+    "UPHSD|V. Urdaneta": {
+      "full_name": "Vandolf Urdaneta",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=4"
+    }
+  },
+  "ncaa102m": {
+    "AU|A. Borromeo": {
+      "full_name": "Anthony Borromeo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "AU|A. Cabotaje": {
+      "full_name": "Anjord Cabotaje",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "AU|A. Manansala": {
+      "full_name": "Aaron Dywane Manansala",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "AU|C. Libang": {
+      "full_name": "Charles Libang",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "AU|E. Geronimo": {
+      "full_name": "Ernest Geronimo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "AU|J. Hernal": {
+      "full_name": "Joseph Hernal",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "AU|K. Anama": {
+      "full_name": "Kyle Anama",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "AU|K. Flores": {
+      "full_name": "Karl Flores",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "AU|K. Vinoya": {
+      "full_name": "King Vinoya",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "AU|L. Buenaventura": {
+      "full_name": "Leyton Buenaventura",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "AU|M. Langit": {
+      "full_name": "Matthew Langit",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "AU|P. Barraca": {
+      "full_name": "Prince Barraca",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=41"
+    },
+    "AU|R. Abiera": {
+      "full_name": "Renzo Abiera",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "AU|S. Valencia": {
+      "full_name": "Sebastian Valencia",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "AU|T. Ongotan": {
+      "full_name": "T-Mc Ongotan",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_102_basketball_tournaments#Squads"
+    },
+    "AU|Y. Camay": {
+      "full_name": "Yuan Camay",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "CSB|A. Cajucom": {
+      "full_name": "Alaine Cajucom",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=1"
+    },
+    "CSB|A. Liwag": {
+      "full_name": "Allen Liwag",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=66"
+    },
+    "CSB|A. Podador": {
+      "full_name": "Arle Podador",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=1"
+    },
+    "CSB|B. Daja": {
+      "full_name": "Bonn Daja",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=1"
+    },
+    "CSB|I. Galas": {
+      "full_name": "Irele Galas",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=1"
+    },
+    "CSB|I. Torres": {
+      "full_name": "Ian Torres",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=1"
+    },
+    "CSB|J. Ancheta": {
+      "full_name": "Jhommel Ancheta",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=1"
+    },
+    "CSB|J. Arciaga": {
+      "full_name": "Jesseray Arciaga",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=1"
+    },
+    "CSB|J. Gonzaga": {
+      "full_name": "Jio Gonzaga",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=13"
+    },
+    "CSB|J. Morales": {
+      "full_name": "John Morales",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=1"
+    },
+    "CSB|J. Sanchez": {
+      "full_name": "Justine Sanchez",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=1"
+    },
+    "CSB|M. Jucom": {
+      "full_name": "Matthew Jucom",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=1"
+    },
+    "CSB|N. Lorenzo": {
+      "full_name": "Nicholas Lorenzo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=8"
+    },
+    "CSB|R. Baliquig": {
+      "full_name": "Ralph Baliquig",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=8"
+    },
+    "CSB|R. Celis": {
+      "full_name": "Raffy Celis",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=1"
+    },
+    "CSB|R. Go": {
+      "full_name": "Ronjie Go",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=1"
+    },
+    "CSB|S. Moore": {
+      "full_name": "Saentis Moore",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=1"
+    },
+    "CSB|Z. Jarque": {
+      "full_name": "Zenric Jarque",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=8"
+    },
+    "CSJL|A. Buensalida": {
+      "full_name": "Aaron Buensalida",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=2"
+    },
+    "CSJL|A. Villanueva": {
+      "full_name": "Alvin Villanueva",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=10"
+    },
+    "CSJL|C. Dy": {
+      "full_name": "Chris John Dy",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_102_basketball_tournaments#Squads"
+    },
+    "CSJL|C. Gammad": {
+      "full_name": "Chad Gammad",
+      "source": "https://www.philstar.com/about-us/sports/2026/11/26/2572824/bombers-sweep-knights-book-long-awaited-ncaa-finals-return"
+    },
+    "CSJL|D. Valdeavilla": {
+      "full_name": "Don Valdeavilla",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=10"
+    },
+    "CSJL|D. Walker": {
+      "full_name": "Denzil Walker",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=2"
+    },
+    "CSJL|F. Reyes": {
+      "full_name": "Froilan Reyes",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=2"
+    },
+    "CSJL|G. Diamante": {
+      "full_name": "George Diamante",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=2"
+    },
+    "CSJL|J. Cargo": {
+      "full_name": "Justin Cargo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=2"
+    },
+    "CSJL|J. Estrada": {
+      "full_name": "Jimboy Estrada",
+      "source": "https://en.wikipedia.org/wiki/NCAA_Season_102_basketball_tournaments#Squads"
+    },
+    "CSJL|J. Hugo": {
+      "full_name": "Justine Hugo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=2"
+    },
+    "CSJL|J. Manalili": {
+      "full_name": "Jonathan Manalili",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=2"
+    },
+    "CSJL|K. Santos": {
+      "full_name": "Kevin Santos",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=2"
+    },
+    "CSJL|L. Siena": {
+      "full_name": "Lance Siena",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=10"
+    },
+    "CSJL|M. Borrero": {
+      "full_name": "Mark Borrero",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=48"
+    },
+    "CSJL|N. Montecillo": {
+      "full_name": "Nathaniel Montecillo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=2"
+    },
+    "CSJL|R. Muyuela": {
+      "full_name": "Ranz Muyuela",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=10"
+    },
+    "EAC|C. Bonus": {
+      "full_name": "Clint Bonus",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=7"
+    },
+    "EAC|E. Castillo": {
+      "full_name": "EJ Castillo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=7"
+    },
+    "EAC|E. Mundas": {
+      "full_name": "Edmund Mundas",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=7"
+    },
+    "EAC|G. Luna": {
+      "full_name": "Gedric Luna",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=7"
+    },
+    "EAC|H. Raymundo": {
+      "full_name": "Harvae Raymundo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=7"
+    },
+    "EAC|J. Bagay": {
+      "full_name": "Jude Bagay",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=7"
+    },
+    "EAC|J. Baniqued": {
+      "full_name": "Jinryl Baniqued",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=14"
+    },
+    "EAC|J. Namoro": {
+      "full_name": "Jeffrey Namoro",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=14"
+    },
+    "EAC|J. Nunag": {
+      "full_name": "Joseph Nunag",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=7"
+    },
+    "EAC|J. Shanoda": {
+      "full_name": "Jacob Shanoda",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=7"
+    },
+    "EAC|K. Buen": {
+      "full_name": "Kyle Buen",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=22"
+    },
+    "EAC|K. Coronel": {
+      "full_name": "Kelly Coronel",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=7"
+    },
+    "EAC|K. Ochavo": {
+      "full_name": "Kyle Ochavo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=7"
+    },
+    "EAC|M. Raymundo": {
+      "full_name": "Mj Raymundo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=7"
+    },
+    "EAC|N. Lanceta": {
+      "full_name": "Noel Lanceta",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=14"
+    },
+    "EAC|S. Sealey": {
+      "full_name": "Shannon Sealey",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=7"
+    },
+    "EAC|W. Oftana": {
+      "full_name": "Wilmar Oftana",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=7"
+    },
+    "JRU|A. Laurenaria": {
+      "full_name": "Allan Laurenaria",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=6"
+    },
+    "JRU|C. Hubilla": {
+      "full_name": "Chris Hubilla",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=6"
+    },
+    "JRU|H. Herrera": {
+      "full_name": "Harry Herrera",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=6"
+    },
+    "JRU|I. Panapanaan": {
+      "full_name": "Ivan Panapanaan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=23"
+    },
+    "JRU|J. Bagro": {
+      "full_name": "John Bagro",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=19"
+    },
+    "JRU|J. Castillo": {
+      "full_name": "Jayson Castillo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=13"
+    },
+    "JRU|J. Eligado": {
+      "full_name": "Jamhir Eligado",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=6"
+    },
+    "JRU|J. Garcia": {
+      "full_name": "Jalen Garcia",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=6"
+    },
+    "JRU|J. Garupil": {
+      "full_name": "Jay Garupil",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=6"
+    },
+    "JRU|J. Lozano": {
+      "full_name": "Justin Lozano",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=6"
+    },
+    "JRU|J. Palis": {
+      "full_name": "Jhillian Palis",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=6"
+    },
+    "JRU|L. Mangubat": {
+      "full_name": "Lawrence Mangubat",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=6"
+    },
+    "JRU|L. Masiglat": {
+      "full_name": "Lance Masiglat",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=6"
+    },
+    "JRU|N. Agemenyi": {
+      "full_name": "Noel Agemenyi",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=6"
+    },
+    "JRU|R. Mejia": {
+      "full_name": "Ring Gold Mejia",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=23"
+    },
+    "JRU|S. Penaverde": {
+      "full_name": "Sanlea Penaverde",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=13"
+    },
+    "JRU|S. Salvador": {
+      "full_name": "Sean Salvador",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=6"
+    },
+    "JRU|Y. Duque": {
+      "full_name": "Yuri Duque",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=19"
+    },
+    "LPU|A. Manuel": {
+      "full_name": "Axl Manuel",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=8"
+    },
+    "LPU|C. Nocum": {
+      "full_name": "Carl Nocum",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=15"
+    },
+    "LPU|G. Aviles": {
+      "full_name": "Genesis Aviles",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=8"
+    },
+    "LPU|I. Cardinas": {
+      "full_name": "Iven Cardinas",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=8"
+    },
+    "LPU|I. Pallingayan": {
+      "full_name": "Iyon Pallingayan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=8"
+    },
+    "LPU|J. Almario": {
+      "full_name": "James Almario",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=8"
+    },
+    "LPU|J. Daileg": {
+      "full_name": "Jonathan Daileg",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=8"
+    },
+    "LPU|J. Matienzo": {
+      "full_name": "Jasper Matienzo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=8"
+    },
+    "LPU|J. Panelo": {
+      "full_name": "JD Panelo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=8"
+    },
+    "LPU|K. Caduyac": {
+      "full_name": "Khen Caduyac",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=11"
+    },
+    "LPU|L. Aurigue": {
+      "full_name": "Lance Aurigue",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=8"
+    },
+    "LPU|M. Guadana": {
+      "full_name": "Mclaude Guadana",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=8"
+    },
+    "LPU|M. Rubico": {
+      "full_name": "Matthew Rubico",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=8"
+    },
+    "LPU|N. Fuentes": {
+      "full_name": "Nath Fuentes",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=8"
+    },
+    "LPU|O. Gordon": {
+      "full_name": "Omar Gordon",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=11"
+    },
+    "LPU|R. Ondoa": {
+      "full_name": "Roger Ondoa",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=8"
+    },
+    "LPU|R. Villegas": {
+      "full_name": "Renz Villegas",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=8"
+    },
+    "LPU|S. Penafiel": {
+      "full_name": "Simon Penafiel",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=8"
+    },
+    "MU|E. Ryan III": {
+      "full_name": "Edward Ryan III",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=6"
+    },
+    "MU|G. Mendoza": {
+      "full_name": "Gian Mendoza",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=11"
+    },
+    "MU|I. Lazarte": {
+      "full_name": "Ivan Lazarte",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=6"
+    },
+    "MU|J. Diaz": {
+      "full_name": "Jamal Diaz",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=6"
+    },
+    "MU|K. Bo": {
+      "full_name": "Ken Bo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=67"
+    },
+    "MU|K. Dones": {
+      "full_name": "Ken Dones",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=20"
+    },
+    "MU|K. Timbol": {
+      "full_name": "Kyle Timbol",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=44"
+    },
+    "MU|L. Nitura": {
+      "full_name": "Lance Nitura",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=6"
+    },
+    "MU|L. Razon": {
+      "full_name": "Louis Razon",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=6"
+    },
+    "MU|M. Bernabe": {
+      "full_name": "Mackenzie Bernabe",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=18"
+    },
+    "MU|M. Cuenco": {
+      "full_name": "Marc Cuenco",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=6"
+    },
+    "MU|M. Igliane": {
+      "full_name": "Marc Igliane",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=6"
+    },
+    "MU|M. Nitura": {
+      "full_name": "Marcus Cyrus Nitura",
+      "source": "https://www.pna.gov.ph/articles/1265157"
+    },
+    "MU|R. Liwanag": {
+      "full_name": "Russel Liwanag",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=6"
+    },
+    "MU|S. Reyes": {
+      "full_name": "Sebastian Reyes",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=6"
+    },
+    "MU|Y. Concepcion": {
+      "full_name": "Yam Concepcion",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=6"
+    },
+    "SBU|A. Estacio": {
+      "full_name": "Anfernee Estacio",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=1"
+    },
+    "SBU|A. Torculas": {
+      "full_name": "Aldous Torculas",
+      "source": "https://thebedan.com/2025/03/08/from-maroon-to-red-uaap-champion-aldous-torculas-commits-to-san-beda/"
+    },
+    "SBU|A. Ugaddan": {
+      "full_name": "Andrei Ugaddan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=1"
+    },
+    "SBU|D. Marcelo": {
+      "full_name": "Daniel Marcelo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=1"
+    },
+    "SBU|D. Sarigumba": {
+      "full_name": "Dominic Sarigumba",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=1"
+    },
+    "SBU|F. Dabao": {
+      "full_name": "Francisco Dabao",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=29"
+    },
+    "SBU|J. Bonzalida": {
+      "full_name": "John Bonzalida",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=1"
+    },
+    "SBU|J. Lina": {
+      "full_name": "John Bismarck Lina",
+      "source": "https://basketball.realgm.com/player/John-Bismarck-Lina/Summary/151475"
+    },
+    "SBU|J. Puno": {
+      "full_name": "Jomel Puno",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=15"
+    },
+    "SBU|J. Reyes": {
+      "full_name": "Jimuel Reyes",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=1"
+    },
+    "SBU|K. Efron": {
+      "full_name": "Kaimana Efron",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=31"
+    },
+    "SBU|K. Jamora": {
+      "full_name": "Kyle Jamora",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=15"
+    },
+    "SBU|L. Hawkins": {
+      "full_name": "Lawrence Hawkins",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=1"
+    },
+    "SBU|M. Songcuya": {
+      "full_name": "Menard Songcuya",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=1"
+    },
+    "SBU|R. Jalbuena": {
+      "full_name": "Rafael Jalbuena",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=1"
+    },
+    "SBU|RC Calimag": {
+      "full_name": "Recaredo Christian Calimag",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=15"
+    },
+    "SBU|Richi Calimag": {
+      "full_name": "Recaredo Calimag Jr.",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=73"
+    },
+    "SBU|Z. Etulle": {
+      "full_name": "Zedjay Etulle",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=1"
+    },
+    "SSCR|A. Alforque": {
+      "full_name": "Arwin Alforque",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "SSCR|A. Kitane": {
+      "full_name": "Axcel Kitane",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=29"
+    },
+    "SSCR|A. Salvo": {
+      "full_name": "Aethon Salvo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "SSCR|C. Bacani": {
+      "full_name": "Caesleyh Bacani",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "SSCR|C. Cruz": {
+      "full_name": "Clarence Cruz",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "SSCR|C. Ricio": {
+      "full_name": "Christian Ricio",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "SSCR|D. Cuya": {
+      "full_name": "Dash Cuya",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "SSCR|F. Chuidian": {
+      "full_name": "Franz Chuidian",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "SSCR|J. Ynot": {
+      "full_name": "John Ynot",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "SSCR|K. Barroga": {
+      "full_name": "Khit Barroga",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=10"
+    },
+    "SSCR|L. Velasco": {
+      "full_name": "Leonardo Velasco",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "SSCR|M. Acosta": {
+      "full_name": "Matt Acosta",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "SSCR|M. Dimaunahan": {
+      "full_name": "Markus Dimaunahan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "SSCR|N. Castor": {
+      "full_name": "Niel Castor",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "SSCR|N. Muktimar": {
+      "full_name": "Nurben Muktimar",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "SSCR|R. Gabat": {
+      "full_name": "Ralph Gabat",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "SSCR|V. Segovia": {
+      "full_name": "Vincent Segovia",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5"
+    },
+    "SSCR|V. Suico": {
+      "full_name": "Vince Suico",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=12"
+    },
+    "UPHSD|A. Borja": {
+      "full_name": "Aries Borja",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=2"
+    },
+    "UPHSD|A. Gelsano": {
+      "full_name": "Angelo Gelsano",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=2"
+    },
+    "UPHSD|H. Montemayor": {
+      "full_name": "Henry Montemayor",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=7"
+    },
+    "UPHSD|I. Yuhico": {
+      "full_name": "Isaac Yuhico",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=65"
+    },
+    "UPHSD|J. Corpuz": {
+      "full_name": "Jim Corpuz",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=2"
+    },
+    "UPHSD|J. Cristino": {
+      "full_name": "Jericho Cristino",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=2"
+    },
+    "UPHSD|J. Pagulayan": {
+      "full_name": "Jan Pagulayan",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=2"
+    },
+    "UPHSD|J. Roluna": {
+      "full_name": "Jan Roluna",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=2"
+    },
+    "UPHSD|J. Thompson": {
+      "full_name": "Justin Thompson",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=17"
+    },
+    "UPHSD|J. Tulabut": {
+      "full_name": "Juan Tulabut",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=2"
+    },
+    "UPHSD|K. Duremdes": {
+      "full_name": "Kenji Duremdes",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=2"
+    },
+    "UPHSD|K. Velasquez": {
+      "full_name": "Kurt Velasquez",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=7"
+    },
+    "UPHSD|L. Casinillo": {
+      "full_name": "Leobert Casinillo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=2"
+    },
+    "UPHSD|M. Gojo Cruz": {
+      "full_name": "Mark Gojo Cruz",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=2"
+    },
+    "UPHSD|R. Cauguiran": {
+      "full_name": "Ralph Cauguiran",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=2"
+    },
+    "UPHSD|R. Maglupay": {
+      "full_name": "Rey Maglupay",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=2"
+    },
+    "UPHSD|S. Orgo": {
+      "full_name": "Shawn Orgo",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=2"
+    }
+  }
+}

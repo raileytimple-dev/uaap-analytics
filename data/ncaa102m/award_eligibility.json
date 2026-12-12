@@ -1,0 +1,95 @@
+{
+  "SBU|A. Torculas": {
+    "name": "Aldous Torculas", "rookie": true, "freshman": false,
+    "basis": "college_transfer", "previous_school": "University of the Philippines",
+    "reason": "First NCAA seniors season after three UAAP seasons with UP.",
+    "source": "https://thebedan.com/2025/03/08/from-maroon-to-red-uaap-champion-aldous-torculas-commits-to-san-beda/"
+  },
+  "CSJL|D. Walker": {
+    "name": "Denzil Sison-Walker", "rookie": true, "freshman": false,
+    "basis": "overseas_college_transfer", "previous_school": "Central Lakes College (USA), then University of the Philippines",
+    "reason": "Started college at Central Lakes College, played for UP, then made his NCAA debut for Letran in Season 102.",
+    "source": "https://tiebreakertimes.com.ph/tbt/denzil-walker-embraces-opportunity-grateful-for-fresh-start-at-letran",
+    "sources": ["https://tiebreakertimes.com.ph/tbt/denzil-walker-leaves-uaap-up-maroons-eyes-ncaa-letran-transfer/333461"]
+  },
+  "LPU|M. Rubico": {
+    "name": "Matthew Rubico", "rookie": true, "freshman": false,
+    "basis": "college_transfer", "previous_school": "De La Salle University",
+    "reason": "Played UAAP seniors for La Salle before his first NCAA seniors season; earlier NCAA juniors appearances do not make him a current freshman.",
+    "source": "https://all-starmagazine.com/featured-stories/matthew-rubico-lyceum-la-salle-ncaa/"
+  },
+  "SBU|D. Marcelo": {
+    "name": "Daniel Marcelo", "rookie": true, "freshman": false,
+    "basis": "college_transfer", "previous_school": "Centro Escolar University",
+    "reason": "Played college basketball for CEU before joining the NCAA seniors division.",
+    "source": "https://thebedan.com/2025/03/08/from-maroon-to-red-uaap-champion-aldous-torculas-commits-to-san-beda/",
+    "sources": ["https://journalnews.com.ph/ceu-la-salle-take-d-l-semis-openers/"]
+  },
+  "SBU|D. Sarigumba": {
+    "name": "Dominic Sarigumba", "rookie": true, "freshman": false,
+    "basis": "overseas_college_transfer", "previous_school": "Eastern University (USA)",
+    "reason": "Played 20 college games at Eastern University in 2023-24 before his first Philippine NCAA seniors season.",
+    "source": "https://goeasterneagles.com/sports/mens-basketball/roster/dominic-sarigumba/9928",
+    "sources": ["https://www.abs-cbn.com/sports/basketball/2026/7/12/ncaa-fil-am-rookie-dom-sarigumba-hungry-to-make-his-mark-with-san-beda-1655"]
+  },
+  "MU|J. Diaz": {
+    "name": "Jamal Diaz", "rookie": true, "freshman": true,
+    "basis": "first_college",
+    "reason": "Documented freshman and Season 102 Freshman of the Year contender despite no Season 101 NCAA juniors appearance.",
+    "source": "https://all-starmagazine.com/news-and-updates/ncaa-season-102-mvp-mangubat-awardees/",
+    "sources": ["https://all-starmagazine.com/featured-stories/jamal-diaz-mapua-san-beda-ncaa-season-102/"]
+  },
+  "SBU|K. Efron": {
+    "name": "Kai Efron", "rookie": true, "freshman": true,
+    "basis": "overseas_high_school", "previous_school": "Coronado High School, Las Vegas (USA)",
+    "reason": "Joined San Beda directly after graduating from Coronado High School; an overseas high-school recruit, not an overseas college transfer.",
+    "source": "https://all-starmagazine.com/athlete/how-san-bedas-kai-efron-is-related-to-zac-efron/",
+    "sources": ["https://tribune.net.ph/amp/story/2026/09/12/san-beda-launches-ncaa-title-defense"]
+  },
+  "CSB|A. Podador": {
+    "name": "Arle Podador", "rookie": true, "freshman": true,
+    "basis": "high_school_pathway", "previous_school": "La Salle Green Hills (NCAA juniors)",
+    "reason": "Season 100 LSGH junior, then a first-year Blazers player and documented Season 102 rookie. No Season 100 or 101 NCAA seniors appearance; the prior check missed his older juniors cohort.",
+    "source": "https://www.gmanetwork.com/regionaltv/sports/107492/gomez-podador-exemplify-greenies-fighter-spirit-to-force-doordie/story/",
+    "sources": ["https://en.wikipedia.org/wiki/Benilde_Blazers_basketball", "https://tempo.mb.com.ph/2026/06/06/ateneo-ust-earn-first-wins-in-filoil-preseason/"]
+  },
+  "LPU|J. Almario": {
+    "name": "James Almario", "rookie": true, "freshman": true,
+    "basis": "high_school_pathway", "previous_school": "JRU Light Bombers (NCAA juniors)",
+    "reason": "Played for JRU juniors in Season 100 before his first recorded NCAA seniors season with Lyceum in Season 102. No earlier college-transfer evidence found in the roster review.",
+    "source": "https://tiebreakertimes.com.ph/tbt/jru-shocks-letran-lsgh-escapes-mapua-in-ncaa-juniors-basketball/329087",
+    "sources": ["https://mb.com.ph/2026/09/21/aurigue-delivers-as-pirates-escape-cardinals-for-first-win-in-season-102"]
+  },
+  "MU|R. Liwanag": {
+    "name": "Russel Liwanag", "rookie": true, "freshman": true,
+    "basis": "high_school_other", "previous_school": "PPG Tarlac / provincial grassroots and NBTC",
+    "reason": "Recruited to Mapua for NCAA Season 102 from the provincial/NBTC pathway; listed as first year, with no earlier NCAA seniors record or documented college transfer.",
+    "source": "https://all-starmagazine.com/news-and-updates/russel-liwanag-joins-mapua-cardinals-ahead-of-ncaa-102/",
+    "sources": ["https://en.wikipedia.org/wiki/2024_NBTC_National_Finals", "https://en.wikipedia.org/wiki/Map%C3%BAa_Cardinals_basketball"]
+  },
+  "MU|L. Razon": {
+    "name": "Louis Razon", "rookie": true, "freshman": true,
+    "basis": "overseas_high_school", "previous_school": "King's Christian College, Australia (secondary school)",
+    "reason": "Mapua's first-year roster lists King's Christian College as his high school; no earlier NCAA seniors record or college-transfer evidence found. The word College in his school name does not mean prior university basketball.",
+    "source": "https://en.wikipedia.org/wiki/Map%C3%BAa_Cardinals_basketball"
+  },
+  "SSCR|C. Bacani": {
+    "name": "Caesleyh Bacani", "rookie": false, "freshman": false,
+    "basis": "returning_ncaa", "previous_school": "San Sebastian NCAA seniors",
+    "reason": "Played NCAA Season 99 seniors 3x3 in 2024, so he is not a new college freshman. Previously missing from the limited Season 100-101 appearance check.",
+    "source": "https://www.philstar.com/about-us/sports/2024/05/24/2357582/stags-trample-altas-lead-ncaa-3x3-pool-b/amp/"
+  },
+  "LPU|A. Manuel": {
+    "name": "Axl Manuel", "rookie": false, "freshman": false,
+    "basis": "returning_ncaa", "previous_school": "Perpetual Help NCAA seniors",
+    "reason": "Played NCAA Season 100 seniors for Perpetual under the J. Manuel/A. Manuel name variants; a transfer within the same league does not restart rookie eligibility.",
+    "source": "https://mb.com.ph/2024/8/8/altas-prep-in-full-swing-as-ncaa-season-100-nears",
+    "sources": ["https://ncaa.livestats.ph/tournaments/ncaa-season-100-men-s"]
+  },
+  "SBU|J. Lina": {
+    "name": "Bismarck Lina", "rookie": false, "freshman": false,
+    "basis": "returning_ncaa", "previous_school": "San Beda University (NCAA seniors)",
+    "reason": "The J. Lina source abbreviation refers to returning San Beda senior Bismarck Lina, recorded as B. Lina in Season 101.",
+    "source": "https://www.project-sydrified.com/ncaa-season-101-stats-san-beda-red-lions"
+  }
+}

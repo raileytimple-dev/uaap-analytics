@@ -1,0 +1,181 @@
+{
+  "description": "Source-backed birthday facts for UAAP Seasons 84–89, formatted for scrape_player_profiles.py as local caption imports.",
+  "records": [
+    {
+      "source_url": "https://www.fiba.basketball/en/players/282400-louis-allen-perez",
+      "caption": "Name: Allen Perez\nBirthday: 2006-06-13",
+      "evidence": "official",
+      "found_before_this_pass": true
+    },
+    {
+      "source_url": "https://www.fiba.basketball/en/players/365706-john-earl-medina",
+      "caption": "Name: Earl Medina\nBirthday: 2006-02-21",
+      "evidence": "official",
+      "found_before_this_pass": true
+    },
+    {
+      "source_url": "https://www.fiba.basketball/en/players/364432-wilhalm-lawrence-superales-cabonilas",
+      "caption": "Name: Wilhalm Cabonilas\nBirthday: 2006-06-05",
+      "evidence": "official",
+      "found_before_this_pass": true
+    },
+    {
+      "source_url": "https://www.fiba.basketball/en/players/322002-joshua-caleb-coronel",
+      "caption": "Name: Joshua Coronel\nBirthday: 2004-03-24",
+      "evidence": "official",
+      "found_before_this_pass": true
+    },
+    {
+      "source_url": "https://nsudemons.com/sports/mens-basketball/roster/landyn-jumawan/10239",
+      "caption": "Name: Landyn Jumawan\nBirthday: 2004-04-16",
+      "evidence": "official",
+      "found_before_this_pass": true
+    },
+    {
+      "source_url": "https://www.fiba.basketball/en/players/386297-quentin-millora-brown",
+      "caption": "Name: Quentin Millora-Brown\nBirthday: 2000-08-09",
+      "evidence": "official"
+    },
+    {
+      "source_url": "https://www.fiba.basketball/en/players/416415-kyle-nino-sardon",
+      "caption": "Name: Kyle Sardon\nBirthday: 2008-01-21",
+      "evidence": "official"
+    },
+    {
+      "source_url": "https://www.fiba.basketball/en/players/216460-jed-cedrick-colonia",
+      "caption": "Name: Jed Colonia\nBirthday: 1999-02-23",
+      "evidence": "official"
+    },
+    {
+      "source_url": "https://www.fiba.basketball/en/players/268408-hinda-madu-dit-mohamed-tounkara",
+      "caption": "Name: Mo Tounkara\nBirthday: 2003-06-30",
+      "evidence": "official"
+    },
+    {
+      "source_url": "https://www.fiba.basketball/en/history/258-fiba-u18-asia-cup/5953/players",
+      "caption": "Name: Brandrey Bienes\nBirthday: 1996-09-13",
+      "evidence": "official"
+    },
+    {
+      "source_url": "https://www.pep.ph/peptionary/192658/chukwuemeka-divine-adili-a738-20260619-lfrm",
+      "caption": "Name: Divine Adili\nBirthday: 2005-04-14",
+      "evidence": "reported"
+    },
+    {
+      "source_url": "https://basketball.asia-basket.com/player/Joseph-Obasa/742374",
+      "caption": "Name: Joseph Obasa\nBirthday: 1999-04-14",
+      "evidence": "reported"
+    },
+    {
+      "source_url": "https://basketball.realgm.com/player/Matthew-Daves/Summary/224236",
+      "caption": "Name: Matt Daves\nBirthday: 1999-02-12",
+      "evidence": "reported"
+    },
+    {
+      "source_url": "https://basketball.realgm.com/player/Ljay-Gonzales/GameLogs/259499",
+      "caption": "Name: LJ Gonzales\nBirthday: 1998-12-19",
+      "evidence": "reported"
+    },
+    {
+      "source_url": "https://basketball.realgm.com/player/Luis-Villegas/GameLogs/224226",
+      "caption": "Name: Luis Villegas\nBirthday: 1997-09-05",
+      "evidence": "reported"
+    },
+    {
+      "source_url": "https://scoutbasketball.com/player/cyril-gonzales",
+      "caption": "Name: Cyril Gonzales\nBirthday: 2000-06-27",
+      "evidence": "reported"
+    },
+    {
+      "source_url": "https://www.facebook.com/gwapogibasketballzone/posts/1081698164209599/",
+      "caption": "Name: Ivan Lazarte\nBirthday: 2001-06-15",
+      "evidence": "reported"
+    },
+    {
+      "source_url": "https://scoutbasketball.com/player/ivan-lazarte",
+      "caption": "Name: Ivan Lazarte\nBirthday: 2001-06-15",
+      "evidence": "reported"
+    },
+    {
+      "source_url": "https://www.facebook.com/gwapogibasketballzone/posts/751770003869085/",
+      "caption": "Name: Kylle Magdangal\nBirthday: 2004-08-06",
+      "evidence": "reported"
+    },
+    {
+      "source_url": "https://www.facebook.com/gwapogibasketballzone/posts/816367994075952/",
+      "caption": "Name: Geremy Robinson\nBirthday: 2001-09-23",
+      "evidence": "reported"
+    },
+    {
+      "source_url": "https://avemariagyrenes.com/sports/mens-basketball/roster/vince-ventulan/5844",
+      "caption": "Name: Vince Ventulan\nBirthday: 2000-01-26",
+      "evidence": "official"
+    },
+    {
+      "source_url": "https://www.easl.basketball/cn/players/shaunildefonso",
+      "caption": "Name: Shaun Danielle Ildefonso\nBirthday: 1997-09-30",
+      "evidence": "official"
+    },
+    {
+      "source_url": "https://www.aubl.com/zh/players/kingsleyonyedikachiududo",
+      "caption": "Name: Kingsley Ududo\nBirthday: 2004-06-16",
+      "evidence": "official"
+    },
+    {
+      "source_url": "https://tiebreakertimes.com.ph/tbt/nuns-rising-star-akowe-celebrates-18th-birthday-with-winning-performance",
+      "caption": "Name: Collins Akowe\nBirthday: 2005-12-05",
+      "evidence": "inferred",
+      "note": "Derived from the report that he turned 18 on Tuesday, December 5, 2023."
+    },
+    {
+      "source_url": "https://www.abs-cbn.com/sports/basketball/2025/6/12/filoil-briones-stars-as-up-regains-winning-ways-vs-feu-1913",
+      "caption": "Name: Chicco Briones\nBirthday: 2002-06-12",
+      "evidence": "inferred",
+      "note": "June 12 comes from the report on his birthday game. The birth year follows from his reported age of 19 on April 28, 2022."
+    },
+    {
+      "source_url": "https://qa.philstar.com/sports/2015/01/31/1418614/st-jude-star-shows-way-pcyaa",
+      "caption": "Name: Renzel Symon Yongco\nBirthday: 1997-07",
+      "evidence": "partial",
+      "note": "A January 2015 report said he would turn 18 in July. It gives no day of the month."
+    },
+    {
+      "source_url": "https://basketball.realgm.com/player/Ralph-Cu/Bio/224220",
+      "caption": "Name: Louis Rafael Cu\nBirthday: 1997-03-08",
+      "evidence": "conflict"
+    },
+    {
+      "source_url": "https://basketball.asia-basket.com/player/Ralph-Cu/721014",
+      "caption": "Name: Louis Rafael Cu\nBirthday: 1997-03-09",
+      "evidence": "conflict"
+    },
+    {
+      "source_url": "https://www.fiba.basketball/en/players/364431-marc-daniel-javier-burgos",
+      "caption": "Name: Marc Burgos\nBirthday: 2006-11-06",
+      "evidence": "official"
+    },
+    {
+      "source_url": "https://www.youthbasket.com/player/Keith-Zaldivar/656899",
+      "caption": "Name: Keith Howell \"Pong\" Zaldivar\nBirthday: 1996-05-25",
+      "evidence": "conflict"
+    },
+    {
+      "source_url": "https://en.wikipedia.org/wiki/Keith_Zaldivar",
+      "caption": "Name: Keith Howell \"Pong\" Zaldivar\nBirthday: 1996-06-25",
+      "evidence": "conflict",
+      "note": "This alternative is an unsourced entry. Obtain a team or league profile before settling the month."
+    },
+    {
+      "source_url": "https://qa.philstar.com/sports/2022/04/28/2177410/chicco-briones-son-ex-pba-cager-lowell-commits-up",
+      "caption": "Name: Chicco Briones\nBirthday: 2002",
+      "evidence": "inferred",
+      "note": "Reported as 19 on April 28, 2022. The 2002 birth year follows when combined with the separately reported June birthday."
+    },
+    {
+      "source_url": "https://en.wikipedia.org/wiki/Zamboanga_Sikat#Current_roster",
+      "caption": "Name: Inand Fornilos\nBirthday: 1999-02-03",
+      "evidence": "unverified",
+      "note": "The Zamboanga Sikat roster lists the date without a citation. Retain it as reported pending independent confirmation."
+    }
+  ]
+}

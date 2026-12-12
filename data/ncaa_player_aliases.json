@@ -1,0 +1,48 @@
+{
+  "ncaa100j": {
+    "SSCR|S. Apostol": "J. Apostol",
+    "SSCR|H. Casan": "A. Hadji Casan",
+    "CSB|N. Tud": "I. Tud",
+    "CSB|F. Osis": "M. Osis"
+  },
+  "ncaa100m": {
+    "SBU|Z. Estacio": "P. Estacio",
+    "SBU|R. Jalbuena": "Z. Jalbuena",
+    "SBU|A. Royo": "J. Royo",
+    "SBU|O. Tagle": "E. Tagle",
+    "SBU|K. Culdora": "I. Culdora",
+    "CSJL|I. Dimaano": "C. Dimaano",
+    "CSJL|S. Estrada": "J. Estrada",
+    "SSCR|P. Are": "R. Are",
+    "SSCR|P. Gabat": "L. Gabat",
+    "SSCR|N. Aguilar": "A. Aguilar",
+    "SSCR|J. Barroga": "K. Barroga",
+    "SSCR|R. Maliwat": "J. Maliwat",
+    "SSCR|I. Suico": "V. Suico",
+    "SSCR|M. Pascual": "J. Pascual",
+    "AU|J. Capulong": "L. Capulong",
+    "AU|B. Valencia": "T. Valencia",
+    "AU|J. Ongotan": "T. Ongotan",
+    "AU|J. De Leon": "A. De Leon",
+    "AU|J. Hernal": "C. Hernal",
+    "AU|Y. Camay": "J. Camay",
+    "AU|D. Miller": "W. Miller",
+    "AU|A. Borromeo": "G. Borromeo",
+    "AU|C. Libang": "J. Libang",
+    "UPHSD|A. Manuel": "J. Manuel",
+    "UPHSD|G. Gelsano": "A. Gelsano",
+    "UPHSD|C. Abis": "J. Abis",
+    "JRU|W. De Leon": "M. De Leon",
+    "UPHSD|K. Thompson": "J. Thompson"
+  },
+  "ncaa101m": {
+    "MU|C. Nitura": "M. Nitura",
+    "SBU|J. Lina": "B. Lina",
+    "CSJL|P. Rosilio": "P. Rosillo"
+  },
+  "ncaa102m": {
+    "SBU|S. Torculas": "A. Torculas",
+    "CSJL|L. Gammad": "C. Gammad",
+    "AU|T. Ongatan": "T. Ongotan"
+  }
+}

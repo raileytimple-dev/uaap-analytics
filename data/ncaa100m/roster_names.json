@@ -1,0 +1,24 @@
+{
+  "source": "https://en.wikipedia.org/wiki/NCAA_Season_100_basketball_tournaments#Squads",
+  "teams": {
+    "AU": ["Renzo Abiera", "Andrei Acop", "Anthony Borromeo", "Yuan Camay", "JL Capulong", "Andrei de Leon", "Joshua dela Cruz", "Joseph Espiritu", "Xander Estacio", "Karl Flores", "Ernest Geronimo", "Joseph Hernal", "Charles Libang", "Will Miller", "T-Mc Ongotan", "Bryan Rosalin", "Sebastian Valencia", "Maverick Vinoya"],
+    "CSJL": ["Jovel Baliling", "Vince Cuajao", "CJ Delfino", "Charles Dimaano", "Jimboy Estrada", "Edzel Galoy", "Rafael Go", "Paolo Javillonar", "James Jumao-as", "Jace Miller", "Kobe Monje", "Nathaniel Montecillo", "Joseph Nunag", "James Pradella", "Kevin Santos", "Mark Sarza", "Klein Tagotongan"],
+    "CSB": ["Jesseray Arciaga", "Jhommel Ancheta", "Joseph Cajucom", "Gene Carillo", "Gab Cometa", "Anton Eusebio", "Irele Galas", "Zenric Jarque", "Allen Liwag", "John Morales", "Matthew Oli", "Roger Ondoa", "Justine Sanchez", "Mark Sangco", "Edson Serrano", "Ian Torres", "Paul Turco", "Winston Ynot"],
+    "EAC": ["Brianne Angeles", "Jethro Bacud", "Jude Bagay", "Joshua Devara", "Axel Doromal", "Dave Ednilag", "King Gurtiza", "Mac Chester Jacob", "Gelo Loristo", "Aldeo Lucero", "JC Luciano", "Jherald Manacho", "Kyle Ochavo", "Wilmar Oftana", "Harvey Pagsanjan", "Rico Postanes", "Nico Quinal", "Erlan Umpad"],
+    "JRU": ["Shawn Argente", "Mart Barrera", "Lance Benitez", "Renz Bernardo", "Karl de Jesus", "Marj de Leon", "Cyrus Ferrer", "Darrel Garcia", "Joshua Guiab", "Justin Lozano", "Jonathan Medina", "Sidney Mosqueda", "Ivan Panapanaan", "Joseph Pangilinan", "Patrick Ramos", "Marvin Raymundo", "Ralph Samontanes", "Vince Sarmiento"],
+    "LPU": ["Genesis Aviles", "John Barba", "JM Bravo", "Khen Caduyac", "JD Culanay", "Greg Cunanan", "Ronald Colian Jr.", "Jonathan Daileg", "Omar Gordon", "Mclaude Guadana", "Gyle Montano", "Neil Moralejo", "Lyon Pallingayan", "JD Panelo", "Dave Paulo", "Simon Penafiel", "Michael Versoza", "Renz Villegas"],
+    "MU": ["Sherfrazkhan Abdulla", "Noel Agemenyi", "Jeco Bancale", "Yam Concepcion", "Cyrus Cuenco", "Clint Escamis", "Aaron Fermin", "Joaquin Garcia", "Chris Hubilla", "Marc Igliane", "John Jabonete", "Lawrence Mangubat", "Arjay Pantaleon", "JC Recto", "Brix Reyno", "Edward Ryan III"],
+    "SBU": ["Yukien Andrada", "JC Bonzalida", "Richi Calimag", "RC Calimag", "Joe Celzo", "Ismael Culdora", "Penny Estacio", "Nygel Gonzales", "Zane Jalbuena", "John Bismarck Lina", "James Payosing", "Jomel Puno", "AJ Royo", "Adrian Sollano", "Bryan Sajonia", "Menard Songcuya", "Joshua Tagala", "Emmanuel Tagle"],
+    "SSCR": ["Nikko Aguilar", "Rafael Are", "Khit Barroga", "Franz Chuidian", "Clarence Cruz", "Raymart Escobido", "Tristan Felebrico", "Ralph Gabat", "Reggz Gabat", "Jelo Lintol", "James Maliwat", "Migs Pascual", "Kyle Ramilo", "Christian Ricio", "Vince Suico", "Leonardo Velasco"],
+    "UPHSD": ["John Abis", "JP Boral", "Ralph Cauguiran", "Ruvic Danag", "Angelo Gelsano", "Mark Gojo Cruz", "Axlrose Javier", "Axl Manuel", "Bryan Manuel", "Henry Montemayor", "Richard Movida", "Jearico Nunez", "Shawn Orgo", "Christian Pagaran", "Emmanuel Pizarro", "Nathaniel Sevilla", "Justin Thompson"]
+  },
+  "id_names": {
+    "AU|G. Borromeo": "Anthony Borromeo", "AU|J. Camay": "Yuan Camay", "AU|C. Hernal": "Joseph Hernal", "AU|J. Libang": "Charles Libang", "AU|L. Capulong": "JL Capulong", "AU|M. Vinoya": "Maverick Vinoya", "AU|T. Valencia": "Sebastian Valencia",
+    "CSB|A. Turco": "Paul Turco", "EAC|N. Lucero": "Aldeo Lucero", "EAC|N. Ochavo": "Kyle Ochavo", "EAC|P. Bagay": "Jude Bagay", "EAC|J. Devera": "Joshua Devara", "CSJL|J. Jumao-os": "James Jumao-as", "LPU|V. Cunanan": "Greg Cunanan", "SSCR|A. Aguilar": "Nikko Aguilar", "SSCR|H. Ricio": "Christian Ricio", "SSCR|L. Gabat": "Reggz Gabat", "SSCR|J. Pascual": "Migs Pascual", "UPHSD|H. Montemayor": "Henry Montemayor"
+  },
+  "additional_sources": [
+    "https://en.wikipedia.org/wiki/NCAA_Season_101_basketball_tournaments#Squads",
+    "https://ncaa.livestats.ph/tournaments/ncaa-season-102-men-s?game_id=5",
+    "https://basketball.realgm.com/player/John-Bismarck-Lina/Summary/151475"
+  ]
+}
