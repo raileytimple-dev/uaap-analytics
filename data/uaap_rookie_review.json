@@ -1,0 +1,28 @@
+{
+  "89": {
+    "FEU|E. Gish": {
+      "eligible": true,
+      "basis": "overseas_high_school",
+      "previous_school": "Clovis North High School, California",
+      "source": "https://tiebreakertimes.com.ph/tbt/feu-lands-6-7-fil-am-guard-elias-gish/372157"
+    },
+    "ADMU|G. Rogers": {
+      "eligible": true,
+      "basis": "overseas_high_school",
+      "previous_school": "Ritenour High School, Missouri",
+      "source": "https://theguidon.com/2024/12/ateneo-mens-basketball-team-reinforces-season-88-lineup-with-four-new-recruits/"
+    },
+    "FEU|M. Shelton": {
+      "eligible": false,
+      "basis": "overseas_college_transfer",
+      "reason": "Played two seasons at Cosumnes River College before transferring to FEU.",
+      "source": "https://fastbreak.com.ph/fil-am-center-montell-shelton-commits-to-feu-tamaraws/sports-galore/"
+    },
+    "ADMU|K. Alas": {
+      "eligible": true,
+      "basis": "official_award",
+      "reason": "Recorded Season 89 Rookie of the Year; previously played for DLSZ in Season 87 boys' basketball.",
+      "source": "https://www.abs-cbn.com/sports/basketball/2026/11/29/uaap-nu-s-jumamoy-set-to-be-crowned-season-89-mvp-1514"
+    }
+  }
+}

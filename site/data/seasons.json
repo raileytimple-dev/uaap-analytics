@@ -66,6 +66,28 @@
   "champion": "UP"
  },
  {
+  "season": "uaap88j",
+  "number": 88,
+  "league": "UAAP",
+  "division": "Juniors'",
+  "label": "Season 88",
+  "file": "uaap88j.json",
+  "complete": true,
+  "limited": false,
+  "champion": "FEU"
+ },
+ {
+  "season": "uaap87j",
+  "number": 87,
+  "league": "UAAP",
+  "division": "Juniors'",
+  "label": "Season 87",
+  "file": "uaap87j.json",
+  "complete": true,
+  "limited": false,
+  "champion": "UST"
+ },
+ {
   "season": "ncaa102m",
   "number": 102,
   "league": "NCAA",

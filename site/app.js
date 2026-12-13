@@ -696,6 +696,10 @@ const isRookie = (p) => {
     return Boolean(entry && (entry.confirmed || !entry.evidence));
   }
   const profile = DATA.player_profiles?.[p.id];
+  if (DATA.rookie_eligibility?.mode === "verified_high_school") {
+    return DATA.rookie_candidates?.[p.id]?.confirmed === true
+      && !DATA.rookie_eligibility.exclude?.includes(p.id);
+  }
   return profile?.year === "1st year" && !profile.one_and_done_source && !isTwoAndThrough(profile)
     && !DATA.rookie_eligibility?.exclude?.includes(p.id);
 };
@@ -805,12 +809,21 @@ function previousNcaaSeason(data) {
 }
 
 function awardSet() {
+  if (!isNcaa() && isJuniors()) return {
+    mvp: AWARDS.mvp,
+    mythical: AWARDS.mythical,
+    fsa: { ...AWARDS.fsa, since: 87, who: "Highest-ranked foreign student-athlete · introduced in juniors in Season 87" },
+  };
   if (!isNcaa() && DATA.meta.season <= 86) return {
     ...AWARDS,
     mvp: { ...AWARDS.mvp, pick: () => true, who: "All players" },
     ...(DATA.rookie_eligibility ? { rookie: { ...AWARDS.rookie, who: "True freshmen from both eligible cohorts" } } : {}),
   };
-  if (!isNcaa()) return AWARDS;
+  if (!isNcaa()) return { ...AWARDS,
+    ...(DATA.rookie_eligibility?.mode === "verified_high_school" ? {
+      rookie: { ...AWARDS.rookie, candidateKey: "rookie_candidates", who: "Verified high-school entrants without prior college or senior-league play" },
+    } : {}),
+  };
   const awards = { ...NCAA_AWARDS, ...NCAA_EXTRA_RACES };
   if (!Object.keys(DATA.rookie_candidates || {}).length) delete awards.rookie;
   if (!Object.keys(DATA.freshman_candidates || {}).length) delete awards.freshman;
@@ -1736,6 +1749,8 @@ function pageAwards() {
     const freshman = DATA.freshman_candidates?.[p.id];
     const confirmed = entry?.confirmed || (entry && !entry.evidence);
     const label = !confirmed ? "Unverified newcomer"
+      : !isNcaa() ? (entry.basis === "uaap_juniors" ? "Rookie · UAAP juniors"
+        : entry.basis === "overseas_high_school" ? "Rookie · overseas high school" : "Verified rookie")
       : freshman ? (entry?.basis === "ncaa_juniors" ? "Freshman + rookie · NCAA juniors"
         : entry?.basis === "overseas_high_school" ? "Freshman + rookie · overseas high school" : "Freshman + rookie")
       : entry?.basis === "overseas_college_transfer" ? "Rookie only · overseas college transfer"
@@ -1812,6 +1827,11 @@ function pageAwards() {
     const entry = awardDisqualification(p.id);
     return entry ? [`<p class="small muted">${esc(entry.reason)} <a href="${esc(entry.source)}">${esc(entry.source_label || "Commissioner’s explanation")}</a></p>`] : [];
   });
+  const pendingRookies = awardView === "rookie" && DATA.rookie_eligibility?.mode === "verified_high_school"
+    ? Object.entries(DATA.rookie_candidates || {}).filter(([, entry]) => !entry.confirmed) : [];
+  const pendingRookieList = pendingRookies.length ? `<details class="card"><summary>Newcomers awaiting eligibility evidence · ${pendingRookies.length}</summary>
+    <p class="muted small">These players are excluded from the rookie race until their high-school pathway and prior league experience are verified.</p>
+    <ul>${pendingRookies.map(([id]) => `<li>${playerLink({ id })} · ${esc(id.split("|")[0])}</li>`).join("")}</ul></details>` : "";
   const freshmanEntries = awardView === "freshman" && isNcaa()
     ? Object.entries(DATA.freshman_candidates || {}) : [];
   const freshmanAppearances = new Map([
@@ -1871,9 +1891,11 @@ function pageAwards() {
     ${isNcaa() && (DATA.meta.pav_foul_coverage?.missing_games?.length || DATA.meta.pav_foul_coverage?.missing_play_by_play?.length) ? '<p class="note">Some games lack play-by-play foul records. Calculated PAVs for affected players may omit technical/flagrant foul deductions.</p>' : ""}
     <p class="note">Players must appear in at least ${R.min_games_share * 100}% of their team’s group-stage games to qualify.
       ${isNcaa() ? (isNcaa102() ? "For NCAA Season 102 MVP, the player’s team must also have reached the semifinals." : "")
-        : rookieEligibility ? `${esc(rookieEligibility.description)} <a href="${esc(rookieEligibility.source)}">Reporting on the freshman cohorts</a>`
+        : isJuniors() ? "Juniors statistics are kept separate from seniors and U16."
+        : rookieEligibility ? `${esc(rookieEligibility.description)} <a href="${esc(rookieEligibility.source)}">Eligibility evidence</a>`
           : `Rookies are players listed as 1st year.${R.sp_penalty_points ? " Player foul deductions use available LiveStats play-by-play and documented rulings." : ""}`}
-      ${isNcaa() ? "" : "One-and-done and two-and-through players are ineligible for Rookie of the Year."}</p>
+      ${isNcaa() || isJuniors() ? "" : "One-and-done and two-and-through players are ineligible for Rookie of the Year."}</p>
+    ${pendingRookieList}
     ${isNcaa() ? playersOfTheWeek() : ""}
     ${isNcaa() ? "" : official}
     ${!isNcaa() && DATA.official?.sp_leaders?.length ? `<h2>Official Statistical Points</h2>
@@ -2228,6 +2250,7 @@ function bindPlayerFilters() {
 const playerYearHistory = new Map();
 
 function playerSeasonStanding(player, data = DATA, documentedYear) {
+  if (data.meta.division === "Juniors'") return { label: "", rank: null };
   const profile = data.player_profiles?.[player.id];
   const year = profile?.year || documentedYear || playerYearHistory.get(data.meta.key)?.get(player.id);
   if (profile?.one_and_done_source || year === "One-and-done") return { label: "One-and-done", rank: 6 };
@@ -2326,7 +2349,7 @@ function finalFourResult(bracket, team) {
 }
 
 function playerHistoryRows(id, profile, seasons) {
-  if (seasons[0].meta.league === "NCAA") return ncaaPlayerHistoryRows(id, profile, seasons);
+  if (seasons[0].meta.league === "NCAA" || seasons[0].meta.division === "Juniors'") return ncaaPlayerHistoryRows(id, profile, seasons);
   const statsBySeason = new Map(seasons.map((data) => [data.meta.season, data]));
   const activeSeason = seasons[0].meta.season;
   const archive = statsBySeason.get(FIRST_PLAYER_HISTORY_SEASON);
@@ -2570,7 +2593,8 @@ function aggregatePlayerGames(games) {
 
 function careerStatsTables(history, seasons, partial) {
   const ncaa = seasons[0].meta.league === "NCAA";
-  const coverage = ncaa ? `NCAA ${seasons[0].meta.division} Seasons 100–102` : "UAAP Seasons 84–89";
+  const coverage = ncaa ? `NCAA ${seasons[0].meta.division} Seasons 100–102`
+    : seasons[0].meta.division === "Juniors'" ? "UAAP Juniors Seasons 87–88" : "UAAP Seasons 84–89";
   const splits = ncaa ? [["all", "Career total"], ["season", "Elimination / Group Stage"], ["playoffs", "Playoffs"]] : [
     ["all", "Career total"], ["r1", "1st Round"], ["r2", "2nd Round"],
     ["season", "Regular Season"], ["playoffs", "Final Four"],
@@ -2630,7 +2654,7 @@ function pageCareerCoverage() {
 }
 
 function missingBirthdaysLink() {
-  return isNcaa() ? "" : `<a class="chip-link" href="${href("players/birthdays", "season")}">Missing birthdays by season</a>`;
+  return isNcaa() || isJuniors() ? "" : `<a class="chip-link" href="${href("players/birthdays", "season")}">Missing birthdays by season</a>`;
 }
 
 function missingBirthdayRows(data) {
@@ -3480,6 +3504,7 @@ const PLAYER_BIRTH_DETAILS = [
 ];
 
 function playerBirthDetails(id) {
+  if (isJuniors()) return null;
   return PLAYER_BIRTH_DETAILS.find(({ ids }) => ids.includes(id)) || basketballZoneBirth(id);
 }
 
@@ -3657,7 +3682,7 @@ function pagePlayer(id) {
           <a class="player-team" href="${href("team/" + p.team)}">${esc(teamName(p.team))}</a>
         </div>
       </div>
-      ${isNcaa() ? (birthField ? `<dl class="player-details">${birthField}</dl>` : "") : `<dl class="player-details">
+      ${isNcaa() || isJuniors() ? (birthField ? `<dl class="player-details">${birthField}</dl>` : "") : `<dl class="player-details">
         <div><dt>Height:</dt><dd id="player-height">${profile?.height_source && profile.height
           ? `<a href="${esc(profile.height_source)}">${esc(formatPlayerHeight(profile.height))}</a>`
           : esc(formatPlayerHeight(profile?.height))}</dd></div>
@@ -4327,7 +4352,7 @@ function leagueGroups(list) {
   const groups = [];
   for (const x of list) {
     const league = x.league || "UAAP", division = x.division || "Men's";
-    const name = league === "UAAP" ? "UAAP Men's" : `${league} ${division}`;
+    const name = `${league} ${division}`;
     let g = groups.find((y) => y.name === name);
     if (!g) groups.push(g = { name, league, division, items: [] });
     g.items.push(x);

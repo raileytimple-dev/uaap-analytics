@@ -2,6 +2,35 @@
 
 Standings, box scores, league leaders, awards and Final Four brackets for UAAP men's basketball Seasons 84 to 89. Pick a season with the switcher in the site header.
 
+UAAP Juniors uses the same pages, tables, navigation and styles as the seniors.
+Select **UAAP Juniors'** in the logo's league menu for Seasons 87 and 88 boys'
+(U19) basketball. Season 89 U19 is not yet listed on the official LiveStats
+menu as of December 13, 2026; the available Season 89 U16 tournament is separate.
+The Season 87 feed named `juniors-basketball` is also U16 and is not mixed into U19.
+
+```powershell
+python scrape_uaap.py --season uaap87j
+python scrape_uaap.py --season uaap88j
+python build_site_data.py
+```
+
+For men's Seasons 88 and 89, `uaap_juniors.py` builds a separate rookie
+eligibility record. A unique previous-season juniors box-score match supports
+a listed first-year senior (87 → 88, 88 → 89). Recorded prior UAAP or NCAA
+seniors appearances exclude returnees and college transfers. High-school
+participation does not automatically make every junior a senior rookie.
+Other local/overseas high-school pathways, aliases, delayed debuts and
+documented prior college/senior-league play use sourced decisions in
+`data/uaap_rookie_review.json`. Eligible decisions require a high-school or
+official-award basis and a source; `eligible: false` excludes a player.
+Unverified first-year entrants stay out of the rookie race. The datasets do
+not establish that every overseas league has been checked.
+
+Juniors career histories stay within the juniors division. Repeated
+school/name identities link across seasons when jersey numbers also match;
+other aliases and transfers require profile overrides. Unverified full names
+remain the official box-score abbreviations.
+
 ## How it works
 1. `scrape_uaap.py` downloads every game's box score from uaap.livestats.ph (`/tournaments/uaap-season-<N>-men-s-basketball?game_id=<id>`) and writes `data/s<N>/games.csv` and `data/s<N>/player_game_stats.csv`.
 2. `build_site_data.py` splits UAAP games into the **1st Round** (games 1–7), **2nd Round** (games 8–14), **Regular Season** (both), and **Final Four** (semifinals and Finals). Seeding tiebreakers appear under **Extra Games** and count only toward seeding. The builder computes averages, standings, league ranks and Statistical Points, and writes `site/data/s<N>.json` plus `site/data/seasons.json`.

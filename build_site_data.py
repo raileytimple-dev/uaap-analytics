@@ -71,6 +71,10 @@ NCAA_JUNIORS = {
 
 def tournament(key):
     """Key -> league facts. UAAP keys are season numbers ("89"); NCAA keys are ncaa<season><m|j>."""
+    junior = re.fullmatch(r"uaap(\d+)j", str(key))
+    if junior:
+        return {"key": str(key), "league": "UAAP", "season": int(junior.group(1)),
+                "division": "Juniors'", "folder": str(key), "teams": UAAP_JUNIORS, "rating": "sp"}
     m = re.fullmatch(r"ncaa(\d+)([mj])", str(key))
     if m:
         juniors = m.group(2) == "j"
@@ -90,6 +94,13 @@ TEAM_NAMES = {
     "UE": "UE Red Warriors",
     "UP": "UP Fighting Maroons",
     "UST": "UST Growling Tigers",
+}
+
+UAAP_JUNIORS = {
+    "ADMU": "Ateneo Blue Eagles", "ADU": "Adamson Baby Falcons",
+    "DLSU": "DLSZ Junior Archers", "FEU": "FEU-D Baby Tamaraws",
+    "NU": "NUNS Bullpups", "UE": "UE Junior Warriors",
+    "UP": "UPIS Junior Fighting Maroons", "UST": "UST Tiger Cubs",
 }
 
 def stage_defs(rounds, elim_label, playoff_label):
@@ -1189,6 +1200,8 @@ def build_season(key):
     info = tournament(key)
     season = info["season"]
     ncaa = info["league"] == "NCAA"
+    uaap_juniors = info["league"] == "UAAP" and info["division"] == "Juniors'"
+    uaap_seniors = not ncaa and not uaap_juniors
     DATA = os.path.join(DATA_ROOT, info["folder"])
     RATING = info["rating"]
     SP_ASSIST_STEAL_WEIGHT = 1 if not ncaa and season == 84 else 2
@@ -1242,7 +1255,7 @@ def build_season(key):
     use_published_profiles = limited or box_score_archive
     roster_profiles = published_roster_profiles(published_roster, use_published_profiles) if published_roster else {}
     profiles = roster_profiles if use_published_profiles else {}
-    if not use_published_profiles and not ncaa:
+    if not use_published_profiles and uaap_seniors:
         profiles = season_profiles(season, pgs)
     player_aliases = {
         player_id: f"{player_id.split('|', 1)[0]}|{name}"
@@ -1250,7 +1263,7 @@ def build_season(key):
     }
     if ncaa and any(name == "RC Calimag" for name in ncaa_player_disambiguations(key).values()):
         player_aliases["SBU|R. Calimag"] = "SBU|RC Calimag"
-    display_names = uaap_display_names(season) if not ncaa else {}
+    display_names = uaap_display_names(season) if uaap_seniors else {}
     display_names = {player_aliases.get(player_id, player_id): name
                      for player_id, name in display_names.items()}
     display_names.update(config.get("player_display_names", {}))
@@ -1258,7 +1271,7 @@ def build_season(key):
         profiles.pop(alias_id, None)
     for player_id, profile in config.get("profile_overrides", {}).items():
         profiles.setdefault(player_id, {}).update(profile)
-    if not use_published_profiles and not ncaa:
+    if not use_published_profiles and uaap_seniors:
         apply_career_timelines(season, profiles, pgs)
     if not use_published_profiles:
         for player_id, listed in roster_profiles.items():
@@ -1271,14 +1284,17 @@ def build_season(key):
         if player_id not in profiles:
             raise ValueError(f"Roster height has no matching player: {player_id}")
         profiles[player_id].update(height=height, height_source=config["roster_height_source"])
-    if not ncaa:
+    if uaap_seniors:
         with open(os.path.join(DATA_ROOT, "uaap_positions.json"), encoding="utf-8") as f:
             positions = json.load(f)["seasons"].get(str(season), {})
         for player_id, position in positions.items():
             profiles.setdefault(player_id, {})["position"] = position
         apply_canonical_uaap_names(season, profiles)
-    else:
+    elif ncaa:
         apply_canonical_ncaa_names(key, profiles, pgs)
+    else:
+        from uaap_juniors import junior_profiles
+        profiles = junior_profiles(key, pgs, config)
     leaders_path = os.path.join(DATA, "game_leaders.json")
     game_leaders = {}
     if os.path.exists(leaders_path):
@@ -1517,6 +1533,10 @@ def build_season(key):
         weekly.append(entry)
 
     rookie_candidates, freshman_candidates = ncaa_candidate_audit(config, pgs)
+    rookie_eligibility = config.get("rookie_eligibility")
+    if uaap_seniors and season in (88, 89):
+        from uaap_juniors import senior_rookies
+        rookie_candidates, rookie_eligibility = senior_rookies(season, profiles, pgs, config)
     out = {
         "meta": {
             "season": season,
@@ -1578,7 +1598,7 @@ def build_season(key):
         "playoffs": bracket,
         "awards": awards,
         **({"award_disqualifications": config["award_disqualifications"]} if "award_disqualifications" in config else {}),
-        **({"rookie_eligibility": config["rookie_eligibility"]} if "rookie_eligibility" in config else {}),
+        **({"rookie_eligibility": rookie_eligibility} if rookie_eligibility else {}),
         "rookie_candidates": rookie_candidates,
         "freshman_candidates": freshman_candidates,
         "player_of_the_week": weekly,
@@ -1621,7 +1641,7 @@ def available_seasons():
         m = re.fullmatch(r"s(\d+)", d)
         if m:
             found.append(m.group(1))
-        elif re.fullmatch(r"ncaa\d+[mj]", d):
+        elif re.fullmatch(r"(?:ncaa\d+[mj]|uaap\d+j)", d):
             found.append(d)
     return found
 
@@ -1629,7 +1649,7 @@ def available_seasons():
 def sort_key(key):
     """Switcher order: UAAP, then NCAA men's, then NCAA juniors'; newest first in each."""
     info = tournament(key)
-    group = 0 if info["league"] == "UAAP" else (1 if info["division"] == "Men's" else 2)
+    group = (0 if info["division"] == "Men's" else 1) if info["league"] == "UAAP" else (2 if info["division"] == "Men's" else 3)
     return (group, -info["season"])
 
 

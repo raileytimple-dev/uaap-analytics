@@ -1,0 +1,19 @@
+{
+  "complete": true,
+  "note": "Boys' U19 basketball. Season 89 U19 is not yet listed in the official feed; U16 is a separate competition. Full names appear where verified; other names follow the official box scores.",
+  "rating_note": "Calculated from official juniors box scores using the UAAP SP formula. Available play-by-play supplies player foul deductions; incomplete event records may affect calculated SP.",
+  "sources": ["https://uaap.livestats.ph/tournaments/uaap-season-88-boys-basketball", "https://tiebreakertimes.com.ph/tbt/cabs-cabonilas-rhianne-perez-crowned-mvps-of-uaap-hs-basketball/369495", "https://www.pna.gov.ph/articles/1272131"],
+  "awards": {
+    "mvp": {"team": "FEU", "full_name": "Cabs Cabonilas", "id": "FEU|C. Cabonilas"},
+    "finals_mvp": {"team": "FEU", "full_name": "Cabs Cabonilas", "id": "FEU|C. Cabonilas"},
+    "roy": {"team": "NU", "full_name": "Moussa Diakite"},
+    "fsa": {"team": "ADMU", "full_name": "Jude Eriobu"},
+    "mythical": [
+      {"team": "FEU", "full_name": "Cabs Cabonilas", "id": "FEU|C. Cabonilas"},
+      {"team": "ADMU", "full_name": "Jude Eriobu"},
+      {"team": "DLSU", "full_name": "Maco Dabao"},
+      {"team": "UST", "full_name": "Kirk Cañete"},
+      {"team": "ADMU", "full_name": "Jay-M Leal"}
+    ]
+  }
+}

@@ -40,6 +40,8 @@ from bs4 import BeautifulSoup
 # number (data/s<N>); NCAA keys are ncaa<season><m|j> (data/ncaa<season><m|j>).
 TOURNAMENTS = {str(n): f"https://uaap.livestats.ph/tournaments/uaap-season-{n}-men-s-basketball"
                for n in (87, 88, 89)}
+for _n in (87, 88):
+    TOURNAMENTS[f"uaap{_n}j"] = f"https://uaap.livestats.ph/tournaments/uaap-season-{_n}-boys-basketball"
 for _n in (100, 101, 102):
     TOURNAMENTS[f"ncaa{_n}m"] = f"https://ncaa.livestats.ph/tournaments/ncaa-season-{_n}-men-s"
     TOURNAMENTS[f"ncaa{_n}j"] = f"https://ncaa.livestats.ph/tournaments/ncaa-season-{_n}-juniors"
@@ -53,7 +55,7 @@ def use_season(season):
     global SEASON, BASE_URL, CACHE_DIR, DATA_DIR
     SEASON = str(season)
     BASE_URL = TOURNAMENTS[SEASON]
-    folder = SEASON if SEASON.startswith("ncaa") else f"s{SEASON}"
+    folder = SEASON if SEASON.startswith(("ncaa", "uaap")) else f"s{SEASON}"
     CACHE_DIR = os.path.join("cache", folder)
     DATA_DIR = os.path.join("data", folder)
 
@@ -65,8 +67,8 @@ HEADERS = {"User-Agent": "college-basketball-stats-portfolio-project (personal, 
 
 # Text that appears above each box score table -> standard team code
 TEAM_ALIASES = {
-    "UP": "UP",
-    "LA SALLE": "DLSU", "DLSU": "DLSU",
+    "UP": "UP", "UPIS": "UP",
+    "LA SALLE": "DLSU", "DLSU": "DLSU", "DLSZ": "DLSU", "DE LA SALLE ZOBEL": "DLSU",
     "FEU": "FEU",
     "NU": "NU",
     "ATENEO": "ADMU", "ADMU": "ADMU",
@@ -263,6 +265,13 @@ def parse_penalty_fouls(soup, box, game_id):
         logo = event.select_one("img.team-logo")
         code = re.search(r"/images/([^/]+?)\.png", logo["src"]) if logo else None
         team = normalize_team(code.group(1)) if code else None
+        if not team and SEASON.startswith("uaap"):
+            # Season 87 boys' event logos are blank; the event's team class
+            # still identifies the school. Never guess from the player name.
+            event_team = event.select_one("div.team")
+            label = " ".join(c for c in (event_team.get("class", []) if event_team else []) if c != "team")
+            team = {"Bulldogs": "NU", "Blue Eagles": "ADMU", "Tamaraws": "FEU",
+                    "Soaring Falcons": "ADU"}.get(label) or normalize_team(label)
         name_tag = event.select_one(".action strong")
         name = name_tag.get_text(" ", strip=True) if name_tag else ""
         row = match_box_name(name, box.get(team, [])) if team else None
@@ -403,7 +412,7 @@ def main():
     mode.add_argument("--fouls", action="store_true",
                       help="fill technical/unsportsmanlike fouls for existing games and rebuild site data")
     ap.add_argument("--season", default="89", choices=SEASONS,
-                    help="UAAP season (87-89) or NCAA tournament (ncaa100m ... ncaa102j); default 89")
+                    help="UAAP men (87-89), UAAP juniors (uaap87j, uaap88j), or NCAA tournament; default 89")
     args = ap.parse_args()
     os.chdir(PROJECT_DIR)
     use_season(args.season)

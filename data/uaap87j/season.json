@@ -1,0 +1,19 @@
+{
+  "complete": true,
+  "note": "Boys' U19 basketball. U16 is a separate competition. Full names appear where verified; other names follow the official box scores.",
+  "rating_note": "Calculated from official juniors box scores using the UAAP SP formula. Available play-by-play supplies player foul deductions; incomplete event records may affect calculated SP.",
+  "sources": ["https://uaap.livestats.ph/tournaments/uaap-season-87-boys-basketball", "https://www.philstar.com/sports/2025/03/21/2430054/la-salle-zobels-kieffer-alas-cops-uaap-mvp-award"],
+  "awards": {
+    "mvp": {"team": "DLSU", "full_name": "Kieffer Alas", "id": "DLSU|K. Alas"},
+    "roy": {"team": "UP", "full_name": "Jhustin Hallare", "id": "UP|J. Hallare"},
+    "fsa": {"team": "NU", "full_name": "Collins Akowe", "id": "NU|C. Akowe"},
+    "finals_mvp": {"team": "UST", "full_name": "Racine Kane", "id": "UST|R. Kane"},
+    "mythical": [
+      {"team": "NU", "full_name": "Collins Akowe", "id": "NU|C. Akowe"},
+      {"team": "DLSU", "full_name": "Kieffer Alas", "id": "DLSU|K. Alas"},
+      {"team": "FEU", "full_name": "Cabs Cabonilas", "id": "FEU|C. Cabonilas"},
+      {"team": "ADU", "full_name": "Mark Esperanza", "id": "ADU|M. Esperanza"},
+      {"team": "UP", "full_name": "Ethan Egea", "id": "UP|N. Egea"}
+    ]
+  }
+}
