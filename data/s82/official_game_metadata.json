@@ -1,0 +1,4989 @@
+{
+  "source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)",
+  "uploaded": "2026-12-17",
+  "analysis_columns": [
+    "fast_break_attempts",
+    "fast_break_points",
+    "offensive_rebounds",
+    "second_chance_points",
+    "turnovers",
+    "points_off_turnovers",
+    "starter_points",
+    "bench_points",
+    "inside_points",
+    "perimeter_points",
+    "contested_fg",
+    "uncontested_fg",
+    "jump_shots",
+    "layups_tip_ins",
+    "dunks"
+  ],
+  "games": [
+    {
+      "game_id": 1,
+      "date": "09/04/19",
+      "sheet_timestamp": "09/04/2019 00:30:40",
+      "venue": "Smart Araneta Coliseum",
+      "teams": [
+        "UST",
+        "UE"
+      ],
+      "scores": [
+        95,
+        82
+      ],
+      "quarters": [
+        [
+          27,
+          24,
+          18,
+          26
+        ],
+        [
+          19,
+          20,
+          13,
+          30
+        ]
+      ],
+      "referees": [
+        "Nestor Sambrano",
+        "Dennis Escaros",
+        "Julius David"
+      ],
+      "date_source": "https://www.philstar.com/sports/2019/09/05/1949237/eagles-maroons-hot-start",
+      "analysis": [
+        [
+          8,
+          14,
+          19,
+          12,
+          10,
+          20,
+          41,
+          54,
+          42,
+          46,
+          "37/95",
+          "0/0",
+          "22/73",
+          "15/22",
+          "0/0"
+        ],
+        [
+          4,
+          10,
+          11,
+          9,
+          20,
+          10,
+          57,
+          25,
+          48,
+          16,
+          "30/70",
+          "0/0",
+          "12/35",
+          "18/35",
+          "0/0"
+        ]
+      ]
+    },
+    {
+      "game_id": 2,
+      "date": "09/04/19",
+      "sheet_timestamp": "09/03/2019 18:30:15",
+      "venue": "Smart Araneta Coliseum",
+      "teams": [
+        "UP",
+        "FEU"
+      ],
+      "scores": [
+        61,
+        55
+      ],
+      "quarters": [
+        [
+          20,
+          18,
+          9,
+          14
+        ],
+        [
+          17,
+          10,
+          17,
+          11
+        ]
+      ],
+      "referees": [
+        "Jesus Borras",
+        "Ricor Buaron",
+        "Rafael Rebellon"
+      ],
+      "date_source": "https://www.philstar.com/sports/2019/09/05/1949237/eagles-maroons-hot-start",
+      "analysis": [
+        [
+          6,
+          12,
+          15,
+          8,
+          17,
+          13,
+          29,
+          32,
+          36,
+          17,
+          "23/68",
+          "1/1",
+          "9/39",
+          "12/27",
+          "3/3"
+        ],
+        [
+          3,
+          6,
+          13,
+          6,
+          12,
+          17,
+          36,
+          19,
+          26,
+          21,
+          "20/72",
+          "0/0",
+          "9/50",
+          "10/21",
+          "1/1"
+        ]
+      ]
+    },
+    {
+      "game_id": 3,
+      "date": "09/04/19",
+      "sheet_timestamp": "09/03/2019 20:00:14",
+      "venue": "Smart Araneta Coliseum",
+      "teams": [
+        "ADMU",
+        "ADU"
+      ],
+      "scores": [
+        70,
+        52
+      ],
+      "quarters": [
+        [
+          16,
+          16,
+          16,
+          22
+        ],
+        [
+          6,
+          17,
+          13,
+          16
+        ]
+      ],
+      "referees": [
+        "Edgar Orpilla",
+        "Jaime Rivano",
+        "Ruben Agbalo"
+      ],
+      "date_source": "https://www.philstar.com/sports/2019/09/05/1949237/eagles-maroons-hot-start",
+      "analysis": [
+        [
+          4,
+          8,
+          21,
+          13,
+          17,
+          4,
+          53,
+          17,
+          34,
+          23,
+          "25/71",
+          "1/1",
+          "12/45",
+          "11/24",
+          "3/3"
+        ],
+        [
+          2,
+          5,
+          14,
+          11,
+          18,
+          9,
+          21,
+          31,
+          28,
+          21,
+          "22/67",
+          "0/0",
+          "10/39",
+          "12/28",
+          "0/0"
+        ]
+      ]
+    },
+    {
+      "game_id": 4,
+      "date": "09/07/19",
+      "sheet_timestamp": "09/06/2019 18:00:32",
+      "venue": "Smart Araneta Coliseum",
+      "teams": [
+        "ADU",
+        "NU"
+      ],
+      "scores": [
+        84,
+        83
+      ],
+      "quarters": [
+        [
+          15,
+          16,
+          23,
+          20,
+          10
+        ],
+        [
+          21,
+          9,
+          28,
+          16,
+          9
+        ]
+      ],
+      "referees": [
+        "Dennis Escaros",
+        "Rafael Rebellon",
+        "Michael Tolentino"
+      ],
+      "date_source": "https://tiebreakertimes.com.ph/tbt/lenda-douanga-sinks-miracle-ot-winner-adamson-averts-nu-upset-attempt",
+      "analysis": [
+        [
+          5,
+          9,
+          24,
+          20,
+          22,
+          15,
+          60,
+          24,
+          46,
+          23,
+          "30/80",
+          "2/2",
+          "13/44",
+          "17/35",
+          "2/3"
+        ],
+        [
+          8,
+          14,
+          17,
+          16,
+          12,
+          20,
+          55,
+          28,
+          42,
+          24,
+          "27/77",
+          "3/4",
+          "12/55",
+          "15/23",
+          "3/3"
+        ]
+      ]
+    },
+    {
+      "game_id": 5,
+      "date": "09/07/19",
+      "sheet_timestamp": "09/06/2019 20:00:10",
+      "venue": "Smart Araneta Coliseum",
+      "teams": [
+        "UP",
+        "UST"
+      ],
+      "scores": [
+        69,
+        85
+      ],
+      "quarters": [
+        [
+          15,
+          22,
+          21,
+          11
+        ],
+        [
+          19,
+          25,
+          19,
+          22
+        ]
+      ],
+      "referees": [
+        "Julius David",
+        "Edgar Orpilla",
+        "E. Talledo"
+      ],
+      "date_source": "https://tiebreakertimes.com.ph/tbt/nonoy-leads-ust-breakaway-downs-fancied-up-for-2-0-start",
+      "analysis": [
+        [
+          3,
+          4,
+          28,
+          19,
+          16,
+          6,
+          32,
+          37,
+          42,
+          12,
+          "25/78",
+          "0/3",
+          "5/38",
+          "20/42",
+          "0/1"
+        ],
+        [
+          5,
+          6,
+          18,
+          26,
+          18,
+          12,
+          41,
+          44,
+          34,
+          43,
+          "33/72",
+          "1/1",
+          "21/57",
+          "13/16",
+          "0/0"
+        ]
+      ]
+    },
+    {
+      "game_id": 6,
+      "date": "09/08/19",
+      "sheet_timestamp": "09/08/2019 04:00:04",
+      "venue": "Smart Araneta Coliseum",
+      "teams": [
+        "UE",
+        "FEU"
+      ],
+      "scores": [
+        65,
+        81
+      ],
+      "quarters": [
+        [
+          10,
+          15,
+          26,
+          14
+        ],
+        [
+          17,
+          17,
+          24,
+          23
+        ]
+      ],
+      "referees": [
+        "Edgar Orpilla",
+        "Michael Tolentino",
+        "A Baria"
+      ],
+      "date_source": "https://tiebreakertimes.com.ph/tbt/comboy-sets-career-high-feu-blasts-ue-bounce-back-win",
+      "analysis": [
+        [
+          4,
+          9,
+          15,
+          8,
+          14,
+          11,
+          50,
+          15,
+          26,
+          19,
+          "18/61",
+          "2/3",
+          "11/44",
+          "9/19",
+          "0/1"
+        ],
+        [
+          7,
+          8,
+          11,
+          11,
+          14,
+          11,
+          35,
+          46,
+          34,
+          39,
+          "28/63",
+          "3/5",
+          "17/49",
+          "14/19",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        0,
+        16
+      ],
+      "deadlocks": 0,
+      "lead_changes": 0
+    },
+    {
+      "game_id": 7,
+      "date": "09/08/19",
+      "sheet_timestamp": "09/07/2019 20:00:52",
+      "venue": "Smart Araneta Coliseum",
+      "teams": [
+        "DLSU",
+        "ADMU"
+      ],
+      "scores": [
+        69,
+        81
+      ],
+      "quarters": [
+        [
+          21,
+          8,
+          21,
+          19
+        ],
+        [
+          23,
+          28,
+          15,
+          15
+        ]
+      ],
+      "referees": [
+        "Nestor Sambrano",
+        "Julius David",
+        "Rafael Rebellon"
+      ],
+      "date_source": "https://theguidon.com/2019/09/blue-eagles-use-depth-defense-to-defeat-dlsu/",
+      "analysis": [
+        [
+          10,
+          14,
+          19,
+          12,
+          18,
+          12,
+          42,
+          27,
+          34,
+          31,
+          "28/78",
+          "1/1",
+          "14/51",
+          "14/27",
+          "1/1"
+        ],
+        [
+          6,
+          12,
+          27,
+          24,
+          12,
+          17,
+          49,
+          32,
+          32,
+          29,
+          "25/83",
+          "3/3",
+          "14/56",
+          "14/30",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        2,
+        22
+      ],
+      "deadlocks": 2,
+      "lead_changes": 3
+    },
+    {
+      "game_id": 8,
+      "date": "09/11/19",
+      "sheet_timestamp": "09/11/2019 04:00:29",
+      "venue": "Smart Araneta Coliseum",
+      "teams": [
+        "ADMU",
+        "UST"
+      ],
+      "scores": [
+        71,
+        70
+      ],
+      "quarters": [
+        [
+          23,
+          10,
+          20,
+          18
+        ],
+        [
+          13,
+          24,
+          19,
+          14
+        ]
+      ],
+      "referees": [
+        "Dennis Escaros",
+        "Ricor Buaron",
+        "A Medillo"
+      ],
+      "date_source": "https://www.gmanetwork.com/news/sports/basketball/707698/ateneo-slips-past-ust-71-70-keeps-unblemished-record/story/",
+      "analysis": [
+        [
+          8,
+          16,
+          13,
+          10,
+          15,
+          23,
+          44,
+          27,
+          34,
+          32,
+          "24/71",
+          "4/4",
+          "12/47",
+          "15/27",
+          "1/1"
+        ],
+        [
+          2,
+          4,
+          12,
+          11,
+          19,
+          14,
+          48,
+          22,
+          28,
+          33,
+          "25/65",
+          "1/1",
+          "15/42",
+          "8/16",
+          "3/8"
+        ]
+      ],
+      "biggest_lead": [
+        13,
+        7
+      ],
+      "deadlocks": 8,
+      "lead_changes": 14
+    },
+    {
+      "game_id": 9,
+      "date": "09/11/19",
+      "sheet_timestamp": "09/11/2019 04:45:14",
+      "venue": "Smart Araneta Coliseum",
+      "teams": [
+        "DLSU",
+        "NU"
+      ],
+      "scores": [
+        83,
+        82
+      ],
+      "quarters": [
+        [
+          22,
+          20,
+          25,
+          16
+        ],
+        [
+          12,
+          20,
+          25,
+          25
+        ]
+      ],
+      "referees": [
+        "Edgar Orpilla",
+        "Jaime Rivano",
+        "T Celeste"
+      ],
+      "date_source": "https://tiebreakertimes.com.ph/tbt/kurt-lojera-sinks-winner-la-salle-averts-collapse-vs-nu",
+      "analysis": [
+        [
+          6,
+          15,
+          17,
+          15,
+          24,
+          14,
+          60,
+          23,
+          46,
+          33,
+          "33/70",
+          "2/2",
+          "19/47",
+          "14/23",
+          "2/2"
+        ],
+        [
+          7,
+          15,
+          13,
+          20,
+          18,
+          22,
+          21,
+          61,
+          38,
+          31,
+          "28/67",
+          "2/2",
+          "14/44",
+          "16/25",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        19,
+        1
+      ],
+      "deadlocks": 0,
+      "lead_changes": 2
+    },
+    {
+      "game_id": 10,
+      "date": "09/11/19",
+      "sheet_timestamp": "09/11/2019 07:49:11",
+      "venue": "Smart Araneta Coliseum",
+      "teams": [
+        "ADU",
+        "UE"
+      ],
+      "scores": [
+        91,
+        80
+      ],
+      "quarters": [
+        [
+          19,
+          25,
+          22,
+          25
+        ],
+        [
+          21,
+          17,
+          19,
+          23
+        ]
+      ],
+      "referees": [
+        "Nestor Sambrano",
+        "Ruben Agbalo",
+        "Jemar Talledo"
+      ],
+      "date_source": "https://tiebreakertimes.com.ph/tbt/ahanmisi-shows-way-adamson-overwhelms-d",
+      "analysis": [
+        [
+          9,
+          17,
+          22,
+          15,
+          16,
+          8,
+          58,
+          33,
+          34,
+          41,
+          "31/84",
+          "1/1",
+          "17/59",
+          "15/25",
+          "0/1"
+        ],
+        [
+          12,
+          21,
+          11,
+          8,
+          10,
+          8,
+          58,
+          22,
+          42,
+          20,
+          "29/76",
+          "0/0",
+          "11/44",
+          "18/32",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        15,
+        4
+      ],
+      "deadlocks": 7,
+      "lead_changes": 5
+    },
+    {
+      "game_id": 11,
+      "date": "09/14/19",
+      "sheet_timestamp": "09/14/2019 05:45:20",
+      "venue": "Mall of Asia Arena",
+      "teams": [
+        "UE",
+        "DLSU"
+      ],
+      "scores": [
+        89,
+        88
+      ],
+      "quarters": [
+        [
+          28,
+          20,
+          22,
+          19
+        ],
+        [
+          24,
+          13,
+          26,
+          25
+        ]
+      ],
+      "referees": [
+        "Dennis Escaros",
+        "Ricor Buaron",
+        "H Santos"
+      ],
+      "date_source": "https://www.philstar.com/sports/2019/09/14/1951762/lucky-rey-hits-game-winning-3-warriors-stun-archers",
+      "analysis": [
+        [
+          6,
+          11,
+          17,
+          11,
+          10,
+          5,
+          73,
+          16,
+          36,
+          39,
+          "31/76",
+          "1/2",
+          "17/50",
+          "15/28",
+          "0/0"
+        ],
+        [
+          7,
+          14,
+          21,
+          18,
+          10,
+          14,
+          61,
+          27,
+          30,
+          44,
+          "33/81",
+          "1/1",
+          "21/53",
+          "13/29",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        13,
+        2
+      ],
+      "deadlocks": 6,
+      "lead_changes": 11
+    },
+    {
+      "game_id": 12,
+      "date": "09/14/19",
+      "sheet_timestamp": "09/14/2019 08:18:36",
+      "venue": "Mall of Asia Arena",
+      "teams": [
+        "ADMU",
+        "FEU"
+      ],
+      "scores": [
+        63,
+        46
+      ],
+      "quarters": [
+        [
+          18,
+          5,
+          24,
+          16
+        ],
+        [
+          6,
+          9,
+          17,
+          14
+        ]
+      ],
+      "referees": [
+        "Ruben Agbalo",
+        "Michael Tolentino",
+        "A Medillo"
+      ],
+      "date_source": "https://www.philstar.com/sports/2019/09/14/1951789/eagles-trounce-tams-stay-unbeaten",
+      "analysis": [
+        [
+          3,
+          12,
+          16,
+          13,
+          9,
+          18,
+          46,
+          17,
+          22,
+          29,
+          "19/65",
+          "3/3",
+          "11/51",
+          "11/17",
+          "0/0"
+        ],
+        [
+          1,
+          0,
+          8,
+          3,
+          17,
+          0,
+          15,
+          31,
+          14,
+          25,
+          "16/55",
+          "0/0",
+          "11/41",
+          "5/14",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        19,
+        0
+      ],
+      "deadlocks": 0,
+      "lead_changes": 0,
+      "technical_fouls": {
+        "ADMU": 0,
+        "FEU": 0
+      }
+    },
+    {
+      "game_id": 13,
+      "date": "09/15/19",
+      "sheet_timestamp": "09/14/2019 18:00:29",
+      "venue": "Mall of Asia Arena",
+      "teams": [
+        "NU",
+        "UST"
+      ],
+      "scores": [
+        74,
+        87
+      ],
+      "quarters": [
+        [
+          16,
+          15,
+          21,
+          18,
+          4
+        ],
+        [
+          21,
+          9,
+          17,
+          23,
+          17
+        ]
+      ],
+      "referees": [
+        "Nestor Sambrano",
+        "Michael Tolentino",
+        "A Baria"
+      ],
+      "date_source": "https://varsitarian.net/sports/basketball/20190916/tight-defense-late-triples-push-ust-tigers-past-nu-bulldogs",
+      "analysis": [
+        [
+          null,
+          10,
+          17,
+          16,
+          16,
+          21,
+          38,
+          36,
+          48,
+          16,
+          "28/83",
+          "2/2",
+          "8/40",
+          "22/45",
+          "0/0"
+        ],
+        [
+          null,
+          8,
+          18,
+          9,
+          25,
+          18,
+          69,
+          18,
+          16,
+          47,
+          "20/66",
+          "5/6",
+          "19/60",
+          "6/12",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        8,
+        13
+      ],
+      "deadlocks": 9,
+      "lead_changes": 10,
+      "technical_fouls": {
+        "NU": 0,
+        "UST": 0
+      }
+    },
+    {
+      "game_id": 14,
+      "date": "09/15/19",
+      "sheet_timestamp": "09/14/2019 20:00:11",
+      "venue": "Mall of Asia Arena",
+      "teams": [
+        "ADU",
+        "UP"
+      ],
+      "scores": [
+        82,
+        83
+      ],
+      "quarters": [
+        [
+          20,
+          21,
+          9,
+          23,
+          9
+        ],
+        [
+          18,
+          7,
+          27,
+          21,
+          10
+        ]
+      ],
+      "referees": [
+        "Edgar Orpilla",
+        "Jaime Rivano",
+        "Reynante Hufana"
+      ],
+      "date_source": "https://upd.edu.ph/up-edges-adu/",
+      "analysis": [
+        [
+          null,
+          12,
+          13,
+          14,
+          25,
+          16,
+          44,
+          38,
+          34,
+          29,
+          "23/65",
+          "5/6",
+          "14/45",
+          "14/26",
+          "0/0"
+        ],
+        [
+          null,
+          13,
+          24,
+          18,
+          20,
+          25,
+          54,
+          29,
+          48,
+          19,
+          "29/78",
+          "2/3",
+          "9/41",
+          "21/39",
+          "1/1"
+        ]
+      ],
+      "biggest_lead": [
+        18,
+        6
+      ],
+      "deadlocks": 5,
+      "lead_changes": 14,
+      "technical_fouls": {
+        "ADU": 0,
+        "UP": 0
+      }
+    },
+    {
+      "game_id": 15,
+      "date": "09/18/19",
+      "sheet_timestamp": "09/18/2019 02:12:51",
+      "venue": "Mall of Asia Arena",
+      "teams": [
+        "UP",
+        "NU"
+      ],
+      "scores": [
+        80,
+        79
+      ],
+      "quarters": [
+        [
+          18,
+          26,
+          23,
+          13
+        ],
+        [
+          23,
+          13,
+          23,
+          20
+        ]
+      ],
+      "referees": [
+        "Rafael Rebellon",
+        "Edgar Orpilla",
+        "A Angeles"
+      ],
+      "date_source": "https://www.philstar.com/sports/2019/09/18/1952912/maroons-escape-anew-frustrate-bulldogs-80-79/amp",
+      "analysis": [
+        [
+          null,
+          15,
+          13,
+          12,
+          17,
+          25,
+          50,
+          30,
+          40,
+          31,
+          "29/64",
+          "2/2",
+          "12/27",
+          "17/37",
+          "2/2"
+        ],
+        [
+          null,
+          7,
+          16,
+          12,
+          15,
+          17,
+          47,
+          32,
+          34,
+          27,
+          "27/61",
+          "0/1",
+          "11/38",
+          "16/24",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        14,
+        7
+      ],
+      "deadlocks": 1,
+      "lead_changes": 1,
+      "technical_fouls": {
+        "UP": 0,
+        "NU": 2
+      }
+    },
+    {
+      "game_id": 16,
+      "date": "09/18/19",
+      "sheet_timestamp": "09/18/2019 05:09:31",
+      "venue": "Mall of Asia Arena",
+      "teams": [
+        "ADU",
+        "UST"
+      ],
+      "scores": [
+        78,
+        71
+      ],
+      "quarters": [
+        [
+          19,
+          14,
+          15,
+          30
+        ],
+        [
+          15,
+          23,
+          20,
+          13
+        ]
+      ],
+      "referees": [
+        "Dennis Escaros",
+        "A Canete",
+        "N Magpantay"
+      ],
+      "date_source": "https://tiebreakertimes.com.ph/tbt/chauca-downplays-bane-role-ust-just-relishing-short-time-adamson",
+      "analysis": [
+        [
+          null,
+          13,
+          10,
+          8,
+          13,
+          11,
+          61,
+          17,
+          30,
+          35,
+          "28/69",
+          "0/1",
+          "15/49",
+          "13/21",
+          "0/0"
+        ],
+        [
+          null,
+          5,
+          17,
+          15,
+          17,
+          11,
+          40,
+          31,
+          22,
+          38,
+          "25/77",
+          "0/0",
+          "19/61",
+          "6/16",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        8,
+        13
+      ],
+      "deadlocks": 4,
+      "lead_changes": 7,
+      "technical_fouls": {
+        "ADU": 1,
+        "UST": 0
+      }
+    },
+    {
+      "game_id": 17,
+      "date": "09/18/19",
+      "sheet_timestamp": "09/18/2019 08:00:46",
+      "venue": "Mall of Asia Arena",
+      "teams": [
+        "FEU",
+        "DLSU"
+      ],
+      "scores": [
+        66,
+        55
+      ],
+      "quarters": [
+        [
+          19,
+          17,
+          13,
+          17
+        ],
+        [
+          14,
+          10,
+          19,
+          12
+        ]
+      ],
+      "referees": [
+        "Nestor Sambrano",
+        "Jesus Borras",
+        "Jaime Rivano"
+      ],
+      "date_source": "https://www.philstar.com/sports/2019/09/18/1952951/tams-thwart-archers",
+      "analysis": [
+        [
+          null,
+          9,
+          14,
+          12,
+          13,
+          11,
+          44,
+          22,
+          38,
+          23,
+          "28/74",
+          "0/0",
+          "9/42",
+          "18/31",
+          "1/1"
+        ],
+        [
+          null,
+          8,
+          12,
+          4,
+          11,
+          8,
+          43,
+          12,
+          22,
+          29,
+          "21/69",
+          "1/1",
+          "12/52",
+          "9/17",
+          "1/1"
+        ]
+      ],
+      "biggest_lead": [
+        16,
+        6
+      ],
+      "deadlocks": 3,
+      "lead_changes": 2,
+      "technical_fouls": {
+        "FEU": 0,
+        "DLSU": 0
+      }
+    },
+    {
+      "game_id": 18,
+      "date": "09/21/19",
+      "sheet_timestamp": "09/21/2019 05:26:35",
+      "venue": "Ynares Center, Antipolo",
+      "teams": [
+        "UE",
+        "UP"
+      ],
+      "scores": [
+        56,
+        62
+      ],
+      "quarters": [
+        [
+          15,
+          12,
+          15,
+          14
+        ],
+        [
+          23,
+          16,
+          7,
+          16
+        ]
+      ],
+      "referees": [
+        "Julius David",
+        "Jesus Borras",
+        "J. Medillo"
+      ],
+      "date_source": "https://www.philstar.com/sports/2019/09/21/1953756/maroons-win-third-straight-repel-warriors/amp",
+      "analysis": [
+        [
+          null,
+          10,
+          12,
+          12,
+          16,
+          17,
+          35,
+          21,
+          36,
+          16,
+          "24/66",
+          "1/1",
+          "9/41",
+          "16/26",
+          "0/0"
+        ],
+        [
+          null,
+          18,
+          10,
+          17,
+          19,
+          14,
+          50,
+          12,
+          28,
+          19,
+          "20/59",
+          "1/1",
+          "8/38",
+          "13/21",
+          "0/1"
+        ]
+      ],
+      "biggest_lead": [
+        0,
+        13
+      ],
+      "deadlocks": 0,
+      "lead_changes": 0,
+      "technical_fouls": {
+        "UE": 2,
+        "UP": 0
+      }
+    },
+    {
+      "game_id": 19,
+      "date": "09/21/19",
+      "sheet_timestamp": "09/21/2019 08:24:57",
+      "venue": "Ynares Center, Antipolo",
+      "teams": [
+        "DLSU",
+        "ADU"
+      ],
+      "scores": [
+        68,
+        61
+      ],
+      "quarters": [
+        [
+          15,
+          26,
+          11,
+          16
+        ],
+        [
+          21,
+          12,
+          16,
+          12
+        ]
+      ],
+      "referees": [
+        "Rafael Rebellon",
+        "Michael Tolentino",
+        "A Baria"
+      ],
+      "date_source": "https://tiebreakertimes.com.ph/tbt/andrei-caracut-takes-clutch-la-salle/160983",
+      "analysis": [
+        [
+          null,
+          11,
+          17,
+          16,
+          20,
+          10,
+          58,
+          10,
+          22,
+          28,
+          "21/62",
+          "0/0",
+          "11/41",
+          "10/21",
+          "0/0"
+        ],
+        [
+          null,
+          6,
+          15,
+          14,
+          15,
+          15,
+          47,
+          14,
+          26,
+          27,
+          "23/70",
+          "0/0",
+          "12/49",
+          "11/21",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        10,
+        12
+      ],
+      "deadlocks": 3,
+      "lead_changes": 7,
+      "technical_fouls": {
+        "DLSU": 0,
+        "ADU": 1
+      }
+    },
+    {
+      "game_id": 20,
+      "date": "09/22/19",
+      "sheet_timestamp": "09/21/2019 18:00:59",
+      "venue": "Ynares Center, Antipolo",
+      "teams": [
+        "ADMU",
+        "NU"
+      ],
+      "scores": [
+        71,
+        50
+      ],
+      "quarters": [
+        [
+          20,
+          21,
+          9,
+          21
+        ],
+        [
+          11,
+          13,
+          13,
+          13
+        ]
+      ],
+      "referees": [
+        "Jaime Rivano",
+        "Reynante Hufana",
+        "N Magpantay"
+      ],
+      "date_source": "https://tiebreakertimes.com.ph/tbt/no-heartbreak-time-ateneo-pounds-nu-fifth-win",
+      "analysis": [
+        [
+          null,
+          10,
+          14,
+          21,
+          15,
+          24,
+          34,
+          37,
+          38,
+          27,
+          "27/69",
+          "2/2",
+          "16/50",
+          "13/21",
+          "0/0"
+        ],
+        [
+          null,
+          2,
+          10,
+          4,
+          20,
+          13,
+          23,
+          27,
+          16,
+          25,
+          "17/60",
+          "0/0",
+          "11/44",
+          "6/16",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        25,
+        0
+      ],
+      "deadlocks": 0,
+      "lead_changes": 0,
+      "technical_fouls": {
+        "ADMU": 1,
+        "NU": 0
+      }
+    },
+    {
+      "game_id": 21,
+      "date": "09/22/19",
+      "sheet_timestamp": "09/21/2019 20:00:04",
+      "venue": "Ynares Center, Antipolo",
+      "teams": [
+        "UST",
+        "FEU"
+      ],
+      "scores": [
+        82,
+        74
+      ],
+      "quarters": [
+        [
+          14,
+          20,
+          30,
+          18
+        ],
+        [
+          24,
+          15,
+          16,
+          19
+        ]
+      ],
+      "referees": [
+        "Edgar Orpilla",
+        "Ruben Agbalo",
+        "A Angeles"
+      ],
+      "date_source": "https://www.philstar.com/sports/2019/09/22/1954005/tigers-turn-back-tams",
+      "analysis": [
+        [
+          null,
+          11,
+          14,
+          26,
+          9,
+          19,
+          43,
+          39,
+          24,
+          34,
+          "24/68",
+          "0/0",
+          "17/59",
+          "7/9",
+          "0/0"
+        ],
+        [
+          null,
+          6,
+          12,
+          14,
+          15,
+          13,
+          36,
+          38,
+          26,
+          45,
+          "29/68",
+          "0/1",
+          "19/47",
+          "10/22",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        12,
+        12
+      ],
+      "deadlocks": 5,
+      "lead_changes": 3,
+      "technical_fouls": {
+        "UST": 0,
+        "FEU": 0
+      },
+      "documented_penalty_fouls": [
+        {
+          "id": "FEU|B. Ebona",
+          "count": 1,
+          "type": "unsportsmanlike",
+          "source": "https://www.philstar.com/sports/2019/09/22/1954005/tigers-turn-back-tams",
+          "reason": "Report identifies Ebona's late unsportsmanlike foul against Renzo Subido."
+        }
+      ]
+    },
+    {
+      "game_id": 22,
+      "date": "09/25/19",
+      "sheet_timestamp": "09/25/2019 02:21:37",
+      "venue": "Mall of Asia Arena",
+      "teams": [
+        "NU",
+        "FEU"
+      ],
+      "scores": [
+        61,
+        39
+      ],
+      "quarters": [
+        [
+          14,
+          23,
+          10,
+          14
+        ],
+        [
+          6,
+          7,
+          11,
+          15
+        ]
+      ],
+      "referees": [
+        "Jesus Borras",
+        "Jaime Rivano",
+        "T Celeste"
+      ],
+      "date_source": "https://www.philstar.com/sports/2019/09/25/1954862/bulldogs-maul-cold-shooting-tamaraws-breakthrough-win",
+      "analysis": [
+        [
+          null,
+          12,
+          13,
+          13,
+          19,
+          12,
+          38,
+          23,
+          28,
+          24,
+          "23/65",
+          "0/0",
+          "9/38",
+          "14/27",
+          "0/0"
+        ],
+        [
+          null,
+          8,
+          23,
+          12,
+          15,
+          17,
+          15,
+          24,
+          26,
+          6,
+          "14/78",
+          "1/1",
+          "3/41",
+          "12/38",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        29,
+        0
+      ],
+      "deadlocks": 0,
+      "lead_changes": 0,
+      "technical_fouls": {
+        "NU": 3,
+        "FEU": 1
+      }
+    },
+    {
+      "game_id": 23,
+      "date": "09/25/19",
+      "sheet_timestamp": "09/25/2019 04:53:05",
+      "venue": "Mall of Asia Arena",
+      "teams": [
+        "UE",
+        "ADMU"
+      ],
+      "scores": [
+        68,
+        85
+      ],
+      "quarters": [
+        [
+          15,
+          20,
+          15,
+          18
+        ],
+        [
+          11,
+          23,
+          35,
+          16
+        ]
+      ],
+      "referees": [
+        "Julius David",
+        "Edgar Orpilla",
+        "A Angeles"
+      ],
+      "date_source": "https://www.philstar.com/sports/2019/09/26/1955107/eagles-claw-warriors-stay-unbeaten",
+      "analysis": [
+        [
+          null,
+          6,
+          19,
+          13,
+          26,
+          11,
+          25,
+          43,
+          34,
+          22,
+          "25/64",
+          "0/0",
+          "11/27",
+          "14/37",
+          "0/0"
+        ],
+        [
+          null,
+          10,
+          20,
+          23,
+          18,
+          35,
+          53,
+          32,
+          42,
+          30,
+          "32/76",
+          "0/0",
+          "15/52",
+          "17/24",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        7,
+        22
+      ],
+      "deadlocks": 5,
+      "lead_changes": 4,
+      "technical_fouls": {
+        "UE": 0,
+        "ADMU": 1
+      }
+    },
+    {
+      "game_id": 24,
+      "date": "09/25/19",
+      "sheet_timestamp": "09/25/2019 08:07:32",
+      "venue": "Mall of Asia Arena",
+      "teams": [
+        "UP",
+        "DLSU"
+      ],
+      "scores": [
+        72,
+        71
+      ],
+      "quarters": [
+        [
+          14,
+          15,
+          23,
+          20
+        ],
+        [
+          18,
+          18,
+          23,
+          12
+        ]
+      ],
+      "referees": [
+        "Nestor Sambrano",
+        "Ruben Agbalo",
+        "Jemar Talledo"
+      ],
+      "date_source": "https://www.philstar.com/sports/2019/09/26/1955130/uaap-basketball-ateneo-up-nu-find-their-groove",
+      "analysis": [
+        [
+          null,
+          9,
+          15,
+          16,
+          17,
+          16,
+          55,
+          17,
+          32,
+          16,
+          "21/69",
+          "1/1",
+          "7/28",
+          "15/42",
+          "0/0"
+        ],
+        [
+          null,
+          6,
+          22,
+          22,
+          21,
+          15,
+          57,
+          14,
+          28,
+          34,
+          "26/74",
+          "1/1",
+          "15/44",
+          "12/31",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        3,
+        13
+      ],
+      "deadlocks": 3,
+      "lead_changes": 2,
+      "technical_fouls": {
+        "UP": 0,
+        "DLSU": 0
+      }
+    },
+    {
+      "game_id": 25,
+      "date": "09/28/19",
+      "sheet_timestamp": "09/27/2019 18:00:40",
+      "venue": "Mall of Asia Arena",
+      "teams": [
+        "DLSU",
+        "UST"
+      ],
+      "scores": [
+        92,
+        77
+      ],
+      "quarters": [
+        [
+          20,
+          22,
+          25,
+          25
+        ],
+        [
+          14,
+          18,
+          26,
+          19
+        ]
+      ],
+      "referees": [
+        "Jesus Borras",
+        "A Angeles",
+        "J. Medillo"
+      ],
+      "date_source": "https://www.gmanetwork.com/news/sports/basketball/709721/encho-serrano-career-high-brings-la-salle-to-victory-over-ust/story/",
+      "analysis": [
+        [
+          null,
+          24,
+          10,
+          10,
+          13,
+          13,
+          51,
+          41,
+          48,
+          36,
+          "38/74",
+          "0/0",
+          "16/37",
+          "21/36",
+          "1/1"
+        ],
+        [
+          null,
+          4,
+          12,
+          8,
+          16,
+          9,
+          59,
+          18,
+          30,
+          34,
+          "27/66",
+          "1/1",
+          "16/44",
+          "11/22",
+          "1/1"
+        ]
+      ],
+      "biggest_lead": [
+        17,
+        5
+      ],
+      "deadlocks": 2,
+      "lead_changes": 1,
+      "technical_fouls": {
+        "DLSU": 0,
+        "UST": 1
+      }
+    },
+    {
+      "game_id": 26,
+      "date": "09/28/19",
+      "sheet_timestamp": "09/27/2019 20:00:30",
+      "venue": "Mall of Asia Arena",
+      "teams": [
+        "FEU",
+        "ADU"
+      ],
+      "scores": [
+        83,
+        71
+      ],
+      "quarters": [
+        [
+          22,
+          16,
+          30,
+          15
+        ],
+        [
+          15,
+          16,
+          21,
+          19
+        ]
+      ],
+      "referees": [
+        "Julius David",
+        "Michael Tolentino",
+        "T Celeste"
+      ],
+      "date_source": "https://sports.inquirer.net/367800/uaap-feu-finally-finds-its-offense-to-turn-back-adamson",
+      "analysis": [
+        [
+          null,
+          9,
+          14,
+          8,
+          14,
+          11,
+          61,
+          22,
+          30,
+          29,
+          "26/65",
+          "0/0",
+          "13/45",
+          "13/20",
+          "0/0"
+        ],
+        [
+          null,
+          6,
+          25,
+          18,
+          13,
+          16,
+          43,
+          28,
+          30,
+          27,
+          "25/84",
+          "1/1",
+          "15/60",
+          "11/25",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        16,
+        2
+      ],
+      "deadlocks": 3,
+      "lead_changes": 3,
+      "technical_fouls": {
+        "FEU": 0,
+        "ADU": 0
+      }
+    },
+    {
+      "game_id": 27,
+      "date": "09/29/19",
+      "sheet_timestamp": "09/29/2019 04:00:34",
+      "venue": "Smart Araneta Coliseum",
+      "teams": [
+        "NU",
+        "UE"
+      ],
+      "scores": [
+        72,
+        78
+      ],
+      "quarters": [
+        [
+          12,
+          20,
+          15,
+          25
+        ],
+        [
+          18,
+          19,
+          20,
+          21
+        ]
+      ],
+      "referees": [
+        "Nestor Sambrano",
+        "Ruben Agbalo",
+        "H Santos"
+      ],
+      "date_source": "https://www.philstar.com/sports/2019/09/30/1956199/ateneo-wins-battle-katipunan",
+      "analysis": [
+        [
+          null,
+          9,
+          24,
+          14,
+          15,
+          24,
+          18,
+          54,
+          40,
+          30,
+          "31/85",
+          "0/0",
+          "15/59",
+          "16/26",
+          "0/0"
+        ],
+        [
+          null,
+          12,
+          8,
+          10,
+          23,
+          19,
+          67,
+          11,
+          40,
+          26,
+          "29/53",
+          "0/0",
+          "11/29",
+          "18/24",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        2,
+        13
+      ],
+      "deadlocks": 1,
+      "lead_changes": 1,
+      "technical_fouls": {
+        "NU": 0,
+        "UE": 0
+      }
+    },
+    {
+      "game_id": 28,
+      "date": "09/29/19",
+      "sheet_timestamp": "09/29/2019 07:47:38",
+      "venue": "Smart Araneta Coliseum",
+      "teams": [
+        "ADMU",
+        "UP"
+      ],
+      "scores": [
+        89,
+        63
+      ],
+      "quarters": [
+        [
+          15,
+          20,
+          26,
+          28
+        ],
+        [
+          21,
+          10,
+          15,
+          17
+        ]
+      ],
+      "referees": [
+        "Rafael Rebellon",
+        "Michael Tolentino",
+        "J. Medillo"
+      ],
+      "date_source": "https://www.philstar.com/sports/2019/09/30/1956199/ateneo-wins-battle-katipunan",
+      "analysis": [
+        [
+          null,
+          9,
+          19,
+          23,
+          15,
+          15,
+          68,
+          21,
+          52,
+          27,
+          "35/74",
+          "1/1",
+          "14/47",
+          "20/26",
+          "2/2"
+        ],
+        [
+          null,
+          12,
+          10,
+          10,
+          17,
+          27,
+          33,
+          30,
+          28,
+          19,
+          "22/58",
+          "0/1",
+          "8/30",
+          "14/29",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        27,
+        6
+      ],
+      "deadlocks": 2,
+      "lead_changes": 6,
+      "technical_fouls": {
+        "ADMU": 2,
+        "UP": 2
+      }
+    },
+    {
+      "game_id": 29,
+      "date": "10/05/19",
+      "sheet_timestamp": "10/04/2019 18:00:34",
+      "venue": "Mall of Asia Arena",
+      "teams": [
+        "UE",
+        "ADU"
+      ],
+      "scores": [
+        80,
+        74
+      ],
+      "quarters": [
+        [
+          18,
+          13,
+          28,
+          21
+        ],
+        [
+          22,
+          14,
+          20,
+          18
+        ]
+      ],
+      "referees": [
+        "Nestor Sambrano",
+        "H Santos",
+        "A Canete"
+      ],
+      "date_source": "https://www.pna.gov.ph/articles/1082386",
+      "analysis": [
+        [
+          null,
+          12,
+          9,
+          20,
+          16,
+          5,
+          65,
+          15,
+          48,
+          15,
+          "29/56",
+          "1/2",
+          "9/29",
+          "21/29",
+          "0/0"
+        ],
+        [
+          null,
+          17,
+          26,
+          24,
+          8,
+          20,
+          47,
+          27,
+          44,
+          23,
+          "29/88",
+          "2/2",
+          "13/59",
+          "17/30",
+          "1/1"
+        ]
+      ],
+      "biggest_lead": [
+        9,
+        11
+      ],
+      "deadlocks": 3,
+      "lead_changes": 2,
+      "technical_fouls": {
+        "UE": 0,
+        "ADU": 0
+      }
+    },
+    {
+      "game_id": 30,
+      "date": "10/05/19",
+      "sheet_timestamp": "10/04/2019 20:00:00",
+      "venue": "Mall of Asia Arena",
+      "teams": [
+        "ADMU",
+        "UST"
+      ],
+      "scores": [
+        66,
+        52
+      ],
+      "quarters": [
+        [
+          10,
+          16,
+          16,
+          24
+        ],
+        [
+          8,
+          9,
+          18,
+          17
+        ]
+      ],
+      "referees": [
+        "Jesus Borras",
+        "Michael Tolentino",
+        "E. Talledo"
+      ],
+      "date_source": "https://www.pna.gov.ph/articles/1082386",
+      "analysis": [
+        [
+          null,
+          10,
+          14,
+          16,
+          21,
+          21,
+          34,
+          32,
+          34,
+          26,
+          "26/66",
+          "0/1",
+          "10/38",
+          "16/29",
+          "0/0"
+        ],
+        [
+          null,
+          12,
+          14,
+          9,
+          24,
+          22,
+          24,
+          28,
+          16,
+          28,
+          "18/63",
+          "0/0",
+          "12/46",
+          "6/17",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        14,
+        3
+      ],
+      "deadlocks": 3,
+      "lead_changes": 3,
+      "technical_fouls": {
+        "ADMU": 0,
+        "UST": 0
+      },
+      "source_exceptions": [
+        {
+          "team": "ADMU",
+          "field": "seconds",
+          "player_rows_plus_team": 11410,
+          "printed_total": 11410,
+          "expected_regulation_total": 12000,
+          "note": "ADMU's printed player minutes and total are 190:10, leaving 9:50 unaccounted for in a regulation game. The missing minutes are not assigned to any player."
+        },
+        {
+          "team": "ADMU",
+          "player": "P. Maagdenberg",
+          "field": "rebounds",
+          "reb": 0,
+          "oreb": 1,
+          "note": "Pat Maagdenberg's printed row has 0 total rebounds and 1 offensive rebound. Both are retained; defensive rebounds are unavailable for this row."
+        }
+      ]
+    },
+    {
+      "game_id": 31,
+      "date": "10/06/19",
+      "sheet_timestamp": "10/05/2019 18:00:02",
+      "venue": "Mall of Asia Arena",
+      "teams": [
+        "NU",
+        "DLSU"
+      ],
+      "scores": [
+        61,
+        85
+      ],
+      "quarters": [
+        [
+          9,
+          15,
+          24,
+          13
+        ],
+        [
+          26,
+          18,
+          21,
+          20
+        ]
+      ],
+      "referees": [
+        "Julius David",
+        "Jesus Borras",
+        "J. Medillo"
+      ],
+      "date_source": "https://thelasallian.com/2019/10/06/uaap-green-archers-dominate-bulldogs-85-61-open-second-round-with-statement-victory/",
+      "analysis": [
+        [
+          null,
+          8,
+          11,
+          7,
+          16,
+          14,
+          18,
+          43,
+          38,
+          15,
+          "23/74",
+          "2/2",
+          "8/41",
+          "17/35",
+          "0/0"
+        ],
+        [
+          null,
+          13,
+          24,
+          29,
+          18,
+          16,
+          63,
+          22,
+          44,
+          29,
+          "31/82",
+          "1/2",
+          "16/54",
+          "16/30",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        3,
+        25
+      ],
+      "deadlocks": 0,
+      "lead_changes": 1,
+      "technical_fouls": {
+        "NU": 1,
+        "DLSU": 0
+      }
+    },
+    {
+      "game_id": 32,
+      "date": "10/06/19",
+      "sheet_timestamp": "10/05/2019 20:00:24",
+      "venue": "Mall of Asia Arena",
+      "teams": [
+        "FEU",
+        "UP"
+      ],
+      "scores": [
+        82,
+        79
+      ],
+      "quarters": [
+        [
+          18,
+          12,
+          30,
+          9,
+          13
+        ],
+        [
+          17,
+          10,
+          16,
+          26,
+          10
+        ]
+      ],
+      "referees": [
+        "Nestor Sambrano",
+        "T Celeste",
+        "A Canete"
+      ],
+      "date_source": "https://tiebreakertimes.com.ph/tbt/feu-tamaraws-avert-collapse-survives-up-in-ot-to-create-logjam-at-fourth",
+      "analysis": [
+        [
+          null,
+          9,
+          10,
+          16,
+          26,
+          19,
+          48,
+          34,
+          34,
+          41,
+          "29/65",
+          "3/3",
+          "15/39",
+          "16/28",
+          "1/1"
+        ],
+        [
+          null,
+          17,
+          14,
+          16,
+          14,
+          35,
+          54,
+          25,
+          48,
+          19,
+          "28/79",
+          "3/4",
+          "13/48",
+          "17/34",
+          "1/1"
+        ]
+      ],
+      "biggest_lead": [
+        19,
+        3
+      ],
+      "deadlocks": 4,
+      "lead_changes": 2,
+      "technical_fouls": {
+        "FEU": 0,
+        "UP": 0
+      },
+      "source_exceptions": [
+        {
+          "team": "FEU",
+          "field": "fta",
+          "player_rows_plus_team": 9,
+          "printed_total": 11,
+          "note": "FEU's printed total is 7/11 free throws; the player rows sum to 7/9. Both are preserved without assigning the extra attempts to a player."
+        }
+      ]
+    },
+    {
+      "game_id": 33,
+      "date": "10/09/19",
+      "sheet_timestamp": "10/09/2019 02:30:40",
+      "venue": "Smart Araneta Coliseum",
+      "teams": [
+        "NU",
+        "FEU"
+      ],
+      "scores": [
+        85,
+        79
+      ],
+      "quarters": [
+        [
+          15,
+          24,
+          23,
+          9,
+          14
+        ],
+        [
+          13,
+          19,
+          15,
+          24,
+          8
+        ]
+      ],
+      "referees": [
+        "Nestor Sambrano",
+        "Jaime Rivano",
+        "A Amparado"
+      ],
+      "date_source": "https://tiebreakertimes.com.ph/tbt/nu-bulldogs-still-bane-feu-pick-up-second-win",
+      "analysis": [
+        [
+          null,
+          6,
+          11,
+          14,
+          19,
+          14,
+          55,
+          30,
+          28,
+          41,
+          "28/74",
+          "1/1",
+          "18/46",
+          "11/29",
+          "0/0"
+        ],
+        [
+          null,
+          11,
+          18,
+          15,
+          16,
+          22,
+          35,
+          44,
+          48,
+          25,
+          "31/90",
+          "2/2",
+          "12/55",
+          "19/35",
+          "2/2"
+        ]
+      ],
+      "biggest_lead": [
+        18,
+        2
+      ],
+      "deadlocks": 9,
+      "lead_changes": 6,
+      "technical_fouls": {
+        "NU": 0,
+        "FEU": 0
+      }
+    },
+    {
+      "game_id": 34,
+      "date": "10/09/19",
+      "sheet_timestamp": "10/09/2019 04:30:40",
+      "venue": "Smart Araneta Coliseum",
+      "teams": [
+        "UST",
+        "UE"
+      ],
+      "scores": [
+        101,
+        73
+      ],
+      "quarters": [
+        [
+          26,
+          29,
+          19,
+          27
+        ],
+        [
+          18,
+          11,
+          25,
+          19
+        ]
+      ],
+      "referees": [
+        "Edgar Orpilla",
+        "T Celeste",
+        "J. Medillo"
+      ],
+      "date_source": "https://www.philstar.com/sports/2019/10/09/1958800/hot-shooting-tigers-wallop-warriors/amp",
+      "analysis": [
+        [
+          null,
+          16,
+          26,
+          25,
+          11,
+          21,
+          47,
+          54,
+          42,
+          50,
+          "38/90",
+          "1/2",
+          "21/66",
+          "16/23",
+          "2/3"
+        ],
+        [
+          null,
+          5,
+          9,
+          16,
+          17,
+          11,
+          55,
+          18,
+          34,
+          19,
+          "24/58",
+          "0/0",
+          "9/31",
+          "15/27",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        34,
+        2
+      ],
+      "deadlocks": 6,
+      "lead_changes": 5,
+      "technical_fouls": {
+        "UST": 0,
+        "UE": 1
+      }
+    },
+    {
+      "game_id": 35,
+      "date": "10/09/19",
+      "sheet_timestamp": "10/08/2019 20:00:17",
+      "venue": "Smart Araneta Coliseum",
+      "teams": [
+        "ADMU",
+        "ADU"
+      ],
+      "scores": [
+        80,
+        74
+      ],
+      "quarters": [
+        [
+          22,
+          12,
+          29,
+          17
+        ],
+        [
+          18,
+          19,
+          13,
+          24
+        ]
+      ],
+      "referees": [
+        "Ricor Buaron",
+        "H Santos",
+        "A Canete"
+      ],
+      "date_source": "https://www.philstar.com/sports/2019/10/09/1958820/thirdy-ravena-sizzles-29-points-unbeaten-eagles-secure-semis-slot",
+      "analysis": [
+        [
+          null,
+          17,
+          11,
+          11,
+          20,
+          25,
+          53,
+          27,
+          36,
+          31,
+          "27/65",
+          "2/2",
+          "14/46",
+          "15/21",
+          "0/0"
+        ],
+        [
+          null,
+          6,
+          12,
+          6,
+          23,
+          23,
+          53,
+          21,
+          28,
+          32,
+          "24/63",
+          "2/2",
+          "14/35",
+          "12/29",
+          "0/1"
+        ]
+      ],
+      "biggest_lead": [
+        15,
+        3
+      ],
+      "deadlocks": 5,
+      "lead_changes": 4,
+      "technical_fouls": {
+        "ADMU": 1,
+        "ADU": 0
+      }
+    },
+    {
+      "game_id": 36,
+      "date": "10/12/19",
+      "sheet_timestamp": "10/11/2019 18:00:40",
+      "venue": "Mall of Asia Arena",
+      "teams": [
+        "ADU",
+        "NU"
+      ],
+      "scores": [
+        72,
+        53
+      ],
+      "quarters": [
+        [
+          8,
+          24,
+          16,
+          24
+        ],
+        [
+          12,
+          22,
+          13,
+          6
+        ]
+      ],
+      "referees": [
+        "Edgar Orpilla",
+        "H Santos",
+        "J. Medillo"
+      ],
+      "date_source": "https://www.philstar.com/sports/2019/10/13/1959653/maroons-back-track",
+      "analysis": [
+        [
+          null,
+          8,
+          11,
+          10,
+          10,
+          15,
+          32,
+          40,
+          40,
+          23,
+          "25/63",
+          "4/5",
+          "10/39",
+          "18/27",
+          "1/2"
+        ],
+        [
+          null,
+          9,
+          10,
+          5,
+          16,
+          6,
+          20,
+          33,
+          28,
+          22,
+          "23/65",
+          "1/2",
+          "12/37",
+          "12/30",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        19,
+        4
+      ],
+      "deadlocks": 4,
+      "lead_changes": 7,
+      "technical_fouls": {
+        "ADU": 1,
+        "NU": 0
+      }
+    },
+    {
+      "game_id": 37,
+      "date": "10/12/19",
+      "sheet_timestamp": "10/11/2019 20:00:45",
+      "venue": "Mall of Asia Arena",
+      "teams": [
+        "UP",
+        "UE"
+      ],
+      "scores": [
+        78,
+        75
+      ],
+      "quarters": [
+        [
+          27,
+          19,
+          19,
+          13
+        ],
+        [
+          10,
+          31,
+          9,
+          25
+        ]
+      ],
+      "referees": [
+        "Nestor Sambrano",
+        "A Canete",
+        "A Veras"
+      ],
+      "date_source": "https://www.tinigngplaridel.net/up-fighting-maroons-downs-ue-but-hopes-for-more-convincing-win/",
+      "analysis": [
+        [
+          null,
+          23,
+          17,
+          14,
+          11,
+          32,
+          54,
+          24,
+          40,
+          32,
+          "27/81",
+          "4/4",
+          "14/50",
+          "16/34",
+          "1/1"
+        ],
+        [
+          null,
+          12,
+          13,
+          15,
+          22,
+          16,
+          63,
+          12,
+          40,
+          15,
+          "23/60",
+          "2/2",
+          "6/26",
+          "19/36",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        19,
+        0
+      ],
+      "deadlocks": 1,
+      "lead_changes": 0,
+      "technical_fouls": {
+        "UP": 0,
+        "UE": 0
+      }
+    },
+    {
+      "game_id": 38,
+      "date": "10/13/19",
+      "sheet_timestamp": "10/12/2019 17:00:57",
+      "venue": "Mall of Asia Arena",
+      "teams": [
+        "DLSU",
+        "ADMU"
+      ],
+      "scores": [
+        69,
+        77
+      ],
+      "quarters": [
+        [
+          15,
+          15,
+          20,
+          19
+        ],
+        [
+          19,
+          17,
+          19,
+          22
+        ]
+      ],
+      "referees": [
+        "Michael Tolentino",
+        "E. Talledo",
+        "J. Medillo"
+      ],
+      "date_source": "https://www.pna.gov.ph/articles/1083047",
+      "analysis": [
+        [
+          null,
+          13,
+          22,
+          12,
+          17,
+          10,
+          50,
+          19,
+          22,
+          38,
+          "25/73",
+          "1/2",
+          "15/48",
+          "11/27",
+          "0/0"
+        ],
+        [
+          null,
+          9,
+          22,
+          28,
+          10,
+          17,
+          53,
+          24,
+          36,
+          26,
+          "25/75",
+          "2/4",
+          "10/48",
+          "14/28",
+          "3/3"
+        ]
+      ],
+      "biggest_lead": [
+        4,
+        13
+      ],
+      "deadlocks": 2,
+      "lead_changes": 2,
+      "technical_fouls": {
+        "DLSU": 2,
+        "ADMU": 0
+      }
+    },
+    {
+      "game_id": 39,
+      "date": "10/13/19",
+      "sheet_timestamp": "10/12/2019 20:30:24",
+      "venue": "Mall of Asia Arena",
+      "teams": [
+        "UST",
+        "FEU"
+      ],
+      "scores": [
+        58,
+        72
+      ],
+      "quarters": [
+        [
+          10,
+          13,
+          16,
+          19
+        ],
+        [
+          14,
+          12,
+          19,
+          27
+        ]
+      ],
+      "referees": [
+        "Edgar Orpilla",
+        "T Celeste",
+        "A Angeles"
+      ],
+      "date_source": "https://www.gmanetwork.com/news/sports/basketball/711549/feu-dismantles-ust-to-grab-share-of-third-spot/story/",
+      "analysis": [
+        [
+          null,
+          7,
+          16,
+          13,
+          8,
+          5,
+          34,
+          24,
+          16,
+          37,
+          "21/74",
+          "1/1",
+          "16/66",
+          "6/9",
+          "0/0"
+        ],
+        [
+          null,
+          9,
+          12,
+          6,
+          8,
+          5,
+          33,
+          39,
+          32,
+          39,
+          "25/67",
+          "6/6",
+          "16/45",
+          "15/26",
+          "0/2"
+        ]
+      ],
+      "biggest_lead": [
+        5,
+        16
+      ],
+      "deadlocks": 1,
+      "lead_changes": 2,
+      "technical_fouls": {
+        "UST": 0,
+        "FEU": 1
+      }
+    },
+    {
+      "game_id": 40,
+      "date": "10/16/19",
+      "sheet_timestamp": "10/16/2019 02:30:54",
+      "venue": "Mall of Asia Arena",
+      "teams": [
+        "DLSU",
+        "UE"
+      ],
+      "scores": [
+        65,
+        59
+      ],
+      "quarters": [
+        [
+          14,
+          12,
+          16,
+          23
+        ],
+        [
+          13,
+          15,
+          18,
+          13
+        ]
+      ],
+      "referees": [
+        "Edgar Orpilla",
+        "H Santos",
+        "A Canete"
+      ],
+      "date_source": "https://www.pna.gov.ph/articles/1083319",
+      "analysis": [
+        [
+          null,
+          10,
+          17,
+          19,
+          10,
+          22,
+          44,
+          21,
+          36,
+          23,
+          "25/73",
+          "3/4",
+          "23/71",
+          "3/4",
+          "2/2"
+        ],
+        [
+          null,
+          2,
+          13,
+          11,
+          19,
+          11,
+          36,
+          23,
+          32,
+          20,
+          "21/60",
+          "2/2",
+          "20/53",
+          "3/9",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        6,
+        8
+      ],
+      "deadlocks": 8,
+      "lead_changes": 12,
+      "technical_fouls": {
+        "DLSU": 0,
+        "UE": 0
+      }
+    },
+    {
+      "game_id": 41,
+      "date": "10/16/19",
+      "sheet_timestamp": "10/16/2019 04:30:29",
+      "venue": "Mall of Asia Arena",
+      "teams": [
+        "ADMU",
+        "FEU"
+      ],
+      "scores": [
+        65,
+        55
+      ],
+      "quarters": [
+        [
+          15,
+          14,
+          17,
+          19
+        ],
+        [
+          18,
+          22,
+          7,
+          8
+        ]
+      ],
+      "referees": [
+        "Nestor Sambrano",
+        "Jesus Borras",
+        "Jaime Rivano"
+      ],
+      "date_source": "https://www.philstar.com/sports/2019/10/16/1960694/unbeaten-eagles-book-win-no-11-thwart-tams/amp",
+      "source_team_labels": {
+        "ADMU": "ATENEO",
+        "FEU": "FEU"
+      },
+      "analysis": [
+        [
+          null,
+          8,
+          22,
+          25,
+          24,
+          29,
+          40,
+          25,
+          34,
+          15,
+          "22/61",
+          "1/1",
+          "11/39",
+          "11/22",
+          "1/1"
+        ],
+        [
+          null,
+          10,
+          12,
+          15,
+          24,
+          18,
+          27,
+          28,
+          24,
+          28,
+          "22/68",
+          "0/0",
+          "10/39",
+          "12/29",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        10,
+        13
+      ],
+      "deadlocks": 1,
+      "lead_changes": 6,
+      "technical_fouls": {
+        "ADMU": 2,
+        "FEU": 0
+      },
+      "source_exceptions": [
+        {
+          "team": "FEU",
+          "field": "fta",
+          "player_rows_plus_team": 3,
+          "printed_total": 0,
+          "note": "FEU's printed free-throw total is 3/0 (10%), which is internally inconsistent. Its individual rows sum to 3/3. Both the printed team line and the player attempts are preserved."
+        }
+      ]
+    },
+    {
+      "game_id": 42,
+      "date": "10/16/19",
+      "sheet_timestamp": "10/15/2019 20:00:42",
+      "venue": "Mall of Asia Arena",
+      "teams": [
+        "UST",
+        "UP"
+      ],
+      "scores": [
+        84,
+        78
+      ],
+      "quarters": [
+        [
+          23,
+          25,
+          12,
+          24
+        ],
+        [
+          22,
+          19,
+          16,
+          21
+        ]
+      ],
+      "referees": [
+        "Ricor Buaron",
+        "J. Medillo",
+        "E. Talledo"
+      ],
+      "date_source": "https://varsitarian.net/sports/basketball/20191016/late-triples-save-abando-less-tigers-vs-up-fighting-maroons",
+      "analysis": [
+        [
+          null,
+          4,
+          20,
+          22,
+          6,
+          24,
+          45,
+          39,
+          18,
+          54,
+          "23/72",
+          "5/8",
+          "21/66",
+          "6/13",
+          "1/1"
+        ],
+        [
+          null,
+          7,
+          13,
+          23,
+          17,
+          9,
+          46,
+          32,
+          29,
+          39,
+          "25/60",
+          "3/6",
+          "20/53",
+          "8/13",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        9,
+        4
+      ],
+      "deadlocks": 1,
+      "lead_changes": 17,
+      "technical_fouls": {
+        "UST": 0,
+        "UP": 0
+      }
+    },
+    {
+      "game_id": 43,
+      "date": "10/19/19",
+      "sheet_timestamp": "10/18/2019 18:00:43",
+      "venue": "Ynares Center, Antipolo",
+      "teams": [
+        "UST",
+        "NU"
+      ],
+      "scores": [
+        88,
+        76
+      ],
+      "quarters": [
+        [
+          17,
+          21,
+          27,
+          23
+        ],
+        [
+          18,
+          12,
+          26,
+          20
+        ]
+      ],
+      "referees": [
+        "Jesus Borras",
+        "Ricor Buaron",
+        "T Celeste"
+      ],
+      "date_source": "https://varsitarian.net/sports/basketball/20191019/abando-back-as-tigers-crush-hopeless-bulldogs",
+      "analysis": [
+        [
+          null,
+          16,
+          19,
+          21,
+          15,
+          14,
+          51,
+          37,
+          36,
+          46,
+          "34/77",
+          "1/1",
+          "18/55",
+          "16/22",
+          "1/1"
+        ],
+        [
+          null,
+          6,
+          7,
+          6,
+          9,
+          22,
+          41,
+          35,
+          34,
+          29,
+          "26/65",
+          "1/2",
+          "14/36",
+          "13/31",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        23,
+        3
+      ],
+      "deadlocks": 6,
+      "lead_changes": 8,
+      "technical_fouls": {
+        "UST": 0,
+        "NU": 0
+      }
+    },
+    {
+      "game_id": 44,
+      "printed_game_number": 44,
+      "date": "10/19/19",
+      "sheet_timestamp": "10/18/2019 20:00:02",
+      "venue": "Ynares Center, Antipolo",
+      "teams": [
+        "FEU",
+        "DLSU"
+      ],
+      "scores": [
+        81,
+        60
+      ],
+      "quarters": [
+        [
+          27,
+          13,
+          17,
+          24
+        ],
+        [
+          11,
+          18,
+          13,
+          18
+        ]
+      ],
+      "referees": [
+        "J. Medillo",
+        "Jaime Rivano",
+        "A Canete"
+      ],
+      "date_source": "https://thelasallian.com/2019/10/19/uaap-tamaraws-execute-wire-to-wire-victory-against-green-archers-81-60/",
+      "analysis": [
+        [
+          null,
+          8,
+          9,
+          8,
+          20,
+          20,
+          46,
+          35,
+          37,
+          42,
+          "32/60",
+          "1/1",
+          "17/38",
+          "13/20",
+          "3/3"
+        ],
+        [
+          null,
+          9,
+          18,
+          16,
+          13,
+          20,
+          44,
+          16,
+          24,
+          28,
+          "23/71",
+          "0/0",
+          "13/48",
+          "10/23",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        22,
+        0
+      ],
+      "deadlocks": 0,
+      "lead_changes": 0,
+      "technical_fouls": {
+        "FEU": 0,
+        "DLSU": 1
+      },
+      "documented_penalty_fouls": [
+        {
+          "id": "DLSU|A. Melecio",
+          "count": 1,
+          "type": "technical",
+          "source": "https://thelasallian.com/2019/10/19/uaap-tamaraws-execute-wire-to-wire-victory-against-green-archers-81-60/",
+          "reason": "Report identifies a technical free throw after Melecio faked a foul on a three-point attempt."
+        }
+      ]
+    },
+    {
+      "game_id": 45,
+      "printed_game_number": 45,
+      "date": "10/20/19",
+      "sheet_timestamp": "10/20/2019 02:00 AM",
+      "venue": "Ynares Center, Antipolo",
+      "teams": [
+        "ADMU",
+        "UE"
+      ],
+      "scores": [
+        84,
+        50
+      ],
+      "source_team_labels": {
+        "ADMU": "ATENEO",
+        "UE": "UE"
+      },
+      "quarters": [
+        [
+          17,
+          23,
+          25,
+          19
+        ],
+        [
+          8,
+          17,
+          10,
+          15
+        ]
+      ],
+      "referees": [
+        "Edgar Orpilla",
+        "A Veras",
+        "J. Medillo"
+      ],
+      "date_source": "https://www.gmanetwork.com/news/sports/basketball/712375/late-charge-lifts-up-past-adamson-to-solidify-hold-on-second-spot/story/",
+      "analysis": [
+        [
+          null,
+          10,
+          21,
+          22,
+          14,
+          30,
+          37,
+          47,
+          22,
+          50,
+          "22/62",
+          "7/7",
+          "21/56",
+          "8/13",
+          "0/0"
+        ],
+        [
+          null,
+          11,
+          16,
+          12,
+          23,
+          11,
+          25,
+          25,
+          30,
+          10,
+          "18/57",
+          "1/1",
+          "6/30",
+          "13/28",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        36,
+        4
+      ],
+      "deadlocks": 1,
+      "lead_changes": 1,
+      "technical_fouls": {
+        "ADMU": 0,
+        "UE": 3
+      },
+      "documented_penalty_fouls": [
+        {
+          "id": "UE|N. Abanto",
+          "count": 2,
+          "type": "unsportsmanlike",
+          "source": "https://www.philstar.com/sports/2019/10/22/1962387/ues-abanto-suspended-1-game-unsportsmanlike-foul-ateneos-navarro/amp/",
+          "reason": "Commissioner's review upgraded the first-quarter non-call to an unsportsmanlike foul, in addition to an unsportsmanlike foul assessed at 2:03 in the same game. Printed personal fouls remain unchanged."
+        }
+      ]
+    },
+    {
+      "game_id": 46,
+      "printed_game_number": 46,
+      "date": "10/20/19",
+      "sheet_timestamp": "10/20/2019 04:00 AM",
+      "venue": "Ynares Center, Antipolo",
+      "teams": [
+        "UP",
+        "ADU"
+      ],
+      "scores": [
+        81,
+        77
+      ],
+      "quarters": [
+        [
+          11,
+          25,
+          21,
+          24
+        ],
+        [
+          19,
+          18,
+          29,
+          11
+        ]
+      ],
+      "referees": [
+        "Nestor Sambrano",
+        "Jesus Borras",
+        "M De Luna"
+      ],
+      "date_source": "https://www.gmanetwork.com/news/sports/basketball/712375/late-charge-lifts-up-past-adamson-to-solidify-hold-on-second-spot/story/",
+      "analysis": [
+        [
+          null,
+          17,
+          12,
+          15,
+          14,
+          17,
+          50,
+          31,
+          32,
+          39,
+          "26/68",
+          "4/4",
+          "15/43",
+          "14/27",
+          "1/2"
+        ],
+        [
+          null,
+          18,
+          17,
+          18,
+          18,
+          12,
+          43,
+          34,
+          36,
+          37,
+          "29/77",
+          "3/3",
+          "19/54",
+          "13/26",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        4,
+        12
+      ],
+      "deadlocks": 4,
+      "lead_changes": 9,
+      "technical_fouls": {
+        "UP": 0,
+        "ADU": 0
+      }
+    },
+    {
+      "game_id": 47,
+      "printed_game_number": 48,
+      "numbering_note": "The October 23 NU-UP sheet is printed as Game 48. It is the first scheduled game after verified G46, so it uses chronological ID 47; the original printed number is retained.",
+      "schedule_source": "https://balita.mb.com.ph/2019/10/22/girian-sa-final-four-ng-uaap-2/",
+      "date": "10/23/19",
+      "sheet_timestamp": "10/23/2019 10:30 AM",
+      "venue": "Smart Araneta Coliseum",
+      "teams": [
+        "NU",
+        "UP"
+      ],
+      "scores": [
+        77,
+        80
+      ],
+      "quarters": [
+        [
+          11,
+          14,
+          26,
+          26
+        ],
+        [
+          13,
+          19,
+          24,
+          24
+        ]
+      ],
+      "referees": [
+        "Nestor Sambrano",
+        "M De Luna",
+        "H Santos"
+      ],
+      "date_source": "https://www.dugout.ph/2019/10/up-clinches-final-four-playoffs-escapes.html",
+      "analysis": [
+        [
+          null,
+          6,
+          8,
+          6,
+          14,
+          11,
+          64,
+          13,
+          26,
+          35,
+          "24/64",
+          "2/2",
+          "16/50",
+          "10/16",
+          "0/0"
+        ],
+        [
+          null,
+          11,
+          12,
+          11,
+          17,
+          15,
+          57,
+          23,
+          44,
+          25,
+          "29/68",
+          "2/2",
+          "14/41",
+          "17/29",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        6,
+        13
+      ],
+      "deadlocks": 2,
+      "lead_changes": 2,
+      "technical_fouls": {
+        "NU": 1,
+        "UP": 0
+      }
+    },
+    {
+      "game_id": 48,
+      "printed_game_number": 49,
+      "numbering_note": "The October 23 Adamson-FEU sheet is printed as Game 49. It is the second scheduled game after G46 and uses chronological ID 48; the original printed number is retained.",
+      "schedule_source": "https://balita.mb.com.ph/2019/10/22/girian-sa-final-four-ng-uaap-2/",
+      "date": "10/23/19",
+      "sheet_timestamp": "10/23/2019 12:30 PM",
+      "venue": "Smart Araneta Coliseum",
+      "teams": [
+        "ADU",
+        "FEU"
+      ],
+      "scores": [
+        60,
+        63
+      ],
+      "quarters": [
+        [
+          12,
+          19,
+          10,
+          19
+        ],
+        [
+          22,
+          21,
+          7,
+          13
+        ]
+      ],
+      "referees": [
+        "Ricor Buaron",
+        "A Canete",
+        "Jesus Borras"
+      ],
+      "date_source": "https://www.philstar.com/sports/2019/10/23/1962692/tams-oust-falcons-uaap-semis-contention/amp",
+      "analysis": [
+        [
+          null,
+          11,
+          22,
+          21,
+          10,
+          18,
+          23,
+          37,
+          38,
+          12,
+          "23/82",
+          "1/1",
+          "8/55",
+          "16/28",
+          "0/0"
+        ],
+        [
+          null,
+          0,
+          16,
+          20,
+          22,
+          9,
+          28,
+          35,
+          26,
+          36,
+          "26/73",
+          "0/0",
+          "16/51",
+          "10/22",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        0,
+        14
+      ],
+      "deadlocks": 1,
+      "lead_changes": 0,
+      "technical_fouls": {
+        "ADU": 0,
+        "FEU": 0
+      }
+    },
+    {
+      "game_id": 49,
+      "printed_game_number": 50,
+      "numbering_note": "The October 23 DLSU-UST sheet is printed as Game 50. It is the third scheduled game after G46 and uses chronological ID 49. The distinct October 26 NU-Ateneo sheet is also printed as Game 50 and retains ID 50.",
+      "schedule_source": "https://balita.mb.com.ph/2019/10/22/girian-sa-final-four-ng-uaap-2/",
+      "date": "10/23/19",
+      "sheet_timestamp": "10/23/2019 04:00 AM",
+      "venue": "Smart Araneta Coliseum",
+      "teams": [
+        "DLSU",
+        "UST"
+      ],
+      "scores": [
+        80,
+        79
+      ],
+      "quarters": [
+        [
+          19,
+          18,
+          26,
+          17
+        ],
+        [
+          24,
+          20,
+          13,
+          22
+        ]
+      ],
+      "referees": [
+        "Michael Tolentino",
+        "Jaime Rivano",
+        "T Celeste"
+      ],
+      "date_source": "https://thelasallian.com/2019/10/23/uaap-green-archers-grind-out-win-against-growling-tigers-80-79/",
+      "analysis": [
+        [
+          null,
+          14,
+          18,
+          24,
+          7,
+          10,
+          62,
+          18,
+          42,
+          27,
+          "29/79",
+          "2/2",
+          "13/42",
+          "15/36",
+          "3/3"
+        ],
+        [
+          null,
+          7,
+          22,
+          21,
+          13,
+          9,
+          43,
+          36,
+          26,
+          33,
+          "24/75",
+          "1/1",
+          "12/53",
+          "10/20",
+          "2/2"
+        ]
+      ],
+      "biggest_lead": [
+        12,
+        9
+      ],
+      "deadlocks": 4,
+      "lead_changes": 6,
+      "technical_fouls": {
+        "DLSU": 0,
+        "UST": 0
+      }
+    },
+    {
+      "game_id": 50,
+      "printed_game_number": 50,
+      "date": "10/26/19",
+      "sheet_timestamp": "10/26/2019 02:00 AM",
+      "venue": "Ynares Center, Antipolo",
+      "teams": [
+        "NU",
+        "ADMU"
+      ],
+      "source_team_labels": {
+        "NU": "NU",
+        "ADMU": "ATENEO"
+      },
+      "scores": [
+        51,
+        88
+      ],
+      "quarters": [
+        [
+          12,
+          15,
+          9,
+          15
+        ],
+        [
+          22,
+          22,
+          21,
+          23
+        ]
+      ],
+      "referees": [
+        "Michael Tolentino",
+        "Ruben Agbalo",
+        "A Canete"
+      ],
+      "date_source": "https://www.philstar.com/sports/2019/10/26/1963534/ateneo-rips-nu-nears-outright-finals-berth",
+      "analysis": [
+        [
+          null,
+          9,
+          8,
+          10,
+          16,
+          10,
+          17,
+          34,
+          30,
+          18,
+          "21/64",
+          "1/1",
+          "7/30",
+          "15/35",
+          "0/0"
+        ],
+        [
+          null,
+          23,
+          20,
+          24,
+          11,
+          17,
+          44,
+          44,
+          46,
+          31,
+          "29/70",
+          "5/7",
+          "13/44",
+          "17/28",
+          "4/5"
+        ]
+      ],
+      "biggest_lead": [
+        2,
+        37
+      ],
+      "deadlocks": 1,
+      "lead_changes": 1,
+      "technical_fouls": {
+        "NU": 0,
+        "ADMU": 0
+      }
+    },
+    {
+      "game_id": 51,
+      "printed_game_number": 51,
+      "date": "10/26/19",
+      "sheet_timestamp": "10/26/2019 03:56 PM",
+      "venue": "Ynares Center, Antipolo",
+      "teams": [
+        "UST",
+        "ADU"
+      ],
+      "scores": [
+        80,
+        74
+      ],
+      "quarters": [
+        [
+          26,
+          17,
+          22,
+          15
+        ],
+        [
+          22,
+          20,
+          13,
+          19
+        ]
+      ],
+      "referees": [
+        "Ricor Buaron",
+        "M De Luna",
+        "Jesus Borras"
+      ],
+      "date_source": "https://tiebreakertimes.com.ph/tbt/mark-nonoy-puts-show-vs-adamson-ust-ends-elims-eight-wins",
+      "analysis": [
+        [
+          null,
+          14,
+          12,
+          16,
+          25,
+          20,
+          38,
+          42,
+          20,
+          32,
+          "19/53",
+          "2/3",
+          "12/41",
+          "7/13",
+          "2/2"
+        ],
+        [
+          null,
+          8,
+          16,
+          19,
+          19,
+          25,
+          28,
+          46,
+          26,
+          40,
+          "24/72",
+          "3/3",
+          "18/52",
+          "9/23",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        12,
+        5
+      ],
+      "deadlocks": 6,
+      "lead_changes": 14,
+      "technical_fouls": {
+        "UST": 0,
+        "ADU": 1
+      }
+    },
+    {
+      "game_id": 52,
+      "printed_game_number": 52,
+      "date": "10/27/19",
+      "sheet_timestamp": "10/27/2019 02:00 AM",
+      "venue": "Ynares Center, Antipolo",
+      "teams": [
+        "UE",
+        "FEU"
+      ],
+      "scores": [
+        58,
+        82
+      ],
+      "quarters": [
+        [
+          14,
+          12,
+          16,
+          16
+        ],
+        [
+          15,
+          25,
+          17,
+          25
+        ]
+      ],
+      "referees": [
+        "Edgar Orpilla",
+        "T Celeste",
+        "A Canete"
+      ],
+      "date_source": "https://tiebreakertimes.com.ph/tbt/feu-whitewashes-ue-punches-ticket-final-four/167630",
+      "analysis": [
+        [
+          null,
+          4,
+          16,
+          17,
+          13,
+          12,
+          46,
+          12,
+          30,
+          18,
+          "21/73",
+          "0/0",
+          "7/46",
+          "14/27",
+          "0/0"
+        ],
+        [
+          null,
+          13,
+          12,
+          4,
+          15,
+          7,
+          31,
+          51,
+          40,
+          38,
+          "31/70",
+          "2/2",
+          "20/49",
+          "11/20",
+          "2/3"
+        ]
+      ],
+      "biggest_lead": [
+        2,
+        24
+      ],
+      "deadlocks": 3,
+      "lead_changes": 2,
+      "technical_fouls": {
+        "UE": 0,
+        "FEU": 0
+      }
+    },
+    {
+      "game_id": 53,
+      "printed_game_number": 53,
+      "date": "10/27/19",
+      "sheet_timestamp": "10/27/2019 04:00 AM",
+      "venue": "Ynares Center, Antipolo",
+      "teams": [
+        "UP",
+        "DLSU"
+      ],
+      "scores": [
+        71,
+        68
+      ],
+      "quarters": [
+        [
+          21,
+          14,
+          20,
+          16
+        ],
+        [
+          11,
+          23,
+          11,
+          23
+        ]
+      ],
+      "referees": [
+        "Julius David",
+        "Ricor Buaron",
+        "J. Medillo"
+      ],
+      "date_source": "https://tiebreakertimes.com.ph/tbt/up-captures-playoff-incentive-boots-out-la-salle",
+      "analysis": [
+        [
+          null,
+          10,
+          7,
+          6,
+          12,
+          23,
+          56,
+          15,
+          38,
+          27,
+          "25/66",
+          "4/4",
+          "13/45",
+          "14/22",
+          "2/3"
+        ],
+        [
+          null,
+          12,
+          21,
+          19,
+          15,
+          15,
+          43,
+          25,
+          26,
+          26,
+          "22/74",
+          "1/1",
+          "12/49",
+          "11/26",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        16,
+        5
+      ],
+      "deadlocks": 4,
+      "lead_changes": 4,
+      "technical_fouls": {
+        "UP": 0,
+        "DLSU": 0
+      }
+    },
+    {
+      "game_id": 54,
+      "printed_game_number": 54,
+      "date": "10/30/19",
+      "sheet_timestamp": "10/30/2019 10:30 AM",
+      "venue": "Mall of Asia Arena",
+      "teams": [
+        "UE",
+        "NU"
+      ],
+      "scores": [
+        79,
+        77
+      ],
+      "quarters": [
+        [
+          22,
+          15,
+          22,
+          20
+        ],
+        [
+          21,
+          21,
+          15,
+          20
+        ]
+      ],
+      "referees": [
+        "Jaime Rivano",
+        "Michael Tolentino",
+        "Julius David"
+      ],
+      "date_source": "https://www.espn.ph/basketball/colleges/story/_/id/27962451/ue-ends-season-82-campaign-win-nu",
+      "analysis": [
+        [
+          null,
+          10,
+          13,
+          11,
+          19,
+          19,
+          61,
+          18,
+          40,
+          19,
+          "24/60",
+          "3/3",
+          "12/39",
+          "15/24",
+          "0/0"
+        ],
+        [
+          null,
+          12,
+          14,
+          14,
+          21,
+          22,
+          57,
+          20,
+          32,
+          44,
+          "30/69",
+          "2/3",
+          "19/48",
+          "13/24",
+          "0/0"
+        ]
+      ],
+      "biggest_lead": [
+        6,
+        10
+      ],
+      "deadlocks": 4,
+      "lead_changes": 13,
+      "technical_fouls": {
+        "UE": 0,
+        "NU": 0
+      },
+      "source_exceptions": [
+        {
+          "team": "UE",
+          "field": "seconds",
+          "player_rows_plus_team": 9752,
+          "printed_total": 9752,
+          "expected_regulation_total": 12000,
+          "note": "G54 UE's listed player minutes and printed total are 162:32, leaving 37:28 unaccounted for. Listed players and minutes are preserved without inventing missing appearances."
+        },
+        {
+          "team": "NU",
+          "field": "seconds",
+          "player_rows_plus_team": 11588,
+          "printed_total": 11588,
+          "expected_regulation_total": 12000,
+          "note": "G54 NU's listed player minutes and printed total are 193:08, leaving 6:52 unaccounted for. Listed players and minutes are preserved without inventing missing appearances."
+        },
+        {
+          "team": "NU",
+          "field": "plus_minus",
+          "player_rows_plus_team": -6,
+          "printed_total": -2,
+          "expected_sum": -10,
+          "note": "G54 NU's listed player plus/minus values sum to -6 rather than five times its -2 final margin (-10). The sheet also has incomplete minutes; the source values are retained."
+        }
+      ],
+      "schedule_source": "https://saksingayon.com/suerte-malonzo-wagi-sa-huling-laro/"
+    },
+    {
+      "game_id": 55,
+      "printed_game_number": 55,
+      "date": "10/30/19",
+      "sheet_timestamp": "10/30/2019 12:30 PM",
+      "venue": "Mall of Asia Arena",
+      "teams": [
+        "DLSU",
+        "ADU"
+      ],
+      "scores": [
+        89,
+        63
+      ],
+      "quarters": [
+        [
+          25,
+          25,
+          18,
+          21
+        ],
+        [
+          12,
+          17,
+          11,
+          23
+        ]
+      ],
+      "referees": [
+        "Nestor Sambrano",
+        "Ruben Agbalo",
+        "J. Medillo"
+      ],
+      "date_source": "https://saksingayon.com/suerte-malonzo-wagi-sa-huling-laro/",
+      "analysis": [
+        [
+          null,
+          14,
+          21,
+          24,
+          18,
+          12,
+          65,
+          24,
+          32,
+          50,
+          "25/72",
+          "9/9",
+          "22/60",
+          "10/19",
+          "2/2"
+        ],
+        [
+          null,
+          4,
+          13,
+          11,
+          17,
+          10,
+          17,
+          46,
+          32,
+          27,
+          "24/74",
+          "2/4",
+          "15/48",
+          "11/29",
+          "0/1"
+        ]
+      ],
+      "biggest_lead": [
+        30,
+        0
+      ],
+      "deadlocks": 0,
+      "lead_changes": 0,
+      "technical_fouls": {
+        "DLSU": 0,
+        "ADU": 0
+      }
+    },
+    {
+      "game_id": 56,
+      "printed_game_number": 56,
+      "date": "10/30/19",
+      "sheet_timestamp": "10/30/2019 04:00 AM",
+      "venue": "Mall of Asia Arena",
+      "source_team_labels": {
+        "ADMU": "ATENEO",
+        "UP": "UP"
+      },
+      "teams": [
+        "ADMU",
+        "UP"
+      ],
+      "scores": [
+        86,
+        64
+      ],
+      "quarters": [
+        [
+          20,
+          25,
+          20,
+          21
+        ],
+        [
+          21,
+          11,
+          12,
+          20
+        ]
+      ],
+      "referees": [
+        "Ricor Buaron",
+        "M De Luna",
+        "Jesus Borras"
+      ],
+      "date_source": "https://www.pna.gov.ph/articles/1084693",
+      "analysis": [
+        [
+          null,
+          17,
+          15,
+          12,
+          18,
+          24,
+          51,
+          35,
+          54,
+          19,
+          "25/54",
+          "9/10",
+          "8/30",
+          "25/33",
+          "1/1"
+        ],
+        [
+          null,
+          7,
+          24,
+          19,
+          21,
+          13,
+          32,
+          32,
+          36,
+          17,
+          "19/65",
+          "5/7",
+          "8/32",
+          "15/38",
+          "1/2"
+        ]
+      ],
+      "biggest_lead": [
+        24,
+        3
+      ],
+      "deadlocks": 4,
+      "lead_changes": 7,
+      "technical_fouls": {
+        "ADMU": 2,
+        "UP": 0
+      }
+    },
+    {
+      "game_id": 57,
+      "printed_game_number": 57,
+      "date": "11/06/19",
+      "sheet_timestamp": "11/06/2019 04:00 AM",
+      "venue": "Smart Araneta Coliseum",
+      "teams": [
+        "UST",
+        "FEU"
+      ],
+      "scores": [
+        81,
+        71
+      ],
+      "quarters": [
+        [
+          26,
+          28,
+          16,
+          11
+        ],
+        [
+          16,
+          12,
+          28,
+          15
+        ]
+      ],
+      "referees": [
+        "Nestor Sambrano",
+        "A Canete",
+        "M De Luna"
+      ],
+      "date_source": "https://www.philstar.com/sports/2019/11/06/1966531/tigers-oust-tams-forge-uaap-semis-clash-vs-maroons",
+      "analysis": [
+        [
+          null,
+          10,
+          17,
+          16,
+          25,
+          7,
+          62,
+          19,
+          22,
+          48,
+          "26/71",
+          "2/2",
+          "17/58",
+          "10/14",
+          "1/1"
+        ],
+        [
+          null,
+          11,
+          14,
+          13,
+          15,
+          24,
+          34,
+          37,
+          20,
+          40,
+          "23/71",
+          "1/1",
+          "16/53",
+          "7/18",
+          "1/1"
+        ]
+      ],
+      "biggest_lead": [
+        26,
+        0
+      ],
+      "deadlocks": 0,
+      "lead_changes": 0,
+      "technical_fouls": {
+        "UST": 0,
+        "FEU": 1
+      },
+      "source_exceptions": [
+        {
+          "team": "FEU",
+          "field": "plus_minus",
+          "player_rows_plus_team": -40,
+          "printed_total": -10,
+          "expected_sum": -50,
+          "note": "G57 FEU's listed player plus/minus values sum to -40 rather than five times its -10 final margin (-50). Printed player values are preserved without adjustment."
+        }
+      ]
+    },
+    {
+      "game_id": 58,
+      "printed_game_number": 58,
+      "date": "11/10/19",
+      "sheet_timestamp": "11/10/2019 04:00 AM",
+      "venue": "Smart Araneta Coliseum",
+      "teams": [
+        "UP",
+        "UST"
+      ],
+      "scores": [
+        69,
+        89
+      ],
+      "quarters": [
+        [
+          13,
+          11,
+          23,
+          22
+        ],
+        [
+          19,
+          22,
+          19,
+          29
+        ]
+      ],
+      "referees": [
+        "Ricor Buaron",
+        "T Celeste",
+        "J. Medillo"
+      ],
+      "date_source": "https://tiebreakertimes.com.ph/tbt/ust-unleashes-mayhem-sends-semis-win-go-home",
+      "analysis": [
+        [
+          null,
+          10,
+          18,
+          17,
+          22,
+          17,
+          44,
+          25,
+          46,
+          11,
+          "26/67",
+          "1/2",
+          "9/30",
+          "18/38",
+          "0/1"
+        ],
+        [
+          null,
+          15,
+          16,
+          12,
+          16,
+          21,
+          38,
+          51,
+          34,
+          35,
+          "26/67",
+          "3/4",
+          "15/47",
+          "12/22",
+          "2/2"
+        ]
+      ],
+      "biggest_lead": [
+        0,
+        20
+      ],
+      "deadlocks": 2,
+      "lead_changes": 0,
+      "technical_fouls": {
+        "UP": 0,
+        "UST": 0
+      }
+    },
+    {
+      "game_id": 59,
+      "printed_game_number": 59,
+      "date": "11/13/19",
+      "sheet_timestamp": "11/13/2019 04:00 AM",
+      "venue": "Mall of Asia Arena",
+      "teams": [
+        "UST",
+        "UP"
+      ],
+      "scores": [
+        68,
+        65
+      ],
+      "quarters": [
+        [
+          18,
+          11,
+          20,
+          19
+        ],
+        [
+          6,
+          22,
+          16,
+          21
+        ]
+      ],
+      "referees": [
+        "Edgar Orpilla",
+        "M De Luna",
+        "A Canete"
+      ],
+      "date_source": "https://www.pna.gov.ph/articles/1085951",
+      "analysis": [
+        [
+          null,
+          7,
+          20,
+          16,
+          15,
+          16,
+          40,
+          28,
+          24,
+          27,
+          "19/71",
+          "3/4",
+          "11/51",
+          "11/24",
+          "0/0"
+        ],
+        [
+          null,
+          10,
+          17,
+          17,
+          17,
+          13,
+          50,
+          15,
+          42,
+          16,
+          "21/67",
+          "6/8",
+          "9/38",
+          "16/35",
+          "2/2"
+        ]
+      ],
+      "biggest_lead": [
+        12,
+        4
+      ],
+      "deadlocks": 1,
+      "lead_changes": 2,
+      "technical_fouls": {
+        "UST": 0,
+        "UP": 0
+      }
+    },
+    {
+      "game_id": 60,
+      "printed_game_number": 60,
+      "date": "11/16/19",
+      "sheet_timestamp": "11/16/2019 04:00 AM",
+      "venue": "Smart Araneta Coliseum",
+      "printed_venue": "MOA",
+      "venue_note": "G60's printed venue is MOA. Contemporaneous Finals Game 1 reports place the game at Smart Araneta Coliseum, which is used for the game record; the printed venue is retained.",
+      "source_team_labels": {
+        "ADMU": "ATENEO",
+        "UST": "UST"
+      },
+      "teams": [
+        "ADMU",
+        "UST"
+      ],
+      "scores": [
+        91,
+        77
+      ],
+      "quarters": [
+        [
+          32,
+          22,
+          22,
+          15
+        ],
+        [
+          17,
+          22,
+          19,
+          19
+        ]
+      ],
+      "referees": [
+        "Michael Tolentino",
+        "J. Medillo",
+        "M De Luna"
+      ],
+      "date_source": "https://www.gmanetwork.com/news/sports/basketball/715670/thirdy-ravena-makes-32-ateneo-draws-first-blood-vs-ust-in-finals-match/story/",
+      "analysis": [
+        [
+          null,
+          23,
+          14,
+          14,
+          16,
+          27,
+          63,
+          28,
+          58,
+          27,
+          "28/50",
+          "10/23",
+          "12/36",
+          "25/35",
+          "1/2"
+        ],
+        [
+          null,
+          8,
+          18,
+          23,
+          16,
+          14,
+          41,
+          36,
+          29,
+          41,
+          "23/62",
+          "5/12",
+          "17/54",
+          "10/19",
+          "1/1"
+        ]
+      ],
+      "biggest_lead": [
+        23,
+        0
+      ],
+      "deadlocks": 0,
+      "lead_changes": 0,
+      "technical_fouls": {
+        "ADMU": 0,
+        "UST": 0
+      }
+    },
+    {
+      "game_id": 61,
+      "printed_game_number": 61,
+      "date": "11/20/19",
+      "sheet_timestamp": "11/20/2019 04:00 AM",
+      "venue": "Mall of Asia Arena",
+      "source_team_labels": {
+        "UST": "UST",
+        "ADMU": "ATENEO"
+      },
+      "teams": [
+        "UST",
+        "ADMU"
+      ],
+      "scores": [
+        79,
+        86
+      ],
+      "quarters": [
+        [
+          18,
+          14,
+          30,
+          17
+        ],
+        [
+          31,
+          11,
+          25,
+          19
+        ]
+      ],
+      "referees": [
+        "Jaime Rivano",
+        "Ricor Buaron",
+        "A Canete"
+      ],
+      "date_source": "https://www.gmanetwork.com/news/sports/basketball/716155/ateneo-rips-ust-completes-perfect-season-for-uaap-3-peat/story/",
+      "analysis": [
+        [
+          null,
+          5,
+          19,
+          13,
+          13,
+          19,
+          45,
+          34,
+          34,
+          28,
+          "24/68",
+          "3/4",
+          "14/48",
+          "13/24",
+          "0/0"
+        ],
+        [
+          null,
+          7,
+          16,
+          14,
+          11,
+          16,
+          50,
+          36,
+          44,
+          33,
+          "31/70",
+          "2/3",
+          "15/43",
+          "16/27",
+          "2/3"
+        ]
+      ],
+      "biggest_lead": [
+        1,
+        16
+      ],
+      "deadlocks": 0,
+      "lead_changes": 2,
+      "technical_fouls": {
+        "UST": 0,
+        "ADMU": 0
+      }
+    }
+  ]
+}

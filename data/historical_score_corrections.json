@@ -1,0 +1,44 @@
+[
+  {
+    "season": 73,
+    "team_a": "UST",
+    "team_b": "FEU",
+    "original_score_a": 76,
+    "original_score_b": 67,
+    "score_a": 67,
+    "score_b": 76,
+    "date": "08/21/10",
+    "venue": "PhilSports Arena",
+    "source": "https://en.wikipedia.org/wiki/2010_UST_Growling_Tigers_basketball_team",
+    "supporting_source": "https://www.philstar.com/palaro/2010/08/22/604631/feu-sa-semis-na/amp/",
+    "note": "The season score-grid cell reverses this score. UST's game log and the contemporary report both record a 67-76 loss to FEU."
+  },
+  {
+    "season": 84,
+    "team_a": "NU",
+    "team_b": "UST",
+    "original_score_a": 81,
+    "original_score_b": 52,
+    "score_a": 82,
+    "score_b": 51,
+    "date": "04/07/22",
+    "venue": "SM Mall of Asia Arena",
+    "source": "https://sports.inquirer.net/457729/uaap-nu-pulls-away-in-second-half-to-crush-ust",
+    "supporting_source": "https://www.pna.gov.ph/articles/1171736",
+    "note": "The Wikipedia score grid gives 81-52; the retained box-score result and contemporary Inquirer and PNA reports establish NU's 82-51 win."
+  },
+  {
+    "season": 88,
+    "team_a": "UP",
+    "team_b": "DLSU",
+    "original_score_a": 72,
+    "original_score_b": 77,
+    "score_a": 82,
+    "score_b": 87,
+    "date": "11/22/25",
+    "venue": "Smart Araneta Coliseum",
+    "source": "https://tiebreakertimes.com.ph/tbt/la-salle-ends-skid-outlasts-up-to-clinch-uaap-mens-basketball-final-four-playoff/357147",
+    "supporting_source": "https://news.tv5.com.ph/sports/read/la-salle-outlasts-up-strengthens-final-4-bid-in-uaap-season-88",
+    "note": "The Wikipedia score grid gives 72-77; LiveStats and contemporary Tiebreaker Times and TV5 reports establish La Salle's 87-82 win."
+  }
+]

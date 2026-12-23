@@ -1,0 +1,619 @@
+{
+  "complete": true,
+  "limited": true,
+  "published_standings": [
+    {
+      "rank": 1,
+      "team": "DLSU",
+      "w": 11,
+      "l": 3,
+      "gp": 14,
+      "pct": 0.786,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "—",
+      "qualification": "Twice-to-beat in the semifinals",
+      "table_points": 25
+    },
+    {
+      "rank": 2,
+      "team": "UST",
+      "w": 10,
+      "l": 4,
+      "gp": 14,
+      "pct": 0.714,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "1",
+      "qualification": "Twice-to-beat in the semifinals",
+      "table_points": 24
+    },
+    {
+      "rank": 3,
+      "team": "UP",
+      "w": 9,
+      "l": 5,
+      "gp": 14,
+      "pct": 0.643,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "2",
+      "qualification": "Twice-to-win in the semifinals",
+      "table_points": 23
+    },
+    {
+      "rank": 4,
+      "team": "UE",
+      "w": 8,
+      "l": 6,
+      "gp": 14,
+      "pct": 0.571,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "3",
+      "qualification": "Twice-to-win in the semifinals",
+      "table_points": 22
+    },
+    {
+      "rank": 5,
+      "team": "ADMU",
+      "w": 7,
+      "l": 7,
+      "gp": 14,
+      "pct": 0.5,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "4",
+      "qualification": null,
+      "table_points": 21
+    },
+    {
+      "rank": 6,
+      "team": "FEU",
+      "w": 4,
+      "l": 10,
+      "gp": 14,
+      "pct": 0.286,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "7",
+      "qualification": null,
+      "table_points": 18
+    },
+    {
+      "rank": 7,
+      "team": "NU",
+      "w": 4,
+      "l": 10,
+      "gp": 14,
+      "pct": 0.286,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "7",
+      "qualification": null,
+      "table_points": 18
+    },
+    {
+      "rank": 8,
+      "team": "ADU",
+      "w": 3,
+      "l": 11,
+      "gp": 14,
+      "pct": 0.214,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "8",
+      "qualification": null,
+      "table_points": 17
+    }
+  ],
+  "published_playoff_games": [
+    {
+      "team_a": "DLSU",
+      "team_b": "UE",
+      "score_a": 67,
+      "score_b": 55,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "ot": false,
+      "game_id": 1,
+      "stage": "playoffs",
+      "winner": "DLSU"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "UP",
+      "score_a": 63,
+      "score_b": 56,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "ot": false,
+      "game_id": 2,
+      "stage": "playoffs",
+      "winner": "UST"
+    },
+    {
+      "team_a": "DLSU",
+      "team_b": "UST",
+      "score_a": 60,
+      "score_b": 65,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "ot": false,
+      "game_id": 3,
+      "stage": "playoffs",
+      "winner": "UST"
+    },
+    {
+      "team_a": "DLSU",
+      "team_b": "UST",
+      "score_a": 54,
+      "score_b": 57,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "ot": false,
+      "game_id": 4,
+      "stage": "playoffs",
+      "winner": "UST"
+    }
+  ],
+  "playoffs": {
+    "final": "f",
+    "rounds": [
+      {
+        "name": "Semifinals",
+        "note": "Higher seed is twice-to-beat",
+        "series": [
+          {
+            "id": "s1_1",
+            "teams": [
+              "DLSU",
+              "UE"
+            ],
+            "seeds": [
+              "1",
+              "4"
+            ],
+            "rule": "ttb",
+            "game_ids": [
+              1
+            ]
+          },
+          {
+            "id": "s1_3",
+            "teams": [
+              "UST",
+              "UP"
+            ],
+            "seeds": [
+              "2",
+              "3"
+            ],
+            "rule": "ttb",
+            "game_ids": [
+              2
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Finals",
+        "note": "Best-of-three",
+        "series": [
+          {
+            "id": "f",
+            "teams": [
+              "DLSU",
+              "UST"
+            ],
+            "seeds": [
+              "1",
+              "2"
+            ],
+            "rule": "bo3",
+            "game_ids": [
+              3,
+              4
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "playoff_label": "Final Four",
+  "champion": "UST",
+  "runner_up": "DLSU",
+  "awards": {
+    "mvp": {
+      "full_name": "Mark Telan",
+      "team": "DLSU"
+    },
+    "roy": {
+      "full_name": "Mark Victoria",
+      "team": "FEU"
+    }
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/UAAP_Season_59",
+    "https://en.wikipedia.org/wiki/UAAP_basketball_championships",
+    "https://en.wikipedia.org/wiki/1996_UST_Growling_Tigers_basketball_team",
+    "https://en.wikipedia.org/wiki/Ateneo%E2%80%93La_Salle_rivalry",
+    "https://en.wikipedia.org/wiki/Battle_of_the_East",
+    "https://en.wikipedia.org/wiki/Battle_of_Katipunan"
+  ],
+  "note": "Published standings, available championship scores and sourced award winners are shown. Missing player statistics, award selections and dates remain unavailable. 18 of 56 elimination scores are available from the season, team and rivalry articles. Matchup records also include published winless seasons and results without scores; remaining gaps are unavailable.",
+  "published_regular_games": [
+    {
+      "team_a": "UST",
+      "team_b": "UE",
+      "score_a": 58,
+      "score_b": 52,
+      "date": "07/13/96",
+      "time": "",
+      "venue": "Araneta Coliseum Quezon City",
+      "source": "https://en.wikipedia.org/wiki/1996_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1001,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "ADMU",
+      "score_a": 62,
+      "score_b": 66,
+      "date": "07/20/96",
+      "time": "",
+      "venue": "Ninoy Aquino Stadium Manila",
+      "source": "https://en.wikipedia.org/wiki/1996_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1002,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "ADMU"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "NU",
+      "score_a": 78,
+      "score_b": 59,
+      "date": "07/24/96",
+      "time": "",
+      "venue": "Ninoy Aquino Stadium Manila",
+      "source": "https://en.wikipedia.org/wiki/1996_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1003,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "UP",
+      "score_a": 97,
+      "score_b": 71,
+      "date": "07/28/96",
+      "time": "",
+      "venue": "Rizal Memorial Coliseum Manila",
+      "source": "https://en.wikipedia.org/wiki/1996_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1004,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "ADU",
+      "score_a": 80,
+      "score_b": 65,
+      "date": "08/04/96",
+      "time": "",
+      "venue": "Rizal Memorial Coliseum Manila",
+      "source": "https://en.wikipedia.org/wiki/1996_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1005,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "FEU",
+      "score_a": 64,
+      "score_b": 67,
+      "date": "08/11/96",
+      "time": "",
+      "venue": "Rizal Memorial Coliseum Manila",
+      "source": "https://en.wikipedia.org/wiki/1996_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1006,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "FEU"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "DLSU",
+      "score_a": 60,
+      "score_b": 63,
+      "date": "08/17/96",
+      "time": "",
+      "venue": "Ninoy Aquino Stadium Manila",
+      "source": "https://en.wikipedia.org/wiki/1996_UST_Growling_Tigers_basketball_team",
+      "ot": true,
+      "game_id": 1007,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "DLSU"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "ADU",
+      "score_a": 76,
+      "score_b": 72,
+      "date": "08/24/96",
+      "time": "",
+      "venue": "Ninoy Aquino Stadium Manila",
+      "source": "https://en.wikipedia.org/wiki/1996_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1008,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "NU",
+      "score_a": 74,
+      "score_b": 64,
+      "date": "08/28/96",
+      "time": "",
+      "venue": "Ninoy Aquino Stadium Manila",
+      "source": "https://en.wikipedia.org/wiki/1996_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1009,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "FEU",
+      "score_a": 79,
+      "score_b": 74,
+      "date": "08/31/96",
+      "time": "",
+      "venue": "Ninoy Aquino Stadium Manila",
+      "source": "https://en.wikipedia.org/wiki/1996_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1010,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "UE",
+      "score_a": 76,
+      "score_b": 66,
+      "date": "09/12/96",
+      "time": "",
+      "venue": "Loyola Center Quezon City",
+      "source": "https://en.wikipedia.org/wiki/1996_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1011,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "UP",
+      "score_a": 72,
+      "score_b": 71,
+      "date": "09/15/96",
+      "time": "",
+      "venue": "Rizal Memorial Coliseum Manila",
+      "source": "https://en.wikipedia.org/wiki/1996_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1012,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "DLSU",
+      "score_a": 61,
+      "score_b": 72,
+      "date": "09/17/96",
+      "time": "",
+      "venue": "Rizal Memorial Coliseum Manila",
+      "source": "https://en.wikipedia.org/wiki/1996_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1013,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "DLSU"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "ADMU",
+      "score_a": 84,
+      "score_b": 79,
+      "date": "09/22/96",
+      "time": "",
+      "venue": "Rizal Memorial Coliseum Manila",
+      "source": "https://en.wikipedia.org/wiki/1996_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1014,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "ADMU",
+      "team_b": "DLSU",
+      "score_a": 69,
+      "score_b": 77,
+      "date": "07/27/96",
+      "time": "",
+      "venue": "Araneta Coliseum",
+      "source": "https://en.wikipedia.org/wiki/Ateneo%E2%80%93La_Salle_rivalry",
+      "ot": false,
+      "game_id": 1015,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "DLSU"
+    },
+    {
+      "team_a": "ADMU",
+      "team_b": "DLSU",
+      "score_a": 80,
+      "score_b": 55,
+      "date": "09/14/96",
+      "time": "",
+      "venue": "Araneta Coliseum",
+      "source": "https://en.wikipedia.org/wiki/Ateneo%E2%80%93La_Salle_rivalry",
+      "ot": false,
+      "game_id": 1016,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "ADMU"
+    },
+    {
+      "team_a": "ADMU",
+      "team_b": "UP",
+      "score_a": 75,
+      "score_b": 77,
+      "date": "08/17/96",
+      "time": "",
+      "venue": "Araneta Coliseum",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Katipunan",
+      "ot": false,
+      "game_id": 1017,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UP"
+    },
+    {
+      "team_a": "ADMU",
+      "team_b": "UP",
+      "score_a": 79,
+      "score_b": 83,
+      "date": "09/18/96",
+      "time": "",
+      "venue": "Ninoy Aquino Stadium",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Katipunan",
+      "ot": false,
+      "game_id": 1018,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UP"
+    }
+  ],
+  "published_head_to_head": {
+    "UST/UE": {
+      "w": 2,
+      "l": 0
+    },
+    "UE/UST": {
+      "w": 0,
+      "l": 2
+    },
+    "UST/ADMU": {
+      "w": 1,
+      "l": 1
+    },
+    "ADMU/UST": {
+      "w": 1,
+      "l": 1
+    },
+    "UST/FEU": {
+      "w": 1,
+      "l": 1
+    },
+    "FEU/UST": {
+      "w": 1,
+      "l": 1
+    },
+    "UST/UP": {
+      "w": 2,
+      "l": 0
+    },
+    "UP/UST": {
+      "w": 0,
+      "l": 2
+    },
+    "UST/DLSU": {
+      "w": 0,
+      "l": 2
+    },
+    "DLSU/UST": {
+      "w": 2,
+      "l": 0
+    },
+    "UST/ADU": {
+      "w": 2,
+      "l": 0
+    },
+    "ADU/UST": {
+      "w": 0,
+      "l": 2
+    },
+    "UST/NU": {
+      "w": 2,
+      "l": 0
+    },
+    "NU/UST": {
+      "w": 0,
+      "l": 2
+    },
+    "ADMU/DLSU": {
+      "w": 1,
+      "l": 1
+    },
+    "DLSU/ADMU": {
+      "w": 1,
+      "l": 1
+    },
+    "FEU/UE": {
+      "w": 0,
+      "l": 2
+    },
+    "UE/FEU": {
+      "w": 2,
+      "l": 0
+    },
+    "ADMU/UP": {
+      "w": 0,
+      "l": 2
+    },
+    "UP/ADMU": {
+      "w": 2,
+      "l": 0
+    }
+  }
+}

@@ -3,6 +3,7 @@
 venv/
 .uaap-deps/
 .task-deps/
+.ocr-venv/
 node_modules/
 
 # Generated caches and Python artifacts
@@ -36,3 +37,6 @@ Thumbs.db
 *.bak
 *.inspect.ndjson
 ~$*
+
+# One-off staging copies and superseded scripts kept locally for reference (see README)
+archive/

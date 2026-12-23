@@ -23,7 +23,10 @@
     "DLSU|S. Winston": {
       "full_name": "Deschon Chasen-Alexander “Schonny” Winston",
       "year": "2nd UAAP season",
-      "competition_seasons": [84, 85],
+      "competition_seasons": [
+        84,
+        85
+      ],
       "college_standing": "Graduate student",
       "final_eligible_season": {
         "season": 85,
@@ -117,12 +120,42 @@
   },
   "rating_note": "SP is calculated from the archived box scores and documented player foul deductions.",
   "documented_penalty_fouls": [
-    {"game_id": 5, "id": "DLSU|E. Nelle", "count": 1, "source": "https://tiebreakertimes.com.ph/tbt/evan-nelle-to-sit-out-la-salle-ust-game-due-to-suspension"},
-    {"game_id": 13, "id": "DLSU|E. Nelle", "count": 1, "source": "https://tiebreakertimes.com.ph/tbt/evan-nelle-to-sit-out-la-salle-ust-game-due-to-suspension"},
-    {"game_id": 16, "id": "DLSU|C. Austria", "count": 1, "source": "https://sports.inquirer.net/481573/uaap-suspends-usts-adama-faye-la-salles-cj-austria-for-unsportsmanlike-fouls"},
-    {"game_id": 17, "id": "UST|A. Faye", "count": 1, "source": "https://varsitarian.net/sports/sports/20221018/ust-to-miss-suspended-big-man-adama-faye-in-crucial-game-vs-feu"},
-    {"game_id": 30, "id": "DLSU|E. Nelle", "count": 1, "source": "https://www.rappler.com/sports/uaap/la-salle-star-evan-nelle-suspended-game-third-unsportsmanlike-foul/"},
-    {"game_id": 51, "id": "NU|K. Baclaan", "count": 2, "source": "https://tribune.net.ph/amp/story/2022/11/25/flopping-baclaan-gets-one-game-ban"}
+    {
+      "game_id": 5,
+      "id": "DLSU|E. Nelle",
+      "count": 1,
+      "source": "https://tiebreakertimes.com.ph/tbt/evan-nelle-to-sit-out-la-salle-ust-game-due-to-suspension"
+    },
+    {
+      "game_id": 13,
+      "id": "DLSU|E. Nelle",
+      "count": 1,
+      "source": "https://tiebreakertimes.com.ph/tbt/evan-nelle-to-sit-out-la-salle-ust-game-due-to-suspension"
+    },
+    {
+      "game_id": 16,
+      "id": "DLSU|C. Austria",
+      "count": 1,
+      "source": "https://sports.inquirer.net/481573/uaap-suspends-usts-adama-faye-la-salles-cj-austria-for-unsportsmanlike-fouls"
+    },
+    {
+      "game_id": 17,
+      "id": "UST|A. Faye",
+      "count": 1,
+      "source": "https://varsitarian.net/sports/sports/20221018/ust-to-miss-suspended-big-man-adama-faye-in-crucial-game-vs-feu"
+    },
+    {
+      "game_id": 30,
+      "id": "DLSU|E. Nelle",
+      "count": 1,
+      "source": "https://www.rappler.com/sports/uaap/la-salle-star-evan-nelle-suspended-game-third-unsportsmanlike-foul/"
+    },
+    {
+      "game_id": 51,
+      "id": "NU|K. Baclaan",
+      "count": 2,
+      "source": "https://tribune.net.ph/amp/story/2022/11/25/flopping-baclaan-gets-one-game-ban"
+    }
   ],
   "sources": [
     "https://ligangpinoy.blogspot.com/2022/10/2022-uaap-season-85-mens-basketball-teams-roster-lineup-players-coaches.html",
@@ -344,5 +377,56 @@
       "value": 3.85,
       "fsa": true
     }
-  ]
+  ],
+  "official_elimination_order": [
+    {
+      "rank": 1,
+      "team": "ADMU",
+      "w": 11,
+      "l": 3
+    },
+    {
+      "rank": 2,
+      "team": "UP",
+      "w": 11,
+      "l": 3
+    },
+    {
+      "rank": 3,
+      "team": "NU",
+      "w": 9,
+      "l": 5
+    },
+    {
+      "rank": 4,
+      "team": "ADU",
+      "w": 7,
+      "l": 7
+    },
+    {
+      "rank": 5,
+      "team": "DLSU",
+      "w": 7,
+      "l": 7
+    },
+    {
+      "rank": 6,
+      "team": "UE",
+      "w": 5,
+      "l": 9
+    },
+    {
+      "rank": 7,
+      "team": "FEU",
+      "w": 5,
+      "l": 9
+    },
+    {
+      "rank": 8,
+      "team": "UST",
+      "w": 1,
+      "l": 13
+    }
+  ],
+  "official_elimination_order_source": "https://en.wikipedia.org/wiki/UAAP_Season_85_basketball_tournaments"
 }

@@ -1,0 +1,5968 @@
+{
+ "1": {
+  "quarters": {
+   "ADMU": [
+    15,
+    17,
+    15,
+    17
+   ],
+   "NU": [
+    23,
+    13,
+    19,
+    22
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "ADMU": {
+    "seconds": 12000,
+    "fgm": 20,
+    "fga": 56,
+    "fg2m": 13,
+    "fg2a": 30,
+    "fg3m": 7,
+    "fg3a": 26,
+    "ftm": 17,
+    "fta": 27,
+    "oreb": 11,
+    "dreb": 19,
+    "reb": 30,
+    "ast": 14,
+    "tov": 18,
+    "stl": 10,
+    "blk": 3,
+    "pf": 19,
+    "fouls_drawn": 25,
+    "plus_minus": -13,
+    "pts": 64
+   },
+   "NU": {
+    "seconds": 12000,
+    "fgm": 31,
+    "fga": 61,
+    "fg2m": 24,
+    "fg2a": 39,
+    "fg3m": 7,
+    "fg3a": 22,
+    "ftm": 8,
+    "fta": 15,
+    "oreb": 14,
+    "dreb": 29,
+    "reb": 43,
+    "ast": 14,
+    "tov": 24,
+    "stl": 6,
+    "blk": 2,
+    "pf": 25,
+    "fouls_drawn": 18,
+    "plus_minus": 13,
+    "pts": 77
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "ADMU": {
+    "second_chance_points": 10,
+    "points_off_turnovers": 17,
+    "fast_break_points": 6,
+    "starter_points": 31,
+    "bench_points": 33,
+    "perimeter_points": 23,
+    "points_in_paint": 24,
+    "offensive_rebounds": 11,
+    "turnovers": 18,
+    "contested_fg": "18/54",
+    "biggest_lead": 3,
+    "uncontested_fg": "2/2"
+   },
+   "NU": {
+    "second_chance_points": 15,
+    "points_off_turnovers": 9,
+    "fast_break_points": 3,
+    "starter_points": 33,
+    "bench_points": 44,
+    "perimeter_points": 31,
+    "points_in_paint": 38,
+    "offensive_rebounds": 14,
+    "turnovers": 24,
+    "contested_fg": "31/61",
+    "biggest_lead": 20,
+    "uncontested_fg": "0/0"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "2": {
+  "quarters": {
+   "UE": [
+    22,
+    24,
+    18,
+    16
+   ],
+   "UST": [
+    21,
+    13,
+    14,
+    22
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "UE": {
+    "seconds": 12000,
+    "fgm": 23,
+    "fga": 60,
+    "fg2m": 15,
+    "fg2a": 28,
+    "fg3m": 8,
+    "fg3a": 32,
+    "ftm": 26,
+    "fta": 37,
+    "oreb": 11,
+    "dreb": 27,
+    "reb": 38,
+    "ast": 14,
+    "tov": 14,
+    "stl": 13,
+    "blk": 8,
+    "pf": 28,
+    "fouls_drawn": 27,
+    "plus_minus": 10,
+    "pts": 80
+   },
+   "UST": {
+    "seconds": 12000,
+    "fgm": 21,
+    "fga": 62,
+    "fg2m": 17,
+    "fg2a": 39,
+    "fg3m": 4,
+    "fg3a": 23,
+    "ftm": 24,
+    "fta": 37,
+    "oreb": 19,
+    "dreb": 31,
+    "reb": 50,
+    "ast": 10,
+    "tov": 20,
+    "stl": 8,
+    "blk": 1,
+    "pf": 27,
+    "fouls_drawn": 27,
+    "plus_minus": -10,
+    "pts": 70
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "UE": {
+    "second_chance_points": 8,
+    "points_off_turnovers": 21,
+    "fast_break_points": 10,
+    "starter_points": 71,
+    "bench_points": 9,
+    "perimeter_points": 34,
+    "points_in_paint": 20,
+    "offensive_rebounds": 11,
+    "turnovers": 14,
+    "contested_fg": "23/59",
+    "biggest_lead": 19,
+    "uncontested_fg": "0/1"
+   },
+   "UST": {
+    "second_chance_points": 14,
+    "points_off_turnovers": 9,
+    "fast_break_points": 6,
+    "starter_points": 26,
+    "bench_points": 44,
+    "perimeter_points": 14,
+    "points_in_paint": 32,
+    "offensive_rebounds": 19,
+    "turnovers": 20,
+    "contested_fg": "20/61",
+    "biggest_lead": 0,
+    "uncontested_fg": "1/1"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "3": {
+  "quarters": {
+   "ADU": [
+    11,
+    14,
+    10,
+    16
+   ],
+   "UP": [
+    16,
+    15,
+    17,
+    20
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "ADU": {
+    "seconds": 12000,
+    "fgm": 18,
+    "fga": 64,
+    "fg2m": 11,
+    "fg2a": 34,
+    "fg3m": 7,
+    "fg3a": 30,
+    "ftm": 8,
+    "fta": 18,
+    "oreb": 8,
+    "dreb": 34,
+    "reb": 42,
+    "ast": 11,
+    "tov": 19,
+    "stl": 9,
+    "blk": 3,
+    "pf": 20,
+    "fouls_drawn": 19,
+    "plus_minus": -17,
+    "pts": 51
+   },
+   "UP": {
+    "seconds": 12000,
+    "fgm": 26,
+    "fga": 68,
+    "fg2m": 19,
+    "fg2a": 47,
+    "fg3m": 7,
+    "fg3a": 21,
+    "ftm": 9,
+    "fta": 15,
+    "oreb": 11,
+    "dreb": 41,
+    "reb": 52,
+    "ast": 18,
+    "tov": 19,
+    "stl": 8,
+    "blk": 8,
+    "pf": 19,
+    "fouls_drawn": 20,
+    "plus_minus": 17,
+    "pts": 68
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "ADU": {
+    "second_chance_points": 0,
+    "points_off_turnovers": 3,
+    "fast_break_points": 3,
+    "starter_points": 24,
+    "bench_points": 27,
+    "perimeter_points": 27,
+    "points_in_paint": 16,
+    "offensive_rebounds": 8,
+    "turnovers": 19,
+    "contested_fg": "17/62",
+    "biggest_lead": 2,
+    "uncontested_fg": "1/2"
+   },
+   "UP": {
+    "second_chance_points": 7,
+    "points_off_turnovers": 6,
+    "fast_break_points": 11,
+    "starter_points": 24,
+    "bench_points": 44,
+    "perimeter_points": 29,
+    "points_in_paint": 30,
+    "offensive_rebounds": 11,
+    "turnovers": 19,
+    "contested_fg": "20/62",
+    "biggest_lead": 20,
+    "uncontested_fg": "6/6"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "4": {
+  "quarters": {
+   "DLSU": [
+    24,
+    24,
+    19,
+    20
+   ],
+   "FEU": [
+    19,
+    20,
+    16,
+    21
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "DLSU": {
+    "seconds": 12000,
+    "fgm": 29,
+    "fga": 69,
+    "fg2m": 22,
+    "fg2a": 41,
+    "fg3m": 7,
+    "fg3a": 28,
+    "ftm": 22,
+    "fta": 39,
+    "oreb": 13,
+    "dreb": 38,
+    "reb": 51,
+    "ast": 22,
+    "tov": 15,
+    "stl": 7,
+    "blk": 4,
+    "pf": 15,
+    "fouls_drawn": 33,
+    "plus_minus": 11,
+    "pts": 87
+   },
+   "FEU": {
+    "seconds": 12000,
+    "fgm": 29,
+    "fga": 81,
+    "fg2m": 20,
+    "fg2a": 47,
+    "fg3m": 9,
+    "fg3a": 34,
+    "ftm": 9,
+    "fta": 10,
+    "oreb": 14,
+    "dreb": 33,
+    "reb": 47,
+    "ast": 17,
+    "tov": 17,
+    "stl": 8,
+    "blk": 2,
+    "pf": 33,
+    "fouls_drawn": 14,
+    "plus_minus": -11,
+    "pts": 76
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "DLSU": {
+    "second_chance_points": 10,
+    "points_off_turnovers": 8,
+    "fast_break_points": 10,
+    "starter_points": 55,
+    "bench_points": 32,
+    "perimeter_points": 23,
+    "points_in_paint": 42,
+    "offensive_rebounds": 13,
+    "turnovers": 15,
+    "contested_fg": "25/65",
+    "biggest_lead": 20,
+    "uncontested_fg": "4/4"
+   },
+   "FEU": {
+    "second_chance_points": 8,
+    "points_off_turnovers": 10,
+    "fast_break_points": 13,
+    "starter_points": 25,
+    "bench_points": 51,
+    "perimeter_points": 33,
+    "points_in_paint": 34,
+    "offensive_rebounds": 14,
+    "turnovers": 17,
+    "contested_fg": "18/70",
+    "biggest_lead": 0,
+    "uncontested_fg": "11/11"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "5": {
+  "quarters": {
+   "ADU": [
+    20,
+    20,
+    12,
+    16,
+    11
+   ],
+   "UST": [
+    13,
+    23,
+    15,
+    17,
+    8
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "ADU": {
+    "seconds": 13500,
+    "fgm": 29,
+    "fga": 72,
+    "fg2m": 19,
+    "fg2a": 44,
+    "fg3m": 10,
+    "fg3a": 28,
+    "ftm": 11,
+    "fta": 23,
+    "oreb": 18,
+    "dreb": 38,
+    "reb": 56,
+    "ast": 20,
+    "tov": 21,
+    "stl": 5,
+    "blk": 3,
+    "pf": 16,
+    "fouls_drawn": 23,
+    "plus_minus": 3,
+    "pts": 79
+   },
+   "UST": {
+    "seconds": 13500,
+    "fgm": 32,
+    "fga": 79,
+    "fg2m": 24,
+    "fg2a": 51,
+    "fg3m": 8,
+    "fg3a": 28,
+    "ftm": 4,
+    "fta": 10,
+    "oreb": 11,
+    "dreb": 29,
+    "reb": 40,
+    "ast": 15,
+    "tov": 13,
+    "stl": 11,
+    "blk": 2,
+    "pf": 24,
+    "fouls_drawn": 16,
+    "plus_minus": -3,
+    "pts": 76
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "ADU": {
+    "second_chance_points": 8,
+    "points_off_turnovers": 11,
+    "fast_break_points": 1,
+    "starter_points": 31,
+    "bench_points": 48,
+    "perimeter_points": 36,
+    "points_in_paint": 32,
+    "offensive_rebounds": 18,
+    "turnovers": 21,
+    "contested_fg": "26/68",
+    "biggest_lead": 11,
+    "uncontested_fg": "3/4"
+   },
+   "UST": {
+    "second_chance_points": 10,
+    "points_off_turnovers": 16,
+    "fast_break_points": 10,
+    "starter_points": 36,
+    "bench_points": 40,
+    "perimeter_points": 30,
+    "points_in_paint": 42,
+    "offensive_rebounds": 11,
+    "turnovers": 13,
+    "contested_fg": "31/78",
+    "biggest_lead": 3,
+    "uncontested_fg": "1/1"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "6": {
+  "quarters": {
+   "ADMU": [
+    25,
+    12,
+    10,
+    30
+   ],
+   "DLSU": [
+    23,
+    16,
+    15,
+    18
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "ADMU": {
+    "seconds": 12000,
+    "fgm": 27,
+    "fga": 81,
+    "fg2m": 18,
+    "fg2a": 49,
+    "fg3m": 9,
+    "fg3a": 32,
+    "ftm": 14,
+    "fta": 29,
+    "oreb": 27,
+    "dreb": 39,
+    "reb": 66,
+    "ast": 19,
+    "tov": 14,
+    "stl": 4,
+    "blk": 3,
+    "pf": 27,
+    "fouls_drawn": 24,
+    "plus_minus": 5,
+    "pts": 77
+   },
+   "DLSU": {
+    "seconds": 12000,
+    "fgm": 22,
+    "fga": 73,
+    "fg2m": 12,
+    "fg2a": 37,
+    "fg3m": 10,
+    "fg3a": 36,
+    "ftm": 18,
+    "fta": 29,
+    "oreb": 15,
+    "dreb": 35,
+    "reb": 50,
+    "ast": 19,
+    "tov": 11,
+    "stl": 6,
+    "blk": 5,
+    "pf": 27,
+    "fouls_drawn": 27,
+    "plus_minus": -5,
+    "pts": 72
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "ADMU": {
+    "second_chance_points": 18,
+    "points_off_turnovers": 6,
+    "fast_break_points": 4,
+    "starter_points": 57,
+    "bench_points": 20,
+    "perimeter_points": 37,
+    "points_in_paint": 26,
+    "offensive_rebounds": 27,
+    "turnovers": 14,
+    "contested_fg": "23/77",
+    "biggest_lead": 8,
+    "uncontested_fg": "4/4"
+   },
+   "DLSU": {
+    "second_chance_points": 9,
+    "points_off_turnovers": 8,
+    "fast_break_points": 7,
+    "starter_points": 45,
+    "bench_points": 27,
+    "perimeter_points": 36,
+    "points_in_paint": 18,
+    "offensive_rebounds": 15,
+    "turnovers": 11,
+    "contested_fg": "21/72",
+    "biggest_lead": 9,
+    "uncontested_fg": "1/1"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "7": {
+  "quarters": {
+   "FEU": [
+    8,
+    22,
+    21,
+    14
+   ],
+   "NU": [
+    14,
+    29,
+    14,
+    14
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "FEU": {
+    "seconds": 12000,
+    "fgm": 23,
+    "fga": 69,
+    "fg2m": 15,
+    "fg2a": 38,
+    "fg3m": 8,
+    "fg3a": 31,
+    "ftm": 11,
+    "fta": 19,
+    "oreb": 15,
+    "dreb": 28,
+    "reb": 43,
+    "ast": 10,
+    "tov": 16,
+    "stl": 7,
+    "blk": 5,
+    "pf": 25,
+    "fouls_drawn": 18,
+    "plus_minus": -6,
+    "pts": 65
+   },
+   "NU": {
+    "seconds": 12000,
+    "fgm": 25,
+    "fga": 63,
+    "fg2m": 21,
+    "fg2a": 48,
+    "fg3m": 4,
+    "fg3a": 15,
+    "ftm": 17,
+    "fta": 26,
+    "oreb": 16,
+    "dreb": 35,
+    "reb": 51,
+    "ast": 18,
+    "tov": 16,
+    "stl": 8,
+    "blk": 4,
+    "pf": 18,
+    "fouls_drawn": 25,
+    "plus_minus": 6,
+    "pts": 71
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "FEU": {
+    "second_chance_points": 9,
+    "points_off_turnovers": 13,
+    "fast_break_points": 15,
+    "starter_points": 39,
+    "bench_points": 26,
+    "perimeter_points": 28,
+    "points_in_paint": 26,
+    "offensive_rebounds": 15,
+    "turnovers": 16,
+    "contested_fg": "21/66",
+    "biggest_lead": 0,
+    "uncontested_fg": "2/3"
+   },
+   "NU": {
+    "second_chance_points": 10,
+    "points_off_turnovers": 8,
+    "fast_break_points": 7,
+    "starter_points": 37,
+    "bench_points": 34,
+    "perimeter_points": 34,
+    "points_in_paint": 20,
+    "offensive_rebounds": 16,
+    "turnovers": 16,
+    "contested_fg": "24/62",
+    "biggest_lead": 18,
+    "uncontested_fg": "1/1"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "8": {
+  "quarters": {
+   "UE": [
+    9,
+    19,
+    21,
+    20
+   ],
+   "UP": [
+    32,
+    17,
+    13,
+    22
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "UE": {
+    "seconds": 12000,
+    "fgm": 24,
+    "fga": 74,
+    "fg2m": 17,
+    "fg2a": 48,
+    "fg3m": 7,
+    "fg3a": 26,
+    "ftm": 14,
+    "fta": 30,
+    "oreb": 25,
+    "dreb": 30,
+    "reb": 55,
+    "ast": 16,
+    "tov": 22,
+    "stl": 6,
+    "blk": 3,
+    "pf": 15,
+    "fouls_drawn": 23,
+    "plus_minus": -15,
+    "pts": 69
+   },
+   "UP": {
+    "seconds": 12000,
+    "fgm": 34,
+    "fga": 74,
+    "fg2m": 27,
+    "fg2a": 49,
+    "fg3m": 7,
+    "fg3a": 25,
+    "ftm": 9,
+    "fta": 13,
+    "oreb": 11,
+    "dreb": 33,
+    "reb": 44,
+    "ast": 27,
+    "tov": 16,
+    "stl": 13,
+    "blk": 6,
+    "pf": 23,
+    "fouls_drawn": 15,
+    "plus_minus": 15,
+    "pts": 84
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "UE": {
+    "second_chance_points": 21,
+    "points_off_turnovers": 10,
+    "fast_break_points": 7,
+    "starter_points": 38,
+    "bench_points": 31,
+    "perimeter_points": 33,
+    "points_in_paint": 22,
+    "offensive_rebounds": 25,
+    "turnovers": 22,
+    "contested_fg": "17/66",
+    "biggest_lead": 0,
+    "uncontested_fg": "7/8"
+   },
+   "UP": {
+    "second_chance_points": 9,
+    "points_off_turnovers": 17,
+    "fast_break_points": 26,
+    "starter_points": 41,
+    "bench_points": 43,
+    "perimeter_points": 37,
+    "points_in_paint": 38,
+    "offensive_rebounds": 11,
+    "turnovers": 16,
+    "contested_fg": "25/63",
+    "biggest_lead": 26,
+    "uncontested_fg": "9/11"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "9": {
+  "quarters": {
+   "ADU": [
+    9,
+    20,
+    19,
+    21,
+    5
+   ],
+   "ADMU": [
+    25,
+    19,
+    9,
+    16,
+    2
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "ADU": {
+    "seconds": 13550,
+    "fgm": 30,
+    "fga": 76,
+    "fg2m": 22,
+    "fg2a": 44,
+    "fg3m": 8,
+    "fg3a": 32,
+    "ftm": 6,
+    "fta": 10,
+    "oreb": 13,
+    "dreb": 25,
+    "reb": 38,
+    "ast": 21,
+    "tov": 15,
+    "stl": 13,
+    "blk": 5,
+    "pf": 17,
+    "fouls_drawn": 13,
+    "plus_minus": 3,
+    "pts": 74
+   },
+   "ADMU": {
+    "seconds": 13500,
+    "fgm": 25,
+    "fga": 68,
+    "fg2m": 13,
+    "fg2a": 36,
+    "fg3m": 12,
+    "fg3a": 32,
+    "ftm": 9,
+    "fta": 14,
+    "oreb": 19,
+    "dreb": 35,
+    "reb": 54,
+    "ast": 21,
+    "tov": 24,
+    "stl": 10,
+    "blk": 4,
+    "pf": 13,
+    "fouls_drawn": 17,
+    "plus_minus": -3,
+    "pts": 71
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "ADU": {
+    "second_chance_points": 11,
+    "points_off_turnovers": 20,
+    "fast_break_points": 12,
+    "starter_points": 30,
+    "bench_points": 44,
+    "perimeter_points": 24,
+    "points_in_paint": 44,
+    "offensive_rebounds": 13,
+    "turnovers": 15,
+    "contested_fg": "28/73",
+    "biggest_lead": 3,
+    "uncontested_fg": "2/3"
+   },
+   "ADMU": {
+    "second_chance_points": 11,
+    "points_off_turnovers": 13,
+    "fast_break_points": 2,
+    "starter_points": 42,
+    "bench_points": 29,
+    "perimeter_points": 38,
+    "points_in_paint": 24,
+    "offensive_rebounds": 19,
+    "turnovers": 24,
+    "contested_fg": "22/65",
+    "biggest_lead": 19,
+    "uncontested_fg": "3/3"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "10": {
+  "quarters": {
+   "DLSU": [
+    22,
+    25,
+    26,
+    18
+   ],
+   "UST": [
+    11,
+    25,
+    14,
+    21
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "DLSU": {
+    "seconds": 12000,
+    "fgm": 33,
+    "fga": 72,
+    "fg2m": 19,
+    "fg2a": 32,
+    "fg3m": 14,
+    "fg3a": 40,
+    "ftm": 11,
+    "fta": 15,
+    "oreb": 15,
+    "dreb": 31,
+    "reb": 46,
+    "ast": 24,
+    "tov": 20,
+    "stl": 8,
+    "blk": 3,
+    "pf": 18,
+    "fouls_drawn": 19,
+    "plus_minus": 20,
+    "pts": 91
+   },
+   "UST": {
+    "seconds": 12000,
+    "fgm": 24,
+    "fga": 69,
+    "fg2m": 20,
+    "fg2a": 48,
+    "fg3m": 4,
+    "fg3a": 21,
+    "ftm": 19,
+    "fta": 24,
+    "oreb": 16,
+    "dreb": 26,
+    "reb": 42,
+    "ast": 10,
+    "tov": 17,
+    "stl": 11,
+    "blk": 0,
+    "pf": 19,
+    "fouls_drawn": 18,
+    "plus_minus": -20,
+    "pts": 71
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "DLSU": {
+    "second_chance_points": 17,
+    "points_off_turnovers": 24,
+    "fast_break_points": 14,
+    "starter_points": 36,
+    "bench_points": 55,
+    "perimeter_points": 48,
+    "points_in_paint": 32,
+    "offensive_rebounds": 15,
+    "turnovers": 20,
+    "contested_fg": "32/70",
+    "biggest_lead": 30,
+    "uncontested_fg": "1/2"
+   },
+   "UST": {
+    "second_chance_points": 11,
+    "points_off_turnovers": 18,
+    "fast_break_points": 16,
+    "starter_points": 43,
+    "bench_points": 28,
+    "perimeter_points": 14,
+    "points_in_paint": 38,
+    "offensive_rebounds": 16,
+    "turnovers": 17,
+    "contested_fg": "22/67",
+    "biggest_lead": 0,
+    "uncontested_fg": "2/2"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "11": {
+  "quarters": {
+   "FEU": [
+    20,
+    19,
+    11,
+    8
+   ],
+   "UE": [
+    16,
+    13,
+    11,
+    25
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "FEU": {
+    "seconds": 12000,
+    "fgm": 21,
+    "fga": 77,
+    "fg2m": 16,
+    "fg2a": 41,
+    "fg3m": 5,
+    "fg3a": 36,
+    "ftm": 11,
+    "fta": 14,
+    "oreb": 20,
+    "dreb": 30,
+    "reb": 50,
+    "ast": 12,
+    "tov": 12,
+    "stl": 6,
+    "blk": 3,
+    "pf": 19,
+    "fouls_drawn": 16,
+    "plus_minus": -7,
+    "pts": 58
+   },
+   "UE": {
+    "seconds": 12000,
+    "fgm": 21,
+    "fga": 62,
+    "fg2m": 17,
+    "fg2a": 43,
+    "fg3m": 4,
+    "fg3a": 19,
+    "ftm": 19,
+    "fta": 24,
+    "oreb": 13,
+    "dreb": 37,
+    "reb": 50,
+    "ast": 13,
+    "tov": 13,
+    "stl": 8,
+    "blk": 5,
+    "pf": 16,
+    "fouls_drawn": 19,
+    "plus_minus": 7,
+    "pts": 65
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "FEU": {
+    "second_chance_points": 21,
+    "points_off_turnovers": 6,
+    "fast_break_points": 7,
+    "starter_points": 49,
+    "bench_points": 9,
+    "perimeter_points": 17,
+    "points_in_paint": 30,
+    "offensive_rebounds": 20,
+    "turnovers": 12,
+    "contested_fg": "21/74",
+    "biggest_lead": 14,
+    "uncontested_fg": "0/3"
+   },
+   "UE": {
+    "second_chance_points": 13,
+    "points_off_turnovers": 12,
+    "fast_break_points": 10,
+    "starter_points": 35,
+    "bench_points": 30,
+    "perimeter_points": 22,
+    "points_in_paint": 24,
+    "offensive_rebounds": 13,
+    "turnovers": 13,
+    "contested_fg": "19/60",
+    "biggest_lead": 8,
+    "uncontested_fg": "2/2"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "12": {
+  "quarters": {
+   "NU": [
+    13,
+    12,
+    20,
+    15
+   ],
+   "UP": [
+    9,
+    21,
+    28,
+    20
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "NU": {
+    "seconds": 12000,
+    "fgm": 22,
+    "fga": 60,
+    "fg2m": 21,
+    "fg2a": 47,
+    "fg3m": 1,
+    "fg3a": 13,
+    "ftm": 15,
+    "fta": 25,
+    "oreb": 11,
+    "dreb": 24,
+    "reb": 35,
+    "ast": 10,
+    "tov": 15,
+    "stl": 7,
+    "blk": 2,
+    "pf": 27,
+    "fouls_drawn": 22,
+    "plus_minus": -18,
+    "pts": 60
+   },
+   "UP": {
+    "seconds": 12000,
+    "fgm": 28,
+    "fga": 61,
+    "fg2m": 22,
+    "fg2a": 38,
+    "fg3m": 6,
+    "fg3a": 23,
+    "ftm": 16,
+    "fta": 24,
+    "oreb": 13,
+    "dreb": 31,
+    "reb": 44,
+    "ast": 15,
+    "tov": 16,
+    "stl": 3,
+    "blk": 3,
+    "pf": 23,
+    "fouls_drawn": 26,
+    "plus_minus": 18,
+    "pts": 78
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "NU": {
+    "second_chance_points": 9,
+    "points_off_turnovers": 9,
+    "fast_break_points": 8,
+    "starter_points": 35,
+    "bench_points": 25,
+    "perimeter_points": 13,
+    "points_in_paint": 32,
+    "offensive_rebounds": 11,
+    "turnovers": 15,
+    "contested_fg": "21/59",
+    "biggest_lead": 9,
+    "uncontested_fg": "1/1"
+   },
+   "UP": {
+    "second_chance_points": 15,
+    "points_off_turnovers": 14,
+    "fast_break_points": 19,
+    "starter_points": 38,
+    "bench_points": 40,
+    "perimeter_points": 30,
+    "points_in_paint": 32,
+    "offensive_rebounds": 13,
+    "turnovers": 16,
+    "contested_fg": "24/57",
+    "biggest_lead": 18,
+    "uncontested_fg": "4/4"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "13": {
+  "quarters": {
+   "ADU": [
+    13,
+    20,
+    11,
+    14
+   ],
+   "DLSU": [
+    18,
+    14,
+    29,
+    10
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "ADU": {
+    "seconds": 12000,
+    "fgm": 21,
+    "fga": 66,
+    "fg2m": 12,
+    "fg2a": 35,
+    "fg3m": 9,
+    "fg3a": 31,
+    "ftm": 7,
+    "fta": 13,
+    "oreb": 15,
+    "dreb": 31,
+    "reb": 46,
+    "ast": 15,
+    "tov": 23,
+    "stl": 10,
+    "blk": 6,
+    "pf": 25,
+    "fouls_drawn": 17,
+    "plus_minus": -13,
+    "pts": 58
+   },
+   "DLSU": {
+    "seconds": 12000,
+    "fgm": 28,
+    "fga": 76,
+    "fg2m": 23,
+    "fg2a": 47,
+    "fg3m": 5,
+    "fg3a": 29,
+    "ftm": 10,
+    "fta": 24,
+    "oreb": 22,
+    "dreb": 30,
+    "reb": 52,
+    "ast": 19,
+    "tov": 16,
+    "stl": 11,
+    "blk": 3,
+    "pf": 18,
+    "fouls_drawn": 25,
+    "plus_minus": 13,
+    "pts": 71
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "ADU": {
+    "second_chance_points": 10,
+    "points_off_turnovers": 6,
+    "fast_break_points": 5,
+    "starter_points": 30,
+    "bench_points": 28,
+    "perimeter_points": 29,
+    "points_in_paint": 22,
+    "offensive_rebounds": 15,
+    "turnovers": 23,
+    "contested_fg": "20/65",
+    "biggest_lead": 3,
+    "uncontested_fg": "1/1"
+   },
+   "DLSU": {
+    "second_chance_points": 12,
+    "points_off_turnovers": 15,
+    "fast_break_points": 10,
+    "starter_points": 23,
+    "bench_points": 48,
+    "perimeter_points": 23,
+    "points_in_paint": 38,
+    "offensive_rebounds": 22,
+    "turnovers": 16,
+    "contested_fg": "23/71",
+    "biggest_lead": 24,
+    "uncontested_fg": "5/5"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "14": {
+  "quarters": {
+   "ADMU": [
+    18,
+    25,
+    16,
+    17
+   ],
+   "UE": [
+    22,
+    16,
+    20,
+    11
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "ADMU": {
+    "seconds": 12000,
+    "fgm": 22,
+    "fga": 59,
+    "fg2m": 15,
+    "fg2a": 28,
+    "fg3m": 7,
+    "fg3a": 31,
+    "ftm": 25,
+    "fta": 34,
+    "oreb": 16,
+    "dreb": 32,
+    "reb": 48,
+    "ast": 20,
+    "tov": 15,
+    "stl": 7,
+    "blk": 7,
+    "pf": 15,
+    "fouls_drawn": 29,
+    "plus_minus": 7,
+    "pts": 76
+   },
+   "UE": {
+    "seconds": 12000,
+    "fgm": 30,
+    "fga": 72,
+    "fg2m": 22,
+    "fg2a": 43,
+    "fg3m": 8,
+    "fg3a": 29,
+    "ftm": 1,
+    "fta": 4,
+    "oreb": 11,
+    "dreb": 25,
+    "reb": 36,
+    "ast": 20,
+    "tov": 13,
+    "stl": 7,
+    "blk": 2,
+    "pf": 30,
+    "fouls_drawn": 15,
+    "plus_minus": -7,
+    "pts": 69
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "ADMU": {
+    "second_chance_points": 10,
+    "points_off_turnovers": 8,
+    "fast_break_points": 4,
+    "starter_points": 56,
+    "bench_points": 20,
+    "perimeter_points": 33,
+    "points_in_paint": 18,
+    "offensive_rebounds": 16,
+    "turnovers": 15,
+    "contested_fg": "19/53",
+    "biggest_lead": 7,
+    "uncontested_fg": "3/6"
+   },
+   "UE": {
+    "second_chance_points": 9,
+    "points_off_turnovers": 12,
+    "fast_break_points": 12,
+    "starter_points": 36,
+    "bench_points": 33,
+    "perimeter_points": 36,
+    "points_in_paint": 32,
+    "offensive_rebounds": 11,
+    "turnovers": 13,
+    "contested_fg": "23/64",
+    "biggest_lead": 4,
+    "uncontested_fg": "7/8"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "15": {
+  "quarters": {
+   "FEU": [
+    13,
+    25,
+    18,
+    12,
+    8
+   ],
+   "UP": [
+    17,
+    18,
+    19,
+    14,
+    12
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "FEU": {
+    "seconds": 13500,
+    "fgm": 28,
+    "fga": 77,
+    "fg2m": 19,
+    "fg2a": 52,
+    "fg3m": 9,
+    "fg3a": 25,
+    "ftm": 11,
+    "fta": 20,
+    "oreb": 16,
+    "dreb": 30,
+    "reb": 46,
+    "ast": 18,
+    "tov": 16,
+    "stl": 10,
+    "blk": 0,
+    "pf": 22,
+    "fouls_drawn": 23,
+    "plus_minus": -4,
+    "pts": 76
+   },
+   "UP": {
+    "seconds": 13500,
+    "fgm": 24,
+    "fga": 75,
+    "fg2m": 17,
+    "fg2a": 44,
+    "fg3m": 7,
+    "fg3a": 31,
+    "ftm": 25,
+    "fta": 28,
+    "oreb": 21,
+    "dreb": 36,
+    "reb": 57,
+    "ast": 14,
+    "tov": 21,
+    "stl": 8,
+    "blk": 4,
+    "pf": 23,
+    "fouls_drawn": 22,
+    "plus_minus": 4,
+    "pts": 80
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "FEU": {
+    "second_chance_points": 12,
+    "points_off_turnovers": 13,
+    "fast_break_points": 15,
+    "starter_points": 52,
+    "bench_points": 24,
+    "perimeter_points": 37,
+    "points_in_paint": 28,
+    "offensive_rebounds": 16,
+    "turnovers": 16,
+    "contested_fg": "23/70",
+    "biggest_lead": 6,
+    "uncontested_fg": "5/7"
+   },
+   "UP": {
+    "second_chance_points": 14,
+    "points_off_turnovers": 15,
+    "fast_break_points": 20,
+    "starter_points": 36,
+    "bench_points": 44,
+    "perimeter_points": 23,
+    "points_in_paint": 32,
+    "offensive_rebounds": 21,
+    "turnovers": 21,
+    "contested_fg": "19/70",
+    "biggest_lead": 8,
+    "uncontested_fg": "5/5"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "16": {
+  "quarters": {
+   "NU": [
+    30,
+    18,
+    18,
+    21
+   ],
+   "UST": [
+    14,
+    12,
+    20,
+    23
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "NU": {
+    "seconds": 12000,
+    "fgm": 35,
+    "fga": 69,
+    "fg2m": 30,
+    "fg2a": 47,
+    "fg3m": 5,
+    "fg3a": 22,
+    "ftm": 12,
+    "fta": 18,
+    "oreb": 17,
+    "dreb": 28,
+    "reb": 45,
+    "ast": 23,
+    "tov": 22,
+    "stl": 8,
+    "blk": 3,
+    "pf": 26,
+    "fouls_drawn": 20,
+    "plus_minus": 18,
+    "pts": 87
+   },
+   "UST": {
+    "seconds": 12000,
+    "fgm": 25,
+    "fga": 54,
+    "fg2m": 22,
+    "fg2a": 40,
+    "fg3m": 3,
+    "fg3a": 14,
+    "ftm": 16,
+    "fta": 28,
+    "oreb": 6,
+    "dreb": 19,
+    "reb": 25,
+    "ast": 15,
+    "tov": 19,
+    "stl": 8,
+    "blk": 4,
+    "pf": 20,
+    "fouls_drawn": 26,
+    "plus_minus": -18,
+    "pts": 69
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "NU": {
+    "second_chance_points": 25,
+    "points_off_turnovers": 13,
+    "fast_break_points": 23,
+    "starter_points": 40,
+    "bench_points": 47,
+    "perimeter_points": 21,
+    "points_in_paint": 54,
+    "offensive_rebounds": 17,
+    "turnovers": 22,
+    "contested_fg": "31/65",
+    "biggest_lead": 28,
+    "uncontested_fg": "4/4"
+   },
+   "UST": {
+    "second_chance_points": 4,
+    "points_off_turnovers": 8,
+    "fast_break_points": 9,
+    "starter_points": 54,
+    "bench_points": 15,
+    "perimeter_points": 15,
+    "points_in_paint": 38,
+    "offensive_rebounds": 6,
+    "turnovers": 19,
+    "contested_fg": "23/52",
+    "biggest_lead": 2,
+    "uncontested_fg": "2/2"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "17": {
+  "quarters": {
+   "ADMU": [
+    11,
+    15,
+    11,
+    20,
+    4
+   ],
+   "FEU": [
+    13,
+    17,
+    15,
+    12,
+    9
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "ADMU": {
+    "seconds": 13500,
+    "fgm": 22,
+    "fga": 65,
+    "fg2m": 15,
+    "fg2a": 32,
+    "fg3m": 7,
+    "fg3a": 33,
+    "ftm": 10,
+    "fta": 19,
+    "oreb": 12,
+    "dreb": 38,
+    "reb": 50,
+    "ast": 14,
+    "tov": 22,
+    "stl": 5,
+    "blk": 4,
+    "pf": 20,
+    "fouls_drawn": 17,
+    "plus_minus": -5,
+    "pts": 61
+   },
+   "FEU": {
+    "seconds": 13500,
+    "fgm": 26,
+    "fga": 77,
+    "fg2m": 22,
+    "fg2a": 49,
+    "fg3m": 4,
+    "fg3a": 28,
+    "ftm": 10,
+    "fta": 15,
+    "oreb": 13,
+    "dreb": 32,
+    "reb": 45,
+    "ast": 13,
+    "tov": 13,
+    "stl": 5,
+    "blk": 0,
+    "pf": 17,
+    "fouls_drawn": 20,
+    "plus_minus": 5,
+    "pts": 66
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "ADMU": {
+    "second_chance_points": 13,
+    "points_off_turnovers": 9,
+    "fast_break_points": 2,
+    "starter_points": 42,
+    "bench_points": 19,
+    "perimeter_points": 25,
+    "points_in_paint": 26,
+    "offensive_rebounds": 12,
+    "turnovers": 22,
+    "contested_fg": "19/62",
+    "biggest_lead": 8,
+    "uncontested_fg": "3/3"
+   },
+   "FEU": {
+    "second_chance_points": 8,
+    "points_off_turnovers": 14,
+    "fast_break_points": 12,
+    "starter_points": 35,
+    "bench_points": 31,
+    "perimeter_points": 20,
+    "points_in_paint": 36,
+    "offensive_rebounds": 13,
+    "turnovers": 13,
+    "contested_fg": "26/76",
+    "biggest_lead": 15,
+    "uncontested_fg": "0/1"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "18": {
+  "quarters": {
+   "UP": [
+    28,
+    31,
+    35,
+    16
+   ],
+   "UST": [
+    24,
+    21,
+    14,
+    20
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "UP": {
+    "seconds": 12000,
+    "fgm": 39,
+    "fga": 83,
+    "fg2m": 27,
+    "fg2a": 51,
+    "fg3m": 12,
+    "fg3a": 32,
+    "ftm": 20,
+    "fta": 28,
+    "oreb": 21,
+    "dreb": 28,
+    "reb": 49,
+    "ast": 23,
+    "tov": 16,
+    "stl": 15,
+    "blk": 3,
+    "pf": 24,
+    "fouls_drawn": 22,
+    "plus_minus": 31,
+    "pts": 110
+   },
+   "UST": {
+    "seconds": 12000,
+    "fgm": 26,
+    "fga": 68,
+    "fg2m": 21,
+    "fg2a": 50,
+    "fg3m": 5,
+    "fg3a": 18,
+    "ftm": 22,
+    "fta": 34,
+    "oreb": 18,
+    "dreb": 24,
+    "reb": 42,
+    "ast": 12,
+    "tov": 24,
+    "stl": 7,
+    "blk": 4,
+    "pf": 22,
+    "fouls_drawn": 23,
+    "plus_minus": -31,
+    "pts": 79
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "UP": {
+    "second_chance_points": 23,
+    "points_off_turnovers": 28,
+    "fast_break_points": 27,
+    "starter_points": 42,
+    "bench_points": 68,
+    "perimeter_points": 46,
+    "points_in_paint": 44,
+    "offensive_rebounds": 21,
+    "turnovers": 16,
+    "contested_fg": "35/79",
+    "biggest_lead": 37,
+    "uncontested_fg": "4/4"
+   },
+   "UST": {
+    "second_chance_points": 17,
+    "points_off_turnovers": 8,
+    "fast_break_points": 13,
+    "starter_points": 69,
+    "bench_points": 10,
+    "perimeter_points": 23,
+    "points_in_paint": 34,
+    "offensive_rebounds": 18,
+    "turnovers": 24,
+    "contested_fg": "25/67",
+    "biggest_lead": 3,
+    "uncontested_fg": "1/1"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "19": {
+  "quarters": {
+   "ADU": [
+    19,
+    19,
+    15,
+    19
+   ],
+   "UE": [
+    16,
+    10,
+    24,
+    15
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "ADU": {
+    "seconds": 12000,
+    "fgm": 26,
+    "fga": 73,
+    "fg2m": 16,
+    "fg2a": 49,
+    "fg3m": 10,
+    "fg3a": 24,
+    "ftm": 10,
+    "fta": 20,
+    "oreb": 16,
+    "dreb": 29,
+    "reb": 45,
+    "ast": 16,
+    "tov": 12,
+    "stl": 5,
+    "blk": 3,
+    "pf": 21,
+    "fouls_drawn": 21,
+    "plus_minus": 7,
+    "pts": 72
+   },
+   "UE": {
+    "seconds": 12000,
+    "fgm": 18,
+    "fga": 58,
+    "fg2m": 6,
+    "fg2a": 30,
+    "fg3m": 12,
+    "fg3a": 28,
+    "ftm": 17,
+    "fta": 21,
+    "oreb": 11,
+    "dreb": 33,
+    "reb": 44,
+    "ast": 11,
+    "tov": 19,
+    "stl": 7,
+    "blk": 6,
+    "pf": 21,
+    "fouls_drawn": 21,
+    "plus_minus": -7,
+    "pts": 65
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "ADU": {
+    "second_chance_points": 9,
+    "points_off_turnovers": 22,
+    "fast_break_points": 4,
+    "starter_points": 24,
+    "bench_points": 48,
+    "perimeter_points": 36,
+    "points_in_paint": 26,
+    "offensive_rebounds": 16,
+    "turnovers": 12,
+    "contested_fg": "22/69",
+    "biggest_lead": 15,
+    "uncontested_fg": "4/4"
+   },
+   "UE": {
+    "second_chance_points": 7,
+    "points_off_turnovers": 16,
+    "fast_break_points": 2,
+    "starter_points": 34,
+    "bench_points": 31,
+    "perimeter_points": 40,
+    "points_in_paint": 8,
+    "offensive_rebounds": 11,
+    "turnovers": 19,
+    "contested_fg": "17/57",
+    "biggest_lead": 2,
+    "uncontested_fg": "1/1"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "20": {
+  "quarters": {
+   "DLSU": [
+    16,
+    21,
+    15,
+    15,
+    10
+   ],
+   "NU": [
+    19,
+    18,
+    15,
+    15,
+    13
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "DLSU": {
+    "seconds": 13500,
+    "fgm": 27,
+    "fga": 75,
+    "fg2m": 15,
+    "fg2a": 41,
+    "fg3m": 12,
+    "fg3a": 34,
+    "ftm": 11,
+    "fta": 23,
+    "oreb": 14,
+    "dreb": 29,
+    "reb": 43,
+    "ast": 20,
+    "tov": 13,
+    "stl": 10,
+    "blk": 4,
+    "pf": 22,
+    "fouls_drawn": 23,
+    "plus_minus": -3,
+    "pts": 77
+   },
+   "NU": {
+    "seconds": 13500,
+    "fgm": 30,
+    "fga": 72,
+    "fg2m": 23,
+    "fg2a": 52,
+    "fg3m": 7,
+    "fg3a": 20,
+    "ftm": 13,
+    "fta": 23,
+    "oreb": 16,
+    "dreb": 41,
+    "reb": 57,
+    "ast": 18,
+    "tov": 20,
+    "stl": 9,
+    "blk": 2,
+    "pf": 23,
+    "fouls_drawn": 22,
+    "plus_minus": 3,
+    "pts": 80
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "DLSU": {
+    "second_chance_points": 5,
+    "points_off_turnovers": 19,
+    "fast_break_points": 12,
+    "starter_points": 29,
+    "bench_points": 48,
+    "perimeter_points": 46,
+    "points_in_paint": 20,
+    "offensive_rebounds": 14,
+    "turnovers": 13,
+    "contested_fg": "27/74",
+    "biggest_lead": 5,
+    "uncontested_fg": "0/1"
+   },
+   "NU": {
+    "second_chance_points": 10,
+    "points_off_turnovers": 8,
+    "fast_break_points": 12,
+    "starter_points": 44,
+    "bench_points": 36,
+    "perimeter_points": 25,
+    "points_in_paint": 42,
+    "offensive_rebounds": 16,
+    "turnovers": 20,
+    "contested_fg": "26/66",
+    "biggest_lead": 7,
+    "uncontested_fg": "4/6"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "21": {
+  "quarters": {
+   "ADU": [
+    21,
+    6,
+    7,
+    12
+   ],
+   "FEU": [
+    8,
+    14,
+    10,
+    17
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "ADU": {
+    "seconds": 12000,
+    "fgm": 16,
+    "fga": 65,
+    "fg2m": 10,
+    "fg2a": 40,
+    "fg3m": 6,
+    "fg3a": 25,
+    "ftm": 8,
+    "fta": 13,
+    "oreb": 19,
+    "dreb": 37,
+    "reb": 56,
+    "ast": 11,
+    "tov": 23,
+    "stl": 5,
+    "blk": 4,
+    "pf": 22,
+    "fouls_drawn": 17,
+    "plus_minus": -3,
+    "pts": 46
+   },
+   "FEU": {
+    "seconds": 12000,
+    "fgm": 18,
+    "fga": 60,
+    "fg2m": 14,
+    "fg2a": 45,
+    "fg3m": 4,
+    "fg3a": 15,
+    "ftm": 9,
+    "fta": 18,
+    "oreb": 11,
+    "dreb": 30,
+    "reb": 41,
+    "ast": 8,
+    "tov": 17,
+    "stl": 7,
+    "blk": 5,
+    "pf": 17,
+    "fouls_drawn": 22,
+    "plus_minus": 3,
+    "pts": 49
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "ADU": {
+    "second_chance_points": 9,
+    "points_off_turnovers": 3,
+    "fast_break_points": 5,
+    "starter_points": 31,
+    "bench_points": 15,
+    "perimeter_points": 20,
+    "points_in_paint": 18,
+    "offensive_rebounds": 19,
+    "turnovers": 23,
+    "contested_fg": "15/63",
+    "biggest_lead": 15,
+    "uncontested_fg": "1/2"
+   },
+   "FEU": {
+    "second_chance_points": 2,
+    "points_off_turnovers": 13,
+    "fast_break_points": 3,
+    "starter_points": 33,
+    "bench_points": 16,
+    "perimeter_points": 24,
+    "points_in_paint": 16,
+    "offensive_rebounds": 11,
+    "turnovers": 17,
+    "contested_fg": "14/55",
+    "biggest_lead": 5,
+    "uncontested_fg": "4/5"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "22": {
+  "quarters": {
+   "ADMU": [
+    17,
+    23,
+    32,
+    25
+   ],
+   "UST": [
+    10,
+    23,
+    28,
+    16
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "ADMU": {
+    "seconds": 12000,
+    "fgm": 29,
+    "fga": 55,
+    "fg2m": 17,
+    "fg2a": 32,
+    "fg3m": 12,
+    "fg3a": 23,
+    "ftm": 27,
+    "fta": 36,
+    "oreb": 8,
+    "dreb": 34,
+    "reb": 42,
+    "ast": 24,
+    "tov": 19,
+    "stl": 10,
+    "blk": 5,
+    "pf": 22,
+    "fouls_drawn": 27,
+    "plus_minus": 20,
+    "pts": 97
+   },
+   "UST": {
+    "seconds": 12000,
+    "fgm": 28,
+    "fga": 69,
+    "fg2m": 22,
+    "fg2a": 48,
+    "fg3m": 6,
+    "fg3a": 21,
+    "ftm": 15,
+    "fta": 22,
+    "oreb": 9,
+    "dreb": 22,
+    "reb": 31,
+    "ast": 19,
+    "tov": 13,
+    "stl": 12,
+    "blk": 1,
+    "pf": 27,
+    "fouls_drawn": 21,
+    "plus_minus": -20,
+    "pts": 77
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "ADMU": {
+    "second_chance_points": 10,
+    "points_off_turnovers": 15,
+    "fast_break_points": 6,
+    "starter_points": 60,
+    "bench_points": 37,
+    "perimeter_points": 38,
+    "points_in_paint": 32,
+    "offensive_rebounds": 8,
+    "turnovers": 19,
+    "contested_fg": "26/50",
+    "biggest_lead": 22,
+    "uncontested_fg": "3/5"
+   },
+   "UST": {
+    "second_chance_points": 12,
+    "points_off_turnovers": 11,
+    "fast_break_points": 8,
+    "starter_points": 49,
+    "bench_points": 28,
+    "perimeter_points": 26,
+    "points_in_paint": 36,
+    "offensive_rebounds": 9,
+    "turnovers": 13,
+    "contested_fg": "25/66",
+    "biggest_lead": 0,
+    "uncontested_fg": "3/3"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "23": {
+  "quarters": {
+   "DLSU": [
+    28,
+    19,
+    3,
+    14
+   ],
+   "UP": [
+    21,
+    17,
+    21,
+    8
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "DLSU": {
+    "seconds": 12000,
+    "fgm": 25,
+    "fga": 79,
+    "fg2m": 19,
+    "fg2a": 48,
+    "fg3m": 6,
+    "fg3a": 31,
+    "ftm": 8,
+    "fta": 15,
+    "oreb": 21,
+    "dreb": 38,
+    "reb": 59,
+    "ast": 14,
+    "tov": 20,
+    "stl": 9,
+    "blk": 6,
+    "pf": 20,
+    "fouls_drawn": 20,
+    "plus_minus": -3,
+    "pts": 64
+   },
+   "UP": {
+    "seconds": 12000,
+    "fgm": 25,
+    "fga": 79,
+    "fg2m": 19,
+    "fg2a": 45,
+    "fg3m": 6,
+    "fg3a": 34,
+    "ftm": 11,
+    "fta": 21,
+    "oreb": 21,
+    "dreb": 35,
+    "reb": 56,
+    "ast": 12,
+    "tov": 14,
+    "stl": 11,
+    "blk": 5,
+    "pf": 20,
+    "fouls_drawn": 20,
+    "plus_minus": 3,
+    "pts": 67
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "DLSU": {
+    "second_chance_points": 14,
+    "points_off_turnovers": 10,
+    "fast_break_points": 10,
+    "starter_points": 34,
+    "bench_points": 30,
+    "perimeter_points": 24,
+    "points_in_paint": 32,
+    "offensive_rebounds": 21,
+    "turnovers": 20,
+    "contested_fg": "21/75",
+    "biggest_lead": 12,
+    "uncontested_fg": "4/4"
+   },
+   "UP": {
+    "second_chance_points": 16,
+    "points_off_turnovers": 10,
+    "fast_break_points": 3,
+    "starter_points": 39,
+    "bench_points": 28,
+    "perimeter_points": 22,
+    "points_in_paint": 34,
+    "offensive_rebounds": 21,
+    "turnovers": 14,
+    "contested_fg": "25/79",
+    "biggest_lead": 11,
+    "uncontested_fg": "0/0"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "24": {
+  "quarters": {
+   "NU": [
+    19,
+    12,
+    22,
+    15
+   ],
+   "UE": [
+    21,
+    4,
+    11,
+    13
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "NU": {
+    "seconds": 12000,
+    "fgm": 28,
+    "fga": 65,
+    "fg2m": 25,
+    "fg2a": 53,
+    "fg3m": 3,
+    "fg3a": 12,
+    "ftm": 9,
+    "fta": 13,
+    "oreb": 15,
+    "dreb": 29,
+    "reb": 44,
+    "ast": 22,
+    "tov": 16,
+    "stl": 12,
+    "blk": 2,
+    "pf": 18,
+    "fouls_drawn": 18,
+    "plus_minus": 19,
+    "pts": 68
+   },
+   "UE": {
+    "seconds": 12000,
+    "fgm": 18,
+    "fga": 59,
+    "fg2m": 12,
+    "fg2a": 38,
+    "fg3m": 6,
+    "fg3a": 21,
+    "ftm": 7,
+    "fta": 10,
+    "oreb": 13,
+    "dreb": 23,
+    "reb": 36,
+    "ast": 12,
+    "tov": 23,
+    "stl": 3,
+    "blk": 3,
+    "pf": 19,
+    "fouls_drawn": 17,
+    "plus_minus": -19,
+    "pts": 49
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "NU": {
+    "second_chance_points": 5,
+    "points_off_turnovers": 29,
+    "fast_break_points": 17,
+    "starter_points": 42,
+    "bench_points": 26,
+    "perimeter_points": 15,
+    "points_in_paint": 44,
+    "offensive_rebounds": 15,
+    "turnovers": 16,
+    "contested_fg": "25/62",
+    "biggest_lead": 21,
+    "uncontested_fg": "3/3"
+   },
+   "UE": {
+    "second_chance_points": 6,
+    "points_off_turnovers": 7,
+    "fast_break_points": 9,
+    "starter_points": 26,
+    "bench_points": 23,
+    "perimeter_points": 20,
+    "points_in_paint": 22,
+    "offensive_rebounds": 13,
+    "turnovers": 23,
+    "contested_fg": "17/57",
+    "biggest_lead": 5,
+    "uncontested_fg": "1/2"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "25": {
+  "quarters": {
+   "ADU": [
+    17,
+    24,
+    13,
+    12
+   ],
+   "NU": [
+    11,
+    19,
+    25,
+    14
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "ADU": {
+    "seconds": 12000,
+    "fgm": 25,
+    "fga": 64,
+    "fg2m": 16,
+    "fg2a": 34,
+    "fg3m": 9,
+    "fg3a": 30,
+    "ftm": 7,
+    "fta": 13,
+    "oreb": 14,
+    "dreb": 19,
+    "reb": 33,
+    "ast": 15,
+    "tov": 14,
+    "stl": 9,
+    "blk": 2,
+    "pf": 15,
+    "fouls_drawn": 17,
+    "plus_minus": -3,
+    "pts": 66
+   },
+   "NU": {
+    "seconds": 12000,
+    "fgm": 28,
+    "fga": 50,
+    "fg2m": 20,
+    "fg2a": 30,
+    "fg3m": 8,
+    "fg3a": 20,
+    "ftm": 5,
+    "fta": 8,
+    "oreb": 4,
+    "dreb": 29,
+    "reb": 33,
+    "ast": 19,
+    "tov": 21,
+    "stl": 5,
+    "blk": 2,
+    "pf": 17,
+    "fouls_drawn": 14,
+    "plus_minus": 3,
+    "pts": 69
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "ADU": {
+    "second_chance_points": 4,
+    "points_off_turnovers": 20,
+    "fast_break_points": 10,
+    "starter_points": 32,
+    "bench_points": 34,
+    "perimeter_points": 31,
+    "points_in_paint": 28,
+    "offensive_rebounds": 14,
+    "turnovers": 14,
+    "contested_fg": "21/60",
+    "biggest_lead": 14,
+    "uncontested_fg": "4/4"
+   },
+   "NU": {
+    "second_chance_points": 4,
+    "points_off_turnovers": 8,
+    "fast_break_points": 6,
+    "starter_points": 40,
+    "bench_points": 29,
+    "perimeter_points": 46,
+    "points_in_paint": 18,
+    "offensive_rebounds": 4,
+    "turnovers": 21,
+    "contested_fg": "26/47",
+    "biggest_lead": 6,
+    "uncontested_fg": "2/3"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "26": {
+  "quarters": {
+   "DLSU": [
+    17,
+    20,
+    25,
+    21
+   ],
+   "UE": [
+    19,
+    29,
+    15,
+    12
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "DLSU": {
+    "seconds": 12000,
+    "fgm": 27,
+    "fga": 60,
+    "fg2m": 21,
+    "fg2a": 36,
+    "fg3m": 6,
+    "fg3a": 24,
+    "ftm": 23,
+    "fta": 29,
+    "oreb": 14,
+    "dreb": 28,
+    "reb": 42,
+    "ast": 28,
+    "tov": 19,
+    "stl": 8,
+    "blk": 4,
+    "pf": 20,
+    "fouls_drawn": 25,
+    "plus_minus": 8,
+    "pts": 83
+   },
+   "UE": {
+    "seconds": 12000,
+    "fgm": 28,
+    "fga": 65,
+    "fg2m": 20,
+    "fg2a": 44,
+    "fg3m": 8,
+    "fg3a": 21,
+    "ftm": 11,
+    "fta": 18,
+    "oreb": 11,
+    "dreb": 23,
+    "reb": 34,
+    "ast": 23,
+    "tov": 19,
+    "stl": 5,
+    "blk": 4,
+    "pf": 25,
+    "fouls_drawn": 19,
+    "plus_minus": -8,
+    "pts": 75
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "DLSU": {
+    "second_chance_points": 7,
+    "points_off_turnovers": 19,
+    "fast_break_points": 16,
+    "starter_points": 24,
+    "bench_points": 59,
+    "perimeter_points": 26,
+    "points_in_paint": 34,
+    "offensive_rebounds": 14,
+    "turnovers": 19,
+    "contested_fg": "25/58",
+    "biggest_lead": 11,
+    "uncontested_fg": "2/2"
+   },
+   "UE": {
+    "second_chance_points": 14,
+    "points_off_turnovers": 23,
+    "fast_break_points": 18,
+    "starter_points": 49,
+    "bench_points": 26,
+    "perimeter_points": 34,
+    "points_in_paint": 30,
+    "offensive_rebounds": 11,
+    "turnovers": 19,
+    "contested_fg": "25/62",
+    "biggest_lead": 11,
+    "uncontested_fg": "3/3"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "27": {
+  "quarters": {
+   "ADMU": [
+    20,
+    24,
+    24,
+    12,
+    19
+   ],
+   "UP": [
+    18,
+    25,
+    20,
+    17,
+    9
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "ADMU": {
+    "seconds": 13500,
+    "fgm": 31,
+    "fga": 71,
+    "fg2m": 22,
+    "fg2a": 43,
+    "fg3m": 9,
+    "fg3a": 28,
+    "ftm": 28,
+    "fta": 38,
+    "oreb": 19,
+    "dreb": 38,
+    "reb": 57,
+    "ast": 14,
+    "tov": 21,
+    "stl": 8,
+    "blk": 7,
+    "pf": 23,
+    "fouls_drawn": 28,
+    "plus_minus": 10,
+    "pts": 99
+   },
+   "UP": {
+    "seconds": 13500,
+    "fgm": 35,
+    "fga": 84,
+    "fg2m": 28,
+    "fg2a": 56,
+    "fg3m": 7,
+    "fg3a": 28,
+    "ftm": 12,
+    "fta": 27,
+    "oreb": 20,
+    "dreb": 25,
+    "reb": 45,
+    "ast": 19,
+    "tov": 14,
+    "stl": 12,
+    "blk": 6,
+    "pf": 28,
+    "fouls_drawn": 23,
+    "plus_minus": -10,
+    "pts": 89
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "ADMU": {
+    "second_chance_points": 15,
+    "points_off_turnovers": 12,
+    "fast_break_points": 4,
+    "starter_points": 61,
+    "bench_points": 38,
+    "perimeter_points": 35,
+    "points_in_paint": 36,
+    "offensive_rebounds": 19,
+    "turnovers": 21,
+    "contested_fg": "27/67",
+    "biggest_lead": 10,
+    "uncontested_fg": "4/4"
+   },
+   "UP": {
+    "second_chance_points": 15,
+    "points_off_turnovers": 14,
+    "fast_break_points": 10,
+    "starter_points": 37,
+    "bench_points": 52,
+    "perimeter_points": 37,
+    "points_in_paint": 40,
+    "offensive_rebounds": 20,
+    "turnovers": 14,
+    "contested_fg": "32/81",
+    "biggest_lead": 3,
+    "uncontested_fg": "3/3"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "28": {
+  "quarters": {
+   "FEU": [
+    17,
+    17,
+    16,
+    12
+   ],
+   "UST": [
+    22,
+    16,
+    17,
+    13
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "FEU": {
+    "seconds": 12000,
+    "fgm": 24,
+    "fga": 81,
+    "fg2m": 17,
+    "fg2a": 51,
+    "fg3m": 7,
+    "fg3a": 30,
+    "ftm": 7,
+    "fta": 14,
+    "oreb": 15,
+    "dreb": 27,
+    "reb": 42,
+    "ast": 14,
+    "tov": 7,
+    "stl": 7,
+    "blk": 4,
+    "pf": 17,
+    "fouls_drawn": 21,
+    "plus_minus": -6,
+    "pts": 62
+   },
+   "UST": {
+    "seconds": 12000,
+    "fgm": 27,
+    "fga": 65,
+    "fg2m": 21,
+    "fg2a": 44,
+    "fg3m": 6,
+    "fg3a": 21,
+    "ftm": 8,
+    "fta": 9,
+    "oreb": 10,
+    "dreb": 43,
+    "reb": 53,
+    "ast": 18,
+    "tov": 17,
+    "stl": 5,
+    "blk": 5,
+    "pf": 21,
+    "fouls_drawn": 17,
+    "plus_minus": 6,
+    "pts": 68
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "FEU": {
+    "second_chance_points": 11,
+    "points_off_turnovers": 13,
+    "fast_break_points": 5,
+    "starter_points": 37,
+    "bench_points": 25,
+    "perimeter_points": 21,
+    "points_in_paint": 34,
+    "offensive_rebounds": 15,
+    "turnovers": 7,
+    "contested_fg": "21/78",
+    "biggest_lead": 2,
+    "uncontested_fg": "3/3"
+   },
+   "UST": {
+    "second_chance_points": 4,
+    "points_off_turnovers": 6,
+    "fast_break_points": 6,
+    "starter_points": 53,
+    "bench_points": 15,
+    "perimeter_points": 32,
+    "points_in_paint": 28,
+    "offensive_rebounds": 10,
+    "turnovers": 17,
+    "contested_fg": "26/64",
+    "biggest_lead": 11,
+    "uncontested_fg": "1/1"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "29": {
+  "quarters": {
+   "FEU": [
+    15,
+    15,
+    14,
+    18
+   ],
+   "ADMU": [
+    9,
+    18,
+    14,
+    18
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "FEU": {
+    "seconds": 12000,
+    "fgm": 24,
+    "fga": 66,
+    "fg2m": 16,
+    "fg2a": 38,
+    "fg3m": 8,
+    "fg3a": 28,
+    "ftm": 6,
+    "fta": 8,
+    "oreb": 15,
+    "dreb": 25,
+    "reb": 40,
+    "ast": 14,
+    "tov": 14,
+    "stl": 9,
+    "blk": 0,
+    "pf": 16,
+    "fouls_drawn": 15,
+    "plus_minus": 3,
+    "pts": 62
+   },
+   "ADMU": {
+    "seconds": 12000,
+    "fgm": 22,
+    "fga": 51,
+    "fg2m": 17,
+    "fg2a": 36,
+    "fg3m": 5,
+    "fg3a": 15,
+    "ftm": 10,
+    "fta": 13,
+    "oreb": 6,
+    "dreb": 25,
+    "reb": 31,
+    "ast": 11,
+    "tov": 15,
+    "stl": 2,
+    "blk": 4,
+    "pf": 15,
+    "fouls_drawn": 15,
+    "plus_minus": -3,
+    "pts": 59
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "FEU": {
+    "second_chance_points": 10,
+    "points_off_turnovers": 19,
+    "fast_break_points": 11,
+    "starter_points": 50,
+    "bench_points": 12,
+    "perimeter_points": 32,
+    "points_in_paint": 24,
+    "offensive_rebounds": 15,
+    "turnovers": 14,
+    "contested_fg": "22/64",
+    "biggest_lead": 10,
+    "uncontested_fg": "2/2"
+   },
+   "ADMU": {
+    "second_chance_points": 6,
+    "points_off_turnovers": 14,
+    "fast_break_points": 0,
+    "starter_points": 38,
+    "bench_points": 21,
+    "perimeter_points": 25,
+    "points_in_paint": 24,
+    "offensive_rebounds": 6,
+    "turnovers": 15,
+    "contested_fg": "20/49",
+    "biggest_lead": 3,
+    "uncontested_fg": "2/2"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "30": {
+  "quarters": {
+   "UE": [
+    12,
+    18,
+    18,
+    13
+   ],
+   "NU": [
+    20,
+    18,
+    12,
+    14
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "UE": {
+    "seconds": 12000,
+    "fgm": 22,
+    "fga": 51,
+    "fg2m": 18,
+    "fg2a": 31,
+    "fg3m": 4,
+    "fg3a": 20,
+    "ftm": 13,
+    "fta": 19,
+    "oreb": 6,
+    "dreb": 24,
+    "reb": 30,
+    "ast": 17,
+    "tov": 19,
+    "stl": 15,
+    "blk": 5,
+    "pf": 20,
+    "fouls_drawn": 19,
+    "plus_minus": -3,
+    "pts": 61
+   },
+   "NU": {
+    "seconds": 12000,
+    "fgm": 23,
+    "fga": 59,
+    "fg2m": 19,
+    "fg2a": 42,
+    "fg3m": 4,
+    "fg3a": 17,
+    "ftm": 14,
+    "fta": 24,
+    "oreb": 15,
+    "dreb": 26,
+    "reb": 41,
+    "ast": 15,
+    "tov": 21,
+    "stl": 11,
+    "blk": 0,
+    "pf": 19,
+    "fouls_drawn": 20,
+    "plus_minus": 3,
+    "pts": 64
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "UE": {
+    "second_chance_points": 7,
+    "points_off_turnovers": 20,
+    "fast_break_points": 26,
+    "starter_points": 51,
+    "bench_points": 10,
+    "perimeter_points": 16,
+    "points_in_paint": 32,
+    "offensive_rebounds": 6,
+    "turnovers": 19,
+    "contested_fg": "19/48",
+    "biggest_lead": 4,
+    "uncontested_fg": "3/3"
+   },
+   "NU": {
+    "second_chance_points": 17,
+    "points_off_turnovers": 15,
+    "fast_break_points": 6,
+    "starter_points": 39,
+    "bench_points": 25,
+    "perimeter_points": 22,
+    "points_in_paint": 28,
+    "offensive_rebounds": 15,
+    "turnovers": 21,
+    "contested_fg": "22/58",
+    "biggest_lead": 14,
+    "uncontested_fg": "1/1"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "31": {
+  "quarters": {
+   "UP": [
+    17,
+    23,
+    18,
+    19
+   ],
+   "ADU": [
+    11,
+    9,
+    18,
+    13
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "UP": {
+    "seconds": 12000,
+    "fgm": 28,
+    "fga": 69,
+    "fg2m": 18,
+    "fg2a": 40,
+    "fg3m": 10,
+    "fg3a": 29,
+    "ftm": 11,
+    "fta": 13,
+    "oreb": 18,
+    "dreb": 36,
+    "reb": 54,
+    "ast": 22,
+    "tov": 13,
+    "stl": 8,
+    "blk": 4,
+    "pf": 23,
+    "fouls_drawn": 19,
+    "plus_minus": 26,
+    "pts": 77
+   },
+   "ADU": {
+    "seconds": 12000,
+    "fgm": 19,
+    "fga": 67,
+    "fg2m": 15,
+    "fg2a": 38,
+    "fg3m": 4,
+    "fg3a": 29,
+    "ftm": 9,
+    "fta": 17,
+    "oreb": 16,
+    "dreb": 24,
+    "reb": 40,
+    "ast": 10,
+    "tov": 14,
+    "stl": 5,
+    "blk": 5,
+    "pf": 19,
+    "fouls_drawn": 23,
+    "plus_minus": -26,
+    "pts": 51
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "UP": {
+    "second_chance_points": 11,
+    "points_off_turnovers": 12,
+    "fast_break_points": 11,
+    "starter_points": 30,
+    "bench_points": 47,
+    "perimeter_points": 40,
+    "points_in_paint": 26,
+    "offensive_rebounds": 18,
+    "turnovers": 13,
+    "contested_fg": "26/67",
+    "biggest_lead": 26,
+    "uncontested_fg": "2/2"
+   },
+   "ADU": {
+    "second_chance_points": 12,
+    "points_off_turnovers": 6,
+    "fast_break_points": 2,
+    "starter_points": 27,
+    "bench_points": 24,
+    "perimeter_points": 22,
+    "points_in_paint": 20,
+    "offensive_rebounds": 16,
+    "turnovers": 14,
+    "contested_fg": "19/67",
+    "biggest_lead": 2,
+    "uncontested_fg": "0/0"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "32": {
+  "quarters": {
+   "UST": [
+    21,
+    17,
+    11,
+    20
+   ],
+   "DLSU": [
+    29,
+    23,
+    23,
+    25
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "UST": {
+    "seconds": 12000,
+    "fgm": 26,
+    "fga": 64,
+    "fg2m": 22,
+    "fg2a": 49,
+    "fg3m": 4,
+    "fg3a": 15,
+    "ftm": 13,
+    "fta": 22,
+    "oreb": 13,
+    "dreb": 24,
+    "reb": 37,
+    "ast": 19,
+    "tov": 20,
+    "stl": 8,
+    "blk": 1,
+    "pf": 21,
+    "fouls_drawn": 18,
+    "plus_minus": -31,
+    "pts": 69
+   },
+   "DLSU": {
+    "seconds": 12000,
+    "fgm": 38,
+    "fga": 80,
+    "fg2m": 27,
+    "fg2a": 51,
+    "fg3m": 11,
+    "fg3a": 29,
+    "ftm": 13,
+    "fta": 23,
+    "oreb": 23,
+    "dreb": 30,
+    "reb": 53,
+    "ast": 30,
+    "tov": 14,
+    "stl": 14,
+    "blk": 6,
+    "pf": 18,
+    "fouls_drawn": 20,
+    "plus_minus": 31,
+    "pts": 100
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "UST": {
+    "second_chance_points": 9,
+    "points_off_turnovers": 5,
+    "fast_break_points": 6,
+    "starter_points": 35,
+    "bench_points": 34,
+    "perimeter_points": 22,
+    "points_in_paint": 34,
+    "offensive_rebounds": 13,
+    "turnovers": 20,
+    "contested_fg": "23/61",
+    "biggest_lead": 2,
+    "uncontested_fg": "3/3"
+   },
+   "DLSU": {
+    "second_chance_points": 16,
+    "points_off_turnovers": 33,
+    "fast_break_points": 15,
+    "starter_points": 40,
+    "bench_points": 60,
+    "perimeter_points": 47,
+    "points_in_paint": 40,
+    "offensive_rebounds": 23,
+    "turnovers": 14,
+    "contested_fg": "31/73",
+    "biggest_lead": 31,
+    "uncontested_fg": "7/7"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "33": {
+  "quarters": {
+   "NU": [
+    26,
+    13,
+    16,
+    23
+   ],
+   "DLSU": [
+    24,
+    26,
+    19,
+    19
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "NU": {
+    "seconds": 12000,
+    "fgm": 30,
+    "fga": 66,
+    "fg2m": 23,
+    "fg2a": 51,
+    "fg3m": 7,
+    "fg3a": 15,
+    "ftm": 11,
+    "fta": 17,
+    "oreb": 11,
+    "dreb": 24,
+    "reb": 35,
+    "ast": 16,
+    "tov": 16,
+    "stl": 8,
+    "blk": 5,
+    "pf": 17,
+    "fouls_drawn": 18,
+    "plus_minus": -10,
+    "pts": 78
+   },
+   "DLSU": {
+    "seconds": 12000,
+    "fgm": 36,
+    "fga": 75,
+    "fg2m": 28,
+    "fg2a": 54,
+    "fg3m": 8,
+    "fg3a": 21,
+    "ftm": 8,
+    "fta": 17,
+    "oreb": 20,
+    "dreb": 28,
+    "reb": 48,
+    "ast": 30,
+    "tov": 15,
+    "stl": 8,
+    "blk": 2,
+    "pf": 18,
+    "fouls_drawn": 16,
+    "plus_minus": 10,
+    "pts": 88
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "NU": {
+    "second_chance_points": 14,
+    "points_off_turnovers": 10,
+    "fast_break_points": 15,
+    "starter_points": 43,
+    "bench_points": 35,
+    "perimeter_points": 23,
+    "points_in_paint": 44,
+    "offensive_rebounds": 11,
+    "turnovers": 16,
+    "contested_fg": "30/66",
+    "biggest_lead": 5,
+    "uncontested_fg": "0/0"
+   },
+   "DLSU": {
+    "second_chance_points": 15,
+    "points_off_turnovers": 15,
+    "fast_break_points": 13,
+    "starter_points": 50,
+    "bench_points": 38,
+    "perimeter_points": 36,
+    "points_in_paint": 44,
+    "offensive_rebounds": 20,
+    "turnovers": 15,
+    "contested_fg": "30/69",
+    "biggest_lead": 18,
+    "uncontested_fg": "6/6"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "34": {
+  "quarters": {
+   "UST": [
+    19,
+    27,
+    7,
+    20
+   ],
+   "UE": [
+    29,
+    26,
+    12,
+    19
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "UST": {
+    "seconds": 12000,
+    "fgm": 26,
+    "fga": 73,
+    "fg2m": 13,
+    "fg2a": 35,
+    "fg3m": 13,
+    "fg3a": 38,
+    "ftm": 8,
+    "fta": 18,
+    "oreb": 9,
+    "dreb": 31,
+    "reb": 40,
+    "ast": 17,
+    "tov": 5,
+    "stl": 4,
+    "blk": 2,
+    "pf": 14,
+    "fouls_drawn": 18,
+    "plus_minus": -13,
+    "pts": 73
+   },
+   "UE": {
+    "seconds": 12000,
+    "fgm": 33,
+    "fga": 72,
+    "fg2m": 20,
+    "fg2a": 39,
+    "fg3m": 13,
+    "fg3a": 33,
+    "ftm": 7,
+    "fta": 10,
+    "oreb": 9,
+    "dreb": 40,
+    "reb": 49,
+    "ast": 29,
+    "tov": 9,
+    "stl": 3,
+    "blk": 6,
+    "pf": 19,
+    "fouls_drawn": 14,
+    "plus_minus": 13,
+    "pts": 86
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "UST": {
+    "second_chance_points": 9,
+    "points_off_turnovers": 9,
+    "fast_break_points": 10,
+    "starter_points": 35,
+    "bench_points": 38,
+    "perimeter_points": 41,
+    "points_in_paint": 24,
+    "offensive_rebounds": 9,
+    "turnovers": 5,
+    "contested_fg": "23/70",
+    "biggest_lead": 0,
+    "uncontested_fg": "3/3"
+   },
+   "UE": {
+    "second_chance_points": 6,
+    "points_off_turnovers": 4,
+    "fast_break_points": 9,
+    "starter_points": 52,
+    "bench_points": 34,
+    "perimeter_points": 45,
+    "points_in_paint": 34,
+    "offensive_rebounds": 9,
+    "turnovers": 9,
+    "contested_fg": "32/71",
+    "biggest_lead": 20,
+    "uncontested_fg": "1/1"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "35": {
+  "quarters": {
+   "FEU": [
+    7,
+    18,
+    15,
+    14
+   ],
+   "ADU": [
+    18,
+    22,
+    16,
+    7
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "FEU": {
+    "seconds": 12000,
+    "fgm": 17,
+    "fga": 64,
+    "fg2m": 6,
+    "fg2a": 26,
+    "fg3m": 11,
+    "fg3a": 38,
+    "ftm": 9,
+    "fta": 10,
+    "oreb": 10,
+    "dreb": 28,
+    "reb": 38,
+    "ast": 13,
+    "tov": 14,
+    "stl": 8,
+    "blk": 0,
+    "pf": 25,
+    "fouls_drawn": 19,
+    "plus_minus": -9,
+    "pts": 54
+   },
+   "ADU": {
+    "seconds": 12000,
+    "fgm": 22,
+    "fga": 53,
+    "fg2m": 17,
+    "fg2a": 35,
+    "fg3m": 5,
+    "fg3a": 18,
+    "ftm": 14,
+    "fta": 28,
+    "oreb": 11,
+    "dreb": 38,
+    "reb": 49,
+    "ast": 11,
+    "tov": 15,
+    "stl": 7,
+    "blk": 5,
+    "pf": 19,
+    "fouls_drawn": 24,
+    "plus_minus": 9,
+    "pts": 63
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "FEU": {
+    "second_chance_points": 4,
+    "points_off_turnovers": 10,
+    "fast_break_points": 5,
+    "starter_points": 35,
+    "bench_points": 19,
+    "perimeter_points": 35,
+    "points_in_paint": 10,
+    "offensive_rebounds": 10,
+    "turnovers": 14,
+    "contested_fg": "12/59",
+    "biggest_lead": 0,
+    "uncontested_fg": "5/5"
+   },
+   "ADU": {
+    "second_chance_points": 13,
+    "points_off_turnovers": 8,
+    "fast_break_points": 5,
+    "starter_points": 36,
+    "bench_points": 27,
+    "perimeter_points": 31,
+    "points_in_paint": 18,
+    "offensive_rebounds": 11,
+    "turnovers": 15,
+    "contested_fg": "17/48",
+    "biggest_lead": 19,
+    "uncontested_fg": "5/5"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "36": {
+  "quarters": {
+   "UP": [
+    11,
+    21,
+    17,
+    16
+   ],
+   "ADMU": [
+    11,
+    19,
+    9,
+    21
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "UP": {
+    "seconds": 12000,
+    "fgm": 25,
+    "fga": 66,
+    "fg2m": 20,
+    "fg2a": 43,
+    "fg3m": 5,
+    "fg3a": 23,
+    "ftm": 10,
+    "fta": 12,
+    "oreb": 7,
+    "dreb": 35,
+    "reb": 42,
+    "ast": 14,
+    "tov": 13,
+    "stl": 7,
+    "blk": 5,
+    "pf": 15,
+    "fouls_drawn": 15,
+    "plus_minus": 5,
+    "pts": 65
+   },
+   "ADMU": {
+    "seconds": 12000,
+    "fgm": 22,
+    "fga": 67,
+    "fg2m": 13,
+    "fg2a": 38,
+    "fg3m": 9,
+    "fg3a": 29,
+    "ftm": 7,
+    "fta": 14,
+    "oreb": 12,
+    "dreb": 34,
+    "reb": 46,
+    "ast": 13,
+    "tov": 15,
+    "stl": 8,
+    "blk": 4,
+    "pf": 15,
+    "fouls_drawn": 15,
+    "plus_minus": -5,
+    "pts": 60
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "UP": {
+    "second_chance_points": 6,
+    "points_off_turnovers": 16,
+    "fast_break_points": 12,
+    "starter_points": 32,
+    "bench_points": 33,
+    "perimeter_points": 19,
+    "points_in_paint": 36,
+    "offensive_rebounds": 7,
+    "turnovers": 13,
+    "contested_fg": "21/59",
+    "biggest_lead": 13,
+    "uncontested_fg": "4/7"
+   },
+   "ADMU": {
+    "second_chance_points": 5,
+    "points_off_turnovers": 18,
+    "fast_break_points": 5,
+    "starter_points": 31,
+    "bench_points": 29,
+    "perimeter_points": 35,
+    "points_in_paint": 18,
+    "offensive_rebounds": 12,
+    "turnovers": 15,
+    "contested_fg": "18/61",
+    "biggest_lead": 5,
+    "uncontested_fg": "4/6"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "37": {
+  "quarters": {
+   "NU": [
+    18,
+    17,
+    17,
+    13
+   ],
+   "ADMU": [
+    21,
+    17,
+    10,
+    13
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "NU": {
+    "seconds": 12000,
+    "fgm": 25,
+    "fga": 56,
+    "fg2m": 18,
+    "fg2a": 38,
+    "fg3m": 7,
+    "fg3a": 18,
+    "ftm": 8,
+    "fta": 11,
+    "oreb": 9,
+    "dreb": 30,
+    "reb": 39,
+    "ast": 11,
+    "tov": 19,
+    "stl": 7,
+    "blk": 3,
+    "pf": 19,
+    "fouls_drawn": 18,
+    "plus_minus": 4,
+    "pts": 65
+   },
+   "ADMU": {
+    "seconds": 12000,
+    "fgm": 21,
+    "fga": 60,
+    "fg2m": 14,
+    "fg2a": 36,
+    "fg3m": 7,
+    "fg3a": 24,
+    "ftm": 12,
+    "fta": 18,
+    "oreb": 9,
+    "dreb": 23,
+    "reb": 32,
+    "ast": 14,
+    "tov": 12,
+    "stl": 9,
+    "blk": 3,
+    "pf": 18,
+    "fouls_drawn": 19,
+    "plus_minus": -4,
+    "pts": 61
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "NU": {
+    "second_chance_points": 8,
+    "points_off_turnovers": 11,
+    "fast_break_points": 14,
+    "starter_points": 37,
+    "bench_points": 28,
+    "perimeter_points": 23,
+    "points_in_paint": 34,
+    "offensive_rebounds": 9,
+    "turnovers": 19,
+    "contested_fg": "24/55",
+    "biggest_lead": 7,
+    "uncontested_fg": "1/1"
+   },
+   "ADMU": {
+    "second_chance_points": 8,
+    "points_off_turnovers": 12,
+    "fast_break_points": 8,
+    "starter_points": 39,
+    "bench_points": 22,
+    "perimeter_points": 25,
+    "points_in_paint": 24,
+    "offensive_rebounds": 9,
+    "turnovers": 12,
+    "contested_fg": "19/57",
+    "biggest_lead": 11,
+    "uncontested_fg": "2/3"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "38": {
+  "quarters": {
+   "UST": [
+    20,
+    12,
+    8,
+    13
+   ],
+   "ADU": [
+    19,
+    16,
+    13,
+    13
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "UST": {
+    "seconds": 12000,
+    "fgm": 18,
+    "fga": 58,
+    "fg2m": 11,
+    "fg2a": 38,
+    "fg3m": 7,
+    "fg3a": 20,
+    "ftm": 10,
+    "fta": 14,
+    "oreb": 10,
+    "dreb": 30,
+    "reb": 40,
+    "ast": 10,
+    "tov": 16,
+    "stl": 5,
+    "blk": 5,
+    "pf": 17,
+    "fouls_drawn": 14,
+    "plus_minus": -8,
+    "pts": 53
+   },
+   "ADU": {
+    "seconds": 12000,
+    "fgm": 19,
+    "fga": 68,
+    "fg2m": 8,
+    "fg2a": 41,
+    "fg3m": 11,
+    "fg3a": 27,
+    "ftm": 12,
+    "fta": 19,
+    "oreb": 20,
+    "dreb": 30,
+    "reb": 50,
+    "ast": 15,
+    "tov": 14,
+    "stl": 6,
+    "blk": 9,
+    "pf": 15,
+    "fouls_drawn": 17,
+    "plus_minus": 8,
+    "pts": 61
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "UST": {
+    "second_chance_points": 4,
+    "points_off_turnovers": 7,
+    "fast_break_points": 8,
+    "starter_points": 36,
+    "bench_points": 17,
+    "perimeter_points": 27,
+    "points_in_paint": 16,
+    "offensive_rebounds": 10,
+    "turnovers": 16,
+    "contested_fg": "17/57",
+    "biggest_lead": 5,
+    "uncontested_fg": "1/1"
+   },
+   "ADU": {
+    "second_chance_points": 18,
+    "points_off_turnovers": 11,
+    "fast_break_points": 5,
+    "starter_points": 37,
+    "bench_points": 24,
+    "perimeter_points": 37,
+    "points_in_paint": 12,
+    "offensive_rebounds": 20,
+    "turnovers": 14,
+    "contested_fg": "16/64",
+    "biggest_lead": 11,
+    "uncontested_fg": "3/4"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "39": {
+  "quarters": {
+   "UE": [
+    18,
+    14,
+    22,
+    18,
+    15
+   ],
+   "FEU": [
+    14,
+    22,
+    20,
+    16,
+    14
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "UE": {
+    "seconds": 13500,
+    "fgm": 31,
+    "fga": 68,
+    "fg2m": 21,
+    "fg2a": 45,
+    "fg3m": 10,
+    "fg3a": 23,
+    "ftm": 15,
+    "fta": 27,
+    "oreb": 14,
+    "dreb": 33,
+    "reb": 47,
+    "ast": 19,
+    "tov": 20,
+    "stl": 6,
+    "blk": 6,
+    "pf": 27,
+    "fouls_drawn": 25,
+    "plus_minus": 1,
+    "pts": 87
+   },
+   "FEU": {
+    "seconds": 13500,
+    "fgm": 30,
+    "fga": 77,
+    "fg2m": 22,
+    "fg2a": 46,
+    "fg3m": 8,
+    "fg3a": 31,
+    "ftm": 18,
+    "fta": 30,
+    "oreb": 22,
+    "dreb": 27,
+    "reb": 49,
+    "ast": 16,
+    "tov": 14,
+    "stl": 12,
+    "blk": 4,
+    "pf": 25,
+    "fouls_drawn": 26,
+    "plus_minus": -1,
+    "pts": 86
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "UE": {
+    "second_chance_points": 15,
+    "points_off_turnovers": 18,
+    "fast_break_points": 10,
+    "starter_points": 70,
+    "bench_points": 17,
+    "perimeter_points": 42,
+    "points_in_paint": 30,
+    "offensive_rebounds": 14,
+    "turnovers": 20,
+    "contested_fg": "21/58",
+    "biggest_lead": 10,
+    "uncontested_fg": "10/10"
+   },
+   "FEU": {
+    "second_chance_points": 25,
+    "points_off_turnovers": 21,
+    "fast_break_points": 6,
+    "starter_points": 55,
+    "bench_points": 31,
+    "perimeter_points": 38,
+    "points_in_paint": 30,
+    "offensive_rebounds": 22,
+    "turnovers": 14,
+    "contested_fg": "25/71",
+    "biggest_lead": 6,
+    "uncontested_fg": "5/6"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "40": {
+  "quarters": {
+   "UP": [
+    14,
+    25,
+    20,
+    20
+   ],
+   "DLSU": [
+    22,
+    29,
+    15,
+    22
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "UP": {
+    "seconds": 12000,
+    "fgm": 30,
+    "fga": 66,
+    "fg2m": 26,
+    "fg2a": 43,
+    "fg3m": 4,
+    "fg3a": 23,
+    "ftm": 15,
+    "fta": 23,
+    "oreb": 10,
+    "dreb": 32,
+    "reb": 42,
+    "ast": 10,
+    "tov": 17,
+    "stl": 8,
+    "blk": 6,
+    "pf": 23,
+    "fouls_drawn": 19,
+    "plus_minus": -9,
+    "pts": 79
+   },
+   "DLSU": {
+    "seconds": 12000,
+    "fgm": 30,
+    "fga": 76,
+    "fg2m": 20,
+    "fg2a": 51,
+    "fg3m": 10,
+    "fg3a": 25,
+    "ftm": 18,
+    "fta": 29,
+    "oreb": 17,
+    "dreb": 30,
+    "reb": 47,
+    "ast": 19,
+    "tov": 11,
+    "stl": 10,
+    "blk": 3,
+    "pf": 19,
+    "fouls_drawn": 23,
+    "plus_minus": 9,
+    "pts": 88
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "UP": {
+    "second_chance_points": 8,
+    "points_off_turnovers": 10,
+    "fast_break_points": 17,
+    "starter_points": 37,
+    "bench_points": 42,
+    "perimeter_points": 36,
+    "points_in_paint": 28,
+    "offensive_rebounds": 10,
+    "turnovers": 17,
+    "contested_fg": "27/62",
+    "biggest_lead": 2,
+    "uncontested_fg": "3/4"
+   },
+   "DLSU": {
+    "second_chance_points": 18,
+    "points_off_turnovers": 22,
+    "fast_break_points": 13,
+    "starter_points": 44,
+    "bench_points": 44,
+    "perimeter_points": 42,
+    "points_in_paint": 28,
+    "offensive_rebounds": 17,
+    "turnovers": 11,
+    "contested_fg": "21/67",
+    "biggest_lead": 14,
+    "uncontested_fg": "9/9"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "41": {
+  "quarters": {
+   "DLSU": [
+    20,
+    23,
+    11,
+    15
+   ],
+   "ADU": [
+    18,
+    16,
+    16,
+    7
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "DLSU": {
+    "seconds": 12000,
+    "fgm": 23,
+    "fga": 62,
+    "fg2m": 14,
+    "fg2a": 29,
+    "fg3m": 9,
+    "fg3a": 33,
+    "ftm": 14,
+    "fta": 17,
+    "oreb": 12,
+    "dreb": 38,
+    "reb": 50,
+    "ast": 16,
+    "tov": 15,
+    "stl": 10,
+    "blk": 5,
+    "pf": 14,
+    "fouls_drawn": 19,
+    "plus_minus": 12,
+    "pts": 69
+   },
+   "ADU": {
+    "seconds": 12000,
+    "fgm": 21,
+    "fga": 70,
+    "fg2m": 12,
+    "fg2a": 37,
+    "fg3m": 9,
+    "fg3a": 33,
+    "ftm": 6,
+    "fta": 15,
+    "oreb": 14,
+    "dreb": 26,
+    "reb": 40,
+    "ast": 14,
+    "tov": 12,
+    "stl": 8,
+    "blk": 1,
+    "pf": 19,
+    "fouls_drawn": 14,
+    "plus_minus": -12,
+    "pts": 57
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "DLSU": {
+    "second_chance_points": 17,
+    "points_off_turnovers": 13,
+    "fast_break_points": 10,
+    "starter_points": 34,
+    "bench_points": 35,
+    "perimeter_points": 29,
+    "points_in_paint": 26,
+    "offensive_rebounds": 12,
+    "turnovers": 15,
+    "contested_fg": "14/50",
+    "biggest_lead": 12,
+    "uncontested_fg": "9/12"
+   },
+   "ADU": {
+    "second_chance_points": 13,
+    "points_off_turnovers": 13,
+    "fast_break_points": 4,
+    "starter_points": 22,
+    "bench_points": 35,
+    "perimeter_points": 33,
+    "points_in_paint": 18,
+    "offensive_rebounds": 14,
+    "turnovers": 12,
+    "contested_fg": "20/69",
+    "biggest_lead": 4,
+    "uncontested_fg": "1/1"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "42": {
+  "quarters": {
+   "NU": [
+    21,
+    16,
+    21,
+    10
+   ],
+   "FEU": [
+    18,
+    14,
+    14,
+    11
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "NU": {
+    "seconds": 12000,
+    "fgm": 27,
+    "fga": 62,
+    "fg2m": 23,
+    "fg2a": 43,
+    "fg3m": 4,
+    "fg3a": 19,
+    "ftm": 10,
+    "fta": 13,
+    "oreb": 13,
+    "dreb": 33,
+    "reb": 46,
+    "ast": 19,
+    "tov": 10,
+    "stl": 10,
+    "blk": 4,
+    "pf": 14,
+    "fouls_drawn": 14,
+    "plus_minus": 11,
+    "pts": 68
+   },
+   "FEU": {
+    "seconds": 12000,
+    "fgm": 22,
+    "fga": 65,
+    "fg2m": 14,
+    "fg2a": 37,
+    "fg3m": 8,
+    "fg3a": 28,
+    "ftm": 5,
+    "fta": 11,
+    "oreb": 13,
+    "dreb": 23,
+    "reb": 36,
+    "ast": 10,
+    "tov": 13,
+    "stl": 6,
+    "blk": 3,
+    "pf": 14,
+    "fouls_drawn": 14,
+    "plus_minus": -11,
+    "pts": 57
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "NU": {
+    "second_chance_points": 11,
+    "points_off_turnovers": 12,
+    "fast_break_points": 12,
+    "starter_points": 43,
+    "bench_points": 25,
+    "perimeter_points": 20,
+    "points_in_paint": 38,
+    "offensive_rebounds": 13,
+    "turnovers": 10,
+    "contested_fg": "22/57",
+    "biggest_lead": 18,
+    "uncontested_fg": "5/5"
+   },
+   "FEU": {
+    "second_chance_points": 7,
+    "points_off_turnovers": 9,
+    "fast_break_points": 7,
+    "starter_points": 38,
+    "bench_points": 19,
+    "perimeter_points": 32,
+    "points_in_paint": 20,
+    "offensive_rebounds": 13,
+    "turnovers": 13,
+    "contested_fg": "17/59",
+    "biggest_lead": 3,
+    "uncontested_fg": "5/6"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "43": {
+  "quarters": {
+   "UP": [
+    17,
+    26,
+    17,
+    19
+   ],
+   "UE": [
+    21,
+    17,
+    17,
+    17
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "UP": {
+    "seconds": 12000,
+    "fgm": 27,
+    "fga": 71,
+    "fg2m": 23,
+    "fg2a": 54,
+    "fg3m": 4,
+    "fg3a": 17,
+    "ftm": 21,
+    "fta": 33,
+    "oreb": 17,
+    "dreb": 25,
+    "reb": 42,
+    "ast": 21,
+    "tov": 11,
+    "stl": 13,
+    "blk": 4,
+    "pf": 18,
+    "fouls_drawn": 21,
+    "plus_minus": 7,
+    "pts": 79
+   },
+   "UE": {
+    "seconds": 12000,
+    "fgm": 25,
+    "fga": 63,
+    "fg2m": 16,
+    "fg2a": 31,
+    "fg3m": 9,
+    "fg3a": 32,
+    "ftm": 13,
+    "fta": 19,
+    "oreb": 14,
+    "dreb": 29,
+    "reb": 43,
+    "ast": 19,
+    "tov": 21,
+    "stl": 6,
+    "blk": 5,
+    "pf": 21,
+    "fouls_drawn": 18,
+    "plus_minus": -7,
+    "pts": 72
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "UP": {
+    "second_chance_points": 14,
+    "points_off_turnovers": 19,
+    "fast_break_points": 15,
+    "starter_points": 41,
+    "bench_points": 38,
+    "perimeter_points": 16,
+    "points_in_paint": 42,
+    "offensive_rebounds": 17,
+    "turnovers": 11,
+    "contested_fg": "17/57",
+    "biggest_lead": 13,
+    "uncontested_fg": "10/14"
+   },
+   "UE": {
+    "second_chance_points": 20,
+    "points_off_turnovers": 4,
+    "fast_break_points": 6,
+    "starter_points": 60,
+    "bench_points": 12,
+    "perimeter_points": 33,
+    "points_in_paint": 26,
+    "offensive_rebounds": 14,
+    "turnovers": 21,
+    "contested_fg": "19/56",
+    "biggest_lead": 5,
+    "uncontested_fg": "6/7"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "44": {
+  "quarters": {
+   "UST": [
+    12,
+    17,
+    14,
+    16
+   ],
+   "ADMU": [
+    22,
+    21,
+    7,
+    17
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "UST": {
+    "seconds": 12000,
+    "fgm": 24,
+    "fga": 64,
+    "fg2m": 22,
+    "fg2a": 48,
+    "fg3m": 2,
+    "fg3a": 16,
+    "ftm": 9,
+    "fta": 15,
+    "oreb": 18,
+    "dreb": 32,
+    "reb": 50,
+    "ast": 13,
+    "tov": 19,
+    "stl": 7,
+    "blk": 4,
+    "pf": 25,
+    "fouls_drawn": 20,
+    "plus_minus": -8,
+    "pts": 59
+   },
+   "ADMU": {
+    "seconds": 12000,
+    "fgm": 21,
+    "fga": 75,
+    "fg2m": 12,
+    "fg2a": 31,
+    "fg3m": 9,
+    "fg3a": 44,
+    "ftm": 16,
+    "fta": 21,
+    "oreb": 23,
+    "dreb": 25,
+    "reb": 48,
+    "ast": 15,
+    "tov": 12,
+    "stl": 7,
+    "blk": 5,
+    "pf": 20,
+    "fouls_drawn": 25,
+    "plus_minus": 8,
+    "pts": 67
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "UST": {
+    "second_chance_points": 15,
+    "points_off_turnovers": 13,
+    "fast_break_points": 15,
+    "starter_points": 41,
+    "bench_points": 18,
+    "perimeter_points": 12,
+    "points_in_paint": 38,
+    "offensive_rebounds": 18,
+    "turnovers": 19,
+    "contested_fg": "17/56",
+    "biggest_lead": 0,
+    "uncontested_fg": "7/8"
+   },
+   "ADMU": {
+    "second_chance_points": 18,
+    "points_off_turnovers": 23,
+    "fast_break_points": 1,
+    "starter_points": 46,
+    "bench_points": 21,
+    "perimeter_points": 31,
+    "points_in_paint": 20,
+    "offensive_rebounds": 23,
+    "turnovers": 12,
+    "contested_fg": "17/65",
+    "biggest_lead": 18,
+    "uncontested_fg": "4/10"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "45": {
+  "quarters": {
+   "UP": [
+    16,
+    18,
+    26,
+    21
+   ],
+   "FEU": [
+    13,
+    14,
+    20,
+    17
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "UP": {
+    "seconds": 12000,
+    "fgm": 29,
+    "fga": 59,
+    "fg2m": 20,
+    "fg2a": 36,
+    "fg3m": 9,
+    "fg3a": 23,
+    "ftm": 14,
+    "fta": 22,
+    "oreb": 12,
+    "dreb": 30,
+    "reb": 42,
+    "ast": 17,
+    "tov": 14,
+    "stl": 8,
+    "blk": 4,
+    "pf": 17,
+    "fouls_drawn": 15,
+    "plus_minus": 17,
+    "pts": 81
+   },
+   "FEU": {
+    "seconds": 12000,
+    "fgm": 21,
+    "fga": 73,
+    "fg2m": 12,
+    "fg2a": 43,
+    "fg3m": 9,
+    "fg3a": 30,
+    "ftm": 13,
+    "fta": 14,
+    "oreb": 21,
+    "dreb": 22,
+    "reb": 43,
+    "ast": 10,
+    "tov": 15,
+    "stl": 9,
+    "blk": 1,
+    "pf": 16,
+    "fouls_drawn": 16,
+    "plus_minus": -17,
+    "pts": 64
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "UP": {
+    "second_chance_points": 15,
+    "points_off_turnovers": 16,
+    "fast_break_points": 10,
+    "starter_points": 27,
+    "bench_points": 54,
+    "perimeter_points": 39,
+    "points_in_paint": 28,
+    "offensive_rebounds": 12,
+    "turnovers": 14,
+    "contested_fg": "21/51",
+    "biggest_lead": 19,
+    "uncontested_fg": "8/8"
+   },
+   "FEU": {
+    "second_chance_points": 19,
+    "points_off_turnovers": 10,
+    "fast_break_points": 7,
+    "starter_points": 46,
+    "bench_points": 18,
+    "perimeter_points": 33,
+    "points_in_paint": 18,
+    "offensive_rebounds": 21,
+    "turnovers": 15,
+    "contested_fg": "16/66",
+    "biggest_lead": 2,
+    "uncontested_fg": "5/7"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "46": {
+  "quarters": {
+   "UST": [
+    16,
+    12,
+    10,
+    27
+   ],
+   "NU": [
+    20,
+    15,
+    18,
+    23
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "UST": {
+    "seconds": 12000,
+    "fgm": 26,
+    "fga": 73,
+    "fg2m": 25,
+    "fg2a": 51,
+    "fg3m": 1,
+    "fg3a": 22,
+    "ftm": 12,
+    "fta": 22,
+    "oreb": 17,
+    "dreb": 26,
+    "reb": 43,
+    "ast": 13,
+    "tov": 14,
+    "stl": 12,
+    "blk": 1,
+    "pf": 11,
+    "fouls_drawn": 19,
+    "plus_minus": -11,
+    "pts": 65
+   },
+   "NU": {
+    "seconds": 12000,
+    "fgm": 32,
+    "fga": 68,
+    "fg2m": 23,
+    "fg2a": 40,
+    "fg3m": 9,
+    "fg3a": 28,
+    "ftm": 3,
+    "fta": 5,
+    "oreb": 11,
+    "dreb": 33,
+    "reb": 44,
+    "ast": 23,
+    "tov": 19,
+    "stl": 9,
+    "blk": 6,
+    "pf": 19,
+    "fouls_drawn": 11,
+    "plus_minus": 11,
+    "pts": 76
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "UST": {
+    "second_chance_points": 10,
+    "points_off_turnovers": 22,
+    "fast_break_points": 21,
+    "starter_points": 42,
+    "bench_points": 23,
+    "perimeter_points": 15,
+    "points_in_paint": 38,
+    "offensive_rebounds": 17,
+    "turnovers": 14,
+    "contested_fg": "19/65",
+    "biggest_lead": 3,
+    "uncontested_fg": "7/8"
+   },
+   "NU": {
+    "second_chance_points": 3,
+    "points_off_turnovers": 12,
+    "fast_break_points": 15,
+    "starter_points": 31,
+    "bench_points": 45,
+    "perimeter_points": 39,
+    "points_in_paint": 34,
+    "offensive_rebounds": 11,
+    "turnovers": 19,
+    "contested_fg": "28/63",
+    "biggest_lead": 18,
+    "uncontested_fg": "4/5"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "47": {
+  "quarters": {
+   "ADMU": [
+    18,
+    20,
+    4,
+    20
+   ],
+   "ADU": [
+    13,
+    16,
+    20,
+    9
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "ADMU": {
+    "seconds": 12000,
+    "fgm": 19,
+    "fga": 52,
+    "fg2m": 11,
+    "fg2a": 26,
+    "fg3m": 8,
+    "fg3a": 26,
+    "ftm": 16,
+    "fta": 31,
+    "oreb": 14,
+    "dreb": 30,
+    "reb": 44,
+    "ast": 11,
+    "tov": 21,
+    "stl": 10,
+    "blk": 4,
+    "pf": 13,
+    "fouls_drawn": 25,
+    "plus_minus": 4,
+    "pts": 62
+   },
+   "ADU": {
+    "seconds": 12000,
+    "fgm": 20,
+    "fga": 62,
+    "fg2m": 10,
+    "fg2a": 37,
+    "fg3m": 10,
+    "fg3a": 25,
+    "ftm": 8,
+    "fta": 10,
+    "oreb": 13,
+    "dreb": 25,
+    "reb": 38,
+    "ast": 14,
+    "tov": 19,
+    "stl": 13,
+    "blk": 3,
+    "pf": 25,
+    "fouls_drawn": 13,
+    "plus_minus": -4,
+    "pts": 58
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "ADMU": {
+    "second_chance_points": 7,
+    "points_off_turnovers": 11,
+    "fast_break_points": 12,
+    "starter_points": 43,
+    "bench_points": 19,
+    "perimeter_points": 32,
+    "points_in_paint": 14,
+    "offensive_rebounds": 14,
+    "turnovers": 21,
+    "contested_fg": "12/40",
+    "biggest_lead": 11,
+    "uncontested_fg": "7/12"
+   },
+   "ADU": {
+    "second_chance_points": 8,
+    "points_off_turnovers": 14,
+    "fast_break_points": 2,
+    "starter_points": 21,
+    "bench_points": 37,
+    "perimeter_points": 38,
+    "points_in_paint": 12,
+    "offensive_rebounds": 13,
+    "turnovers": 19,
+    "contested_fg": "14/54",
+    "biggest_lead": 7,
+    "uncontested_fg": "6/8"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "48": {
+  "quarters": {
+   "UE": [
+    15,
+    23,
+    25,
+    13
+   ],
+   "DLSU": [
+    15,
+    34,
+    15,
+    22
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "UE": {
+    "seconds": 12000,
+    "fgm": 29,
+    "fga": 68,
+    "fg2m": 18,
+    "fg2a": 41,
+    "fg3m": 11,
+    "fg3a": 27,
+    "ftm": 7,
+    "fta": 10,
+    "oreb": 7,
+    "dreb": 29,
+    "reb": 36,
+    "ast": 23,
+    "tov": 17,
+    "stl": 9,
+    "blk": 1,
+    "pf": 20,
+    "fouls_drawn": 18,
+    "plus_minus": -10,
+    "pts": 76
+   },
+   "DLSU": {
+    "seconds": 12000,
+    "fgm": 30,
+    "fga": 69,
+    "fg2m": 16,
+    "fg2a": 36,
+    "fg3m": 14,
+    "fg3a": 33,
+    "ftm": 12,
+    "fta": 15,
+    "oreb": 10,
+    "dreb": 33,
+    "reb": 43,
+    "ast": 31,
+    "tov": 16,
+    "stl": 11,
+    "blk": 4,
+    "pf": 18,
+    "fouls_drawn": 20,
+    "plus_minus": 10,
+    "pts": 86
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "UE": {
+    "second_chance_points": 8,
+    "points_off_turnovers": 16,
+    "fast_break_points": 13,
+    "starter_points": 68,
+    "bench_points": 8,
+    "perimeter_points": 33,
+    "points_in_paint": 36,
+    "offensive_rebounds": 7,
+    "turnovers": 17,
+    "contested_fg": "25/59",
+    "biggest_lead": 10,
+    "uncontested_fg": "4/9"
+   },
+   "DLSU": {
+    "second_chance_points": 0,
+    "points_off_turnovers": 17,
+    "fast_break_points": 18,
+    "starter_points": 66,
+    "bench_points": 20,
+    "perimeter_points": 44,
+    "points_in_paint": 30,
+    "offensive_rebounds": 10,
+    "turnovers": 16,
+    "contested_fg": "21/59",
+    "biggest_lead": 14,
+    "uncontested_fg": "9/10"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "49": {
+  "quarters": {
+   "FEU": [
+    18,
+    22,
+    21,
+    9
+   ],
+   "DLSU": [
+    21,
+    20,
+    21,
+    18
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "FEU": {
+    "seconds": 12000,
+    "fgm": 29,
+    "fga": 77,
+    "fg2m": 22,
+    "fg2a": 54,
+    "fg3m": 7,
+    "fg3a": 23,
+    "ftm": 5,
+    "fta": 9,
+    "oreb": 18,
+    "dreb": 30,
+    "reb": 48,
+    "ast": 15,
+    "tov": 16,
+    "stl": 4,
+    "blk": 2,
+    "pf": 16,
+    "fouls_drawn": 15,
+    "plus_minus": -10,
+    "pts": 70
+   },
+   "DLSU": {
+    "seconds": 12000,
+    "fgm": 28,
+    "fga": 71,
+    "fg2m": 18,
+    "fg2a": 43,
+    "fg3m": 10,
+    "fg3a": 28,
+    "ftm": 14,
+    "fta": 17,
+    "oreb": 12,
+    "dreb": 29,
+    "reb": 41,
+    "ast": 26,
+    "tov": 11,
+    "stl": 12,
+    "blk": 2,
+    "pf": 15,
+    "fouls_drawn": 16,
+    "plus_minus": 10,
+    "pts": 80
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "FEU": {
+    "second_chance_points": 13,
+    "points_off_turnovers": 7,
+    "fast_break_points": 4,
+    "starter_points": 36,
+    "bench_points": 34,
+    "perimeter_points": 27,
+    "points_in_paint": 38,
+    "offensive_rebounds": 18,
+    "turnovers": 16,
+    "contested_fg": "23/70",
+    "biggest_lead": 5,
+    "uncontested_fg": "6/7"
+   },
+   "DLSU": {
+    "second_chance_points": 12,
+    "points_off_turnovers": 19,
+    "fast_break_points": 12,
+    "starter_points": 36,
+    "bench_points": 44,
+    "perimeter_points": 32,
+    "points_in_paint": 34,
+    "offensive_rebounds": 12,
+    "turnovers": 11,
+    "contested_fg": "20/62",
+    "biggest_lead": 14,
+    "uncontested_fg": "8/9"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "50": {
+  "quarters": {
+   "NU": [
+    17,
+    16,
+    9,
+    20
+   ],
+   "ADU": [
+    25,
+    15,
+    10,
+    18
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "NU": {
+    "seconds": 12000,
+    "fgm": 18,
+    "fga": 52,
+    "fg2m": 11,
+    "fg2a": 37,
+    "fg3m": 7,
+    "fg3a": 15,
+    "ftm": 19,
+    "fta": 28,
+    "oreb": 7,
+    "dreb": 27,
+    "reb": 34,
+    "ast": 13,
+    "tov": 17,
+    "stl": 8,
+    "blk": 3,
+    "pf": 18,
+    "fouls_drawn": 22,
+    "plus_minus": -6,
+    "pts": 62
+   },
+   "ADU": {
+    "seconds": 12000,
+    "fgm": 26,
+    "fga": 64,
+    "fg2m": 20,
+    "fg2a": 35,
+    "fg3m": 6,
+    "fg3a": 29,
+    "ftm": 10,
+    "fta": 17,
+    "oreb": 11,
+    "dreb": 31,
+    "reb": 42,
+    "ast": 18,
+    "tov": 14,
+    "stl": 10,
+    "blk": 4,
+    "pf": 22,
+    "fouls_drawn": 18,
+    "plus_minus": 6,
+    "pts": 68
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "NU": {
+    "second_chance_points": 3,
+    "points_off_turnovers": 13,
+    "fast_break_points": 9,
+    "starter_points": 50,
+    "bench_points": 12,
+    "perimeter_points": 23,
+    "points_in_paint": 20,
+    "offensive_rebounds": 7,
+    "turnovers": 17,
+    "contested_fg": "14/48",
+    "biggest_lead": 4,
+    "uncontested_fg": "4/4"
+   },
+   "ADU": {
+    "second_chance_points": 14,
+    "points_off_turnovers": 13,
+    "fast_break_points": 7,
+    "starter_points": 18,
+    "bench_points": 50,
+    "perimeter_points": 26,
+    "points_in_paint": 32,
+    "offensive_rebounds": 11,
+    "turnovers": 14,
+    "contested_fg": "21/58",
+    "biggest_lead": 12,
+    "uncontested_fg": "5/6"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "51": {
+  "quarters": {
+   "UE": [
+    21,
+    13,
+    14,
+    26
+   ],
+   "ADMU": [
+    18,
+    24,
+    20,
+    18
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "UE": {
+    "seconds": 12000,
+    "fgm": 24,
+    "fga": 62,
+    "fg2m": 14,
+    "fg2a": 32,
+    "fg3m": 10,
+    "fg3a": 30,
+    "ftm": 16,
+    "fta": 20,
+    "oreb": 12,
+    "dreb": 18,
+    "reb": 30,
+    "ast": 17,
+    "tov": 15,
+    "stl": 14,
+    "blk": 1,
+    "pf": 25,
+    "fouls_drawn": 18,
+    "plus_minus": -6,
+    "pts": 74
+   },
+   "ADMU": {
+    "seconds": 12000,
+    "fgm": 24,
+    "fga": 55,
+    "fg2m": 13,
+    "fg2a": 27,
+    "fg3m": 11,
+    "fg3a": 28,
+    "ftm": 21,
+    "fta": 30,
+    "oreb": 15,
+    "dreb": 27,
+    "reb": 42,
+    "ast": 18,
+    "tov": 18,
+    "stl": 6,
+    "blk": 6,
+    "pf": 18,
+    "fouls_drawn": 25,
+    "plus_minus": 6,
+    "pts": 80
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "UE": {
+    "second_chance_points": 10,
+    "points_off_turnovers": 26,
+    "fast_break_points": 23,
+    "starter_points": 40,
+    "bench_points": 34,
+    "perimeter_points": 36,
+    "points_in_paint": 22,
+    "offensive_rebounds": 12,
+    "turnovers": 15,
+    "contested_fg": "16/49",
+    "biggest_lead": 7,
+    "uncontested_fg": "8/13"
+   },
+   "ADMU": {
+    "second_chance_points": 11,
+    "points_off_turnovers": 22,
+    "fast_break_points": 11,
+    "starter_points": 57,
+    "bench_points": 23,
+    "perimeter_points": 37,
+    "points_in_paint": 22,
+    "offensive_rebounds": 15,
+    "turnovers": 18,
+    "contested_fg": "16/42",
+    "biggest_lead": 17,
+    "uncontested_fg": "8/13"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "52": {
+  "quarters": {
+   "UST": [
+    18,
+    14,
+    15,
+    14
+   ],
+   "UP": [
+    24,
+    20,
+    25,
+    17
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "UST": {
+    "seconds": 12000,
+    "fgm": 18,
+    "fga": 60,
+    "fg2m": 15,
+    "fg2a": 43,
+    "fg3m": 3,
+    "fg3a": 17,
+    "ftm": 22,
+    "fta": 38,
+    "oreb": 12,
+    "dreb": 26,
+    "reb": 38,
+    "ast": 14,
+    "tov": 15,
+    "stl": 8,
+    "blk": 4,
+    "pf": 18,
+    "fouls_drawn": 30,
+    "plus_minus": -25,
+    "pts": 61
+   },
+   "UP": {
+    "seconds": 12000,
+    "fgm": 34,
+    "fga": 77,
+    "fg2m": 23,
+    "fg2a": 46,
+    "fg3m": 11,
+    "fg3a": 31,
+    "ftm": 7,
+    "fta": 11,
+    "oreb": 17,
+    "dreb": 37,
+    "reb": 54,
+    "ast": 27,
+    "tov": 16,
+    "stl": 9,
+    "blk": 3,
+    "pf": 30,
+    "fouls_drawn": 18,
+    "plus_minus": 25,
+    "pts": 86
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "UST": {
+    "second_chance_points": 4,
+    "points_off_turnovers": 10,
+    "fast_break_points": 10,
+    "starter_points": 48,
+    "bench_points": 13,
+    "perimeter_points": 13,
+    "points_in_paint": 26,
+    "offensive_rebounds": 12,
+    "turnovers": 15,
+    "contested_fg": "14/53",
+    "biggest_lead": 7,
+    "uncontested_fg": "4/7"
+   },
+   "UP": {
+    "second_chance_points": 11,
+    "points_off_turnovers": 15,
+    "fast_break_points": 26,
+    "starter_points": 13,
+    "bench_points": 73,
+    "perimeter_points": 43,
+    "points_in_paint": 36,
+    "offensive_rebounds": 17,
+    "turnovers": 16,
+    "contested_fg": "21/62",
+    "biggest_lead": 29,
+    "uncontested_fg": "13/15"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "53": {
+  "quarters": {
+   "DLSU": [
+    14,
+    21,
+    16,
+    21
+   ],
+   "ADMU": [
+    17,
+    15,
+    14,
+    23
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "DLSU": {
+    "seconds": 12000,
+    "fgm": 25,
+    "fga": 65,
+    "fg2m": 18,
+    "fg2a": 42,
+    "fg3m": 7,
+    "fg3a": 23,
+    "ftm": 15,
+    "fta": 27,
+    "oreb": 15,
+    "dreb": 31,
+    "reb": 46,
+    "ast": 22,
+    "tov": 17,
+    "stl": 9,
+    "blk": 6,
+    "pf": 22,
+    "fouls_drawn": 22,
+    "plus_minus": 3,
+    "pts": 72
+   },
+   "ADMU": {
+    "seconds": 12000,
+    "fgm": 24,
+    "fga": 70,
+    "fg2m": 18,
+    "fg2a": 43,
+    "fg3m": 6,
+    "fg3a": 27,
+    "ftm": 15,
+    "fta": 19,
+    "oreb": 16,
+    "dreb": 30,
+    "reb": 46,
+    "ast": 16,
+    "tov": 18,
+    "stl": 11,
+    "blk": 4,
+    "pf": 22,
+    "fouls_drawn": 22,
+    "plus_minus": -3,
+    "pts": 69
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "DLSU": {
+    "second_chance_points": 4,
+    "points_off_turnovers": 17,
+    "fast_break_points": 18,
+    "starter_points": 36,
+    "bench_points": 36,
+    "perimeter_points": 23,
+    "points_in_paint": 34,
+    "offensive_rebounds": 15,
+    "turnovers": 17,
+    "contested_fg": "19/57",
+    "biggest_lead": 10,
+    "uncontested_fg": "6/8"
+   },
+   "ADMU": {
+    "second_chance_points": 13,
+    "points_off_turnovers": 17,
+    "fast_break_points": 7,
+    "starter_points": 49,
+    "bench_points": 20,
+    "perimeter_points": 22,
+    "points_in_paint": 32,
+    "offensive_rebounds": 16,
+    "turnovers": 18,
+    "contested_fg": "21/64",
+    "biggest_lead": 5,
+    "uncontested_fg": "3/6"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "54": {
+  "quarters": {
+   "UST": [
+    18,
+    14,
+    15,
+    10
+   ],
+   "FEU": [
+    9,
+    15,
+    13,
+    16
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "UST": {
+    "seconds": 12000,
+    "fgm": 19,
+    "fga": 55,
+    "fg2m": 11,
+    "fg2a": 30,
+    "fg3m": 8,
+    "fg3a": 25,
+    "ftm": 11,
+    "fta": 22,
+    "oreb": 12,
+    "dreb": 38,
+    "reb": 50,
+    "ast": 12,
+    "tov": 21,
+    "stl": 5,
+    "blk": 3,
+    "pf": 21,
+    "fouls_drawn": 20,
+    "plus_minus": 4,
+    "pts": 57
+   },
+   "FEU": {
+    "seconds": 12000,
+    "fgm": 20,
+    "fga": 74,
+    "fg2m": 16,
+    "fg2a": 51,
+    "fg3m": 4,
+    "fg3a": 23,
+    "ftm": 9,
+    "fta": 15,
+    "oreb": 18,
+    "dreb": 31,
+    "reb": 49,
+    "ast": 12,
+    "tov": 13,
+    "stl": 8,
+    "blk": 5,
+    "pf": 20,
+    "fouls_drawn": 21,
+    "plus_minus": -4,
+    "pts": 53
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "UST": {
+    "second_chance_points": 3,
+    "points_off_turnovers": 12,
+    "fast_break_points": 3,
+    "starter_points": 34,
+    "bench_points": 23,
+    "perimeter_points": 28,
+    "points_in_paint": 18,
+    "offensive_rebounds": 12,
+    "turnovers": 21,
+    "contested_fg": "17/53",
+    "biggest_lead": 15,
+    "uncontested_fg": "2/2"
+   },
+   "FEU": {
+    "second_chance_points": 10,
+    "points_off_turnovers": 19,
+    "fast_break_points": 2,
+    "starter_points": 28,
+    "bench_points": 25,
+    "perimeter_points": 16,
+    "points_in_paint": 28,
+    "offensive_rebounds": 18,
+    "turnovers": 13,
+    "contested_fg": "18/71",
+    "biggest_lead": 0,
+    "uncontested_fg": "2/3"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "55": {
+  "quarters": {
+   "UE": [
+    16,
+    13,
+    18,
+    14
+   ],
+   "ADU": [
+    16,
+    21,
+    8,
+    18
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "UE": {
+    "seconds": 12000,
+    "fgm": 24,
+    "fga": 65,
+    "fg2m": 15,
+    "fg2a": 30,
+    "fg3m": 9,
+    "fg3a": 35,
+    "ftm": 4,
+    "fta": 13,
+    "oreb": 6,
+    "dreb": 30,
+    "reb": 36,
+    "ast": 15,
+    "tov": 10,
+    "stl": 7,
+    "blk": 8,
+    "pf": 19,
+    "fouls_drawn": 16,
+    "plus_minus": -2,
+    "pts": 61
+   },
+   "ADU": {
+    "seconds": 12000,
+    "fgm": 22,
+    "fga": 67,
+    "fg2m": 13,
+    "fg2a": 32,
+    "fg3m": 9,
+    "fg3a": 35,
+    "ftm": 10,
+    "fta": 23,
+    "oreb": 16,
+    "dreb": 38,
+    "reb": 54,
+    "ast": 13,
+    "tov": 16,
+    "stl": 6,
+    "blk": 2,
+    "pf": 16,
+    "fouls_drawn": 19,
+    "plus_minus": 2,
+    "pts": 63
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "UE": {
+    "second_chance_points": 2,
+    "points_off_turnovers": 7,
+    "fast_break_points": 9,
+    "starter_points": 47,
+    "bench_points": 14,
+    "perimeter_points": 35,
+    "points_in_paint": 22,
+    "offensive_rebounds": 6,
+    "turnovers": 10,
+    "contested_fg": "19/60",
+    "biggest_lead": 4,
+    "uncontested_fg": "5/5"
+   },
+   "ADU": {
+    "second_chance_points": 18,
+    "points_off_turnovers": 13,
+    "fast_break_points": 9,
+    "starter_points": 43,
+    "bench_points": 20,
+    "perimeter_points": 27,
+    "points_in_paint": 26,
+    "offensive_rebounds": 16,
+    "turnovers": 16,
+    "contested_fg": "18/57",
+    "biggest_lead": 10,
+    "uncontested_fg": "4/10"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "56": {
+  "quarters": {
+   "UP": [
+    23,
+    19,
+    16,
+    21
+   ],
+   "NU": [
+    13,
+    17,
+    15,
+    12
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "UP": {
+    "seconds": 12000,
+    "fgm": 31,
+    "fga": 64,
+    "fg2m": 26,
+    "fg2a": 43,
+    "fg3m": 5,
+    "fg3a": 21,
+    "ftm": 12,
+    "fta": 18,
+    "oreb": 9,
+    "dreb": 32,
+    "reb": 41,
+    "ast": 22,
+    "tov": 15,
+    "stl": 15,
+    "blk": 5,
+    "pf": 22,
+    "fouls_drawn": 19,
+    "plus_minus": 22,
+    "pts": 79
+   },
+   "NU": {
+    "seconds": 12000,
+    "fgm": 17,
+    "fga": 61,
+    "fg2m": 12,
+    "fg2a": 42,
+    "fg3m": 5,
+    "fg3a": 19,
+    "ftm": 18,
+    "fta": 26,
+    "oreb": 16,
+    "dreb": 27,
+    "reb": 43,
+    "ast": 11,
+    "tov": 22,
+    "stl": 7,
+    "blk": 4,
+    "pf": 19,
+    "fouls_drawn": 22,
+    "plus_minus": -22,
+    "pts": 57
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "UP": {
+    "second_chance_points": 13,
+    "points_off_turnovers": 28,
+    "fast_break_points": 22,
+    "starter_points": 33,
+    "bench_points": 46,
+    "perimeter_points": 29,
+    "points_in_paint": 38,
+    "offensive_rebounds": 9,
+    "turnovers": 15,
+    "contested_fg": "22/54",
+    "biggest_lead": 25,
+    "uncontested_fg": "9/10"
+   },
+   "NU": {
+    "second_chance_points": 10,
+    "points_off_turnovers": 13,
+    "fast_break_points": 3,
+    "starter_points": 28,
+    "bench_points": 29,
+    "perimeter_points": 21,
+    "points_in_paint": 18,
+    "offensive_rebounds": 16,
+    "turnovers": 22,
+    "contested_fg": "15/56",
+    "biggest_lead": 0,
+    "uncontested_fg": "2/5"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "57": {
+  "quarters": {
+   "ADMU": [
+    24,
+    16,
+    16,
+    14
+   ],
+   "ADU": [
+    16,
+    10,
+    13,
+    9
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "ADMU": {
+    "seconds": 12000,
+    "fgm": 25,
+    "fga": 65,
+    "fg2m": 14,
+    "fg2a": 28,
+    "fg3m": 11,
+    "fg3a": 37,
+    "ftm": 9,
+    "fta": 14,
+    "oreb": 17,
+    "dreb": 36,
+    "reb": 53,
+    "ast": 23,
+    "tov": 13,
+    "stl": 8,
+    "blk": 3,
+    "pf": 14,
+    "fouls_drawn": 20,
+    "plus_minus": 22,
+    "pts": 70
+   },
+   "ADU": {
+    "seconds": 12000,
+    "fgm": 18,
+    "fga": 63,
+    "fg2m": 11,
+    "fg2a": 35,
+    "fg3m": 7,
+    "fg3a": 28,
+    "ftm": 5,
+    "fta": 7,
+    "oreb": 9,
+    "dreb": 26,
+    "reb": 35,
+    "ast": 12,
+    "tov": 14,
+    "stl": 5,
+    "blk": 5,
+    "pf": 21,
+    "fouls_drawn": 13,
+    "plus_minus": -22,
+    "pts": 48
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "ADMU": {
+    "second_chance_points": 9,
+    "points_off_turnovers": 13,
+    "fast_break_points": 3,
+    "starter_points": 52,
+    "bench_points": 18,
+    "perimeter_points": 41,
+    "points_in_paint": 20,
+    "offensive_rebounds": 17,
+    "turnovers": 13,
+    "contested_fg": "24/63",
+    "biggest_lead": 25,
+    "uncontested_fg": "1/2"
+   },
+   "ADU": {
+    "second_chance_points": 7,
+    "points_off_turnovers": 14,
+    "fast_break_points": 6,
+    "starter_points": 14,
+    "bench_points": 34,
+    "perimeter_points": 25,
+    "points_in_paint": 18,
+    "offensive_rebounds": 9,
+    "turnovers": 14,
+    "contested_fg": "16/60",
+    "biggest_lead": 0,
+    "uncontested_fg": "2/3"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "58": {
+  "quarters": {
+   "UP": [
+    7,
+    15,
+    20,
+    15
+   ],
+   "ADMU": [
+    11,
+    14,
+    12,
+    9
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "UP": {
+    "seconds": 12000,
+    "fgm": 22,
+    "fga": 72,
+    "fg2m": 17,
+    "fg2a": 45,
+    "fg3m": 5,
+    "fg3a": 27,
+    "ftm": 8,
+    "fta": 11,
+    "oreb": 20,
+    "dreb": 40,
+    "reb": 60,
+    "ast": 10,
+    "tov": 16,
+    "stl": 10,
+    "blk": 4,
+    "pf": 21,
+    "fouls_drawn": 16,
+    "plus_minus": 11,
+    "pts": 57
+   },
+   "ADMU": {
+    "seconds": 12000,
+    "fgm": 17,
+    "fga": 64,
+    "fg2m": 14,
+    "fg2a": 44,
+    "fg3m": 3,
+    "fg3a": 20,
+    "ftm": 9,
+    "fta": 17,
+    "oreb": 11,
+    "dreb": 32,
+    "reb": 43,
+    "ast": 7,
+    "tov": 14,
+    "stl": 8,
+    "blk": 3,
+    "pf": 17,
+    "fouls_drawn": 18,
+    "plus_minus": -11,
+    "pts": 46
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "UP": {
+    "second_chance_points": 12,
+    "points_off_turnovers": 16,
+    "fast_break_points": 10,
+    "starter_points": 35,
+    "bench_points": 22,
+    "perimeter_points": 25,
+    "points_in_paint": 24,
+    "offensive_rebounds": 20,
+    "turnovers": 16,
+    "contested_fg": "20/69",
+    "biggest_lead": 11,
+    "uncontested_fg": "2/3"
+   },
+   "ADMU": {
+    "second_chance_points": 7,
+    "points_off_turnovers": 13,
+    "fast_break_points": 4,
+    "starter_points": 27,
+    "bench_points": 19,
+    "perimeter_points": 19,
+    "points_in_paint": 18,
+    "offensive_rebounds": 11,
+    "turnovers": 14,
+    "contested_fg": "16/61",
+    "biggest_lead": 7,
+    "uncontested_fg": "1/3"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "59": {
+  "quarters": {
+   "DLSU": [
+    20,
+    25,
+    25,
+    27
+   ],
+   "NU": [
+    14,
+    22,
+    14,
+    23
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "DLSU": {
+    "seconds": 12000,
+    "fgm": 37,
+    "fga": 72,
+    "fg2m": 26,
+    "fg2a": 44,
+    "fg3m": 11,
+    "fg3a": 28,
+    "ftm": 12,
+    "fta": 17,
+    "oreb": 14,
+    "dreb": 27,
+    "reb": 41,
+    "ast": 22,
+    "tov": 15,
+    "stl": 11,
+    "blk": 2,
+    "pf": 16,
+    "fouls_drawn": 20,
+    "plus_minus": 24,
+    "pts": 97
+   },
+   "NU": {
+    "seconds": 12000,
+    "fgm": 27,
+    "fga": 72,
+    "fg2m": 25,
+    "fg2a": 45,
+    "fg3m": 2,
+    "fg3a": 27,
+    "ftm": 17,
+    "fta": 20,
+    "oreb": 19,
+    "dreb": 23,
+    "reb": 42,
+    "ast": 13,
+    "tov": 17,
+    "stl": 4,
+    "blk": 3,
+    "pf": 20,
+    "fouls_drawn": 16,
+    "plus_minus": -24,
+    "pts": 73
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "DLSU": {
+    "second_chance_points": 20,
+    "points_off_turnovers": 21,
+    "fast_break_points": 15,
+    "starter_points": 56,
+    "bench_points": 41,
+    "perimeter_points": 41,
+    "points_in_paint": 44,
+    "offensive_rebounds": 14,
+    "turnovers": 15,
+    "contested_fg": "34/69",
+    "biggest_lead": 24,
+    "uncontested_fg": "3/3"
+   },
+   "NU": {
+    "second_chance_points": 11,
+    "points_off_turnovers": 19,
+    "fast_break_points": 8,
+    "starter_points": 44,
+    "bench_points": 29,
+    "perimeter_points": 8,
+    "points_in_paint": 48,
+    "offensive_rebounds": 19,
+    "turnovers": 17,
+    "contested_fg": "25/68",
+    "biggest_lead": 3,
+    "uncontested_fg": "2/4"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "60": {
+  "quarters": {
+   "UP": [
+    28,
+    25,
+    24,
+    20
+   ],
+   "DLSU": [
+    24,
+    17,
+    14,
+    12
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "UP": {
+    "seconds": 12000,
+    "fgm": 34,
+    "fga": 83,
+    "fg2m": 25,
+    "fg2a": 50,
+    "fg3m": 9,
+    "fg3a": 33,
+    "ftm": 20,
+    "fta": 26,
+    "oreb": 17,
+    "dreb": 38,
+    "reb": 55,
+    "ast": 15,
+    "tov": 7,
+    "stl": 12,
+    "blk": 2,
+    "pf": 19,
+    "fouls_drawn": 19,
+    "plus_minus": 30,
+    "pts": 97
+   },
+   "DLSU": {
+    "seconds": 12000,
+    "fgm": 27,
+    "fga": 70,
+    "fg2m": 25,
+    "fg2a": 47,
+    "fg3m": 2,
+    "fg3a": 23,
+    "ftm": 11,
+    "fta": 17,
+    "oreb": 10,
+    "dreb": 35,
+    "reb": 45,
+    "ast": 14,
+    "tov": 18,
+    "stl": 4,
+    "blk": 2,
+    "pf": 19,
+    "fouls_drawn": 19,
+    "plus_minus": -30,
+    "pts": 67
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "UP": {
+    "second_chance_points": 15,
+    "points_off_turnovers": 24,
+    "fast_break_points": 22,
+    "starter_points": 56,
+    "bench_points": 41,
+    "perimeter_points": 37,
+    "points_in_paint": 40,
+    "offensive_rebounds": 17,
+    "turnovers": 7,
+    "contested_fg": "24/73",
+    "biggest_lead": 30,
+    "uncontested_fg": "10/10"
+   },
+   "DLSU": {
+    "second_chance_points": 6,
+    "points_off_turnovers": 2,
+    "fast_break_points": 16,
+    "starter_points": 45,
+    "bench_points": 22,
+    "perimeter_points": 16,
+    "points_in_paint": 40,
+    "offensive_rebounds": 10,
+    "turnovers": 18,
+    "contested_fg": "22/64",
+    "biggest_lead": 3,
+    "uncontested_fg": "5/6"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "61": {
+  "quarters": {
+   "UP": [
+    27,
+    11,
+    11,
+    11
+   ],
+   "DLSU": [
+    24,
+    20,
+    21,
+    17
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "UP": {
+    "seconds": 12000,
+    "fgm": 20,
+    "fga": 69,
+    "fg2m": 18,
+    "fg2a": 50,
+    "fg3m": 2,
+    "fg3a": 19,
+    "ftm": 18,
+    "fta": 24,
+    "oreb": 11,
+    "dreb": 35,
+    "reb": 46,
+    "ast": 8,
+    "tov": 13,
+    "stl": 7,
+    "blk": 2,
+    "pf": 18,
+    "fouls_drawn": 19,
+    "plus_minus": -22,
+    "pts": 60
+   },
+   "DLSU": {
+    "seconds": 12000,
+    "fgm": 29,
+    "fga": 82,
+    "fg2m": 17,
+    "fg2a": 44,
+    "fg3m": 12,
+    "fg3a": 38,
+    "ftm": 12,
+    "fta": 16,
+    "oreb": 19,
+    "dreb": 39,
+    "reb": 58,
+    "ast": 21,
+    "tov": 14,
+    "stl": 9,
+    "blk": 7,
+    "pf": 20,
+    "fouls_drawn": 18,
+    "plus_minus": 22,
+    "pts": 82
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "UP": {
+    "second_chance_points": 4,
+    "points_off_turnovers": 12,
+    "fast_break_points": 13,
+    "starter_points": 36,
+    "bench_points": 24,
+    "perimeter_points": 16,
+    "points_in_paint": 26,
+    "offensive_rebounds": 11,
+    "turnovers": 13,
+    "contested_fg": "18/64",
+    "biggest_lead": 10,
+    "uncontested_fg": "2/5"
+   },
+   "DLSU": {
+    "second_chance_points": 16,
+    "points_off_turnovers": 16,
+    "fast_break_points": 0,
+    "starter_points": 35,
+    "bench_points": 47,
+    "perimeter_points": 44,
+    "points_in_paint": 26,
+    "offensive_rebounds": 19,
+    "turnovers": 14,
+    "contested_fg": "21/72",
+    "biggest_lead": 22,
+    "uncontested_fg": "8/10"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ },
+ "62": {
+  "quarters": {
+   "UP": [
+    21,
+    22,
+    15,
+    11
+   ],
+   "DLSU": [
+    22,
+    17,
+    16,
+    18
+   ]
+  },
+  "quarters_source": "Archived UAAP LiveStats",
+  "totals": {
+   "UP": {
+    "seconds": 12000,
+    "fgm": 29,
+    "fga": 67,
+    "fg2m": 28,
+    "fg2a": 50,
+    "fg3m": 1,
+    "fg3a": 17,
+    "ftm": 10,
+    "fta": 17,
+    "oreb": 7,
+    "dreb": 33,
+    "reb": 40,
+    "ast": 17,
+    "tov": 17,
+    "stl": 11,
+    "blk": 4,
+    "pf": 16,
+    "fouls_drawn": 16,
+    "plus_minus": -4,
+    "pts": 69
+   },
+   "DLSU": {
+    "seconds": 12000,
+    "fgm": 24,
+    "fga": 72,
+    "fg2m": 15,
+    "fg2a": 41,
+    "fg3m": 9,
+    "fg3a": 31,
+    "ftm": 16,
+    "fta": 22,
+    "oreb": 17,
+    "dreb": 33,
+    "reb": 50,
+    "ast": 21,
+    "tov": 17,
+    "stl": 11,
+    "blk": 4,
+    "pf": 17,
+    "fouls_drawn": 15,
+    "plus_minus": 4,
+    "pts": 73
+   }
+  },
+  "totals_source": "Archived UAAP LiveStats",
+  "source_discrepancies": [],
+  "analysis": {
+   "UP": {
+    "second_chance_points": 12,
+    "points_off_turnovers": 17,
+    "fast_break_points": 16,
+    "starter_points": 53,
+    "bench_points": 16,
+    "perimeter_points": 9,
+    "points_in_paint": 50,
+    "offensive_rebounds": 7,
+    "turnovers": 17,
+    "contested_fg": "22/57",
+    "biggest_lead": 9,
+    "uncontested_fg": "7/10"
+   },
+   "DLSU": {
+    "second_chance_points": 17,
+    "points_off_turnovers": 15,
+    "fast_break_points": 8,
+    "starter_points": 29,
+    "bench_points": 44,
+    "perimeter_points": 35,
+    "points_in_paint": 22,
+    "offensive_rebounds": 17,
+    "turnovers": 17,
+    "contested_fg": "15/60",
+    "biggest_lead": 4,
+    "uncontested_fg": "9/12"
+   }
+  },
+  "analysis_source": "Archived UAAP LiveStats"
+ }
+}

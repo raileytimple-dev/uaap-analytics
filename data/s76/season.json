@@ -1,0 +1,179 @@
+{
+  "complete": true,
+  "limited": true,
+  "rounds": [
+    14
+  ],
+  "elim_label": "Regular Season",
+  "elimination_order_unknown": true,
+  "source": "Published historical UAAP results",
+  "sources": [
+    "https://en.wikipedia.org/wiki/UAAP_Season_76_basketball_tournaments"
+  ],
+  "awards": {
+    "mvp": {
+      "full_name": "Terrence Romeo",
+      "team": "FEU"
+    },
+    "roy": {
+      "full_name": "Kyles Jefferson Lao",
+      "team": "UP"
+    },
+    "finals_mvp": {
+      "full_name": "Jeron Teng",
+      "team": "DLSU"
+    },
+    "mythical": [
+      {
+        "full_name": "Roi Sumang",
+        "team": "UE"
+      },
+      {
+        "full_name": "Terrence Romeo",
+        "team": "FEU"
+      },
+      {
+        "full_name": "Bobby Ray Parks Jr.",
+        "team": "NU"
+      },
+      {
+        "full_name": "Jason Perkins",
+        "team": "DLSU"
+      },
+      {
+        "full_name": "Karim Abdul",
+        "fsa": true,
+        "team": "UST"
+      }
+    ]
+  },
+  "note": "All elimination and playoff scores are available. Elimination dates, round-by-round order, complete rosters, player box scores and SP breakdowns still need source records.",
+  "playoffs": {
+    "final": "f",
+    "rounds": [
+      {
+        "name": "Seeding playoffs",
+        "note": "Battle for the No. 2 seed",
+        "series": [
+          {
+            "id": "seed2",
+            "teams": [
+              "DLSU",
+              "FEU"
+            ],
+            "seeds": [
+              "2",
+              "3"
+            ],
+            "rule": "single",
+            "game_ids": [
+              57
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Semifinals",
+        "note": "Top two seeds are twice-to-beat",
+        "series": [
+          {
+            "id": "s1",
+            "teams": [
+              "NU",
+              "UST"
+            ],
+            "seeds": [
+              "1",
+              "4"
+            ],
+            "rule": "ttb",
+            "game_ids": [
+              58,
+              60
+            ]
+          },
+          {
+            "id": "s2",
+            "teams": [
+              "DLSU",
+              "FEU"
+            ],
+            "seeds": [
+              "2",
+              "3"
+            ],
+            "rule": "ttb",
+            "game_ids": [
+              59
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Finals",
+        "note": "Best-of-three",
+        "series": [
+          {
+            "id": "f",
+            "teams": [
+              "W:s1",
+              "W:s2"
+            ],
+            "rule": "bo3"
+          }
+        ]
+      }
+    ]
+  },
+  "official_elimination_order": [
+    {
+      "rank": 1,
+      "team": "NU",
+      "w": 10,
+      "l": 4
+    },
+    {
+      "rank": 2,
+      "team": "DLSU",
+      "w": 10,
+      "l": 4
+    },
+    {
+      "rank": 3,
+      "team": "FEU",
+      "w": 10,
+      "l": 4
+    },
+    {
+      "rank": 4,
+      "team": "UST",
+      "w": 8,
+      "l": 6
+    },
+    {
+      "rank": 5,
+      "team": "ADMU",
+      "w": 7,
+      "l": 7
+    },
+    {
+      "rank": 6,
+      "team": "UE",
+      "w": 7,
+      "l": 7
+    },
+    {
+      "rank": 7,
+      "team": "ADU",
+      "w": 4,
+      "l": 10
+    },
+    {
+      "rank": 8,
+      "team": "UP",
+      "w": 0,
+      "l": 14
+    }
+  ],
+  "official_elimination_order_source": "https://en.wikipedia.org/wiki/UAAP_Season_76_basketball_tournaments"
+}

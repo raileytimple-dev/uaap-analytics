@@ -59,3 +59,6 @@ season,game_id,date,time,venue,team_a,score_a,team_b,score_b,winner
 89,60,12/02/26,02:30 PM,Philsports Arena,FEU,82,NU,78,FEU
 89,61,12/06/26,02:30 PM,Smart Araneta Coliseum,UP,71,DLSU,69,UP
 89,62,12/06/26,06:00 PM,Smart Araneta Coliseum,NU,74,FEU,77,FEU
+89,63,12/13/26,06:00 PM,MOA Arena,FEU,85,UP,89,UP
+89,64,12/16/26,06:00 PM,Smart Araneta Coliseum,UP,76,FEU,79,FEU
+89,65,12/19/26,04:00 PM,Smart Araneta Coliseum,FEU,74,UP,77,UP

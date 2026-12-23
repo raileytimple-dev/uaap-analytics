@@ -7,7 +7,7 @@ from openpyxl import load_workbook
 
 root = Path(__file__).parent
 project = root.parent.parent
-path = project / "outputs/uaap-player-verification/UAAP-player-verification-84-89.xlsx"
+path = project / "reports/uaap-player-verification/UAAP-player-verification-84-89.xlsx"
 book = load_workbook(path, data_only=True)
 sheet = book["Player Seasons"]
 data = list(sheet.values)

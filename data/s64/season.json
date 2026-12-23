@@ -1,0 +1,765 @@
+{
+  "complete": true,
+  "limited": true,
+  "published_standings": [
+    {
+      "rank": 1,
+      "team": "DLSU",
+      "w": 12,
+      "l": 2,
+      "gp": 14,
+      "pct": 0.857,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "—",
+      "qualification": "Twice-to-beat in the semifinals"
+    },
+    {
+      "rank": 2,
+      "team": "ADMU",
+      "w": 10,
+      "l": 4,
+      "gp": 14,
+      "pct": 0.714,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "2",
+      "qualification": "Twice-to-beat in the semifinals"
+    },
+    {
+      "rank": 3,
+      "team": "FEU",
+      "w": 8,
+      "l": 6,
+      "gp": 14,
+      "pct": 0.571,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "4",
+      "qualification": "Twice-to-win in the semifinals"
+    },
+    {
+      "rank": 4,
+      "team": "NU",
+      "w": 7,
+      "l": 7,
+      "gp": 14,
+      "pct": 0.5,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "5",
+      "qualification": "Twice-to-win in the semifinals"
+    },
+    {
+      "rank": 5,
+      "team": "UE",
+      "w": 7,
+      "l": 7,
+      "gp": 14,
+      "pct": 0.5,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "5",
+      "qualification": null
+    },
+    {
+      "rank": 6,
+      "team": "UST",
+      "w": 6,
+      "l": 8,
+      "gp": 14,
+      "pct": 0.429,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "6",
+      "qualification": null
+    },
+    {
+      "rank": 7,
+      "team": "UP",
+      "w": 6,
+      "l": 8,
+      "gp": 14,
+      "pct": 0.429,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "6",
+      "qualification": null
+    },
+    {
+      "rank": 8,
+      "team": "ADU",
+      "w": 0,
+      "l": 14,
+      "gp": 14,
+      "pct": 0.0,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "12",
+      "qualification": null
+    }
+  ],
+  "awards": {
+    "mvp": {
+      "full_name": "Rich Alvarez",
+      "team": "ADMU"
+    },
+    "roy": {
+      "full_name": "Mark Cardona",
+      "team": "DLSU"
+    },
+    "mythical": [
+      {
+        "full_name": "Enrico Villanueva",
+        "team": "ADMU"
+      },
+      {
+        "full_name": "Rich Alvarez",
+        "team": "ADMU"
+      },
+      {
+        "full_name": "Leo Avenido",
+        "team": "FEU"
+      },
+      {
+        "full_name": "Renren Ritualo",
+        "team": "DLSU"
+      },
+      {
+        "full_name": "Froilan Baguion",
+        "team": "NU"
+      }
+    ],
+    "finals_mvp": {
+      "full_name": "Renren Ritualo",
+      "team": "DLSU"
+    }
+  },
+  "champion": "DLSU",
+  "runner_up": "ADMU",
+  "series_wins": null,
+  "note": "Published standings, playoff scores and official awards are available. 20 of 56 elimination game scores have been imported; missing dates, player box scores and SP values remain unavailable. Some playoff dates are unavailable in the source.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/UAAP_Season_64",
+    "https://www.philstar.com/palaro/2001/10/05/135767/uaap-mens-basketball-may-game-3-pa",
+    "https://en.wikipedia.org/wiki/UAAP_basketball_championships",
+    "https://goarchers-ifpza.wordpress.com/2009/06/18/green-archers-2001-uaap-season-recap/",
+    "https://en.wikipedia.org/wiki/2001_UST_Growling_Tigers_basketball_team",
+    "https://en.wikipedia.org/wiki/Ateneo%E2%80%93La_Salle_rivalry",
+    "https://en.wikipedia.org/wiki/Battle_of_the_East",
+    "https://en.wikipedia.org/wiki/Battle_of_Katipunan"
+  ],
+  "published_playoff_games": [
+    {
+      "team_a": "NU",
+      "score_a": 108,
+      "team_b": "UE",
+      "score_b": 102,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "ot": true,
+      "game_id": 1,
+      "stage": "playoffs",
+      "winner": "NU"
+    },
+    {
+      "team_a": "DLSU",
+      "team_b": "NU",
+      "score_a": 111,
+      "score_b": 85,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "ot": false,
+      "game_id": 2,
+      "stage": "playoffs",
+      "winner": "DLSU"
+    },
+    {
+      "team_a": "ADMU",
+      "team_b": "FEU",
+      "score_a": 67,
+      "score_b": 63,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "ot": false,
+      "game_id": 3,
+      "stage": "playoffs",
+      "winner": "ADMU"
+    },
+    {
+      "team_a": "DLSU",
+      "team_b": "ADMU",
+      "score_a": 74,
+      "score_b": 68,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "ot": false,
+      "game_id": 4,
+      "stage": "playoffs",
+      "winner": "DLSU"
+    },
+    {
+      "team_a": "DLSU",
+      "team_b": "ADMU",
+      "score_a": 72,
+      "score_b": 76,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "ot": false,
+      "game_id": 5,
+      "stage": "playoffs",
+      "winner": "ADMU"
+    },
+    {
+      "team_a": "DLSU",
+      "team_b": "ADMU",
+      "score_a": 93,
+      "score_b": 88,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "ot": false,
+      "game_id": 6,
+      "stage": "playoffs",
+      "winner": "DLSU"
+    }
+  ],
+  "playoffs": {
+    "final": "f",
+    "rounds": [
+      {
+        "name": "Seeding playoffs",
+        "note": "Single-game seeding tiebreakers",
+        "series": [
+          {
+            "id": "extra1",
+            "teams": [
+              "NU",
+              "UE"
+            ],
+            "seeds": [
+              "4",
+              "5"
+            ],
+            "rule": "single",
+            "game_ids": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Semifinals",
+        "note": "Higher seed is twice-to-beat",
+        "series": [
+          {
+            "id": "s1_1",
+            "teams": [
+              "DLSU",
+              "NU"
+            ],
+            "seeds": [
+              "1",
+              "4"
+            ],
+            "rule": "ttb",
+            "game_ids": [
+              2
+            ]
+          },
+          {
+            "id": "s1_3",
+            "teams": [
+              "ADMU",
+              "FEU"
+            ],
+            "seeds": [
+              "2",
+              "3"
+            ],
+            "rule": "ttb",
+            "game_ids": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Finals",
+        "note": "Best-of-three",
+        "series": [
+          {
+            "id": "f",
+            "teams": [
+              "DLSU",
+              "ADMU"
+            ],
+            "seeds": [
+              "1",
+              "2"
+            ],
+            "rule": "bo3",
+            "game_ids": [
+              4,
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "published_regular_games": [
+    {
+      "team_a": "UST",
+      "team_b": "FEU",
+      "score_a": 59,
+      "score_b": 66,
+      "date": "07/14/01",
+      "time": "",
+      "venue": "Araneta Coliseum Quezon City",
+      "source": "https://en.wikipedia.org/wiki/2001_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1001,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "FEU"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "ADU",
+      "score_a": 66,
+      "score_b": 54,
+      "date": "07/21/01",
+      "time": "",
+      "venue": "Blue Eagle Gym Quezon City",
+      "source": "https://en.wikipedia.org/wiki/2001_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1002,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "DLSU",
+      "score_a": 73,
+      "score_b": 87,
+      "date": "07/26/01",
+      "time": "",
+      "venue": "PhilSports Arena Pasig",
+      "source": "https://en.wikipedia.org/wiki/2001_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1003,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "DLSU"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "UE",
+      "score_a": 57,
+      "score_b": 67,
+      "date": "07/29/01",
+      "time": "",
+      "venue": "Blue Eagle Gym Quezon City",
+      "source": "https://en.wikipedia.org/wiki/2001_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1004,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UE"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "NU",
+      "score_a": 80,
+      "score_b": 83,
+      "date": "08/04/01",
+      "time": "",
+      "venue": "Blue Eagle Gym Quezon City",
+      "source": "https://en.wikipedia.org/wiki/2001_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1005,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "NU"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "UP",
+      "score_a": 71,
+      "score_b": 65,
+      "date": "08/09/01",
+      "time": "",
+      "venue": "Blue Eagle Gym Quezon City",
+      "source": "https://en.wikipedia.org/wiki/2001_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1006,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "ADMU",
+      "score_a": 51,
+      "score_b": 60,
+      "date": "08/11/01",
+      "time": "",
+      "venue": "Araneta Coliseum Quezon City",
+      "source": "https://en.wikipedia.org/wiki/2001_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1007,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "ADMU"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "ADU",
+      "score_a": 69,
+      "score_b": 55,
+      "date": "08/19/01",
+      "time": "",
+      "venue": "Blue Eagle Gym Quezon City",
+      "source": "https://en.wikipedia.org/wiki/2001_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1008,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "ADMU",
+      "score_a": 62,
+      "score_b": 55,
+      "date": "08/25/01",
+      "time": "",
+      "venue": "Blue Eagle Gym Quezon City",
+      "source": "https://en.wikipedia.org/wiki/2001_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1009,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "NU",
+      "score_a": 69,
+      "score_b": 72,
+      "date": "08/30/01",
+      "time": "",
+      "venue": "Blue Eagle Gym Quezon City",
+      "source": "https://en.wikipedia.org/wiki/2001_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1010,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "NU"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "UP",
+      "score_a": 58,
+      "score_b": 56,
+      "date": "09/01/01",
+      "time": "",
+      "venue": "Araneta Coliseum Quezon City",
+      "source": "https://en.wikipedia.org/wiki/2001_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1011,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "DLSU",
+      "score_a": 62,
+      "score_b": 64,
+      "date": "09/06/01",
+      "time": "",
+      "venue": "Blue Eagle Gym Quezon City",
+      "source": "https://en.wikipedia.org/wiki/2001_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1012,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "DLSU"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "FEU",
+      "score_a": 63,
+      "score_b": 67,
+      "date": "09/08/01",
+      "time": "",
+      "venue": "Blue Eagle Gym Quezon City",
+      "source": "https://en.wikipedia.org/wiki/2001_UST_Growling_Tigers_basketball_team",
+      "ot": true,
+      "game_id": 1013,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "FEU"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "UE",
+      "score_a": 76,
+      "score_b": 72,
+      "date": "09/15/01",
+      "time": "",
+      "venue": "Blue Eagle Gym Quezon City",
+      "source": "https://en.wikipedia.org/wiki/2001_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1014,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "ADMU",
+      "team_b": "DLSU",
+      "score_a": 76,
+      "score_b": 91,
+      "date": "07/15/01",
+      "time": "",
+      "venue": "Araneta Coliseum",
+      "source": "https://en.wikipedia.org/wiki/Ateneo%E2%80%93La_Salle_rivalry",
+      "ot": false,
+      "game_id": 1015,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "DLSU"
+    },
+    {
+      "team_a": "ADMU",
+      "team_b": "DLSU",
+      "score_a": 63,
+      "score_b": 76,
+      "date": "09/16/01",
+      "time": "",
+      "venue": "Araneta Coliseum",
+      "source": "https://en.wikipedia.org/wiki/Ateneo%E2%80%93La_Salle_rivalry",
+      "ot": false,
+      "game_id": 1016,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "DLSU"
+    },
+    {
+      "team_a": "FEU",
+      "team_b": "UE",
+      "score_a": 78,
+      "score_b": 67,
+      "date": "08/05/01",
+      "time": "",
+      "venue": "Loyola Center",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_the_East",
+      "ot": false,
+      "game_id": 1017,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "FEU"
+    },
+    {
+      "team_a": "FEU",
+      "team_b": "UE",
+      "score_a": 63,
+      "score_b": 68,
+      "date": "08/26/01",
+      "time": "",
+      "venue": "Loyola Center",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_the_East",
+      "ot": false,
+      "game_id": 1018,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UE"
+    },
+    {
+      "team_a": "ADMU",
+      "team_b": "UP",
+      "score_a": 63,
+      "score_b": 50,
+      "date": "08/04/01",
+      "time": "",
+      "venue": "Loyola Center",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Katipunan",
+      "ot": false,
+      "game_id": 1019,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "ADMU"
+    },
+    {
+      "team_a": "ADMU",
+      "team_b": "UP",
+      "score_a": 84,
+      "score_b": 91,
+      "date": "09/13/01",
+      "time": "",
+      "venue": "Loyola Center",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Katipunan",
+      "ot": false,
+      "game_id": 1020,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UP"
+    }
+  ],
+  "published_head_to_head": {
+    "UST/ADMU": {
+      "w": 1,
+      "l": 1
+    },
+    "ADMU/UST": {
+      "w": 1,
+      "l": 1
+    },
+    "UST/FEU": {
+      "w": 0,
+      "l": 2
+    },
+    "FEU/UST": {
+      "w": 2,
+      "l": 0
+    },
+    "UST/UE": {
+      "w": 1,
+      "l": 1
+    },
+    "UE/UST": {
+      "w": 1,
+      "l": 1
+    },
+    "UST/UP": {
+      "w": 2,
+      "l": 0
+    },
+    "UP/UST": {
+      "w": 0,
+      "l": 2
+    },
+    "UST/DLSU": {
+      "w": 0,
+      "l": 2
+    },
+    "DLSU/UST": {
+      "w": 2,
+      "l": 0
+    },
+    "UST/NU": {
+      "w": 0,
+      "l": 2
+    },
+    "NU/UST": {
+      "w": 2,
+      "l": 0
+    },
+    "UST/ADU": {
+      "w": 2,
+      "l": 0
+    },
+    "ADU/UST": {
+      "w": 0,
+      "l": 2
+    },
+    "ADMU/DLSU": {
+      "w": 0,
+      "l": 2
+    },
+    "DLSU/ADMU": {
+      "w": 2,
+      "l": 0
+    },
+    "FEU/UE": {
+      "w": 1,
+      "l": 1
+    },
+    "UE/FEU": {
+      "w": 1,
+      "l": 1
+    },
+    "ADMU/UP": {
+      "w": 1,
+      "l": 1
+    },
+    "UP/ADMU": {
+      "w": 1,
+      "l": 1
+    },
+    "ADU/DLSU": {
+      "w": 0,
+      "l": 2
+    },
+    "DLSU/ADU": {
+      "w": 2,
+      "l": 0
+    },
+    "ADU/ADMU": {
+      "w": 0,
+      "l": 2
+    },
+    "ADMU/ADU": {
+      "w": 2,
+      "l": 0
+    },
+    "ADU/FEU": {
+      "w": 0,
+      "l": 2
+    },
+    "FEU/ADU": {
+      "w": 2,
+      "l": 0
+    },
+    "ADU/NU": {
+      "w": 0,
+      "l": 2
+    },
+    "NU/ADU": {
+      "w": 2,
+      "l": 0
+    },
+    "ADU/UE": {
+      "w": 0,
+      "l": 2
+    },
+    "UE/ADU": {
+      "w": 2,
+      "l": 0
+    },
+    "ADU/UP": {
+      "w": 0,
+      "l": 2
+    },
+    "UP/ADU": {
+      "w": 2,
+      "l": 0
+    }
+  }
+}

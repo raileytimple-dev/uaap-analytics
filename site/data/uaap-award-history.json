@@ -1,0 +1,1052 @@
+{
+  "league": "UAAP",
+  "division": "Men's",
+  "first_season": 57,
+  "final_four_start": 56,
+  "final_four_source": "https://en.wikipedia.org/wiki/UAAP_Final_Four",
+  "seasons": [
+    {
+      "season": 57,
+      "awards": {
+        "mvp": {
+          "full_name": "Dennis Espino",
+          "team": "UST"
+        },
+        "roy": {
+          "full_name": "Bobby Diloy",
+          "team": "UE"
+        }
+      },
+      "champion": "UST",
+      "runner_up": "DLSU",
+      "sources": [
+        "https://en.wikipedia.org/wiki/UAAP_Season_57",
+        "https://en.wikipedia.org/wiki/UAAP_basketball_championships"
+      ]
+    },
+    {
+      "season": 58,
+      "awards": {
+        "mvp": {
+          "full_name": "Chris Cantonjos",
+          "team": "UST"
+        },
+        "roy": {
+          "full_name": "Gerard Francisco",
+          "team": "UST"
+        }
+      },
+      "champion": "UST",
+      "runner_up": "DLSU",
+      "sources": [
+        "https://en.wikipedia.org/wiki/UAAP_Season_58",
+        "https://en.wikipedia.org/wiki/UAAP_basketball_championships"
+      ]
+    },
+    {
+      "season": 59,
+      "awards": {
+        "mvp": {
+          "full_name": "Mark Telan",
+          "team": "DLSU"
+        },
+        "roy": {
+          "full_name": "Mark Victoria",
+          "team": "FEU"
+        }
+      },
+      "champion": "UST",
+      "runner_up": "DLSU",
+      "sources": [
+        "https://en.wikipedia.org/wiki/UAAP_Season_59",
+        "https://en.wikipedia.org/wiki/UAAP_basketball_championships"
+      ]
+    },
+    {
+      "season": 60,
+      "awards": {
+        "mvp": {
+          "full_name": "Mark Telan",
+          "team": "DLSU"
+        },
+        "roy": {
+          "full_name": "Ren-Ren Ritualo",
+          "team": "DLSU"
+        }
+      },
+      "champion": "FEU",
+      "runner_up": "DLSU",
+      "sources": [
+        "https://en.wikipedia.org/wiki/UAAP_Season_60",
+        "https://en.wikipedia.org/wiki/UAAP_basketball_championships"
+      ]
+    },
+    {
+      "season": 61,
+      "awards": {
+        "mvp": {
+          "full_name": "Don Allado",
+          "team": "DLSU"
+        },
+        "roy": {
+          "full_name": "Enrico Villanueva",
+          "team": "ADMU"
+        },
+        "finals_mvp": {
+          "full_name": "Don Allado",
+          "team": "DLSU"
+        }
+      },
+      "champion": "DLSU",
+      "runner_up": "FEU",
+      "sources": [
+        "https://en.wikipedia.org/wiki/UAAP_Season_61",
+        "https://en.wikipedia.org/wiki/UAAP_basketball_championships",
+        "https://en.wikipedia.org/wiki/Don_Allado"
+      ]
+    },
+    {
+      "season": 62,
+      "awards": {
+        "mvp": {
+          "full_name": "Don Allado",
+          "team": "DLSU"
+        },
+        "roy": {
+          "full_name": "Leo Avenido",
+          "team": "FEU"
+        },
+        "finals_mvp": {
+          "full_name": "Don Allado",
+          "team": "DLSU"
+        }
+      },
+      "champion": "DLSU",
+      "runner_up": "UST",
+      "sources": [
+        "https://en.wikipedia.org/wiki/UAAP_Season_62",
+        "https://en.wikipedia.org/wiki/UAAP_basketball_championships"
+      ]
+    },
+    {
+      "season": 63,
+      "awards": {
+        "mvp": {
+          "full_name": "Rich Alvarez",
+          "team": "ADMU"
+        },
+        "roy": {
+          "full_name": "Mike Cortez",
+          "team": "DLSU"
+        }
+      },
+      "champion": "DLSU",
+      "runner_up": "FEU",
+      "sources": [
+        "https://en.wikipedia.org/wiki/UAAP_Season_63",
+        "https://en.wikipedia.org/wiki/UAAP_basketball_championships"
+      ]
+    },
+    {
+      "season": 64,
+      "awards": {
+        "mvp": {
+          "full_name": "Rich Alvarez",
+          "team": "ADMU"
+        },
+        "roy": {
+          "full_name": "Mark Cardona",
+          "team": "DLSU"
+        },
+        "mythical": [
+          {
+            "full_name": "Enrico Villanueva",
+            "team": "ADMU"
+          },
+          {
+            "full_name": "Rich Alvarez",
+            "team": "ADMU"
+          },
+          {
+            "full_name": "Leo Avenido",
+            "team": "FEU"
+          },
+          {
+            "full_name": "Renren Ritualo",
+            "team": "DLSU"
+          },
+          {
+            "full_name": "Froilan Baguion",
+            "team": "NU"
+          }
+        ],
+        "finals_mvp": {
+          "full_name": "Renren Ritualo",
+          "team": "DLSU"
+        }
+      },
+      "champion": "DLSU",
+      "runner_up": "ADMU",
+      "sources": [
+        "https://www.philstar.com/palaro/2001/10/05/135767/uaap-mens-basketball-may-game-3-pa",
+        "https://en.wikipedia.org/wiki/UAAP_basketball_championships",
+        "https://goarchers-ifpza.wordpress.com/2009/06/18/green-archers-2001-uaap-season-recap/"
+      ]
+    },
+    {
+      "season": 65,
+      "awards": {
+        "mvp": {
+          "full_name": "Enrico Villanueva",
+          "team": "ADMU"
+        },
+        "roy": {
+          "full_name": "Arwind Santos",
+          "team": "FEU"
+        },
+        "finals_mvp": {
+          "full_name": "Larry Fonacier & Wesley Gonzales",
+          "team": "ADMU",
+          "co_winners": [
+            "Larry Fonacier",
+            "Wesley Gonzales"
+          ]
+        },
+        "mythical": [
+          {
+            "full_name": "Mike Cortez",
+            "team": "DLSU"
+          },
+          {
+            "full_name": "James Yap",
+            "team": "UE"
+          },
+          {
+            "full_name": "Enrico Villanueva",
+            "team": "ADMU"
+          },
+          {
+            "full_name": "Rich Alvarez",
+            "team": "ADMU"
+          },
+          {
+            "full_name": "Cyrus Baguio",
+            "team": "UST"
+          }
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/UAAP_Season_65_men%27s_basketball_tournament"
+      ],
+      "champion": "ADMU",
+      "runner_up": "DLSU",
+      "series_wins": {
+        "DLSU": 1,
+        "ADMU": 2
+      }
+    },
+    {
+      "season": 66,
+      "awards": {
+        "mvp": {
+          "full_name": "James Yap",
+          "team": "UE"
+        },
+        "roy": {
+          "full_name": "JV Casio",
+          "team": "DLSU"
+        },
+        "finals_mvp": {
+          "full_name": "Arwind Santos",
+          "team": "FEU"
+        },
+        "mythical": [
+          {
+            "full_name": "James Yap",
+            "team": "UE"
+          },
+          {
+            "full_name": "Paul Artadi",
+            "team": "UE"
+          },
+          {
+            "full_name": "Rey Mendoza",
+            "team": "NU"
+          },
+          {
+            "full_name": "Rich Alvarez",
+            "team": "ADMU"
+          },
+          {
+            "full_name": "Arwind Santos",
+            "team": "FEU"
+          }
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/UAAP_Season_66_men%27s_basketball_tournament"
+      ],
+      "champion": "FEU",
+      "runner_up": "ADMU",
+      "series_wins": {
+        "ADMU": 0,
+        "FEU": 2
+      }
+    },
+    {
+      "season": 67,
+      "awards": {
+        "mvp": {
+          "full_name": "Arwind Santos",
+          "team": "FEU"
+        },
+        "roy": {
+          "full_name": "Marcy Arellano",
+          "team": "UE"
+        },
+        "finals_mvp": {
+          "full_name": "Mark Cardona",
+          "team": "DLSU"
+        },
+        "mythical": [
+          {
+            "full_name": "Arwind Santos",
+            "team": "FEU"
+          },
+          {
+            "full_name": "Mark Cardona",
+            "team": "DLSU"
+          },
+          {
+            "full_name": "LA Tenorio",
+            "team": "ADMU"
+          },
+          {
+            "full_name": "Paolo Bugia",
+            "team": "ADMU"
+          },
+          {
+            "full_name": "Dennis Miranda",
+            "team": "FEU"
+          }
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/UAAP_Season_67_men%27s_basketball_tournament"
+      ],
+      "champion": "FEU",
+      "runner_up": null,
+      "series_wins": null,
+      "note": "La Salle won the played series 2-1; the title was later forfeited and awarded to FEU. Mark Cardona is listed as the Finals MVP originally awarded."
+    },
+    {
+      "season": 68,
+      "awards": {
+        "mvp": {
+          "full_name": "Arwind Santos",
+          "team": "FEU"
+        },
+        "roy": {
+          "full_name": "Jai Reyes",
+          "team": "ADMU"
+        },
+        "finals_mvp": {
+          "full_name": "Arwind Santos",
+          "team": "FEU"
+        },
+        "mythical": [
+          {
+            "full_name": "Arwind Santos",
+            "team": "FEU"
+          },
+          {
+            "full_name": "Mark Isip",
+            "team": "FEU"
+          },
+          {
+            "full_name": "Joseph Yeo",
+            "team": "DLSU"
+          },
+          {
+            "full_name": "LA Tenorio",
+            "team": "ADMU"
+          },
+          {
+            "full_name": "Edwin Asoro",
+            "team": "NU"
+          }
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/UAAP_Season_68_men%27s_basketball_tournament"
+      ],
+      "champion": "FEU",
+      "runner_up": "DLSU",
+      "series_wins": {
+        "FEU": 2,
+        "DLSU": 0
+      }
+    },
+    {
+      "season": 69,
+      "awards": {
+        "mvp": {
+          "full_name": "Ken Bono",
+          "team": "ADU"
+        },
+        "roy": {
+          "full_name": "Woody Co",
+          "team": "UP"
+        },
+        "finals_mvp": {
+          "full_name": "Jojo Duncil",
+          "team": "UST"
+        },
+        "mythical": [
+          {
+            "full_name": "Marvin Cruz",
+            "team": "UP"
+          },
+          {
+            "full_name": "Jeff Chan",
+            "team": "FEU"
+          },
+          {
+            "full_name": "JC Intal",
+            "team": "ADMU"
+          },
+          {
+            "full_name": "Jervy Cruz",
+            "team": "UST"
+          },
+          {
+            "full_name": "Ken Bono",
+            "team": "ADU"
+          }
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/UAAP_Season_69_basketball_tournaments"
+      ],
+      "champion": "UST",
+      "runner_up": "ADMU",
+      "series_wins": {
+        "ADMU": 1,
+        "UST": 2
+      }
+    },
+    {
+      "season": 70,
+      "awards": {
+        "mvp": {
+          "full_name": "Jervy Cruz",
+          "team": "UST"
+        },
+        "roy": {
+          "full_name": "JR Cawaling",
+          "team": "FEU"
+        },
+        "finals_mvp": {
+          "full_name": "JV Casio & Pocholo Villanueva",
+          "team": "DLSU",
+          "co_winners": [
+            "JV Casio",
+            "Pocholo Villanueva"
+          ]
+        },
+        "mythical": [
+          {
+            "full_name": "Chris Tiu",
+            "team": "ADMU"
+          },
+          {
+            "full_name": "JV Casio",
+            "team": "DLSU"
+          },
+          {
+            "full_name": "Mark Borboran",
+            "team": "UE"
+          },
+          {
+            "full_name": "Rico Maierhofer",
+            "team": "DLSU"
+          },
+          {
+            "full_name": "Jervy Cruz",
+            "team": "UST"
+          }
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/UAAP_Season_70_basketball_tournaments"
+      ],
+      "champion": "DLSU",
+      "runner_up": "UE",
+      "series_wins": {
+        "UE": 0,
+        "DLSU": 2
+      }
+    },
+    {
+      "season": 71,
+      "awards": {
+        "mvp": {
+          "full_name": "Rabeh Al-Hussaini",
+          "team": "ADMU"
+        },
+        "roy": {
+          "full_name": "Ryan Buenafe",
+          "team": "ADMU"
+        },
+        "finals_mvp": {
+          "full_name": "Nonoy Baclao",
+          "team": "ADMU"
+        },
+        "mythical": [
+          {
+            "full_name": "Rabeh Al-Hussaini",
+            "team": "ADMU"
+          },
+          {
+            "full_name": "Jervy Cruz",
+            "team": "UST"
+          },
+          {
+            "full_name": "Chris Tiu",
+            "team": "ADMU"
+          },
+          {
+            "full_name": "JV Casio",
+            "team": "DLSU"
+          },
+          {
+            "full_name": "Rico Maierhofer",
+            "team": "DLSU"
+          }
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/UAAP_Season_71_men%27s_basketball_tournament"
+      ],
+      "champion": "ADMU",
+      "runner_up": "DLSU",
+      "series_wins": {
+        "ADMU": 2,
+        "DLSU": 0
+      }
+    },
+    {
+      "season": 72,
+      "awards": {
+        "mvp": {
+          "full_name": "Dylan Ababou",
+          "team": "UST"
+        },
+        "roy": {
+          "full_name": "Jeric Teng",
+          "team": "UST"
+        },
+        "finals_mvp": {
+          "full_name": "Rabeh Al-Hussaini",
+          "team": "ADMU"
+        },
+        "mythical": [
+          {
+            "full_name": "Dylan Ababou",
+            "team": "UST"
+          },
+          {
+            "full_name": "Paul Lee",
+            "team": "UE"
+          },
+          {
+            "full_name": "Rabeh Al-Hussaini",
+            "team": "ADMU"
+          },
+          {
+            "full_name": "Aldrech Ramos",
+            "team": "FEU"
+          },
+          {
+            "full_name": "Elmer Espiritu",
+            "team": "UE"
+          }
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/UAAP_Season_72_men%27s_basketball_tournament"
+      ],
+      "champion": "ADMU",
+      "runner_up": "UE",
+      "series_wins": {
+        "ADMU": 2,
+        "UE": 1
+      }
+    },
+    {
+      "season": 73,
+      "awards": {
+        "mvp": {
+          "full_name": "RR Garcia",
+          "team": "FEU"
+        },
+        "roy": {
+          "full_name": "Terrence Romeo",
+          "team": "FEU"
+        },
+        "finals_mvp": {
+          "full_name": "Ryan Buenafe",
+          "team": "ADMU"
+        },
+        "mythical": [
+          {
+            "full_name": "RR Garcia",
+            "team": "FEU"
+          },
+          {
+            "full_name": "Emmanuel Mbe",
+            "team": "NU"
+          },
+          {
+            "full_name": "Aldrech Ramos",
+            "team": "FEU"
+          },
+          {
+            "full_name": "Paul Lee",
+            "team": "UE"
+          },
+          {
+            "full_name": "Kenneth Acibar",
+            "team": "UE"
+          }
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/UAAP_Season_73_men%27s_basketball_tournament"
+      ],
+      "champion": "ADMU",
+      "runner_up": "FEU",
+      "series_wins": {
+        "FEU": 0,
+        "ADMU": 2
+      }
+    },
+    {
+      "season": 74,
+      "awards": {
+        "mvp": {
+          "full_name": "Bobby Ray Parks Jr.",
+          "team": "NU"
+        },
+        "roy": {
+          "full_name": "Kiefer Ravena",
+          "team": "ADMU"
+        },
+        "finals_mvp": {
+          "full_name": "Nico Salva",
+          "team": "ADMU"
+        },
+        "mythical": [
+          {
+            "full_name": "Kiefer Ravena",
+            "team": "ADMU"
+          },
+          {
+            "full_name": "Greg Slaughter",
+            "team": "ADMU"
+          },
+          {
+            "full_name": "Bobby Ray Parks Jr.",
+            "team": "NU"
+          },
+          {
+            "full_name": "Alex Nuyles",
+            "team": "ADU"
+          },
+          {
+            "full_name": "Aldrech Ramos",
+            "team": "FEU"
+          }
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/UAAP_Season_74_basketball_tournaments"
+      ],
+      "champion": "ADMU",
+      "runner_up": "FEU",
+      "series_wins": {
+        "ADMU": 2,
+        "FEU": 0
+      }
+    },
+    {
+      "season": 75,
+      "awards": {
+        "mvp": {
+          "full_name": "Bobby Ray Parks Jr.",
+          "team": "NU"
+        },
+        "roy": {
+          "full_name": "Jeron Teng",
+          "team": "DLSU"
+        },
+        "finals_mvp": {
+          "full_name": "Nico Salva",
+          "team": "ADMU"
+        },
+        "mythical": [
+          {
+            "full_name": "Greg Slaughter",
+            "team": "ADMU"
+          },
+          {
+            "full_name": "Terrence Romeo",
+            "team": "FEU"
+          },
+          {
+            "full_name": "Bobby Ray Parks Jr.",
+            "team": "NU"
+          },
+          {
+            "full_name": "Jeron Teng",
+            "team": "DLSU"
+          },
+          {
+            "full_name": "Karim Abdul",
+            "team": "UST"
+          }
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/UAAP_Season_75_basketball_tournaments"
+      ],
+      "champion": "ADMU",
+      "runner_up": "UST",
+      "series_wins": {
+        "ADMU": 2,
+        "UST": 0
+      }
+    },
+    {
+      "season": 76,
+      "awards": {
+        "mvp": {
+          "full_name": "Terrence Romeo",
+          "team": "FEU"
+        },
+        "roy": {
+          "full_name": "Kyles Jefferson Lao",
+          "team": "UP"
+        },
+        "finals_mvp": {
+          "full_name": "Jeron Teng",
+          "team": "DLSU"
+        },
+        "mythical": [
+          {
+            "full_name": "Roi Sumang",
+            "team": "UE"
+          },
+          {
+            "full_name": "Terrence Romeo",
+            "team": "FEU"
+          },
+          {
+            "full_name": "Bobby Ray Parks Jr.",
+            "team": "NU"
+          },
+          {
+            "full_name": "Jason Perkins",
+            "team": "DLSU"
+          },
+          {
+            "full_name": "Karim Abdul",
+            "team": "UST"
+          }
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/UAAP_Season_76_basketball_tournaments"
+      ],
+      "champion": "DLSU",
+      "runner_up": "UST",
+      "series_wins": {
+        "DLSU": 2,
+        "UST": 1
+      }
+    },
+    {
+      "season": 77,
+      "awards": {
+        "mvp": {
+          "full_name": "Kiefer Ravena",
+          "team": "ADMU"
+        },
+        "roy": {
+          "full_name": "Arvin Tolentino",
+          "team": "ADMU"
+        },
+        "finals_mvp": {
+          "full_name": "Alfred Aroga",
+          "team": "NU"
+        },
+        "mythical": [
+          {
+            "full_name": "Kiefer Ravena",
+            "team": "ADMU"
+          },
+          {
+            "full_name": "Chris Newsome",
+            "team": "ADMU"
+          },
+          {
+            "full_name": "Jeron Teng",
+            "team": "DLSU"
+          },
+          {
+            "full_name": "Mac Belo",
+            "team": "FEU"
+          },
+          {
+            "full_name": "Karim Abdul",
+            "team": "UST"
+          }
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/UAAP_Season_77_basketball_tournaments"
+      ],
+      "champion": "NU",
+      "runner_up": "FEU",
+      "series_wins": {
+        "FEU": 1,
+        "NU": 2
+      }
+    },
+    {
+      "season": 78,
+      "awards": {
+        "mvp": {
+          "full_name": "Kiefer Ravena",
+          "team": "ADMU"
+        },
+        "roy": {
+          "full_name": "Joshua Andrei Caracut",
+          "team": "DLSU"
+        },
+        "finals_mvp": {
+          "full_name": "Mac Belo",
+          "team": "FEU"
+        },
+        "mythical": [
+          {
+            "full_name": "Kiefer Ravena",
+            "team": "ADMU"
+          },
+          {
+            "full_name": "Jeron Teng",
+            "team": "DLSU"
+          },
+          {
+            "full_name": "Alfred Aroga",
+            "team": "NU"
+          },
+          {
+            "full_name": "Ed Daquioag",
+            "team": "UST"
+          },
+          {
+            "full_name": "Kevin Ferrer",
+            "team": "UST"
+          }
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/UAAP_Season_78_basketball_tournaments"
+      ],
+      "champion": "FEU",
+      "runner_up": "UST",
+      "series_wins": {
+        "UST": 1,
+        "FEU": 2
+      }
+    },
+    {
+      "season": 79,
+      "awards": {
+        "mvp": {
+          "full_name": "Ben Mbala",
+          "team": "DLSU"
+        },
+        "roy": {
+          "full_name": "Aljun Jay Melecio",
+          "team": "DLSU"
+        },
+        "finals_mvp": {
+          "full_name": "Jeron Teng",
+          "team": "DLSU"
+        },
+        "mythical": [
+          {
+            "full_name": "Ben Mbala",
+            "team": "DLSU"
+          },
+          {
+            "full_name": "Jeron Teng",
+            "team": "DLSU"
+          },
+          {
+            "full_name": "Paul Desiderio",
+            "team": "UP"
+          },
+          {
+            "full_name": "Raymar Jose",
+            "team": "FEU"
+          },
+          {
+            "full_name": "Thirdy Ravena",
+            "team": "ADMU"
+          }
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/UAAP_Season_79_basketball_tournaments"
+      ],
+      "champion": "DLSU",
+      "runner_up": "ADMU",
+      "series_wins": {
+        "DLSU": 2,
+        "ADMU": 0
+      }
+    },
+    {
+      "season": 80,
+      "awards": {
+        "mvp": {
+          "full_name": "Benoit Mbala",
+          "team": "DLSU"
+        },
+        "roy": {
+          "full_name": "Juan Gómez de Liaño",
+          "team": "UP"
+        },
+        "finals_mvp": {
+          "full_name": "Thirdy Ravena",
+          "team": "ADMU"
+        },
+        "mythical": [
+          {
+            "full_name": "Benoit Mbala",
+            "team": "DLSU"
+          },
+          {
+            "full_name": "Thirdy Ravena",
+            "team": "ADMU"
+          },
+          {
+            "full_name": "Jjay Alejandro",
+            "team": "NU"
+          },
+          {
+            "full_name": "Alvin Pasaol",
+            "team": "UE"
+          },
+          {
+            "full_name": "Ricci Paolo Rivero",
+            "team": "DLSU"
+          }
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/UAAP_Season_80_basketball_tournaments"
+      ],
+      "champion": "ADMU"
+    },
+    {
+      "season": 81,
+      "awards": {
+        "mvp": {
+          "full_name": "Bright Akhuetie",
+          "team": "UP"
+        },
+        "roy": {
+          "full_name": "Ange Kouame",
+          "team": "ADMU"
+        },
+        "finals_mvp": {
+          "full_name": "Thirdy Ravena",
+          "team": "ADMU"
+        },
+        "mythical": [
+          {
+            "full_name": "Bright Akhuetie",
+            "team": "UP"
+          },
+          {
+            "full_name": "Juan Gómez de Liaño",
+            "team": "UP"
+          },
+          {
+            "full_name": "Alvin Pasaol",
+            "team": "UE"
+          },
+          {
+            "full_name": "Justine Baltazar",
+            "team": "DLSU"
+          },
+          {
+            "full_name": "Jerrick Ahanmisi",
+            "team": "ADU"
+          }
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/UAAP_Season_81_basketball_tournaments"
+      ],
+      "champion": "ADMU"
+    },
+    {
+      "season": 82,
+      "awards": {
+        "mvp": {
+          "full_name": "Soulémane Chabi Yo",
+          "team": "UST"
+        },
+        "roy": {
+          "full_name": "Mark Nonoy",
+          "team": "UST"
+        },
+        "finals_mvp": {
+          "full_name": "Thirdy Ravena",
+          "team": "ADMU"
+        },
+        "mythical": [
+          {
+            "full_name": "Soulémane Chabi Yo",
+            "team": "UST"
+          },
+          {
+            "full_name": "Justine Baltazar",
+            "team": "DLSU"
+          },
+          {
+            "full_name": "Jamie Malonzo",
+            "team": "DLSU"
+          },
+          {
+            "full_name": "Kobe Paras",
+            "team": "UP"
+          },
+          {
+            "full_name": "Rey Suerte",
+            "team": "UE"
+          }
+        ]
+      },
+      "sources": [
+        "https://en.wikipedia.org/wiki/UAAP_Season_82_basketball_tournaments"
+      ],
+      "champion": "ADMU"
+    }
+  ]
+}

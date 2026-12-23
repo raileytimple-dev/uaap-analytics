@@ -1,0 +1,135 @@
+{
+  "account": "https://x.com/ompongski",
+  "competition": "UAAP men's basketball",
+  "requested_seasons": [84, 85, 86, 87, 88, 89],
+  "historical_posts": [
+    {
+      "season": 84,
+      "date": "2022-04-05",
+      "post": "https://x.com/ompongski/status/1511281106770821122",
+      "verified_from": "https://ballers.ph/features/the-feu-tamaraws-success-in-season-84-lies-in-its-talented-backcourt/",
+      "subject": "FEU three-point shooting",
+      "rows": [
+        {"opponent": "NU", "player": "RJ Abarrientos", "made": 8, "attempted": 15},
+        {"opponent": "NU", "player": "Rest of FEU", "made": 0, "attempted": 15},
+        {"opponent": "UE", "player": "RJ Abarrientos", "made": 0, "attempted": 11},
+        {"opponent": "UE", "player": "Rest of FEU", "made": 13, "attempted": 26}
+      ]
+    },
+    {
+      "season": 84,
+      "date": "2022-05-06",
+      "post": "https://x.com/ompongski/status/1522560763554000896",
+      "verified_from": "https://ballers.ph/features/rookie-carl-tamayo-turned-the-uaap-final-four-into-his-coming-out-party/",
+      "subject": "Carl Tamayo's shooting against La Salle in the Final Four",
+      "rows": [
+        {"period": "First seven quarters of the series", "points": 15, "fg_pct": 14.8},
+        {"period": "Final quarter of the series", "points": 12, "fg_pct": 60}
+      ]
+    },
+    {
+      "season": 85,
+      "date": "2022-11-02",
+      "post": "https://x.com/ompongski/status/1587759687851614208",
+      "verified_from": "https://www.philstar.com/sports/2022/11/02/2221058/tams-charge-past-depleted-archers-4th-straight-win-uaap-85",
+      "subject": "Published averages of La Salle players who missed the November 2 FEU game",
+      "rows": [
+        {"player": "Schonny Winston", "ppg": 21.3, "rpg": 6.1, "apg": 3.6, "spg": 3.0},
+        {"player": "Michael Phillips", "ppg": 10.0, "rpg": 10.5, "spg": 1.7, "bpg": 2.2},
+        {"player": "Evan Nelle", "ppg": 10.0, "rpg": 5.6, "apg": 7.8, "spg": 2.4},
+        {"player": "Raven Cortez", "ppg": 4.0, "rpg": 2.2, "bpg": 1.7, "mpg": 10.2}
+      ]
+    },
+    {
+      "season": 86,
+      "date": "2023-11-05",
+      "post": "https://x.com/ompongski/status/1721144105802310001",
+      "verified_from": "https://ballers.ph/features/this-week-in-philippine-basketball-kevin-quiambao-is-putting-the-dlsu-green-archers-and-their-championship-aspirations-on-his-shoulders/",
+      "subject": "Kevin Quiambao's scoring against UP over the final 4:04",
+      "rows": [{"player": "Kevin Quiambao", "points": 11}, {"team": "UP", "points": 5}]
+    },
+    {
+      "season": 87,
+      "date": "2024-10-13",
+      "post": "https://x.com/ompongski/status/1845410379201118345",
+      "verified_from": "https://ballers.ph/features/this-week-in-philippine-basketball-the-nu-bulldogs-are-not-in-a-good-place-at-the-moment/",
+      "subject": "Ateneo's season-high scoring output at the time",
+      "rows": [{"team": "ADMU", "opponent": "NU", "points": 70}]
+    },
+    {
+      "season": 88,
+      "date": "2025-11-22",
+      "post": "https://x.com/ompongski/status/1992195459167961484",
+      "verified_from": "https://ballers.ph/features/vhoris-marasigans-redemption-tour-is-underway/",
+      "subject": "Vhoris Marasigan's scoring and field goals by half",
+      "rows": [
+        {"half": 1, "points": 3, "fgm": 1, "fga": 7},
+        {"half": 2, "points": 14, "fgm": 5, "fga": 6}
+      ]
+    }
+  ],
+  "box_scores": [
+    {
+      "season": 89,
+      "date": "2026-12-02",
+      "venue": "PhilSports Arena",
+      "stage": "Extra Games",
+      "seed_at_stake": 2,
+      "report_game_number": 57,
+      "livestats_game_id": 60,
+      "post": "https://x.com/ompongski/status/2128051978278424596",
+      "image": "media/2128051978278424596.jpg",
+      "teams": {
+        "FEU": {
+          "final_points": 82,
+          "quarters": [17, 26, 22, 17],
+          "final": {"fgm": 30, "fga": 68, "three_made": 7, "three_attempted": 22, "ftm": 15, "fta": 27, "rebounds": 39, "assists": 12, "turnovers": 13, "steals": 10, "blocks": 4, "points_off_turnovers": 17, "paint_points": 36, "perimeter_points": 31, "second_chance_points": 18, "fast_break_points": 4, "bench_points": 25}
+        },
+        "NU": {
+          "final_points": 78,
+          "quarters": [19, 17, 19, 23],
+          "final": {"fgm": 30, "fga": 58, "three_made": 3, "three_attempted": 8, "ftm": 15, "fta": 24, "rebounds": 36, "assists": 14, "turnovers": 17, "steals": 8, "blocks": 1, "points_off_turnovers": 18, "paint_points": 46, "perimeter_points": 17, "second_chance_points": 16, "fast_break_points": 11, "bench_points": 23}
+        }
+      },
+      "selected_player_lines": [
+        {"team": "FEU", "name": "Mo Konateh", "points": 27, "rebounds": 16, "assists": 2, "steals": 1},
+        {"team": "FEU", "name": "Janrey Pasaol", "points": 12, "rebounds": 3, "assists": 3, "steals": 1},
+        {"team": "FEU", "name": "Cabs Cabonilas", "points": 12, "rebounds": 3, "assists": 2},
+        {"team": "NU", "name": "Tebol Garcia", "points": 15, "rebounds": 2, "assists": 4, "steals": 2},
+        {"team": "NU", "name": "Reinhard Jumamoy", "points": 14, "rebounds": 3, "assists": 3}
+      ]
+    },
+    {
+      "season": 89,
+      "date": "2026-12-02",
+      "venue": "PhilSports Arena",
+      "stage": "Extra Games",
+      "seed_at_stake": 4,
+      "report_game_number": 58,
+      "livestats_game_id": 59,
+      "post": "https://x.com/ompongski/status/2128107700827623933",
+      "image": "media/2128107700827623933.jpg",
+      "quarter_post": "https://x.com/ompongski/status/2128108285505290262/photo/1",
+      "quarter_image": "media/2128108285505290262.jpg",
+      "teams": {
+        "DLSU": {
+          "final_points": 94,
+          "quarters": [22, 25, 12, 35],
+          "final": {"fgm": 32, "fga": 75, "three_made": 12, "three_attempted": 34, "ftm": 18, "fta": 21, "rebounds": 33, "assists": 16, "turnovers": 13, "steals": 12, "blocks": 4, "points_off_turnovers": 29, "paint_points": 34, "perimeter_points": 42, "second_chance_points": 7, "fast_break_points": 10, "bench_points": 46},
+          "fourth_quarter": {"fgm": 10, "fga": 18, "three_made": 4, "three_attempted": 8, "ftm": 11, "fta": 11, "rebounds": 8, "assists": 4, "turnovers": 1, "steals": 3, "blocks": 0, "points_off_turnovers": 8, "paint_points": 8, "perimeter_points": 16, "second_chance_points": 2, "fast_break_points": 0, "bench_points": 22}
+        },
+        "UST": {
+          "final_points": 87,
+          "quarters": [21, 15, 27, 24],
+          "final": {"fgm": 30, "fga": 62, "three_made": 5, "three_attempted": 18, "ftm": 22, "fta": 30, "rebounds": 44, "assists": 19, "turnovers": 24, "steals": 9, "blocks": 3, "points_off_turnovers": 16, "paint_points": 46, "perimeter_points": 19, "second_chance_points": 20, "fast_break_points": 5, "bench_points": 36},
+          "fourth_quarter": {"fgm": 10, "fga": 17, "three_made": 1, "three_attempted": 5, "ftm": 3, "fta": 6, "rebounds": 7, "assists": 7, "turnovers": 4, "steals": 1, "blocks": 1, "points_off_turnovers": 0, "paint_points": 16, "perimeter_points": 5, "second_chance_points": 2, "fast_break_points": 0, "bench_points": 5}
+        }
+      },
+      "selected_player_lines": [
+        {"team": "DLSU", "name": "Jacob Cortez", "points": 22, "rebounds": 4, "assists": 4, "steals": 3, "ftm": 12, "fta": 12, "fourth_quarter_points": 13},
+        {"team": "DLSU", "name": "Joaquin Tovera", "points": 21, "rebounds": 5, "assists": 4, "steals": 2, "blocks": 1, "fourth_quarter_points": 4},
+        {"team": "UST", "name": "Collins Akowe", "points": 20, "rebounds": 11, "assists": 2, "steals": 1, "blocks": 2, "fourth_quarter_points": 13}
+      ]
+    }
+  ]
+}

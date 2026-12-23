@@ -1,0 +1,1271 @@
+{
+  "complete": true,
+  "limited": true,
+  "rounds": [
+    7,
+    7
+  ],
+  "elim_label": "Regular Season",
+  "elimination_order_unknown": false,
+  "source": "Published historical UAAP results and user-uploaded official box-score sheets",
+  "sources": [
+    "https://en.wikipedia.org/wiki/UAAP_Season_82_basketball_tournaments"
+  ],
+  "awards": {
+    "mvp": {
+      "full_name": "Soulémane Chabi Yo",
+      "fsa": true,
+      "team": "UST",
+      "id": "UST|S. Chabi Yo"
+    },
+    "roy": {
+      "full_name": "Mark Nonoy",
+      "team": "UST",
+      "id": "UST|M. Nonoy"
+    },
+    "finals_mvp": {
+      "full_name": "Thirdy Ravena",
+      "team": "ADMU",
+      "id": "ADMU|T. Ravena"
+    },
+    "mythical": [
+      {
+        "full_name": "Soulémane Chabi Yo",
+        "fsa": true,
+        "team": "UST",
+        "id": "UST|S. Chabi Yo"
+      },
+      {
+        "full_name": "Justine Baltazar",
+        "team": "DLSU",
+        "id": "DLSU|J. Baltazar"
+      },
+      {
+        "full_name": "Jamie Malonzo",
+        "team": "DLSU",
+        "id": "DLSU|J. Malonzo"
+      },
+      {
+        "full_name": "Kobe Paras",
+        "team": "UP",
+        "id": "UP|K. Paras"
+      },
+      {
+        "full_name": "Rey Suerte",
+        "team": "UE",
+        "id": "UE|R. Suerte"
+      }
+    ]
+  },
+  "note": "Official box scores cover all 56 regular-season games and all 5 playoff games (1519 listed appearances). All final scores and official award winners are retained. The verified schedule provides first- and second-round splits and streaks. Source discrepancies, including incomplete G30/G54 minutes, are preserved and documented. Unlisted/DNP status and complete individual foul records remain unavailable.",
+  "playoff_label": "Stepladder",
+  "playoffs": {
+    "final": "f",
+    "rounds": [
+      {
+        "name": "First round",
+        "note": "Single elimination",
+        "series": [
+          {
+            "id": "s1",
+            "teams": [
+              "UST",
+              "FEU"
+            ],
+            "seeds": [
+              "4",
+              "3"
+            ],
+            "rule": "single"
+          }
+        ]
+      },
+      {
+        "name": "Semifinals",
+        "note": "UP is twice-to-beat",
+        "series": [
+          {
+            "id": "s2",
+            "teams": [
+              "UP",
+              "W:s1"
+            ],
+            "seeds": [
+              "2",
+              "4"
+            ],
+            "rule": "ttb"
+          }
+        ]
+      },
+      {
+        "name": "Finals",
+        "note": "Ateneo advances directly after a 14-0 sweep",
+        "series": [
+          {
+            "id": "f",
+            "teams": [
+              "ADMU",
+              "W:s2"
+            ],
+            "seeds": [
+              "1",
+              "4"
+            ],
+            "rule": "bo3"
+          }
+        ]
+      }
+    ]
+  },
+  "official_elimination_order": [
+    {
+      "rank": 1,
+      "team": "ADMU",
+      "w": 14,
+      "l": 0
+    },
+    {
+      "rank": 2,
+      "team": "UP",
+      "w": 9,
+      "l": 5
+    },
+    {
+      "rank": 3,
+      "team": "FEU",
+      "w": 8,
+      "l": 6
+    },
+    {
+      "rank": 4,
+      "team": "UST",
+      "w": 8,
+      "l": 6
+    },
+    {
+      "rank": 5,
+      "team": "DLSU",
+      "w": 7,
+      "l": 7
+    },
+    {
+      "rank": 6,
+      "team": "ADU",
+      "w": 4,
+      "l": 10
+    },
+    {
+      "rank": 7,
+      "team": "UE",
+      "w": 4,
+      "l": 10
+    },
+    {
+      "rank": 8,
+      "team": "NU",
+      "w": 2,
+      "l": 12
+    }
+  ],
+  "official_elimination_order_source": "https://en.wikipedia.org/wiki/UAAP_Season_82_basketball_tournaments",
+  "box_score_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)",
+  "rating_note": "Season 82 uses single-weight assists and steals. Calculated SP uses the uploaded regular-season box scores; sourced individual penalty fouls are applied where known, but foul coverage is incomplete. Some values differ slightly from the published season figures.",
+  "profile_overrides": {
+    "UST|R. Abando": {
+      "full_name": "Rhenz Abando",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UST|S. Chabi Yo": {
+      "full_name": "Soulémane Chabi Yo",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UST|B. Paraiso": {
+      "full_name": "Brent Paraiso",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UST|S. Concepcion": {
+      "full_name": "Sherwin Concepcion",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UST|C. Cansino": {
+      "full_name": "CJ Cansino",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UST|R. Subido": {
+      "full_name": "Renzo Subido",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UST|D. Cuajao": {
+      "full_name": "Deo Cuajao",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UST|N. Consejo": {
+      "full_name": "Nath Consejo",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UST|D. Ando": {
+      "full_name": "Dave Ando",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UST|M. Nonoy": {
+      "full_name": "Mark Nonoy",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UST|Z. Huang": {
+      "full_name": "Zach Huang",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UST|I. Bataller": {
+      "full_name": "Ira Bataller",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UST|M. Pangilinan": {
+      "full_name": "Migs Pangilinan",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UE|R. Suerte": {
+      "full_name": "Rey Suerte",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UE|A. Diakhite": {
+      "full_name": "Alex Diakhite",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UE|H. Pagsanjan": {
+      "full_name": "Kris Harvey Pagsanjan",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UE|J. Mendoza": {
+      "full_name": "Jed Mendoza",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UE|N. Tolentino": {
+      "full_name": "Neil Tolentino",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UE|N. Abanto": {
+      "full_name": "Nick Abanto",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UE|P. Manalang": {
+      "full_name": "Phillip Manalang",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UE|A. Sawat": {
+      "full_name": "Abdul Sawat",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UE|C. Conner": {
+      "full_name": "Chris Conner",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UE|J. Apacible": {
+      "full_name": "John Apacible",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UE|J. Antiporda": {
+      "full_name": "Jose Antiporda",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UP|Ja. Gomez de Liano": {
+      "full_name": "Javi Gomez de Liano",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UP|J. Manzo": {
+      "full_name": "Jun Manzo",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UP|B. Akhuetie": {
+      "full_name": "Bright Akhuetie",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UP|R. Rivero": {
+      "full_name": "Ricci Rivero",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UP|D. Murrell": {
+      "full_name": "David Murrell",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UP|Ju. Gomez de Liano": {
+      "full_name": "Juan Gomez de Liano",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UP|N. Webb": {
+      "full_name": "Noah Webb",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UP|J. Prado": {
+      "full_name": "Jerson Prado",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UP|J. Spencer": {
+      "full_name": "James Spencer",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UP|J. Tungcab": {
+      "full_name": "Jaydee Tungcab",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UP|J. Mantilla": {
+      "full_name": "Jayvie Mantilla",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "FEU|R. Bienes": {
+      "full_name": "Rey Bienes",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "FEU|L. Gonzales": {
+      "full_name": "LJ Gonzales",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "FEU|P. Tchuente": {
+      "full_name": "Pat Tchuente",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "FEU|W. Comboy": {
+      "full_name": "Wendell Comboy",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "FEU|K. Tuffin": {
+      "full_name": "Ken Tuffin",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "FEU|X. Torres": {
+      "full_name": "Xyrus Torres",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "FEU|H. Cani": {
+      "full_name": "Hubert Cani",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "FEU|B. Ebona": {
+      "full_name": "Barkley Ebona",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "FEU|D. Celzo": {
+      "full_name": "Daniel Celzo",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "FEU|R. Alforque": {
+      "full_name": "Royce Alforque",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADMU|A. Kouame": {
+      "full_name": "Angelo Kouame",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADMU|Ma. Nieto": {
+      "full_name": "Matt Nieto",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADMU|T. Ravena": {
+      "full_name": "Thirdy Ravena",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADMU|W. Navarro": {
+      "full_name": "Will Navarro",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADMU|S. Belangel": {
+      "full_name": "SJ Belangel",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADMU|I. Go": {
+      "full_name": "Isaac Go",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADMU|A. Wong": {
+      "full_name": "Adrian Wong",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADMU|Mi. Nieto": {
+      "full_name": "Mike Nieto",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADMU|G. Mamuyac": {
+      "full_name": "Gian Mamuyac",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADMU|T. Tio": {
+      "full_name": "Tyler Tio",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADMU|M. Daves": {
+      "full_name": "Matthew Daves",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADMU|J. Credo": {
+      "full_name": "Jason Credo",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADMU|B. Andrade": {
+      "full_name": "BJ Andrade",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADU|V. Chauca": {
+      "full_name": "Val Chauca",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADU|L. Douanga": {
+      "full_name": "Lenda Douanga",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADU|J. Ahanmisi": {
+      "full_name": "Jerrick Ahanmisi",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADU|S. Camacho": {
+      "full_name": "Simon Camacho",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADU|A. Manlapaz": {
+      "full_name": "AP Manlapaz",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADU|A. Flowers": {
+      "full_name": "Aaron Flowers",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADU|A. Fermin": {
+      "full_name": "Aaron Fermin",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADU|J. Lastimosa": {
+      "full_name": "Jerom Lastimosa",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADU|V. Magbuhos": {
+      "full_name": "Vince Magbuhos",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADU|K. Bernardo": {
+      "full_name": "Kristian Bernardo",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADU|P. Zaldivar": {
+      "full_name": "Pong Zaldivar",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADU|J. Yerro": {
+      "full_name": "Joshua Yerro",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADU|J. Sabandal": {
+      "full_name": "Joem Sabandal",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADU|E. Mojica": {
+      "full_name": "Egie Mojica",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "NU|D. Ildefonso": {
+      "full_name": "Dave Ildefonso",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "NU|I. Gaye": {
+      "full_name": "Issa Gaye",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "NU|J. Clemente": {
+      "full_name": "JLC Clemente",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "NU|M. Oczon": {
+      "full_name": "Migs Oczon",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "NU|E. Joson": {
+      "full_name": "Enzo Joson",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "NU|S. Ildefonso": {
+      "full_name": "Shaun Ildefonso",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "NU|C. Mosqueda": {
+      "full_name": "Chino Mosqueda",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "NU|R. Minerva": {
+      "full_name": "RJ Minerva",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "NU|M. Mangayao": {
+      "full_name": "Manny Mangayao",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "NU|C. Diputado": {
+      "full_name": "Chami Diputado",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "NU|T. Rangel": {
+      "full_name": "Tzaddy Rangel",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "NU|J. Tibayan": {
+      "full_name": "Jonas Tibayan",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "NU|P. Yu": {
+      "full_name": "Patrick Yu",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "NU|J. Gallego": {
+      "full_name": "JV Gallego",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UP|W. Gozum": {
+      "full_name": "Will Gozum",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UP|F. Jaboneta": {
+      "full_name": "Felix Jaboneta",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UE|J. Cruz": {
+      "full_name": "Jem Cruz",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UE|K. Camacho": {
+      "full_name": "Kobe Camacho",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UE|A. Beltran": {
+      "full_name": "Allan Beltran",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "FEU|A. Stockton": {
+      "full_name": "Alec Stockton",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "FEU|K. Bayquin": {
+      "full_name": "Kimlee Bayquin",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "DLSU|J. Malonzo": {
+      "full_name": "Jamie Malonzo",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "DLSU|A. Caracut": {
+      "full_name": "Andrei Caracut",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "DLSU|J. Baltazar": {
+      "full_name": "Justine Baltazar",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "DLSU|E. Serrano": {
+      "full_name": "Enco Serrano",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "DLSU|A. Melecio": {
+      "full_name": "Aljun Melecio",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "DLSU|K. Lojera": {
+      "full_name": "Kurt Lojera",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "DLSU|J. Manuel": {
+      "full_name": "Joaqui Manuel",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "DLSU|J. Bartlett": {
+      "full_name": "Jordan Bartlett",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "DLSU|B. Bates": {
+      "full_name": "Brandon Bates",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "DLSU|J. Cagulangan": {
+      "full_name": "Joel Cagulangan",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "DLSU|R. Cu": {
+      "full_name": "Ralph Cu",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "DLSU|T. Hill": {
+      "full_name": "Tyrus Hill",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "DLSU|K. Meeker": {
+      "full_name": "Keys Meeker",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "DLSU|J. Pado": {
+      "full_name": "James Pado",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADMU|P. Maagdenberg": {
+      "full_name": "Pat Maagdenberg",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "NU|J. Galinato": {
+      "full_name": "John Galinato",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADU|V. Orquez": {
+      "full_name": "Virlou Orquez",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UE|J. Natividad": {
+      "full_name": "Jan Natividad",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADMU|G. Chiu": {
+      "full_name": "Geo Chiu",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADMU|T. Mallillin": {
+      "full_name": "Troy Mallillin",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "FEU|J. Nunag": {
+      "full_name": "Joseph Nunag",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "FEU|J. Tempra": {
+      "full_name": "James Tempra",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "FEU|J. Dulatre": {
+      "full_name": "JD Dulatre",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "FEU|T. Mantua": {
+      "full_name": "Travis Mantua",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UP|K. Paras": {
+      "full_name": "Kobe Paras",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UP|J. Gob": {
+      "full_name": "John Gob",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UP|P. Longa": {
+      "full_name": "Pio Longa",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "NU|M. Malonzo": {
+      "full_name": "Mike Malonzo",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UST|R. Caunan": {
+      "full_name": "Riq Caunan",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UE|L. Lorenzana": {
+      "full_name": "Leon Lorenzana",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UST|B. Bordeos": {
+      "full_name": "Bert Bordeos",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "DLSU|F. Escandor": {
+      "full_name": "Francis Escandor",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "DLSU|D. Lim": {
+      "full_name": "Don Lim",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "UST|J. Asuncion": {
+      "full_name": "Jun Asuncion",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    },
+    "ADU|J. Capulong": {
+      "full_name": "JL Capulong",
+      "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"
+    }
+  },
+  "player_display_names": {
+    "UST|R. Abando": "Rhenz Abando",
+    "UST|S. Chabi Yo": "Soulémane Chabi Yo",
+    "UST|B. Paraiso": "Brent Paraiso",
+    "UST|S. Concepcion": "Sherwin Concepcion",
+    "UST|C. Cansino": "CJ Cansino",
+    "UST|R. Subido": "Renzo Subido",
+    "UST|D. Cuajao": "Deo Cuajao",
+    "UST|N. Consejo": "Nath Consejo",
+    "UST|D. Ando": "Dave Ando",
+    "UST|M. Nonoy": "Mark Nonoy",
+    "UST|Z. Huang": "Zach Huang",
+    "UST|I. Bataller": "Ira Bataller",
+    "UST|M. Pangilinan": "Migs Pangilinan",
+    "UE|R. Suerte": "Rey Suerte",
+    "UE|A. Diakhite": "Alex Diakhite",
+    "UE|H. Pagsanjan": "Kris Harvey Pagsanjan",
+    "UE|J. Mendoza": "Jed Mendoza",
+    "UE|N. Tolentino": "Neil Tolentino",
+    "UE|N. Abanto": "Nick Abanto",
+    "UE|P. Manalang": "Phillip Manalang",
+    "UE|A. Sawat": "Abdul Sawat",
+    "UE|C. Conner": "Chris Conner",
+    "UE|J. Apacible": "John Apacible",
+    "UE|J. Antiporda": "Jose Antiporda",
+    "UP|Ja. Gomez de Liano": "Javi Gomez de Liano",
+    "UP|J. Manzo": "Jun Manzo",
+    "UP|B. Akhuetie": "Bright Akhuetie",
+    "UP|R. Rivero": "Ricci Rivero",
+    "UP|D. Murrell": "David Murrell",
+    "UP|Ju. Gomez de Liano": "Juan Gomez de Liano",
+    "UP|N. Webb": "Noah Webb",
+    "UP|J. Prado": "Jerson Prado",
+    "UP|J. Spencer": "James Spencer",
+    "UP|J. Tungcab": "Jaydee Tungcab",
+    "UP|J. Mantilla": "Jayvie Mantilla",
+    "FEU|R. Bienes": "Rey Bienes",
+    "FEU|L. Gonzales": "LJ Gonzales",
+    "FEU|P. Tchuente": "Pat Tchuente",
+    "FEU|W. Comboy": "Wendell Comboy",
+    "FEU|K. Tuffin": "Ken Tuffin",
+    "FEU|X. Torres": "Xyrus Torres",
+    "FEU|H. Cani": "Hubert Cani",
+    "FEU|B. Ebona": "Barkley Ebona",
+    "FEU|D. Celzo": "Daniel Celzo",
+    "FEU|R. Alforque": "Royce Alforque",
+    "ADMU|A. Kouame": "Angelo Kouame",
+    "ADMU|Ma. Nieto": "Matt Nieto",
+    "ADMU|T. Ravena": "Thirdy Ravena",
+    "ADMU|W. Navarro": "Will Navarro",
+    "ADMU|S. Belangel": "SJ Belangel",
+    "ADMU|I. Go": "Isaac Go",
+    "ADMU|A. Wong": "Adrian Wong",
+    "ADMU|Mi. Nieto": "Mike Nieto",
+    "ADMU|G. Mamuyac": "Gian Mamuyac",
+    "ADMU|T. Tio": "Tyler Tio",
+    "ADMU|M. Daves": "Matthew Daves",
+    "ADMU|J. Credo": "Jason Credo",
+    "ADMU|B. Andrade": "BJ Andrade",
+    "ADU|V. Chauca": "Val Chauca",
+    "ADU|L. Douanga": "Lenda Douanga",
+    "ADU|J. Ahanmisi": "Jerrick Ahanmisi",
+    "ADU|S. Camacho": "Simon Camacho",
+    "ADU|A. Manlapaz": "AP Manlapaz",
+    "ADU|A. Flowers": "Aaron Flowers",
+    "ADU|A. Fermin": "Aaron Fermin",
+    "ADU|J. Lastimosa": "Jerom Lastimosa",
+    "ADU|V. Magbuhos": "Vince Magbuhos",
+    "ADU|K. Bernardo": "Kristian Bernardo",
+    "ADU|P. Zaldivar": "Pong Zaldivar",
+    "ADU|J. Yerro": "Joshua Yerro",
+    "ADU|J. Sabandal": "Joem Sabandal",
+    "ADU|E. Mojica": "Egie Mojica",
+    "NU|D. Ildefonso": "Dave Ildefonso",
+    "NU|I. Gaye": "Issa Gaye",
+    "NU|J. Clemente": "JLC Clemente",
+    "NU|M. Oczon": "Migs Oczon",
+    "NU|E. Joson": "Enzo Joson",
+    "NU|S. Ildefonso": "Shaun Ildefonso",
+    "NU|C. Mosqueda": "Chino Mosqueda",
+    "NU|R. Minerva": "RJ Minerva",
+    "NU|M. Mangayao": "Manny Mangayao",
+    "NU|C. Diputado": "Chami Diputado",
+    "NU|T. Rangel": "Tzaddy Rangel",
+    "NU|J. Tibayan": "Jonas Tibayan",
+    "NU|P. Yu": "Patrick Yu",
+    "NU|J. Gallego": "JV Gallego",
+    "UP|W. Gozum": "Will Gozum",
+    "UP|F. Jaboneta": "Felix Jaboneta",
+    "UE|J. Cruz": "Jem Cruz",
+    "UE|K. Camacho": "Kobe Camacho",
+    "UE|A. Beltran": "Allan Beltran",
+    "FEU|A. Stockton": "Alec Stockton",
+    "FEU|K. Bayquin": "Kimlee Bayquin",
+    "DLSU|J. Malonzo": "Jamie Malonzo",
+    "DLSU|A. Caracut": "Andrei Caracut",
+    "DLSU|J. Baltazar": "Justine Baltazar",
+    "DLSU|E. Serrano": "Enco Serrano",
+    "DLSU|A. Melecio": "Aljun Melecio",
+    "DLSU|K. Lojera": "Kurt Lojera",
+    "DLSU|J. Manuel": "Joaqui Manuel",
+    "DLSU|J. Bartlett": "Jordan Bartlett",
+    "DLSU|B. Bates": "Brandon Bates",
+    "DLSU|J. Cagulangan": "Joel Cagulangan",
+    "DLSU|R. Cu": "Ralph Cu",
+    "DLSU|T. Hill": "Tyrus Hill",
+    "DLSU|K. Meeker": "Keys Meeker",
+    "DLSU|J. Pado": "James Pado",
+    "ADMU|P. Maagdenberg": "Pat Maagdenberg",
+    "NU|J. Galinato": "John Galinato",
+    "ADU|V. Orquez": "Virlou Orquez",
+    "UE|J. Natividad": "Jan Natividad",
+    "ADMU|G. Chiu": "Geo Chiu",
+    "ADMU|T. Mallillin": "Troy Mallillin",
+    "FEU|J. Nunag": "Joseph Nunag",
+    "FEU|J. Tempra": "James Tempra",
+    "FEU|J. Dulatre": "JD Dulatre",
+    "FEU|T. Mantua": "Travis Mantua",
+    "UP|K. Paras": "Kobe Paras",
+    "UP|J. Gob": "John Gob",
+    "UP|P. Longa": "Pio Longa",
+    "NU|M. Malonzo": "Mike Malonzo",
+    "UST|R. Caunan": "Riq Caunan",
+    "UE|L. Lorenzana": "Leon Lorenzana",
+    "UST|B. Bordeos": "Bert Bordeos",
+    "DLSU|F. Escandor": "Francis Escandor",
+    "DLSU|D. Lim": "Don Lim",
+    "UST|J. Asuncion": "Jun Asuncion",
+    "ADU|J. Capulong": "JL Capulong"
+  },
+  "box_score_notes": {
+    "1": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.philstar.com/sports/2019/09/05/1949237/eagles-maroons-hot-start"
+    },
+    "2": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.philstar.com/sports/2019/09/05/1949237/eagles-maroons-hot-start"
+    },
+    "3": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.philstar.com/sports/2019/09/05/1949237/eagles-maroons-hot-start"
+    },
+    "4": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://tiebreakertimes.com.ph/tbt/lenda-douanga-sinks-miracle-ot-winner-adamson-averts-nu-upset-attempt"
+    },
+    "5": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://tiebreakertimes.com.ph/tbt/nonoy-leads-ust-breakaway-downs-fancied-up-for-2-0-start"
+    },
+    "6": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://tiebreakertimes.com.ph/tbt/comboy-sets-career-high-feu-blasts-ue-bounce-back-win"
+    },
+    "7": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://theguidon.com/2019/09/blue-eagles-use-depth-defense-to-defeat-dlsu/"
+    },
+    "8": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet. Starter markers reproduce the sheet; the printed markers do not identify five starters for each team.",
+      "source": "https://www.gmanetwork.com/news/sports/basketball/707698/ateneo-slips-past-ust-71-70-keeps-unblemished-record/story/"
+    },
+    "9": {
+      "text": "Transcribed from the uploaded official game-statistics sheet.",
+      "source": "https://tiebreakertimes.com.ph/tbt/kurt-lojera-sinks-winner-la-salle-averts-collapse-vs-nu"
+    },
+    "10": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://tiebreakertimes.com.ph/tbt/ahanmisi-shows-way-adamson-overwhelms-d"
+    },
+    "11": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet. Starter markers reproduce the sheet; the printed markers do not identify five starters for each team.",
+      "source": "https://www.philstar.com/sports/2019/09/14/1951762/lucky-rey-hits-game-winning-3-warriors-stun-archers"
+    },
+    "12": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.philstar.com/sports/2019/09/14/1951789/eagles-trounce-tams-stay-unbeaten"
+    },
+    "13": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://varsitarian.net/sports/basketball/20190916/tight-defense-late-triples-push-ust-tigers-past-nu-bulldogs"
+    },
+    "14": {
+      "text": "Transcribed from the uploaded official game-statistics sheet.",
+      "source": "https://upd.edu.ph/up-edges-adu/"
+    },
+    "15": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.philstar.com/sports/2019/09/18/1952912/maroons-escape-anew-frustrate-bulldogs-80-79/amp"
+    },
+    "16": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://tiebreakertimes.com.ph/tbt/chauca-downplays-bane-role-ust-just-relishing-short-time-adamson"
+    },
+    "17": {
+      "text": "Transcribed from the uploaded official game-statistics sheet.",
+      "source": "https://www.philstar.com/sports/2019/09/18/1952951/tams-thwart-archers"
+    },
+    "18": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.philstar.com/sports/2019/09/21/1953756/maroons-win-third-straight-repel-warriors/amp"
+    },
+    "19": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://tiebreakertimes.com.ph/tbt/andrei-caracut-takes-clutch-la-salle/160983"
+    },
+    "20": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://tiebreakertimes.com.ph/tbt/no-heartbreak-time-ateneo-pounds-nu-fifth-win"
+    },
+    "21": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.philstar.com/sports/2019/09/22/1954005/tigers-turn-back-tams"
+    },
+    "22": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.philstar.com/sports/2019/09/25/1954862/bulldogs-maul-cold-shooting-tamaraws-breakthrough-win"
+    },
+    "23": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.philstar.com/sports/2019/09/26/1955107/eagles-claw-warriors-stay-unbeaten"
+    },
+    "24": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.philstar.com/sports/2019/09/26/1955130/uaap-basketball-ateneo-up-nu-find-their-groove"
+    },
+    "25": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.gmanetwork.com/news/sports/basketball/709721/encho-serrano-career-high-brings-la-salle-to-victory-over-ust/story/"
+    },
+    "26": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://sports.inquirer.net/367800/uaap-feu-finally-finds-its-offense-to-turn-back-adamson"
+    },
+    "27": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.philstar.com/sports/2019/09/30/1956199/ateneo-wins-battle-katipunan"
+    },
+    "28": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.philstar.com/sports/2019/09/30/1956199/ateneo-wins-battle-katipunan"
+    },
+    "29": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.pna.gov.ph/articles/1082386"
+    },
+    "30": {
+      "text": "ADMU's printed player minutes and total are 190:10, leaving 9:50 unaccounted for in a regulation game. The missing minutes are not assigned to any player. Pat Maagdenberg's printed row has 0 total rebounds and 1 offensive rebound. Both are retained; defensive rebounds are unavailable for this row. Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.pna.gov.ph/articles/1082386"
+    },
+    "31": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://thelasallian.com/2019/10/06/uaap-green-archers-dominate-bulldogs-85-61-open-second-round-with-statement-victory/"
+    },
+    "32": {
+      "text": "FEU's printed total is 7/11 free throws; the player rows sum to 7/9. Both are preserved without assigning the extra attempts to a player. Some printed team totals differ from the player rows; both are preserved from the sheet. Starter markers reproduce the sheet; the printed markers do not identify five starters for each team.",
+      "source": "https://tiebreakertimes.com.ph/tbt/feu-tamaraws-avert-collapse-survives-up-in-ot-to-create-logjam-at-fourth"
+    },
+    "33": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://tiebreakertimes.com.ph/tbt/nu-bulldogs-still-bane-feu-pick-up-second-win"
+    },
+    "34": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.philstar.com/sports/2019/10/09/1958800/hot-shooting-tigers-wallop-warriors/amp"
+    },
+    "35": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.philstar.com/sports/2019/10/09/1958820/thirdy-ravena-sizzles-29-points-unbeaten-eagles-secure-semis-slot"
+    },
+    "36": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet. Starter markers reproduce the sheet; the printed markers do not identify five starters for each team.",
+      "source": "https://www.philstar.com/sports/2019/10/13/1959653/maroons-back-track"
+    },
+    "37": {
+      "text": "Transcribed from the uploaded official game-statistics sheet.",
+      "source": "https://www.tinigngplaridel.net/up-fighting-maroons-downs-ue-but-hopes-for-more-convincing-win/"
+    },
+    "38": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.pna.gov.ph/articles/1083047"
+    },
+    "39": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.gmanetwork.com/news/sports/basketball/711549/feu-dismantles-ust-to-grab-share-of-third-spot/story/"
+    },
+    "40": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.pna.gov.ph/articles/1083319"
+    },
+    "41": {
+      "text": "FEU's printed free-throw total is 3/0 (10%), which is internally inconsistent. Its individual rows sum to 3/3. Both the printed team line and the player attempts are preserved. Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.philstar.com/sports/2019/10/16/1960694/unbeaten-eagles-book-win-no-11-thwart-tams/amp"
+    },
+    "42": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://varsitarian.net/sports/basketball/20191016/late-triples-save-abando-less-tigers-vs-up-fighting-maroons"
+    },
+    "43": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://varsitarian.net/sports/basketball/20191019/abando-back-as-tigers-crush-hopeless-bulldogs"
+    },
+    "44": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://thelasallian.com/2019/10/19/uaap-tamaraws-execute-wire-to-wire-victory-against-green-archers-81-60/"
+    },
+    "45": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.gmanetwork.com/news/sports/basketball/712375/late-charge-lifts-up-past-adamson-to-solidify-hold-on-second-spot/story/"
+    },
+    "46": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.gmanetwork.com/news/sports/basketball/712375/late-charge-lifts-up-past-adamson-to-solidify-hold-on-second-spot/story/"
+    },
+    "47": {
+      "text": "The October 23 NU-UP sheet is printed as Game 48. It is the first scheduled game after verified G46, so it uses chronological ID 47; the original printed number is retained. Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.dugout.ph/2019/10/up-clinches-final-four-playoffs-escapes.html"
+    },
+    "48": {
+      "text": "The October 23 Adamson-FEU sheet is printed as Game 49. It is the second scheduled game after G46 and uses chronological ID 48; the original printed number is retained. Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.philstar.com/sports/2019/10/23/1962692/tams-oust-falcons-uaap-semis-contention/amp"
+    },
+    "49": {
+      "text": "The October 23 DLSU-UST sheet is printed as Game 50. It is the third scheduled game after G46 and uses chronological ID 49. The distinct October 26 NU-Ateneo sheet is also printed as Game 50 and retains ID 50. Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://thelasallian.com/2019/10/23/uaap-green-archers-grind-out-win-against-growling-tigers-80-79/"
+    },
+    "50": {
+      "text": "Transcribed from the uploaded official game-statistics sheet.",
+      "source": "https://www.philstar.com/sports/2019/10/26/1963534/ateneo-rips-nu-nears-outright-finals-berth"
+    },
+    "51": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://tiebreakertimes.com.ph/tbt/mark-nonoy-puts-show-vs-adamson-ust-ends-elims-eight-wins"
+    },
+    "52": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://tiebreakertimes.com.ph/tbt/feu-whitewashes-ue-punches-ticket-final-four/167630"
+    },
+    "53": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://tiebreakertimes.com.ph/tbt/up-captures-playoff-incentive-boots-out-la-salle"
+    },
+    "54": {
+      "text": "G54 UE's listed player minutes and printed total are 162:32, leaving 37:28 unaccounted for. Listed players and minutes are preserved without inventing missing appearances. G54 NU's listed player minutes and printed total are 193:08, leaving 6:52 unaccounted for. Listed players and minutes are preserved without inventing missing appearances. G54 NU's listed player plus/minus values sum to -6 rather than five times its -2 final margin (-10). The sheet also has incomplete minutes; the source values are retained. Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.espn.ph/basketball/colleges/story/_/id/27962451/ue-ends-season-82-campaign-win-nu"
+    },
+    "55": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://saksingayon.com/suerte-malonzo-wagi-sa-huling-laro/"
+    },
+    "56": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.pna.gov.ph/articles/1084693"
+    },
+    "57": {
+      "text": "G57 FEU's listed player plus/minus values sum to -40 rather than five times its -10 final margin (-50). Printed player values are preserved without adjustment. Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.philstar.com/sports/2019/11/06/1966531/tigers-oust-tams-forge-uaap-semis-clash-vs-maroons"
+    },
+    "58": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://tiebreakertimes.com.ph/tbt/ust-unleashes-mayhem-sends-semis-win-go-home"
+    },
+    "59": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.pna.gov.ph/articles/1085951"
+    },
+    "60": {
+      "text": "G60's printed venue is MOA. Contemporaneous Finals Game 1 reports place the game at Smart Araneta Coliseum, which is used for the game record; the printed venue is retained. Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.gmanetwork.com/news/sports/basketball/715670/thirdy-ravena-makes-32-ateneo-draws-first-blood-vs-ust-in-finals-match/story/"
+    },
+    "61": {
+      "text": "Some printed team totals differ from the player rows; both are preserved from the sheet.",
+      "source": "https://www.gmanetwork.com/news/sports/basketball/716155/ateneo-rips-ust-completes-perfect-season-for-uaap-3-peat/story/"
+    }
+  },
+  "documented_penalty_fouls": [
+    {
+      "game_id": 21,
+      "id": "FEU|B. Ebona",
+      "count": 1,
+      "type": "unsportsmanlike",
+      "source": "https://www.philstar.com/sports/2019/09/22/1954005/tigers-turn-back-tams",
+      "reason": "Report identifies Ebona's late unsportsmanlike foul against Renzo Subido."
+    },
+    {
+      "game_id": 44,
+      "id": "DLSU|A. Melecio",
+      "count": 1,
+      "type": "technical",
+      "source": "https://thelasallian.com/2019/10/19/uaap-tamaraws-execute-wire-to-wire-victory-against-green-archers-81-60/",
+      "reason": "Report identifies a technical free throw after Melecio faked a foul on a three-point attempt."
+    },
+    {
+      "game_id": 45,
+      "id": "UE|N. Abanto",
+      "count": 2,
+      "type": "unsportsmanlike",
+      "source": "https://www.philstar.com/sports/2019/10/22/1962387/ues-abanto-suspended-1-game-unsportsmanlike-foul-ateneos-navarro/amp/",
+      "reason": "Commissioner's review upgraded the first-quarter non-call to an unsportsmanlike foul, in addition to an unsportsmanlike foul assessed at 2:03 in the same game. Printed personal fouls remain unchanged."
+    }
+  ],
+  "rookie_candidates": {
+    "UST|M. Nonoy": {
+      "confirmed": true,
+      "basis": "high_school",
+      "reason": "Official Season 82 Rookie of the Year, straight from UST high school",
+      "source": "https://tribune.net.ph/2019/11/07/top-uaap-rookies"
+    },
+    "UST|S. Concepcion": {
+      "confirmed": true,
+      "basis": "high_school",
+      "reason": "Named among the season's true rookies",
+      "source": "https://tribune.net.ph/2019/11/07/top-uaap-rookies"
+    },
+    "UE|N. Tolentino": {
+      "confirmed": true,
+      "basis": "high_school",
+      "reason": "Named among the season's true rookies",
+      "source": "https://tribune.net.ph/2019/11/07/top-uaap-rookies"
+    },
+    "UE|H. Pagsanjan": {
+      "confirmed": true,
+      "basis": "high_school",
+      "reason": "Named among the season's true rookies",
+      "source": "https://tribune.net.ph/2019/11/07/top-uaap-rookies"
+    },
+    "ADU|J. Sabandal": {
+      "confirmed": true,
+      "basis": "high_school",
+      "reason": "Named among the season's true rookies",
+      "source": "https://tribune.net.ph/2019/11/07/top-uaap-rookies"
+    },
+    "ADU|A. Manlapaz": {
+      "confirmed": true,
+      "basis": "high_school",
+      "reason": "Named among the season's true rookies",
+      "source": "https://tribune.net.ph/2019/11/07/top-uaap-rookies"
+    },
+    "NU|P. Yu": {
+      "confirmed": true,
+      "basis": "high_school",
+      "reason": "Named among the season's true rookies",
+      "source": "https://tribune.net.ph/2019/11/07/top-uaap-rookies"
+    },
+    "NU|M. Oczon": {
+      "confirmed": true,
+      "basis": "high_school",
+      "reason": "Named among the season's true rookies",
+      "source": "https://tribune.net.ph/2019/11/07/top-uaap-rookies"
+    },
+    "FEU|X. Torres": {
+      "confirmed": true,
+      "basis": "high_school",
+      "reason": "Named as a rookie in FEU's season review",
+      "source": "https://www.feu.edu.ph/defeated-in-the-end-but-proud-of-the-brave-stand-made-during-the-season/"
+    },
+    "FEU|R. Alforque": {
+      "confirmed": true,
+      "basis": "high_school",
+      "reason": "Named as a rookie in FEU's season review",
+      "source": "https://www.feu.edu.ph/defeated-in-the-end-but-proud-of-the-brave-stand-made-during-the-season/"
+    },
+    "FEU|D. Celzo": {
+      "confirmed": true,
+      "basis": "high_school",
+      "reason": "Named as a rookie in FEU's season review",
+      "source": "https://www.feu.edu.ph/defeated-in-the-end-but-proud-of-the-brave-stand-made-during-the-season/"
+    },
+    "FEU|J. Tempra": {
+      "confirmed": true,
+      "basis": "high_school",
+      "reason": "Named as a rookie in FEU's season review",
+      "source": "https://www.feu.edu.ph/defeated-in-the-end-but-proud-of-the-brave-stand-made-during-the-season/"
+    },
+    "FEU|J. Dulatre": {
+      "confirmed": true,
+      "basis": "high_school",
+      "reason": "Named as a rookie in FEU's season review",
+      "source": "https://www.feu.edu.ph/defeated-in-the-end-but-proud-of-the-brave-stand-made-during-the-season/"
+    },
+    "FEU|T. Mantua": {
+      "confirmed": true,
+      "basis": "high_school",
+      "reason": "Named as a rookie in FEU's season review",
+      "source": "https://www.feu.edu.ph/defeated-in-the-end-but-proud-of-the-brave-stand-made-during-the-season/"
+    },
+    "ADU|A. Fermin": {
+      "confirmed": true,
+      "basis": "high_school",
+      "reason": "High school standout named among Adamson's rookies",
+      "source": "https://www.espn.com/basketball/colleges/story/_/id/27525736/falcons-eager-put-final-four-loss-them"
+    },
+    "ADU|J. Yerro": {
+      "confirmed": true,
+      "basis": "high_school",
+      "reason": "High school standout named among Adamson's rookies",
+      "source": "https://www.espn.com/basketball/colleges/story/_/id/27525736/falcons-eager-put-final-four-loss-them"
+    },
+    "UST|D. Cuajao": {
+      "confirmed": true,
+      "basis": "high_school",
+      "reason": "Listed as a rookie on the 2019 UST roster",
+      "source": "https://en.wikipedia.org/wiki/2019_UST_Growling_Tigers_basketball_team"
+    },
+    "UST|B. Bordeos": {
+      "confirmed": true,
+      "basis": "high_school",
+      "reason": "Listed as a rookie on the 2019 UST roster",
+      "source": "https://en.wikipedia.org/wiki/2019_UST_Growling_Tigers_basketball_team"
+    },
+    "UST|M. Pangilinan": {
+      "confirmed": true,
+      "basis": "high_school",
+      "reason": "Listed as a 1st-year player on the 2019 UST roster, promoted from Team B",
+      "source": "https://en.wikipedia.org/wiki/2019_UST_Growling_Tigers_basketball_team"
+    },
+    "UST|J. Asuncion": {
+      "confirmed": true,
+      "basis": "high_school",
+      "reason": "Listed as a 1st-year player on the 2019 UST roster, promoted from Team B",
+      "source": "https://en.wikipedia.org/wiki/2019_UST_Growling_Tigers_basketball_team"
+    },
+    "ADMU|G. Chiu": {
+      "confirmed": true,
+      "basis": "high_school",
+      "reason": "Named as a rookie in the Season 82 guide",
+      "source": "https://www.esquiremag.ph/life/sports/uaap-season-82-mens-basketball-tournament-guide-a2314-20190830-lfrm2"
+    },
+    "DLSU|J. Cagulangan": {
+      "confirmed": true,
+      "basis": "high_school",
+      "reason": "Named as a rookie in the Season 82 guide",
+      "source": "https://www.esquiremag.ph/life/sports/uaap-season-82-mens-basketball-tournament-guide-a2314-20190830-lfrm2"
+    },
+    "DLSU|F. Escandor": {
+      "confirmed": true,
+      "basis": "high_school",
+      "reason": "Named as a rookie in the Season 82 guide",
+      "source": "https://www.esquiremag.ph/life/sports/uaap-season-82-mens-basketball-tournament-guide-a2314-20190830-lfrm2"
+    },
+    "NU|R. Minerva": {
+      "confirmed": true,
+      "basis": "high_school",
+      "reason": "Former NU Bullpup joining the seniors team in Season 82",
+      "source": "https://www.esquiremag.ph/life/sports/uaap-season-82-mens-basketball-tournament-guide-a2314-20190830-lfrm2"
+    },
+    "NU|M. Mangayao": {
+      "confirmed": true,
+      "basis": "overseas_high_school",
+      "reason": "Recruit from Orcutt Academy, California",
+      "source": "https://www.esquiremag.ph/life/sports/uaap-season-82-mens-basketball-tournament-guide-a2314-20190830-lfrm2"
+    },
+    "DLSU|D. Lim": {
+      "evidence": "roster",
+      "source": "https://ligangpinoy.blogspot.com/2022/03/uaap-basketball-men-teams-roster-lineup.html"
+    },
+    "DLSU|R. Cu": {
+      "evidence": "roster",
+      "source": "https://ligangpinoy.blogspot.com/2022/03/uaap-basketball-men-teams-roster-lineup.html"
+    },
+    "UE|A. Sawat": {
+      "evidence": "roster",
+      "source": "https://ligangpinoy.blogspot.com/2022/03/uaap-basketball-men-teams-roster-lineup.html"
+    },
+    "UE|K. Camacho": {
+      "evidence": "roster",
+      "source": "https://www.philstar.com/sports/2019/08/30/1947675/uaap-82-preview-can-tumultuous-ue-red-warriors-finally-get-over-hump"
+    },
+    "UE|J. Natividad": {
+      "evidence": "roster",
+      "source": "https://www.philstar.com/sports/2019/08/30/1947675/uaap-82-preview-can-tumultuous-ue-red-warriors-finally-get-over-hump"
+    },
+    "ADMU|J. Credo": {
+      "evidence": "roster",
+      "source": "https://www.esquiremag.ph/life/sports/uaap-season-82-mens-basketball-tournament-guide-a2314-20190830-lfrm2"
+    }
+  },
+  "rookie_eligibility": {
+    "mode": "verified_high_school",
+    "description": "Season 82 true rookies came straight from high school. Transferees such as Kobe Paras and Rhenz Abando, and one-and-done players, are not rookies. Rookies here are the players a 2019 report or roster identifies as one.",
+    "source": "https://tribune.net.ph/2019/11/07/top-uaap-rookies"
+  }
+}

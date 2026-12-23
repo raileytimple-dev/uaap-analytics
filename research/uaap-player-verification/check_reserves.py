@@ -7,7 +7,7 @@ from openpyxl import load_workbook
 root = Path(__file__).parent
 project = root.parent.parent
 filename = "UAAP-player-verification-84-89-reserves.xlsx"
-book = load_workbook(project / "outputs/uaap-player-verification" / filename, data_only=True)
+book = load_workbook(project / "reports/uaap-player-verification" / filename, data_only=True)
 expected = json.loads((root / "reserve-audit.json").read_text(encoding="utf-8"))
 original = json.loads((root / "audit.json").read_text(encoding="utf-8"))
 

@@ -4,7 +4,7 @@ import { fileURLToPath } from "node:url";
 import { Workbook, SpreadsheetFile } from "@oai/artifact-tool";
 
 const here = dirname(fileURLToPath(import.meta.url));
-const out = resolve(here, "../../outputs/uaap-player-verification");
+const out = resolve(here, "../../reports/uaap-player-verification");
 const { rows, fields, openings, historical, review, reserve_review: reserveReview = [], status_order: statuses } =
   JSON.parse(await readFile(resolve(here, process.env.UAAP_AUDIT_INPUT || "audit.json"), "utf8"));
 const workbook = Workbook.create();

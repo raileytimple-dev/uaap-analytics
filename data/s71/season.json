@@ -1,0 +1,1387 @@
+{
+  "complete": true,
+  "limited": true,
+  "published_standings": [
+    {
+      "rank": 1,
+      "team": "ADMU",
+      "w": 13,
+      "l": 1,
+      "gp": 14,
+      "pct": 0.929,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "—",
+      "qualification": "Twice-to-beat in the semifinals"
+    },
+    {
+      "rank": 2,
+      "team": "DLSU",
+      "w": 10,
+      "l": 4,
+      "gp": 14,
+      "pct": 0.714,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "3",
+      "qualification": "Twice-to-beat in the semifinals"
+    },
+    {
+      "rank": 3,
+      "team": "FEU",
+      "w": 10,
+      "l": 4,
+      "gp": 14,
+      "pct": 0.714,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "3",
+      "qualification": "Twice-to-win in the semifinals"
+    },
+    {
+      "rank": 4,
+      "team": "UE",
+      "w": 9,
+      "l": 5,
+      "gp": 14,
+      "pct": 0.643,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "4",
+      "qualification": "Twice-to-win in the semifinals"
+    },
+    {
+      "rank": 5,
+      "team": "UST",
+      "w": 6,
+      "l": 8,
+      "gp": 14,
+      "pct": 0.429,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "7",
+      "qualification": null
+    },
+    {
+      "rank": 6,
+      "team": "UP",
+      "w": 3,
+      "l": 11,
+      "gp": 14,
+      "pct": 0.214,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "10",
+      "qualification": null
+    },
+    {
+      "rank": 7,
+      "team": "ADU",
+      "w": 3,
+      "l": 11,
+      "gp": 14,
+      "pct": 0.214,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "10",
+      "qualification": null
+    },
+    {
+      "rank": 8,
+      "team": "NU",
+      "w": 2,
+      "l": 12,
+      "gp": 14,
+      "pct": 0.143,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "11",
+      "qualification": null
+    }
+  ],
+  "awards": {
+    "mvp": {
+      "full_name": "Rabeh Al-Hussaini",
+      "team": "ADMU"
+    },
+    "roy": {
+      "full_name": "Ryan Buenafe",
+      "team": "ADMU"
+    },
+    "finals_mvp": {
+      "full_name": "Nonoy Baclao",
+      "team": "ADMU"
+    },
+    "mythical": [
+      {
+        "full_name": "Rabeh Al-Hussaini",
+        "team": "ADMU"
+      },
+      {
+        "full_name": "Jervy Cruz",
+        "team": "UST"
+      },
+      {
+        "full_name": "Chris Tiu",
+        "team": "ADMU"
+      },
+      {
+        "full_name": "JV Casio",
+        "team": "DLSU"
+      },
+      {
+        "full_name": "Rico Maierhofer",
+        "team": "DLSU"
+      }
+    ]
+  },
+  "champion": "ADMU",
+  "runner_up": "DLSU",
+  "series_wins": {
+    "ADMU": 2,
+    "DLSU": 0
+  },
+  "note": "Published standings, playoff scores and official awards are available. 56 of 56 elimination game scores have been imported; missing dates, player box scores and SP values remain unavailable.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/UAAP_Season_71_men%27s_basketball_tournament"
+  ],
+  "published_playoff_games": [
+    {
+      "venue": "Araneta Coliseum",
+      "team_a": "DLSU",
+      "score_a": 62,
+      "team_b": "FEU",
+      "score_b": 59,
+      "ot": false,
+      "leaders": {
+        "a": {
+          "pts": "JV Casio 16",
+          "reb": "Rico Maierhofer 10",
+          "ast": "JV Casio 4"
+        },
+        "b": {
+          "pts": "Reil Cervantes 14",
+          "reb": "Reil Cervantes 11",
+          "ast": "Aldrech Ramos 4"
+        }
+      },
+      "date": "09/11/08",
+      "time": "3:30 p.m.",
+      "game_id": 1,
+      "stage": "playoffs",
+      "winner": "DLSU"
+    },
+    {
+      "team_a": "ADMU",
+      "team_b": "UE",
+      "score_a": 70,
+      "score_b": 50,
+      "date": "09/14/08",
+      "time": "4:00 p.m.",
+      "venue": "Araneta Coliseum",
+      "ot": false,
+      "leaders": {
+        "a": {
+          "pts": "Jai Reyes 13",
+          "reb": "Nonoy Baclao 9",
+          "ast": "Buenafe, Salamat 4 each"
+        },
+        "b": {
+          "pts": "James Martinez 13",
+          "reb": "Elmer Espiritu 9",
+          "ast": "3 players, 2 each"
+        }
+      },
+      "game_id": 2,
+      "stage": "playoffs",
+      "winner": "ADMU"
+    },
+    {
+      "team_a": "DLSU",
+      "team_b": "FEU",
+      "score_a": 67,
+      "score_b": 62,
+      "date": "09/14/08",
+      "time": "2:00 p.m.",
+      "venue": "Araneta Coliseum",
+      "ot": false,
+      "leaders": {
+        "a": {
+          "pts": "James Mangahas 20",
+          "reb": "Rico Maierhofer 10",
+          "ast": "JV Casio 6"
+        },
+        "b": {
+          "pts": "JR Cawaling 18",
+          "reb": "Aldrech Ramos 8",
+          "ast": "Jens Knuttel 4"
+        }
+      },
+      "game_id": 3,
+      "stage": "playoffs",
+      "winner": "DLSU"
+    },
+    {
+      "team_a": "ADMU",
+      "team_b": "DLSU",
+      "score_a": 69,
+      "score_b": 61,
+      "date": "09/21/08",
+      "time": "4:00 p.m.",
+      "venue": "Araneta Coliseum",
+      "ot": false,
+      "leaders": {
+        "a": {
+          "pts": "Rabeh Al-Hussaini 31",
+          "reb": "Ryan Buenafe 11",
+          "ast": ""
+        },
+        "b": {
+          "pts": "JV Casio 20",
+          "reb": "Rico Maierhofer 16",
+          "ast": "JV Casio 3"
+        }
+      },
+      "game_id": 4,
+      "stage": "playoffs",
+      "winner": "ADMU"
+    },
+    {
+      "team_a": "ADMU",
+      "team_b": "DLSU",
+      "score_a": 62,
+      "score_b": 51,
+      "date": "09/25/08",
+      "time": "4:00 p.m.",
+      "venue": "Araneta Coliseum",
+      "ot": false,
+      "leaders": {
+        "a": {
+          "pts": "Chris Tiu 16",
+          "reb": "Nonoy Baclao 10",
+          "ast": ""
+        },
+        "b": {
+          "pts": "JV Casio 18",
+          "reb": "PJ Walsham 11",
+          "ast": ""
+        }
+      },
+      "game_id": 5,
+      "stage": "playoffs",
+      "winner": "ADMU"
+    }
+  ],
+  "playoffs": {
+    "final": "f",
+    "rounds": [
+      {
+        "name": "Seeding playoffs",
+        "note": "Single-game seeding tiebreakers",
+        "series": [
+          {
+            "id": "extra1",
+            "teams": [
+              "DLSU",
+              "FEU"
+            ],
+            "seeds": [
+              "2",
+              "3"
+            ],
+            "rule": "single",
+            "game_ids": [
+              1
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Semifinals",
+        "note": "Higher seed is twice-to-beat",
+        "series": [
+          {
+            "id": "s1_1",
+            "teams": [
+              "ADMU",
+              "UE"
+            ],
+            "seeds": [
+              "1",
+              "4"
+            ],
+            "rule": "ttb",
+            "game_ids": [
+              2
+            ]
+          },
+          {
+            "id": "s1_3",
+            "teams": [
+              "DLSU",
+              "FEU"
+            ],
+            "seeds": [
+              "2",
+              "3"
+            ],
+            "rule": "ttb",
+            "game_ids": [
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Finals",
+        "note": "Best-of-three",
+        "series": [
+          {
+            "id": "f",
+            "teams": [
+              "ADMU",
+              "DLSU"
+            ],
+            "seeds": [
+              "1",
+              "2"
+            ],
+            "rule": "bo3",
+            "game_ids": [
+              4,
+              5
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "published_regular_games": [
+    {
+      "team_a": "ADU",
+      "team_b": "ADMU",
+      "score_a": 45,
+      "score_b": 72,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1001,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "ADMU"
+    },
+    {
+      "team_a": "ADU",
+      "team_b": "DLSU",
+      "score_a": 61,
+      "score_b": 76,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1002,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "DLSU"
+    },
+    {
+      "team_a": "ADU",
+      "team_b": "FEU",
+      "score_a": 71,
+      "score_b": 74,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1003,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "FEU"
+    },
+    {
+      "team_a": "ADU",
+      "team_b": "NU",
+      "score_a": 73,
+      "score_b": 65,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1004,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "ADU"
+    },
+    {
+      "team_a": "ADU",
+      "team_b": "UE",
+      "score_a": 66,
+      "score_b": 64,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1005,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "ADU"
+    },
+    {
+      "team_a": "ADU",
+      "team_b": "UP",
+      "score_a": 68,
+      "score_b": 76,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1006,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UP"
+    },
+    {
+      "team_a": "ADU",
+      "team_b": "UST",
+      "score_a": 80,
+      "score_b": 88,
+      "ot": true,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1007,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "ADMU",
+      "team_b": "ADU",
+      "score_a": 78,
+      "score_b": 59,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1008,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "ADMU"
+    },
+    {
+      "team_a": "ADMU",
+      "team_b": "DLSU",
+      "score_a": 79,
+      "score_b": 73,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1009,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "ADMU"
+    },
+    {
+      "team_a": "ADMU",
+      "team_b": "FEU",
+      "score_a": 66,
+      "score_b": 72,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1010,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "FEU"
+    },
+    {
+      "team_a": "ADMU",
+      "team_b": "NU",
+      "score_a": 74,
+      "score_b": 62,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1011,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "ADMU"
+    },
+    {
+      "team_a": "ADMU",
+      "team_b": "UE",
+      "score_a": 64,
+      "score_b": 58,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1012,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "ADMU"
+    },
+    {
+      "team_a": "ADMU",
+      "team_b": "UP",
+      "score_a": 83,
+      "score_b": 66,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1013,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "ADMU"
+    },
+    {
+      "team_a": "ADMU",
+      "team_b": "UST",
+      "score_a": 64,
+      "score_b": 57,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1014,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "ADMU"
+    },
+    {
+      "team_a": "DLSU",
+      "team_b": "ADU",
+      "score_a": 84,
+      "score_b": 79,
+      "ot": true,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1015,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "DLSU"
+    },
+    {
+      "team_a": "DLSU",
+      "team_b": "ADMU",
+      "score_a": 57,
+      "score_b": 65,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1016,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "ADMU"
+    },
+    {
+      "team_a": "DLSU",
+      "team_b": "FEU",
+      "score_a": 73,
+      "score_b": 62,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1017,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "DLSU"
+    },
+    {
+      "team_a": "DLSU",
+      "team_b": "NU",
+      "score_a": 93,
+      "score_b": 69,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1018,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "DLSU"
+    },
+    {
+      "team_a": "DLSU",
+      "team_b": "UE",
+      "score_a": 62,
+      "score_b": 68,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1019,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UE"
+    },
+    {
+      "team_a": "DLSU",
+      "team_b": "UP",
+      "score_a": 82,
+      "score_b": 60,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1020,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "DLSU"
+    },
+    {
+      "team_a": "DLSU",
+      "team_b": "UST",
+      "score_a": 85,
+      "score_b": 84,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1021,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "DLSU"
+    },
+    {
+      "team_a": "FEU",
+      "team_b": "ADU",
+      "score_a": 70,
+      "score_b": 62,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1022,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "FEU"
+    },
+    {
+      "team_a": "FEU",
+      "team_b": "ADMU",
+      "score_a": 74,
+      "score_b": 78,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1023,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "ADMU"
+    },
+    {
+      "team_a": "FEU",
+      "team_b": "DLSU",
+      "score_a": 83,
+      "score_b": 75,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1024,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "FEU"
+    },
+    {
+      "team_a": "FEU",
+      "team_b": "NU",
+      "score_a": 61,
+      "score_b": 69,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1025,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "NU"
+    },
+    {
+      "team_a": "FEU",
+      "team_b": "UE",
+      "score_a": 71,
+      "score_b": 69,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1026,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "FEU"
+    },
+    {
+      "team_a": "FEU",
+      "team_b": "UP",
+      "score_a": 88,
+      "score_b": 66,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1027,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "FEU"
+    },
+    {
+      "team_a": "FEU",
+      "team_b": "UST",
+      "score_a": 70,
+      "score_b": 65,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1028,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "FEU"
+    },
+    {
+      "team_a": "NU",
+      "team_b": "ADU",
+      "score_a": 57,
+      "score_b": 68,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1029,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "ADU"
+    },
+    {
+      "team_a": "NU",
+      "team_b": "ADMU",
+      "score_a": 58,
+      "score_b": 83,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1030,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "ADMU"
+    },
+    {
+      "team_a": "NU",
+      "team_b": "DLSU",
+      "score_a": 67,
+      "score_b": 79,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1031,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "DLSU"
+    },
+    {
+      "team_a": "NU",
+      "team_b": "FEU",
+      "score_a": 60,
+      "score_b": 64,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1032,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "FEU"
+    },
+    {
+      "team_a": "NU",
+      "team_b": "UE",
+      "score_a": 69,
+      "score_b": 82,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1033,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UE"
+    },
+    {
+      "team_a": "NU",
+      "team_b": "UP",
+      "score_a": 58,
+      "score_b": 87,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1034,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UP"
+    },
+    {
+      "team_a": "NU",
+      "team_b": "UST",
+      "score_a": 77,
+      "score_b": 88,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1035,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "UE",
+      "team_b": "ADU",
+      "score_a": 58,
+      "score_b": 45,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1036,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UE"
+    },
+    {
+      "team_a": "UE",
+      "team_b": "ADMU",
+      "score_a": 57,
+      "score_b": 61,
+      "ot": true,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1037,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "ADMU"
+    },
+    {
+      "team_a": "UE",
+      "team_b": "DLSU",
+      "score_a": 61,
+      "score_b": 70,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1038,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "DLSU"
+    },
+    {
+      "team_a": "UE",
+      "team_b": "FEU",
+      "score_a": 73,
+      "score_b": 61,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1039,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UE"
+    },
+    {
+      "team_a": "UE",
+      "team_b": "NU",
+      "score_a": 67,
+      "score_b": 50,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1040,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UE"
+    },
+    {
+      "team_a": "UE",
+      "team_b": "UP",
+      "score_a": 87,
+      "score_b": 58,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1041,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UE"
+    },
+    {
+      "team_a": "UE",
+      "team_b": "UST",
+      "score_a": 78,
+      "score_b": 73,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1042,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UE"
+    },
+    {
+      "team_a": "UP",
+      "team_b": "ADU",
+      "score_a": 73,
+      "score_b": 42,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1043,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UP"
+    },
+    {
+      "team_a": "UP",
+      "team_b": "ADMU",
+      "score_a": 58,
+      "score_b": 79,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1044,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "ADMU"
+    },
+    {
+      "team_a": "UP",
+      "team_b": "DLSU",
+      "score_a": 61,
+      "score_b": 81,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1045,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "DLSU"
+    },
+    {
+      "team_a": "UP",
+      "team_b": "FEU",
+      "score_a": 70,
+      "score_b": 71,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1046,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "FEU"
+    },
+    {
+      "team_a": "UP",
+      "team_b": "NU",
+      "score_a": 59,
+      "score_b": 72,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1047,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "NU"
+    },
+    {
+      "team_a": "UP",
+      "team_b": "UE",
+      "score_a": 65,
+      "score_b": 95,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1048,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UE"
+    },
+    {
+      "team_a": "UP",
+      "team_b": "UST",
+      "score_a": 75,
+      "score_b": 94,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1049,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "ADU",
+      "score_a": 97,
+      "score_b": 83,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1050,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "ADMU",
+      "score_a": 76,
+      "score_b": 85,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1051,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "ADMU"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "DLSU",
+      "score_a": 79,
+      "score_b": 81,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1052,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "DLSU"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "FEU",
+      "score_a": 69,
+      "score_b": 74,
+      "ot": true,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1053,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "FEU"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "NU",
+      "score_a": 68,
+      "score_b": 58,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1054,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "UE",
+      "score_a": 87,
+      "score_b": 89,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1055,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UE"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "UP",
+      "score_a": 71,
+      "score_b": 63,
+      "ot": false,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "game_id": 1056,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    }
+  ],
+  "published_head_to_head": {
+    "ADU/FEU": {
+      "w": 0,
+      "l": 2
+    },
+    "ADU/ADMU": {
+      "w": 0,
+      "l": 2
+    },
+    "ADU/NU": {
+      "w": 2,
+      "l": 0
+    },
+    "ADU/UE": {
+      "w": 1,
+      "l": 1
+    },
+    "ADU/DLSU": {
+      "w": 0,
+      "l": 2
+    },
+    "ADU/UST": {
+      "w": 0,
+      "l": 2
+    },
+    "ADU/UP": {
+      "w": 0,
+      "l": 2
+    },
+    "ADMU/DLSU": {
+      "w": 2,
+      "l": 0
+    },
+    "ADMU/ADU": {
+      "w": 2,
+      "l": 0
+    },
+    "ADMU/UE": {
+      "w": 2,
+      "l": 0
+    },
+    "ADMU/UP": {
+      "w": 2,
+      "l": 0
+    },
+    "ADMU/NU": {
+      "w": 2,
+      "l": 0
+    },
+    "ADMU/FEU": {
+      "w": 1,
+      "l": 1
+    },
+    "ADMU/UST": {
+      "w": 2,
+      "l": 0
+    },
+    "DLSU/ADMU": {
+      "w": 0,
+      "l": 2
+    },
+    "DLSU/FEU": {
+      "w": 1,
+      "l": 1
+    },
+    "DLSU/UST": {
+      "w": 2,
+      "l": 0
+    },
+    "DLSU/NU": {
+      "w": 2,
+      "l": 0
+    },
+    "DLSU/ADU": {
+      "w": 2,
+      "l": 0
+    },
+    "DLSU/UP": {
+      "w": 2,
+      "l": 0
+    },
+    "DLSU/UE": {
+      "w": 1,
+      "l": 1
+    },
+    "FEU/ADU": {
+      "w": 2,
+      "l": 0
+    },
+    "FEU/DLSU": {
+      "w": 1,
+      "l": 1
+    },
+    "FEU/UP": {
+      "w": 2,
+      "l": 0
+    },
+    "FEU/UST": {
+      "w": 2,
+      "l": 0
+    },
+    "FEU/UE": {
+      "w": 1,
+      "l": 1
+    },
+    "FEU/ADMU": {
+      "w": 1,
+      "l": 1
+    },
+    "FEU/NU": {
+      "w": 1,
+      "l": 1
+    },
+    "NU/UP": {
+      "w": 1,
+      "l": 1
+    },
+    "NU/UE": {
+      "w": 0,
+      "l": 2
+    },
+    "NU/ADU": {
+      "w": 0,
+      "l": 2
+    },
+    "NU/DLSU": {
+      "w": 0,
+      "l": 2
+    },
+    "NU/ADMU": {
+      "w": 0,
+      "l": 2
+    },
+    "NU/UST": {
+      "w": 0,
+      "l": 2
+    },
+    "NU/FEU": {
+      "w": 1,
+      "l": 1
+    },
+    "UE/UST": {
+      "w": 2,
+      "l": 0
+    },
+    "UE/NU": {
+      "w": 2,
+      "l": 0
+    },
+    "UE/ADMU": {
+      "w": 0,
+      "l": 2
+    },
+    "UE/ADU": {
+      "w": 1,
+      "l": 1
+    },
+    "UE/UP": {
+      "w": 2,
+      "l": 0
+    },
+    "UE/FEU": {
+      "w": 1,
+      "l": 1
+    },
+    "UE/DLSU": {
+      "w": 1,
+      "l": 1
+    },
+    "UP/NU": {
+      "w": 1,
+      "l": 1
+    },
+    "UP/UST": {
+      "w": 0,
+      "l": 2
+    },
+    "UP/FEU": {
+      "w": 0,
+      "l": 2
+    },
+    "UP/ADMU": {
+      "w": 0,
+      "l": 2
+    },
+    "UP/UE": {
+      "w": 0,
+      "l": 2
+    },
+    "UP/DLSU": {
+      "w": 0,
+      "l": 2
+    },
+    "UP/ADU": {
+      "w": 2,
+      "l": 0
+    },
+    "UST/UE": {
+      "w": 0,
+      "l": 2
+    },
+    "UST/UP": {
+      "w": 2,
+      "l": 0
+    },
+    "UST/DLSU": {
+      "w": 0,
+      "l": 2
+    },
+    "UST/FEU": {
+      "w": 0,
+      "l": 2
+    },
+    "UST/ADU": {
+      "w": 2,
+      "l": 0
+    },
+    "UST/NU": {
+      "w": 2,
+      "l": 0
+    },
+    "UST/ADMU": {
+      "w": 0,
+      "l": 2
+    }
+  }
+}

@@ -133,9 +133,24 @@
   },
   "rating_note": "SP is calculated from the archived box scores and documented player foul deductions. Published final regular-season averages are marked Official.",
   "documented_penalty_fouls": [
-    {"game_id": 10, "id": "DLSU|C. Austria", "count": 1, "source": "https://tiebreakertimes.com.ph/tbt/uaap-86-mbb-kq-motor-mike-put-on-show-as-la-salle-breezes-past-adamson"},
-    {"game_id": 19, "id": "UE|P. Momowei", "count": 1, "source": "https://tiebreakertimes.com.ph/tbt/behind-the-decision-uaap-commissioner-lopa-clarifies-momoweis-suspension"},
-    {"game_id": 48, "id": "UE|P. Momowei", "count": 1, "source": "https://tiebreakertimes.com.ph/tbt/behind-the-decision-uaap-commissioner-lopa-clarifies-momoweis-suspension"}
+    {
+      "game_id": 10,
+      "id": "DLSU|C. Austria",
+      "count": 1,
+      "source": "https://tiebreakertimes.com.ph/tbt/uaap-86-mbb-kq-motor-mike-put-on-show-as-la-salle-breezes-past-adamson"
+    },
+    {
+      "game_id": 19,
+      "id": "UE|P. Momowei",
+      "count": 1,
+      "source": "https://tiebreakertimes.com.ph/tbt/behind-the-decision-uaap-commissioner-lopa-clarifies-momoweis-suspension"
+    },
+    {
+      "game_id": 48,
+      "id": "UE|P. Momowei",
+      "count": 1,
+      "source": "https://tiebreakertimes.com.ph/tbt/behind-the-decision-uaap-commissioner-lopa-clarifies-momoweis-suspension"
+    }
   ],
   "sources": [
     "https://web.archive.org/web/20231207180347/https://uaap.livestats.ph/tournaments/uaap-season-86-men-s?game_id=62",
@@ -370,5 +385,56 @@
       "team": "UE",
       "value": 3.93
     }
-  ]
+  ],
+  "official_elimination_order": [
+    {
+      "rank": 1,
+      "team": "UP",
+      "w": 12,
+      "l": 2
+    },
+    {
+      "rank": 2,
+      "team": "DLSU",
+      "w": 11,
+      "l": 3
+    },
+    {
+      "rank": 3,
+      "team": "NU",
+      "w": 10,
+      "l": 4
+    },
+    {
+      "rank": 4,
+      "team": "ADMU",
+      "w": 7,
+      "l": 7
+    },
+    {
+      "rank": 5,
+      "team": "ADU",
+      "w": 7,
+      "l": 7
+    },
+    {
+      "rank": 6,
+      "team": "UE",
+      "w": 4,
+      "l": 10
+    },
+    {
+      "rank": 7,
+      "team": "FEU",
+      "w": 3,
+      "l": 11
+    },
+    {
+      "rank": 8,
+      "team": "UST",
+      "w": 2,
+      "l": 12
+    }
+  ],
+  "official_elimination_order_source": "https://en.wikipedia.org/wiki/UAAP_Season_86_basketball_tournaments"
 }

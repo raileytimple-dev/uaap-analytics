@@ -1,14 +1,59 @@
 {
-  "sources": ["https://www.abs-cbn.com/sports/basketball/2026/11/29/uaap-nu-s-jumamoy-set-to-be-crowned-season-89-mvp-1514"],
+  "sources": [
+    "https://www.abs-cbn.com/sports/basketball/2026/11/29/uaap-nu-s-jumamoy-set-to-be-crowned-season-89-mvp-1514",
+    "https://tribune.net.ph/2026/11/29/jumamoy-poised-to-win-mvp-plum",
+    "https://en.wikipedia.org/wiki/UAAP_Season_89_basketball_tournaments"
+  ],
   "awards": {
-    "mvp": {"id": "NU|R. Jumamoy", "team": "NU", "full_name": "Reinhard Jumamoy"},
-    "roy": {"id": "ADMU|K. Alas", "team": "ADMU", "full_name": "Kieffer Alas"},
+    "mvp": {
+      "id": "NU|R. Jumamoy",
+      "team": "NU",
+      "full_name": "Reinhard Jumamoy"
+    },
+    "roy": {
+      "id": "ADMU|K. Alas",
+      "team": "ADMU",
+      "full_name": "Kieffer Alas"
+    },
+    "fsa": {
+      "id": "FEU|M. Konateh",
+      "team": "FEU",
+      "full_name": "Mo Konateh",
+      "fsa": true
+    },
+    "finals_mvp": {
+      "id": "UP|D. Ududo",
+      "team": "UP",
+      "full_name": "Kingsley Ududo",
+      "fsa": true
+    },
     "mythical": [
-      {"id": "NU|R. Jumamoy", "team": "NU", "full_name": "Reinhard Jumamoy"},
-      {"id": "UP|V. Pre", "team": "UP", "full_name": "Veejay Pre"},
-      {"id": "FEU|M. Konateh", "team": "FEU", "full_name": "Mo Konateh", "fsa": true},
-      {"id": "UST|M. Llemit", "team": "UST", "full_name": "Mark Llemit"},
-      {"id": "UST|A. Acido", "team": "UST", "full_name": "Amiel Acido"}
+      {
+        "id": "NU|R. Jumamoy",
+        "team": "NU",
+        "full_name": "Reinhard Jumamoy"
+      },
+      {
+        "id": "UP|V. Pre",
+        "team": "UP",
+        "full_name": "Veejay Pre"
+      },
+      {
+        "id": "FEU|M. Konateh",
+        "team": "FEU",
+        "full_name": "Mo Konateh",
+        "fsa": true
+      },
+      {
+        "id": "UST|M. Llemit",
+        "team": "UST",
+        "full_name": "Mark Llemit"
+      },
+      {
+        "id": "UST|A. Acido",
+        "team": "UST",
+        "full_name": "Amiel Acido"
+      }
     ]
   },
   "playoffs": {
@@ -17,27 +62,81 @@
         "name": "Seeding playoffs",
         "note": "One game for the No. 2 and No. 4 seeds",
         "series": [
-          {"id": "seed2", "teams": ["FEU", "NU"], "game_ids": [60]},
-          {"id": "seed4", "teams": ["DLSU", "UST"], "game_ids": [59]}
+          {
+            "id": "seed2",
+            "teams": [
+              "FEU",
+              "NU"
+            ],
+            "game_ids": [
+              60
+            ]
+          },
+          {
+            "id": "seed4",
+            "teams": [
+              "DLSU",
+              "UST"
+            ],
+            "game_ids": [
+              59
+            ]
+          }
         ]
       },
       {
         "name": "Semifinals",
         "note": "Top two seeds are twice-to-beat",
         "series": [
-          {"id": "s1", "teams": ["UP", "W:seed4"], "seeds": [1, 4], "rule": "ttb"},
-          {"id": "s2", "teams": ["W:seed2", "L:seed2"], "seeds": [2, 3], "rule": "ttb"}
+          {
+            "id": "s1",
+            "teams": [
+              "UP",
+              "W:seed4"
+            ],
+            "seeds": [
+              1,
+              4
+            ],
+            "rule": "ttb"
+          },
+          {
+            "id": "s2",
+            "teams": [
+              "W:seed2",
+              "L:seed2"
+            ],
+            "seeds": [
+              2,
+              3
+            ],
+            "rule": "ttb"
+          }
         ]
       },
       {
         "name": "Finals",
         "note": "Best-of-three",
-        "series": [{"id": "f", "teams": ["W:s1", "W:s2"], "rule": "bo3"}]
+        "series": [
+          {
+            "id": "f",
+            "teams": [
+              "W:s1",
+              "W:s2"
+            ],
+            "rule": "bo3"
+          }
+        ]
       }
     ]
   },
   "documented_penalty_fouls": [
-    {"game_id": 26, "id": "UE|D. Santos", "count": 1, "source": "https://tiebreakertimes.com.ph/tbt/ues-dexter-santos-suspended-for-disqualifying-foul-vs-ududo/387152"}
+    {
+      "game_id": 26,
+      "id": "UE|D. Santos",
+      "count": 1,
+      "source": "https://tiebreakertimes.com.ph/tbt/ues-dexter-santos-suspended-for-disqualifying-foul-vs-ududo/387152"
+    }
   ],
   "player_of_the_week_source": "https://en.wikipedia.org/wiki/UAAP_Season_89_basketball_tournaments",
   "player_of_the_week": [
@@ -105,5 +204,56 @@
       "full_name": "Amiel Acido",
       "team": "UST"
     }
-  ]
+  ],
+  "official_elimination_order": [
+    {
+      "rank": 1,
+      "team": "UP",
+      "w": 10,
+      "l": 4
+    },
+    {
+      "rank": 2,
+      "team": "FEU",
+      "w": 9,
+      "l": 5
+    },
+    {
+      "rank": 3,
+      "team": "NU",
+      "w": 9,
+      "l": 5
+    },
+    {
+      "rank": 4,
+      "team": "DLSU",
+      "w": 8,
+      "l": 6
+    },
+    {
+      "rank": 5,
+      "team": "UST",
+      "w": 8,
+      "l": 6
+    },
+    {
+      "rank": 6,
+      "team": "ADMU",
+      "w": 6,
+      "l": 8
+    },
+    {
+      "rank": 7,
+      "team": "ADU",
+      "w": 5,
+      "l": 9
+    },
+    {
+      "rank": 8,
+      "team": "UE",
+      "w": 1,
+      "l": 13
+    }
+  ],
+  "official_elimination_order_source": "https://en.wikipedia.org/wiki/UAAP_Season_89_basketball_tournaments"
 }

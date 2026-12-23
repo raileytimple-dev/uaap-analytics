@@ -1,0 +1,103 @@
+{
+  "complete": true,
+  "limited": true,
+  "rounds": [
+    14
+  ],
+  "elim_label": "Regular Season",
+  "elimination_order_unknown": true,
+  "source": "Published historical UAAP results",
+  "sources": [
+    "https://en.wikipedia.org/wiki/UAAP_Season_81_basketball_tournaments"
+  ],
+  "awards": {
+    "mvp": {
+      "full_name": "Bright Akhuetie",
+      "fsa": true,
+      "team": "UP"
+    },
+    "roy": {
+      "full_name": "Ange Kouame",
+      "team": "ADMU"
+    },
+    "finals_mvp": {
+      "full_name": "Thirdy Ravena",
+      "team": "ADMU"
+    },
+    "mythical": [
+      {
+        "full_name": "Bright Akhuetie",
+        "fsa": true,
+        "team": "UP"
+      },
+      {
+        "full_name": "Juan Gómez de Liaño",
+        "team": "UP"
+      },
+      {
+        "full_name": "Alvin Pasaol",
+        "team": "UE"
+      },
+      {
+        "full_name": "Justine Baltazar",
+        "team": "DLSU"
+      },
+      {
+        "full_name": "Jerrick Ahanmisi",
+        "team": "ADU"
+      }
+    ]
+  },
+  "note": "All elimination and playoff scores are available. Elimination dates, round-by-round order, complete rosters, player box scores and SP breakdowns still need source records.",
+  "official_elimination_order": [
+    {
+      "rank": 1,
+      "team": "ADMU",
+      "w": 12,
+      "l": 2
+    },
+    {
+      "rank": 2,
+      "team": "ADU",
+      "w": 10,
+      "l": 4
+    },
+    {
+      "rank": 3,
+      "team": "UP",
+      "w": 8,
+      "l": 6
+    },
+    {
+      "rank": 4,
+      "team": "FEU",
+      "w": 8,
+      "l": 6
+    },
+    {
+      "rank": 5,
+      "team": "DLSU",
+      "w": 8,
+      "l": 6
+    },
+    {
+      "rank": 6,
+      "team": "UST",
+      "w": 5,
+      "l": 9
+    },
+    {
+      "rank": 7,
+      "team": "NU",
+      "w": 4,
+      "l": 10
+    },
+    {
+      "rank": 8,
+      "team": "UE",
+      "w": 1,
+      "l": 13
+    }
+  ],
+  "official_elimination_order_source": "https://en.wikipedia.org/wiki/UAAP_Season_81_basketball_tournaments"
+}

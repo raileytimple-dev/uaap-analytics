@@ -1,0 +1,625 @@
+{
+  "complete": true,
+  "limited": true,
+  "published_standings": [
+    {
+      "rank": 1,
+      "team": "DLSU",
+      "w": 10,
+      "l": 2,
+      "gp": 12,
+      "pct": 0.833,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "—",
+      "qualification": "Twice-to-beat in the semifinals",
+      "table_points": 22
+    },
+    {
+      "rank": 2,
+      "team": "UE",
+      "w": 9,
+      "l": 3,
+      "gp": 12,
+      "pct": 0.75,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "1",
+      "qualification": "Twice-to-beat in the semifinals",
+      "table_points": 21
+    },
+    {
+      "rank": 3,
+      "team": "UST",
+      "w": 8,
+      "l": 4,
+      "gp": 12,
+      "pct": 0.667,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "2",
+      "qualification": "Twice-to-win in the semifinals",
+      "table_points": 20
+    },
+    {
+      "rank": 4,
+      "team": "FEU",
+      "w": 7,
+      "l": 5,
+      "gp": 12,
+      "pct": 0.583,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "3",
+      "qualification": "Twice-to-win in the semifinals",
+      "table_points": 19
+    },
+    {
+      "rank": 5,
+      "team": "UP",
+      "w": 4,
+      "l": 8,
+      "gp": 12,
+      "pct": 0.333,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "6",
+      "qualification": null,
+      "table_points": 16
+    },
+    {
+      "rank": 6,
+      "team": "ADMU",
+      "w": 4,
+      "l": 8,
+      "gp": 12,
+      "pct": 0.333,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "6",
+      "qualification": null,
+      "table_points": 16
+    },
+    {
+      "rank": 7,
+      "team": "NU",
+      "w": 0,
+      "l": 12,
+      "gp": 12,
+      "pct": 0.0,
+      "pf": null,
+      "pa": null,
+      "diff": null,
+      "streak": null,
+      "gb": "10",
+      "qualification": null,
+      "table_points": 12
+    }
+  ],
+  "published_playoff_games": [
+    {
+      "team_a": "DLSU",
+      "team_b": "FEU",
+      "score_a": 65,
+      "score_b": 63,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "ot": false,
+      "game_id": 1,
+      "stage": "playoffs",
+      "winner": "DLSU"
+    },
+    {
+      "team_a": "UE",
+      "team_b": "UST",
+      "score_a": 81,
+      "score_b": 88,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "ot": false,
+      "game_id": 2,
+      "stage": "playoffs",
+      "winner": "UST"
+    },
+    {
+      "team_a": "UE",
+      "team_b": "UST",
+      "score_a": 74,
+      "score_b": 83,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "ot": false,
+      "game_id": 3,
+      "stage": "playoffs",
+      "winner": "UST"
+    },
+    {
+      "team_a": "DLSU",
+      "team_b": "UST",
+      "score_a": 77,
+      "score_b": 74,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "ot": false,
+      "game_id": 4,
+      "stage": "playoffs",
+      "winner": "DLSU"
+    },
+    {
+      "team_a": "DLSU",
+      "team_b": "UST",
+      "score_a": 75,
+      "score_b": 89,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "ot": false,
+      "game_id": 5,
+      "stage": "playoffs",
+      "winner": "UST"
+    },
+    {
+      "team_a": "DLSU",
+      "team_b": "UST",
+      "score_a": 76,
+      "score_b": 77,
+      "date": "",
+      "time": "",
+      "venue": "",
+      "ot": false,
+      "game_id": 6,
+      "stage": "playoffs",
+      "winner": "UST"
+    }
+  ],
+  "playoffs": {
+    "final": "f",
+    "rounds": [
+      {
+        "name": "Semifinals",
+        "note": "Higher seed is twice-to-beat",
+        "series": [
+          {
+            "id": "s1_1",
+            "teams": [
+              "DLSU",
+              "FEU"
+            ],
+            "seeds": [
+              "1",
+              "4"
+            ],
+            "rule": "ttb",
+            "game_ids": [
+              1
+            ]
+          },
+          {
+            "id": "s1_3",
+            "teams": [
+              "UE",
+              "UST"
+            ],
+            "seeds": [
+              "2",
+              "3"
+            ],
+            "rule": "ttb",
+            "game_ids": [
+              2,
+              3
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Finals",
+        "note": "Best-of-three",
+        "series": [
+          {
+            "id": "f",
+            "teams": [
+              "DLSU",
+              "UST"
+            ],
+            "seeds": [
+              "1",
+              "3"
+            ],
+            "rule": "bo3",
+            "game_ids": [
+              4,
+              5,
+              6
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "playoff_label": "Final Four",
+  "champion": "UST",
+  "runner_up": "DLSU",
+  "awards": {
+    "mvp": {
+      "full_name": "Dennis Espino",
+      "team": "UST"
+    },
+    "roy": {
+      "full_name": "Bobby Diloy",
+      "team": "UE"
+    }
+  },
+  "sources": [
+    "https://en.wikipedia.org/wiki/UAAP_Season_57",
+    "https://en.wikipedia.org/wiki/UAAP_basketball_championships",
+    "https://en.wikipedia.org/wiki/1994_UST_Growling_Tigers_basketball_team",
+    "https://en.wikipedia.org/wiki/Ateneo%E2%80%93La_Salle_rivalry",
+    "https://en.wikipedia.org/wiki/Battle_of_Katipunan"
+  ],
+  "note": "Published standings, available championship scores and sourced award winners are shown. Missing player statistics, award selections and dates remain unavailable. 16 of 42 elimination scores are available from the season, team and rivalry articles. Matchup records also include published winless seasons and results without scores; remaining gaps are unavailable.",
+  "published_regular_games": [
+    {
+      "team_a": "UST",
+      "team_b": "NU",
+      "score_a": 127,
+      "score_b": 102,
+      "date": "07/20/94",
+      "time": "",
+      "venue": "Loyola Center Quezon City",
+      "source": "https://en.wikipedia.org/wiki/1994_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1001,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "UP",
+      "score_a": 82,
+      "score_b": 72,
+      "date": "07/23/94",
+      "time": "",
+      "venue": "Loyola Center Quezon City",
+      "source": "https://en.wikipedia.org/wiki/1994_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1002,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "UE",
+      "score_a": 75,
+      "score_b": 84,
+      "date": "07/26/94",
+      "time": "",
+      "venue": "Loyola Center Quezon City",
+      "source": "https://en.wikipedia.org/wiki/1994_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1003,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UE"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "ADMU",
+      "score_a": 84,
+      "score_b": 66,
+      "date": "07/30/94",
+      "time": "",
+      "venue": "Loyola Center Quezon City",
+      "source": "https://en.wikipedia.org/wiki/1994_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1004,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "FEU",
+      "score_a": 78,
+      "score_b": 80,
+      "date": "08/07/94",
+      "time": "",
+      "venue": "Loyola Center Quezon City",
+      "source": "https://en.wikipedia.org/wiki/1994_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1005,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "FEU"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "DLSU",
+      "score_a": 73,
+      "score_b": 83,
+      "date": "08/13/94",
+      "time": "",
+      "venue": "Cuneta Astrodome Pasay",
+      "source": "https://en.wikipedia.org/wiki/1994_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1006,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "DLSU"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "UP",
+      "score_a": 95,
+      "score_b": 91,
+      "date": "08/20/94",
+      "time": "",
+      "venue": "Loyola Center Quezon City",
+      "source": "https://en.wikipedia.org/wiki/1994_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1007,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "UE",
+      "score_a": 74,
+      "score_b": 77,
+      "date": "08/24/94",
+      "time": "",
+      "venue": "Loyola Center Quezon City",
+      "source": "https://en.wikipedia.org/wiki/1994_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1008,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UE"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "DLSU",
+      "score_a": 68,
+      "score_b": 66,
+      "date": "08/27/94",
+      "time": "",
+      "venue": "Cuneta Astrodome Pasay",
+      "source": "https://en.wikipedia.org/wiki/1994_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1009,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "ADMU",
+      "score_a": 74,
+      "score_b": 71,
+      "date": "08/30/94",
+      "time": "",
+      "venue": "Loyola Center Quezon City",
+      "source": "https://en.wikipedia.org/wiki/1994_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1010,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "FEU",
+      "score_a": 78,
+      "score_b": 65,
+      "date": "09/07/94",
+      "time": "",
+      "venue": "Loyola Center Quezon City",
+      "source": "https://en.wikipedia.org/wiki/1994_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1011,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "UST",
+      "team_b": "NU",
+      "score_a": 81,
+      "score_b": 70,
+      "date": "09/10/94",
+      "time": "",
+      "venue": "Araneta Coliseum Quezon City",
+      "source": "https://en.wikipedia.org/wiki/1994_UST_Growling_Tigers_basketball_team",
+      "ot": false,
+      "game_id": 1012,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UST"
+    },
+    {
+      "team_a": "ADMU",
+      "team_b": "DLSU",
+      "score_a": 66,
+      "score_b": 81,
+      "date": "08/13/94",
+      "time": "",
+      "venue": "Cuneta Astrodome",
+      "source": "https://en.wikipedia.org/wiki/Ateneo%E2%80%93La_Salle_rivalry",
+      "ot": false,
+      "game_id": 1013,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "DLSU"
+    },
+    {
+      "team_a": "ADMU",
+      "team_b": "DLSU",
+      "score_a": 73,
+      "score_b": 72,
+      "date": "09/03/94",
+      "time": "",
+      "venue": "Cuneta Astrodome",
+      "source": "https://en.wikipedia.org/wiki/Ateneo%E2%80%93La_Salle_rivalry",
+      "ot": false,
+      "game_id": 1014,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "ADMU"
+    },
+    {
+      "team_a": "ADMU",
+      "team_b": "UP",
+      "score_a": 74,
+      "score_b": 76,
+      "date": "07/26/94",
+      "time": "",
+      "venue": "Loyola Center",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Katipunan",
+      "ot": false,
+      "game_id": 1015,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UP"
+    },
+    {
+      "team_a": "ADMU",
+      "team_b": "UP",
+      "score_a": 78,
+      "score_b": 94,
+      "date": "09/10/94",
+      "time": "",
+      "venue": "Loyola Center",
+      "source": "https://en.wikipedia.org/wiki/Battle_of_Katipunan",
+      "ot": false,
+      "game_id": 1016,
+      "stage": "r1",
+      "round": "Regular Season",
+      "winner": "UP"
+    }
+  ],
+  "published_head_to_head": {
+    "UP/ADMU": {
+      "w": 2,
+      "l": 0
+    },
+    "ADMU/UP": {
+      "w": 0,
+      "l": 2
+    },
+    "UST/UE": {
+      "w": 0,
+      "l": 2
+    },
+    "UE/UST": {
+      "w": 2,
+      "l": 0
+    },
+    "UST/ADMU": {
+      "w": 2,
+      "l": 0
+    },
+    "ADMU/UST": {
+      "w": 0,
+      "l": 2
+    },
+    "UST/FEU": {
+      "w": 1,
+      "l": 1
+    },
+    "FEU/UST": {
+      "w": 1,
+      "l": 1
+    },
+    "UST/UP": {
+      "w": 2,
+      "l": 0
+    },
+    "UP/UST": {
+      "w": 0,
+      "l": 2
+    },
+    "UST/DLSU": {
+      "w": 1,
+      "l": 1
+    },
+    "DLSU/UST": {
+      "w": 1,
+      "l": 1
+    },
+    "UST/NU": {
+      "w": 2,
+      "l": 0
+    },
+    "NU/UST": {
+      "w": 0,
+      "l": 2
+    },
+    "ADMU/DLSU": {
+      "w": 1,
+      "l": 1
+    },
+    "DLSU/ADMU": {
+      "w": 1,
+      "l": 1
+    },
+    "NU/DLSU": {
+      "w": 0,
+      "l": 2
+    },
+    "DLSU/NU": {
+      "w": 2,
+      "l": 0
+    },
+    "NU/UE": {
+      "w": 0,
+      "l": 2
+    },
+    "UE/NU": {
+      "w": 2,
+      "l": 0
+    },
+    "NU/FEU": {
+      "w": 0,
+      "l": 2
+    },
+    "FEU/NU": {
+      "w": 2,
+      "l": 0
+    },
+    "NU/UP": {
+      "w": 0,
+      "l": 2
+    },
+    "UP/NU": {
+      "w": 2,
+      "l": 0
+    },
+    "NU/ADMU": {
+      "w": 0,
+      "l": 2
+    },
+    "ADMU/NU": {
+      "w": 2,
+      "l": 0
+    }
+  }
+}

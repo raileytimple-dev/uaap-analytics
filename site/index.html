@@ -3,16 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <meta name="theme-color" content="#131d2a" />
-  <title>UAAP &amp; NCAA Basketball Stats</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='1.6' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='11' fill='%23f97316' stroke='none'/%3E%3Cpath d='M1 12h22M12 1v22M5 4.3a11 11 0 0 1 0 15.4M19 4.3a11 11 0 0 0 0 15.4'/%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css?v=20261213-finals-award-stats" />
+  <title>Rainalytics · UAAP &amp; NCAA basketball stats</title>
+  <meta name="description" content="Rainalytics answers questions about UAAP and NCAA Philippines basketball: player stats, league leaders, standings, head-to-head records, awards and box scores." />
+  <meta name="theme-color" content="#fffaf2" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#1a1612" media="(prefers-color-scheme: dark)" />
+  <meta property="og:title" content="Rainalytics" />
+  <meta property="og:description" content="Ask anything about UAAP and NCAA basketball." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23f59a52'/%3E%3Cstop offset='1' stop-color='%23c94d16'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill='url(%23g)' d='M16 2c-.5 0-.9.2-1.2.6C11.3 7.2 6 13.6 6 19.2a10 10 0 0 0 20 0c0-5.6-5.3-12-8.8-16.6-.3-.4-.7-.6-1.2-.6z'/%3E%3Cpath fill='none' stroke='%23fff' stroke-width='1.5' stroke-linecap='round' d='M6.6 17.6h18.8M16 9.5v19.6M10.4 11.6c2.4 2.4 2.6 9.8-.2 14.6M21.6 11.6c-2.4 2.4-2.6 9.8.2 14.6'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" />
+  <link rel="stylesheet" href="styles.css?v=20261224-hardwood" />
+  <script>
+    // Apply the saved light/dark choice before the first paint.
+    try { const theme = localStorage.getItem("rainalytics-theme"); if (theme) document.documentElement.dataset.theme = theme; } catch {}
+  </script>
 </head>
 <body>
-  <!-- Icon sprite: referenced from app.js with icon("name") -->
+  <!-- Icon sprite: referenced from the scripts with icon("name") -->
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <defs>
       <symbol id="i-ball" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3v18M5.6 5.6a9 9 0 0 1 0 12.8M18.4 5.6a9 9 0 0 0 0 12.8"/></symbol>
+      <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9v11h5v-6h4v6h5V9"/></symbol>
       <symbol id="i-standings" viewBox="0 0 24 24"><path d="M10 6h11M10 12h11M10 18h11"/><path d="M4 6h1v4M4 10h2M6 18H4c0-1 2-2 2-3s-1-1.5-2-1"/></symbol>
       <symbol id="i-h2h" viewBox="0 0 24 24"><path d="m7 4-4 4 4 4"/><path d="M3 8h14"/><path d="m17 20 4-4-4-4"/><path d="M21 16H7"/></symbol>
       <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
@@ -29,50 +41,87 @@
       <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
       <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></symbol>
       <symbol id="i-flag" viewBox="0 0 24 24"><path d="M5 21V4M5 4h11l-2 4 2 4H5"/></symbol>
+      <symbol id="i-archive" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="5" rx="1"/><path d="M5 9v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9M10 13h4"/></symbol>
       <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
       <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
       <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
       <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m8.5 13.9-1.5 7.6 5-3 5 3-1.5-7.6"/></symbol>
       <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
       <symbol id="i-clipboard" viewBox="0 0 24 24"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4V2.5h6V4M9 10h6M9 14h4"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
     </defs>
   </svg>
 
   <a class="skip-link" href="#app">Skip to content</a>
 
   <header class="site-header">
-    <div class="wrap header-inner">
-      <div class="brand-row">
-        <div class="league-switch" id="league-switch">
-          <button type="button" class="brand" id="league-button" aria-haspopup="true" aria-expanded="false" aria-controls="league-menu">
-            <span class="brand-mark"><svg class="icon"><use href="#i-ball"/></svg></span>
-            <span class="brand-text">UAAP <span>Stats</span></span>
-            <svg class="icon brand-caret" aria-hidden="true"><use href="#i-down"/></svg>
+    <div class="header-bar">
+      <div class="wrap header-inner">
+        <a class="brand" href="#/" aria-label="Rainalytics home">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+            <defs><linearGradient id="brand-drop" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f59a52"/><stop offset="1" stop-color="#c94d16"/></linearGradient></defs>
+            <path fill="url(#brand-drop)" d="M16 2c-.5 0-.9.2-1.2.6C11.3 7.2 6 13.6 6 19.2a10 10 0 0 0 20 0c0-5.6-5.3-12-8.8-16.6-.3-.4-.7-.6-1.2-.6z"/>
+            <path fill="none" stroke="#fff" stroke-width="1.4" stroke-linecap="round" d="M6.6 17.6h18.8M16 9.5v19.6M10.4 11.6c2.4 2.4 2.6 9.8-.2 14.6M21.6 11.6c-2.4 2.4-2.6 9.8.2 14.6"/>
+          </svg>
+          <span class="brand-name">Rain<span>alytics</span></span>
+        </a>
+
+        <form class="ask-form header-ask" role="search" data-ask-form>
+          <label class="sr-only" for="header-ask-input">Ask about UAAP and NCAA basketball</label>
+          <svg class="icon" aria-hidden="true"><use href="#i-search"/></svg>
+          <input id="header-ask-input" name="q" type="search" autocomplete="off" spellcheck="false"
+            placeholder="Search players, teams or ask a question" aria-autocomplete="list" aria-expanded="false" />
+          <button type="submit" class="ask-submit">Ask</button>
+          <ul class="ask-typeahead" role="listbox" hidden></ul>
+        </form>
+
+        <div class="context-bar">
+          <div class="league-switch" id="league-switch">
+            <button type="button" class="league-button" id="league-button" aria-haspopup="true" aria-expanded="false" aria-controls="league-menu">
+              <span class="league-label" id="league-label">UAAP <span>Men's</span></span>
+              <svg class="icon league-caret" aria-hidden="true"><use href="#i-down"/></svg>
+            </button>
+            <div class="league-menu" id="league-menu" role="menu" aria-label="League" hidden></div>
+          </div>
+          <div class="season-navigation" role="group" aria-label="Season navigation">
+            <button id="season-previous" class="season-step season-step-previous" type="button" aria-label="Older season" title="Older season" disabled>
+              <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg>
+            </button>
+            <label class="season-picker">
+              <span class="sr-only">Season</span>
+              <select id="season-select"></select>
+              <svg class="icon season-caret" aria-hidden="true"><use href="#i-down"/></svg>
+            </label>
+            <button id="season-next" class="season-step" type="button" aria-label="Newer season" title="Newer season" disabled>
+              <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg>
+            </button>
+          </div>
+          <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark theme" title="Switch theme">
+            <svg class="icon theme-icon-dark" aria-hidden="true"><use href="#i-moon"/></svg>
+            <svg class="icon theme-icon-light" aria-hidden="true"><use href="#i-sun"/></svg>
           </button>
-          <div class="league-menu" id="league-menu" role="menu" aria-label="League" hidden></div>
         </div>
-        <label class="season-picker">
-          <span class="sr-only">Season</span>
-          <svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg>
-          <select id="season-select"></select>
-          <svg class="icon season-caret" aria-hidden="true"><use href="#i-down"/></svg>
-        </label>
       </div>
-      <nav class="main-nav" aria-label="Main">
-        <a href="#/" data-nav="standings"><svg class="icon" aria-hidden="true"><use href="#i-standings"/></svg><span>Standings</span></a>
-        <a href="#/head-to-head" data-nav="head-to-head"><svg class="icon" aria-hidden="true"><use href="#i-h2h"/></svg><span>Head-to-Head</span></a>
-        <a href="#/predictor" data-nav="predictor"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg><span>Final Four</span></a>
+    </div>
+    <nav class="main-nav-bar" aria-label="Main">
+      <div class="wrap main-nav">
+        <a href="#/" data-nav="home"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg><span>Home</span></a>
+        <a href="#/standings" data-nav="standings"><svg class="icon" aria-hidden="true"><use href="#i-standings"/></svg><span>Standings</span></a>
         <a href="#/leaders" data-nav="leaders"><svg class="icon" aria-hidden="true"><use href="#i-star"/></svg><span>Leaders</span></a>
         <a href="#/players" data-nav="players"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg><span>Players</span></a>
-        <a href="#/awards" data-nav="awards"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg><span>Awards</span></a>
-        <a href="#/records" data-nav="records"><svg class="icon" aria-hidden="true"><use href="#i-trophy"/></svg><span>Records</span></a>
         <a href="#/teams" data-nav="teams"><svg class="icon" aria-hidden="true"><use href="#i-shield"/></svg><span>Teams</span></a>
-        <a href="#/archive" data-nav="archive"><svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg><span>Archive</span></a>
-      </nav>
-    </div>
+        <a href="#/predictor" data-nav="predictor"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg><span>Final Four</span></a>
+        <a href="#/awards" data-nav="awards"><svg class="icon" aria-hidden="true"><use href="#i-award"/></svg><span>Awards</span></a>
+        <a href="#/head-to-head" data-nav="head-to-head"><svg class="icon" aria-hidden="true"><use href="#i-h2h"/></svg><span>Head-to-Head</span></a>
+        <a href="#/records" data-nav="records"><svg class="icon" aria-hidden="true"><use href="#i-trophy"/></svg><span>Records</span></a>
+        <a href="#/extra-games" data-nav="extra-games"><svg class="icon" aria-hidden="true"><use href="#i-flag"/></svg><span>Extra Games</span></a>
+        <a href="#/archive" data-nav="archive"><svg class="icon" aria-hidden="true"><use href="#i-archive"/></svg><span>Archive</span></a>
+      </div>
+    </nav>
   </header>
 
-  <div class="wrap">
+  <div class="wrap page">
     <div class="toolbar" id="toolbar">
       <div class="page-nav" id="page-nav"></div>
       <div class="stage-bar" id="stage-bar" role="group" aria-label="Stage" hidden></div>
@@ -88,13 +137,35 @@
   </div>
 
   <footer class="site-footer">
-    <div class="wrap"><p id="footer-meta"></p></div>
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <strong>Rainalytics</strong>
+        <p>Stats, standings and answers for UAAP and NCAA Philippines basketball. An independent fan project, not affiliated with the UAAP or the NCAA.</p>
+      </div>
+      <p class="footer-meta" id="footer-meta"></p>
+    </div>
   </footer>
 
   <button type="button" class="to-top" id="to-top" aria-label="Back to top" hidden>
     <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg>
   </button>
 
-  <script src="app.js?v=20261213-uaap-juniors"></script>
+  <!-- Scripts share one global scope and load in this order; tests/site-path.cjs reads this list. -->
+  <script src="js/data/birthdays.js?v=20261224"></script>
+  <script src="js/core.js?v=20261224"></script>
+  <script src="js/pages/standings.js?v=20261224"></script>
+  <script src="js/pages/predictor.js?v=20261224"></script>
+  <script src="js/pages/award-race.js?v=20261224"></script>
+  <script src="js/pages/postseason.js?v=20261224"></script>
+  <script src="js/pages/awards.js?v=20261224"></script>
+  <script src="js/pages/leaders.js?v=20261224"></script>
+  <script src="js/pages/player-history.js?v=20261224"></script>
+  <script src="js/pages/player-profile.js?v=20261224"></script>
+  <script src="js/pages/teams.js?v=20261224"></script>
+  <script src="js/pages/records.js?v=20261224"></script>
+  <script src="js/pages/archive.js?v=20261224"></script>
+  <script src="js/search.js?v=20261224"></script>
+  <script src="js/pages/home.js?v=20261224"></script>
+  <script src="js/router.js?v=20261224"></script>
 </body>
 </html>

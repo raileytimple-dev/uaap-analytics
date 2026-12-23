@@ -1,0 +1,1729 @@
+{
+  "source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)",
+  "games": 61,
+  "team_box_scores": 122,
+  "player_appearances": 1519,
+  "players": 128,
+  "verified": "Player shooting/scoring, printed team minutes, quarter sums and player plus/minus are validated, with explicitly declared source exceptions retained.",
+  "source_discrepancies": [
+    {
+      "game_id": 1,
+      "team": "UST",
+      "field": "stl",
+      "player_rows_plus_team": 5,
+      "printed_total": 4
+    },
+    {
+      "game_id": 2,
+      "team": "FEU",
+      "field": "reb",
+      "player_rows_plus_team": 50,
+      "printed_total": 47
+    },
+    {
+      "game_id": 3,
+      "team": "ADMU",
+      "field": "oreb",
+      "player_rows_plus_team": 22,
+      "printed_total": 21
+    },
+    {
+      "game_id": 3,
+      "team": "ADMU",
+      "field": "ast",
+      "player_rows_plus_team": 18,
+      "printed_total": 19
+    },
+    {
+      "game_id": 3,
+      "team": "ADU",
+      "field": "oreb",
+      "player_rows_plus_team": 14,
+      "printed_total": 8
+    },
+    {
+      "game_id": 4,
+      "team": "ADU",
+      "field": "oreb",
+      "player_rows_plus_team": 23,
+      "printed_total": 24
+    },
+    {
+      "game_id": 4,
+      "team": "NU",
+      "field": "oreb",
+      "player_rows_plus_team": 15,
+      "printed_total": 17
+    },
+    {
+      "game_id": 5,
+      "team": "UP",
+      "field": "ast",
+      "player_rows_plus_team": 17,
+      "printed_total": 16
+    },
+    {
+      "game_id": 5,
+      "team": "UP",
+      "field": "stl",
+      "player_rows_plus_team": 6,
+      "printed_total": 5
+    },
+    {
+      "game_id": 5,
+      "team": "UP",
+      "field": "tov",
+      "player_rows_plus_team": 14,
+      "printed_total": 16
+    },
+    {
+      "game_id": 5,
+      "team": "UST",
+      "field": "pf",
+      "player_rows_plus_team": 25,
+      "printed_total": 23
+    },
+    {
+      "game_id": 6,
+      "team": "UE",
+      "field": "oreb",
+      "player_rows_plus_team": 16,
+      "printed_total": 15
+    },
+    {
+      "game_id": 6,
+      "team": "FEU",
+      "field": "oreb",
+      "player_rows_plus_team": 12,
+      "printed_total": 11
+    },
+    {
+      "game_id": 6,
+      "team": "FEU",
+      "field": "stl",
+      "player_rows_plus_team": 7,
+      "printed_total": 8
+    },
+    {
+      "game_id": 6,
+      "team": "FEU",
+      "field": "tov",
+      "player_rows_plus_team": 13,
+      "printed_total": 14
+    },
+    {
+      "game_id": 7,
+      "team": "DLSU",
+      "field": "ast",
+      "player_rows_plus_team": 22,
+      "printed_total": 21
+    },
+    {
+      "game_id": 7,
+      "team": "ADMU",
+      "field": "oreb",
+      "player_rows_plus_team": 28,
+      "printed_total": 27
+    },
+    {
+      "game_id": 7,
+      "team": "ADMU",
+      "field": "ast",
+      "player_rows_plus_team": 14,
+      "printed_total": 15
+    },
+    {
+      "game_id": 7,
+      "team": "ADMU",
+      "field": "tov",
+      "player_rows_plus_team": 11,
+      "printed_total": 12
+    },
+    {
+      "game_id": 7,
+      "team": "ADMU",
+      "field": "blk",
+      "player_rows_plus_team": 8,
+      "printed_total": 7
+    },
+    {
+      "game_id": 8,
+      "team": "UST",
+      "field": "stl",
+      "player_rows_plus_team": 3,
+      "printed_total": 2
+    },
+    {
+      "game_id": 8,
+      "team": "UST",
+      "field": "tov",
+      "player_rows_plus_team": 20,
+      "printed_total": 19
+    },
+    {
+      "game_id": 8,
+      "team": "UST",
+      "field": "blk",
+      "player_rows_plus_team": 2,
+      "printed_total": 3
+    },
+    {
+      "game_id": 10,
+      "team": "ADU",
+      "field": "reb",
+      "player_rows_plus_team": 62,
+      "printed_total": 59
+    },
+    {
+      "game_id": 10,
+      "team": "ADU",
+      "field": "oreb",
+      "player_rows_plus_team": 24,
+      "printed_total": 22
+    },
+    {
+      "game_id": 10,
+      "team": "ADU",
+      "field": "blk",
+      "player_rows_plus_team": 10,
+      "printed_total": 9
+    },
+    {
+      "game_id": 10,
+      "team": "UE",
+      "field": "stl",
+      "player_rows_plus_team": 5,
+      "printed_total": 4
+    },
+    {
+      "game_id": 10,
+      "team": "UE",
+      "field": "pf",
+      "player_rows_plus_team": 22,
+      "printed_total": 23
+    },
+    {
+      "game_id": 11,
+      "team": "DLSU",
+      "field": "ast",
+      "player_rows_plus_team": 13,
+      "printed_total": 12
+    },
+    {
+      "game_id": 11,
+      "team": "DLSU",
+      "field": "stl",
+      "player_rows_plus_team": 5,
+      "printed_total": 6
+    },
+    {
+      "game_id": 12,
+      "team": "ADMU",
+      "field": "ast",
+      "player_rows_plus_team": 13,
+      "printed_total": 11
+    },
+    {
+      "game_id": 12,
+      "team": "ADMU",
+      "field": "stl",
+      "player_rows_plus_team": 4,
+      "printed_total": 6
+    },
+    {
+      "game_id": 12,
+      "team": "ADMU",
+      "field": "blk",
+      "player_rows_plus_team": 7,
+      "printed_total": 6
+    },
+    {
+      "game_id": 12,
+      "team": "FEU",
+      "field": "ast",
+      "player_rows_plus_team": 14,
+      "printed_total": 13
+    },
+    {
+      "game_id": 13,
+      "team": "NU",
+      "field": "ast",
+      "player_rows_plus_team": 10,
+      "printed_total": 12
+    },
+    {
+      "game_id": 13,
+      "team": "UST",
+      "field": "pf",
+      "player_rows_plus_team": 23,
+      "printed_total": 24
+    },
+    {
+      "game_id": 15,
+      "team": "NU",
+      "field": "pf",
+      "player_rows_plus_team": 14,
+      "printed_total": 16
+    },
+    {
+      "game_id": 16,
+      "team": "ADU",
+      "field": "pf",
+      "player_rows_plus_team": 17,
+      "printed_total": 18
+    },
+    {
+      "game_id": 18,
+      "team": "UE",
+      "field": "pf",
+      "player_rows_plus_team": 21,
+      "printed_total": 23
+    },
+    {
+      "game_id": 18,
+      "team": "UP",
+      "field": "ast",
+      "player_rows_plus_team": 17,
+      "printed_total": 16
+    },
+    {
+      "game_id": 18,
+      "team": "UP",
+      "field": "blk",
+      "player_rows_plus_team": 9,
+      "printed_total": 7
+    },
+    {
+      "game_id": 19,
+      "team": "DLSU",
+      "field": "ast",
+      "player_rows_plus_team": 12,
+      "printed_total": 11
+    },
+    {
+      "game_id": 19,
+      "team": "DLSU",
+      "field": "stl",
+      "player_rows_plus_team": 6,
+      "printed_total": 5
+    },
+    {
+      "game_id": 19,
+      "team": "DLSU",
+      "field": "tov",
+      "player_rows_plus_team": 19,
+      "printed_total": 20
+    },
+    {
+      "game_id": 19,
+      "team": "DLSU",
+      "field": "blk",
+      "player_rows_plus_team": 4,
+      "printed_total": 5
+    },
+    {
+      "game_id": 19,
+      "team": "ADU",
+      "field": "blk",
+      "player_rows_plus_team": 3,
+      "printed_total": 5
+    },
+    {
+      "game_id": 19,
+      "team": "ADU",
+      "field": "pf",
+      "player_rows_plus_team": 24,
+      "printed_total": 25
+    },
+    {
+      "game_id": 20,
+      "team": "ADMU",
+      "field": "reb",
+      "player_rows_plus_team": 49,
+      "printed_total": 46
+    },
+    {
+      "game_id": 20,
+      "team": "ADMU",
+      "field": "tov",
+      "player_rows_plus_team": 14,
+      "printed_total": 15
+    },
+    {
+      "game_id": 20,
+      "team": "ADMU",
+      "field": "pf",
+      "player_rows_plus_team": 12,
+      "printed_total": 13
+    },
+    {
+      "game_id": 20,
+      "team": "NU",
+      "field": "oreb",
+      "player_rows_plus_team": 9,
+      "printed_total": 10
+    },
+    {
+      "game_id": 20,
+      "team": "NU",
+      "field": "stl",
+      "player_rows_plus_team": 6,
+      "printed_total": 5
+    },
+    {
+      "game_id": 20,
+      "team": "NU",
+      "field": "tov",
+      "player_rows_plus_team": 18,
+      "printed_total": 20
+    },
+    {
+      "game_id": 21,
+      "team": "UST",
+      "field": "stl",
+      "player_rows_plus_team": 2,
+      "printed_total": 3
+    },
+    {
+      "game_id": 21,
+      "team": "FEU",
+      "field": "oreb",
+      "player_rows_plus_team": 11,
+      "printed_total": 12
+    },
+    {
+      "game_id": 21,
+      "team": "FEU",
+      "field": "pf",
+      "player_rows_plus_team": 27,
+      "printed_total": 25
+    },
+    {
+      "game_id": 22,
+      "team": "FEU",
+      "field": "oreb",
+      "player_rows_plus_team": 22,
+      "printed_total": 23
+    },
+    {
+      "game_id": 22,
+      "team": "FEU",
+      "field": "ast",
+      "player_rows_plus_team": 3,
+      "printed_total": 6
+    },
+    {
+      "game_id": 22,
+      "team": "FEU",
+      "field": "stl",
+      "player_rows_plus_team": 7,
+      "printed_total": 15
+    },
+    {
+      "game_id": 22,
+      "team": "FEU",
+      "field": "tov",
+      "player_rows_plus_team": 13,
+      "printed_total": 15
+    },
+    {
+      "game_id": 22,
+      "team": "FEU",
+      "field": "blk",
+      "player_rows_plus_team": 3,
+      "printed_total": 5
+    },
+    {
+      "game_id": 23,
+      "team": "UE",
+      "field": "ast",
+      "player_rows_plus_team": 18,
+      "printed_total": 17
+    },
+    {
+      "game_id": 23,
+      "team": "ADMU",
+      "field": "reb",
+      "player_rows_plus_team": 42,
+      "printed_total": 41
+    },
+    {
+      "game_id": 23,
+      "team": "ADMU",
+      "field": "oreb",
+      "player_rows_plus_team": 21,
+      "printed_total": 20
+    },
+    {
+      "game_id": 23,
+      "team": "ADMU",
+      "field": "tov",
+      "player_rows_plus_team": 19,
+      "printed_total": 18
+    },
+    {
+      "game_id": 24,
+      "team": "UP",
+      "field": "ast",
+      "player_rows_plus_team": 11,
+      "printed_total": 10
+    },
+    {
+      "game_id": 24,
+      "team": "UP",
+      "field": "tov",
+      "player_rows_plus_team": 16,
+      "printed_total": 17
+    },
+    {
+      "game_id": 24,
+      "team": "DLSU",
+      "field": "oreb",
+      "player_rows_plus_team": 19,
+      "printed_total": 22
+    },
+    {
+      "game_id": 24,
+      "team": "DLSU",
+      "field": "stl",
+      "player_rows_plus_team": 5,
+      "printed_total": 3
+    },
+    {
+      "game_id": 25,
+      "team": "DLSU",
+      "field": "oreb",
+      "player_rows_plus_team": 13,
+      "printed_total": 10
+    },
+    {
+      "game_id": 25,
+      "team": "DLSU",
+      "field": "ast",
+      "player_rows_plus_team": 18,
+      "printed_total": 19
+    },
+    {
+      "game_id": 26,
+      "team": "FEU",
+      "field": "oreb",
+      "player_rows_plus_team": 13,
+      "printed_total": 14
+    },
+    {
+      "game_id": 26,
+      "team": "FEU",
+      "field": "blk",
+      "player_rows_plus_team": 7,
+      "printed_total": 8
+    },
+    {
+      "game_id": 26,
+      "team": "FEU",
+      "field": "pf",
+      "player_rows_plus_team": 21,
+      "printed_total": 20
+    },
+    {
+      "game_id": 26,
+      "team": "ADU",
+      "field": "tov",
+      "player_rows_plus_team": 12,
+      "printed_total": 13
+    },
+    {
+      "game_id": 27,
+      "team": "UE",
+      "field": "oreb",
+      "player_rows_plus_team": 7,
+      "printed_total": 8
+    },
+    {
+      "game_id": 27,
+      "team": "UE",
+      "field": "ast",
+      "player_rows_plus_team": 18,
+      "printed_total": 20
+    },
+    {
+      "game_id": 28,
+      "team": "ADMU",
+      "field": "pf",
+      "player_rows_plus_team": 20,
+      "printed_total": 21
+    },
+    {
+      "game_id": 28,
+      "team": "UP",
+      "field": "ast",
+      "player_rows_plus_team": 10,
+      "printed_total": 9
+    },
+    {
+      "game_id": 28,
+      "team": "UP",
+      "field": "stl",
+      "player_rows_plus_team": 8,
+      "printed_total": 6
+    },
+    {
+      "game_id": 28,
+      "team": "UP",
+      "field": "pf",
+      "player_rows_plus_team": 15,
+      "printed_total": 16
+    },
+    {
+      "game_id": 29,
+      "team": "ADU",
+      "field": "ast",
+      "player_rows_plus_team": 12,
+      "printed_total": 11
+    },
+    {
+      "game_id": 29,
+      "team": "ADU",
+      "field": "stl",
+      "player_rows_plus_team": 3,
+      "printed_total": 5
+    },
+    {
+      "game_id": 29,
+      "team": "ADU",
+      "field": "tov",
+      "player_rows_plus_team": 9,
+      "printed_total": 8
+    },
+    {
+      "game_id": 29,
+      "team": "ADU",
+      "field": "blocks_received",
+      "player_rows_plus_team": 7,
+      "printed_total": 6
+    },
+    {
+      "game_id": 30,
+      "team": "ADMU",
+      "field": "oreb",
+      "player_rows_plus_team": 15,
+      "printed_total": 14
+    },
+    {
+      "game_id": 30,
+      "team": "ADMU",
+      "field": "pf",
+      "player_rows_plus_team": 18,
+      "printed_total": 17
+    },
+    {
+      "game_id": 30,
+      "team": "UST",
+      "field": "oreb",
+      "player_rows_plus_team": 13,
+      "printed_total": 14
+    },
+    {
+      "game_id": 30,
+      "team": "UST",
+      "field": "source_ofd",
+      "player_rows_plus_team": 5,
+      "printed_total": 4
+    },
+    {
+      "game_id": 31,
+      "team": "NU",
+      "field": "oreb",
+      "player_rows_plus_team": 9,
+      "printed_total": 11
+    },
+    {
+      "game_id": 31,
+      "team": "NU",
+      "field": "ast",
+      "player_rows_plus_team": 8,
+      "printed_total": 5
+    },
+    {
+      "game_id": 31,
+      "team": "NU",
+      "field": "stl",
+      "player_rows_plus_team": 3,
+      "printed_total": 4
+    },
+    {
+      "game_id": 31,
+      "team": "NU",
+      "field": "tov",
+      "player_rows_plus_team": 17,
+      "printed_total": 16
+    },
+    {
+      "game_id": 31,
+      "team": "NU",
+      "field": "blk",
+      "player_rows_plus_team": 2,
+      "printed_total": 1
+    },
+    {
+      "game_id": 31,
+      "team": "DLSU",
+      "field": "oreb",
+      "player_rows_plus_team": 23,
+      "printed_total": 24
+    },
+    {
+      "game_id": 31,
+      "team": "DLSU",
+      "field": "ast",
+      "player_rows_plus_team": 15,
+      "printed_total": 14
+    },
+    {
+      "game_id": 31,
+      "team": "DLSU",
+      "field": "stl",
+      "player_rows_plus_team": 2,
+      "printed_total": 4
+    },
+    {
+      "game_id": 31,
+      "team": "DLSU",
+      "field": "blk",
+      "player_rows_plus_team": 7,
+      "printed_total": 6
+    },
+    {
+      "game_id": 31,
+      "team": "DLSU",
+      "field": "pf",
+      "player_rows_plus_team": 21,
+      "printed_total": 20
+    },
+    {
+      "game_id": 31,
+      "team": "DLSU",
+      "field": "source_ofd",
+      "player_rows_plus_team": 3,
+      "printed_total": 2
+    },
+    {
+      "game_id": 32,
+      "team": "FEU",
+      "field": "fta",
+      "player_rows_plus_team": 9,
+      "printed_total": 11
+    },
+    {
+      "game_id": 32,
+      "team": "FEU",
+      "field": "ast",
+      "player_rows_plus_team": 14,
+      "printed_total": 16
+    },
+    {
+      "game_id": 32,
+      "team": "FEU",
+      "field": "tov",
+      "player_rows_plus_team": 23,
+      "printed_total": 26
+    },
+    {
+      "game_id": 32,
+      "team": "FEU",
+      "field": "pf",
+      "player_rows_plus_team": 20,
+      "printed_total": 18
+    },
+    {
+      "game_id": 32,
+      "team": "FEU",
+      "field": "source_ofd",
+      "player_rows_plus_team": 6,
+      "printed_total": 2
+    },
+    {
+      "game_id": 32,
+      "team": "UP",
+      "field": "tov",
+      "player_rows_plus_team": 15,
+      "printed_total": 14
+    },
+    {
+      "game_id": 32,
+      "team": "UP",
+      "field": "blk",
+      "player_rows_plus_team": 3,
+      "printed_total": 4
+    },
+    {
+      "game_id": 33,
+      "team": "NU",
+      "field": "tov",
+      "player_rows_plus_team": 20,
+      "printed_total": 19
+    },
+    {
+      "game_id": 33,
+      "team": "FEU",
+      "field": "tov",
+      "player_rows_plus_team": 13,
+      "printed_total": 16
+    },
+    {
+      "game_id": 33,
+      "team": "FEU",
+      "field": "source_ofd",
+      "player_rows_plus_team": 6,
+      "printed_total": 3
+    },
+    {
+      "game_id": 34,
+      "team": "UST",
+      "field": "source_ofd",
+      "player_rows_plus_team": 1,
+      "printed_total": 0
+    },
+    {
+      "game_id": 34,
+      "team": "UE",
+      "field": "pf",
+      "player_rows_plus_team": 18,
+      "printed_total": 19
+    },
+    {
+      "game_id": 35,
+      "team": "ADMU",
+      "field": "pf",
+      "player_rows_plus_team": 18,
+      "printed_total": 19
+    },
+    {
+      "game_id": 35,
+      "team": "ADU",
+      "field": "oreb",
+      "player_rows_plus_team": 11,
+      "printed_total": 12
+    },
+    {
+      "game_id": 35,
+      "team": "ADU",
+      "field": "stl",
+      "player_rows_plus_team": 7,
+      "printed_total": 8
+    },
+    {
+      "game_id": 35,
+      "team": "ADU",
+      "field": "tov",
+      "player_rows_plus_team": 24,
+      "printed_total": 23
+    },
+    {
+      "game_id": 35,
+      "team": "ADU",
+      "field": "blk",
+      "player_rows_plus_team": 0,
+      "printed_total": 1
+    },
+    {
+      "game_id": 35,
+      "team": "ADU",
+      "field": "blocks_received",
+      "player_rows_plus_team": 10,
+      "printed_total": 9
+    },
+    {
+      "game_id": 35,
+      "team": "ADU",
+      "field": "source_ofd",
+      "player_rows_plus_team": 3,
+      "printed_total": 2
+    },
+    {
+      "game_id": 36,
+      "team": "ADU",
+      "field": "oreb",
+      "player_rows_plus_team": 12,
+      "printed_total": 11
+    },
+    {
+      "game_id": 36,
+      "team": "ADU",
+      "field": "tov",
+      "player_rows_plus_team": 11,
+      "printed_total": 10
+    },
+    {
+      "game_id": 36,
+      "team": "ADU",
+      "field": "blk",
+      "player_rows_plus_team": 4,
+      "printed_total": 5
+    },
+    {
+      "game_id": 38,
+      "team": "DLSU",
+      "field": "stl",
+      "player_rows_plus_team": 4,
+      "printed_total": 3
+    },
+    {
+      "game_id": 38,
+      "team": "DLSU",
+      "field": "tov",
+      "player_rows_plus_team": 18,
+      "printed_total": 17
+    },
+    {
+      "game_id": 39,
+      "team": "UST",
+      "field": "pf",
+      "player_rows_plus_team": 12,
+      "printed_total": 11
+    },
+    {
+      "game_id": 39,
+      "team": "FEU",
+      "field": "ast",
+      "player_rows_plus_team": 12,
+      "printed_total": 15
+    },
+    {
+      "game_id": 40,
+      "team": "DLSU",
+      "field": "ast",
+      "player_rows_plus_team": 19,
+      "printed_total": 18
+    },
+    {
+      "game_id": 40,
+      "team": "DLSU",
+      "field": "stl",
+      "player_rows_plus_team": 8,
+      "printed_total": 0
+    },
+    {
+      "game_id": 40,
+      "team": "DLSU",
+      "field": "blk",
+      "player_rows_plus_team": 5,
+      "printed_total": 4
+    },
+    {
+      "game_id": 40,
+      "team": "UE",
+      "field": "tov",
+      "player_rows_plus_team": 20,
+      "printed_total": 19
+    },
+    {
+      "game_id": 41,
+      "team": "ADMU",
+      "field": "pf",
+      "player_rows_plus_team": 8,
+      "printed_total": 7
+    },
+    {
+      "game_id": 41,
+      "team": "FEU",
+      "field": "fta",
+      "player_rows_plus_team": 3,
+      "printed_total": 0
+    },
+    {
+      "game_id": 41,
+      "team": "FEU",
+      "field": "oreb",
+      "player_rows_plus_team": 12,
+      "printed_total": 14
+    },
+    {
+      "game_id": 41,
+      "team": "FEU",
+      "field": "tov",
+      "player_rows_plus_team": 25,
+      "printed_total": 24
+    },
+    {
+      "game_id": 41,
+      "team": "FEU",
+      "field": "blk",
+      "player_rows_plus_team": 3,
+      "printed_total": 4
+    },
+    {
+      "game_id": 42,
+      "team": "UST",
+      "field": "tov",
+      "player_rows_plus_team": 5,
+      "printed_total": 6
+    },
+    {
+      "game_id": 42,
+      "team": "UP",
+      "field": "pf",
+      "player_rows_plus_team": 24,
+      "printed_total": 23
+    },
+    {
+      "game_id": 43,
+      "team": "UST",
+      "field": "oreb",
+      "player_rows_plus_team": 21,
+      "printed_total": 19
+    },
+    {
+      "game_id": 43,
+      "team": "UST",
+      "field": "stl",
+      "player_rows_plus_team": 0,
+      "printed_total": 3
+    },
+    {
+      "game_id": 43,
+      "team": "UST",
+      "field": "pf",
+      "player_rows_plus_team": 20,
+      "printed_total": 19
+    },
+    {
+      "game_id": 43,
+      "team": "NU",
+      "field": "tov",
+      "player_rows_plus_team": 10,
+      "printed_total": 9
+    },
+    {
+      "game_id": 44,
+      "team": "FEU",
+      "field": "pf",
+      "player_rows_plus_team": 16,
+      "printed_total": 17
+    },
+    {
+      "game_id": 44,
+      "team": "DLSU",
+      "field": "source_ofd",
+      "player_rows_plus_team": 0,
+      "printed_total": 1
+    },
+    {
+      "game_id": 45,
+      "team": "UE",
+      "field": "ast",
+      "player_rows_plus_team": 12,
+      "printed_total": 11
+    },
+    {
+      "game_id": 45,
+      "team": "UE",
+      "field": "pf",
+      "player_rows_plus_team": 16,
+      "printed_total": 19
+    },
+    {
+      "game_id": 46,
+      "team": "UP",
+      "field": "pf",
+      "player_rows_plus_team": 10,
+      "printed_total": 11
+    },
+    {
+      "game_id": 47,
+      "team": "NU",
+      "field": "ast",
+      "player_rows_plus_team": 10,
+      "printed_total": 11
+    },
+    {
+      "game_id": 47,
+      "team": "NU",
+      "field": "pf",
+      "player_rows_plus_team": 15,
+      "printed_total": 16
+    },
+    {
+      "game_id": 47,
+      "team": "UP",
+      "field": "reb",
+      "player_rows_plus_team": 47,
+      "printed_total": 48
+    },
+    {
+      "game_id": 48,
+      "team": "ADU",
+      "field": "ast",
+      "player_rows_plus_team": 7,
+      "printed_total": 6
+    },
+    {
+      "game_id": 48,
+      "team": "ADU",
+      "field": "pf",
+      "player_rows_plus_team": 12,
+      "printed_total": 10
+    },
+    {
+      "game_id": 48,
+      "team": "FEU",
+      "field": "tov",
+      "player_rows_plus_team": 21,
+      "printed_total": 22
+    },
+    {
+      "game_id": 49,
+      "team": "DLSU",
+      "field": "stl",
+      "player_rows_plus_team": 4,
+      "printed_total": 5
+    },
+    {
+      "game_id": 49,
+      "team": "DLSU",
+      "field": "tov",
+      "player_rows_plus_team": 10,
+      "printed_total": 7
+    },
+    {
+      "game_id": 49,
+      "team": "DLSU",
+      "field": "source_ofd",
+      "player_rows_plus_team": 0,
+      "printed_total": 3
+    },
+    {
+      "game_id": 49,
+      "team": "UST",
+      "field": "reb",
+      "player_rows_plus_team": 62,
+      "printed_total": 61
+    },
+    {
+      "game_id": 49,
+      "team": "UST",
+      "field": "ast",
+      "player_rows_plus_team": 12,
+      "printed_total": 13
+    },
+    {
+      "game_id": 49,
+      "team": "UST",
+      "field": "source_ofd",
+      "player_rows_plus_team": 1,
+      "printed_total": 2
+    },
+    {
+      "game_id": 51,
+      "team": "UST",
+      "field": "oreb",
+      "player_rows_plus_team": 13,
+      "printed_total": 12
+    },
+    {
+      "game_id": 51,
+      "team": "UST",
+      "field": "stl",
+      "player_rows_plus_team": 1,
+      "printed_total": 2
+    },
+    {
+      "game_id": 51,
+      "team": "ADU",
+      "field": "stl",
+      "player_rows_plus_team": 5,
+      "printed_total": 2
+    },
+    {
+      "game_id": 51,
+      "team": "ADU",
+      "field": "tov",
+      "player_rows_plus_team": 20,
+      "printed_total": 19
+    },
+    {
+      "game_id": 51,
+      "team": "ADU",
+      "field": "pf",
+      "player_rows_plus_team": 30,
+      "printed_total": 31
+    },
+    {
+      "game_id": 51,
+      "team": "ADU",
+      "field": "source_ofd",
+      "player_rows_plus_team": 2,
+      "printed_total": 5
+    },
+    {
+      "game_id": 52,
+      "team": "UE",
+      "field": "blk",
+      "player_rows_plus_team": 3,
+      "printed_total": 6
+    },
+    {
+      "game_id": 52,
+      "team": "FEU",
+      "field": "tov",
+      "player_rows_plus_team": 17,
+      "printed_total": 15
+    },
+    {
+      "game_id": 52,
+      "team": "FEU",
+      "field": "blk",
+      "player_rows_plus_team": 5,
+      "printed_total": 6
+    },
+    {
+      "game_id": 52,
+      "team": "FEU",
+      "field": "blocks_received",
+      "player_rows_plus_team": 4,
+      "printed_total": 3
+    },
+    {
+      "game_id": 53,
+      "team": "UP",
+      "field": "reb",
+      "player_rows_plus_team": 32,
+      "printed_total": 41
+    },
+    {
+      "game_id": 53,
+      "team": "UP",
+      "field": "ast",
+      "player_rows_plus_team": 22,
+      "printed_total": 19
+    },
+    {
+      "game_id": 53,
+      "team": "UP",
+      "field": "stl",
+      "player_rows_plus_team": 8,
+      "printed_total": 6
+    },
+    {
+      "game_id": 53,
+      "team": "UP",
+      "field": "blk",
+      "player_rows_plus_team": 4,
+      "printed_total": 2
+    },
+    {
+      "game_id": 53,
+      "team": "DLSU",
+      "field": "oreb",
+      "player_rows_plus_team": 20,
+      "printed_total": 21
+    },
+    {
+      "game_id": 53,
+      "team": "DLSU",
+      "field": "ast",
+      "player_rows_plus_team": 8,
+      "printed_total": 10
+    },
+    {
+      "game_id": 53,
+      "team": "DLSU",
+      "field": "tov",
+      "player_rows_plus_team": 14,
+      "printed_total": 15
+    },
+    {
+      "game_id": 54,
+      "team": "UE",
+      "field": "oreb",
+      "player_rows_plus_team": 12,
+      "printed_total": 13
+    },
+    {
+      "game_id": 54,
+      "team": "UE",
+      "field": "stl",
+      "player_rows_plus_team": 6,
+      "printed_total": 9
+    },
+    {
+      "game_id": 54,
+      "team": "UE",
+      "field": "blk",
+      "player_rows_plus_team": 4,
+      "printed_total": 3
+    },
+    {
+      "game_id": 54,
+      "team": "NU",
+      "field": "oreb",
+      "player_rows_plus_team": 13,
+      "printed_total": 14
+    },
+    {
+      "game_id": 54,
+      "team": "NU",
+      "field": "tov",
+      "player_rows_plus_team": 20,
+      "printed_total": 21
+    },
+    {
+      "game_id": 54,
+      "team": "NU",
+      "field": "blk",
+      "player_rows_plus_team": 5,
+      "printed_total": 7
+    },
+    {
+      "game_id": 55,
+      "team": "DLSU",
+      "field": "reb",
+      "player_rows_plus_team": 60,
+      "printed_total": 63
+    },
+    {
+      "game_id": 55,
+      "team": "DLSU",
+      "field": "ast",
+      "player_rows_plus_team": 25,
+      "printed_total": 24
+    },
+    {
+      "game_id": 55,
+      "team": "DLSU",
+      "field": "tov",
+      "player_rows_plus_team": 17,
+      "printed_total": 18
+    },
+    {
+      "game_id": 55,
+      "team": "DLSU",
+      "field": "pf",
+      "player_rows_plus_team": 14,
+      "printed_total": 15
+    },
+    {
+      "game_id": 55,
+      "team": "DLSU",
+      "field": "blocks_received",
+      "player_rows_plus_team": 9,
+      "printed_total": 7
+    },
+    {
+      "game_id": 55,
+      "team": "ADU",
+      "field": "oreb",
+      "player_rows_plus_team": 11,
+      "printed_total": 13
+    },
+    {
+      "game_id": 55,
+      "team": "ADU",
+      "field": "ast",
+      "player_rows_plus_team": 10,
+      "printed_total": 12
+    },
+    {
+      "game_id": 55,
+      "team": "ADU",
+      "field": "stl",
+      "player_rows_plus_team": 3,
+      "printed_total": 5
+    },
+    {
+      "game_id": 55,
+      "team": "ADU",
+      "field": "tov",
+      "player_rows_plus_team": 19,
+      "printed_total": 17
+    },
+    {
+      "game_id": 56,
+      "team": "ADMU",
+      "field": "reb",
+      "player_rows_plus_team": 45,
+      "printed_total": 46
+    },
+    {
+      "game_id": 56,
+      "team": "ADMU",
+      "field": "tov",
+      "player_rows_plus_team": 19,
+      "printed_total": 18
+    },
+    {
+      "game_id": 56,
+      "team": "ADMU",
+      "field": "blk",
+      "player_rows_plus_team": 7,
+      "printed_total": 8
+    },
+    {
+      "game_id": 56,
+      "team": "ADMU",
+      "field": "pf",
+      "player_rows_plus_team": 18,
+      "printed_total": 19
+    },
+    {
+      "game_id": 56,
+      "team": "ADMU",
+      "field": "source_ofd",
+      "player_rows_plus_team": 1,
+      "printed_total": 0
+    },
+    {
+      "game_id": 57,
+      "team": "UST",
+      "field": "pf",
+      "player_rows_plus_team": 26,
+      "printed_total": 22
+    },
+    {
+      "game_id": 57,
+      "team": "FEU",
+      "field": "pf",
+      "player_rows_plus_team": 20,
+      "printed_total": 21
+    },
+    {
+      "game_id": 58,
+      "team": "UP",
+      "field": "reb",
+      "player_rows_plus_team": 55,
+      "printed_total": 45
+    },
+    {
+      "game_id": 58,
+      "team": "UP",
+      "field": "ast",
+      "player_rows_plus_team": 9,
+      "printed_total": 12
+    },
+    {
+      "game_id": 58,
+      "team": "UP",
+      "field": "stl",
+      "player_rows_plus_team": 5,
+      "printed_total": 7
+    },
+    {
+      "game_id": 58,
+      "team": "UP",
+      "field": "tov",
+      "player_rows_plus_team": 24,
+      "printed_total": 22
+    },
+    {
+      "game_id": 58,
+      "team": "UP",
+      "field": "blk",
+      "player_rows_plus_team": 2,
+      "printed_total": 4
+    },
+    {
+      "game_id": 58,
+      "team": "UST",
+      "field": "tov",
+      "player_rows_plus_team": 17,
+      "printed_total": 16
+    },
+    {
+      "game_id": 58,
+      "team": "UST",
+      "field": "pf",
+      "player_rows_plus_team": 24,
+      "printed_total": 19
+    },
+    {
+      "game_id": 59,
+      "team": "UST",
+      "field": "tov",
+      "player_rows_plus_team": 17,
+      "printed_total": 15
+    },
+    {
+      "game_id": 59,
+      "team": "UST",
+      "field": "blk",
+      "player_rows_plus_team": 2,
+      "printed_total": 3
+    },
+    {
+      "game_id": 59,
+      "team": "UST",
+      "field": "pf",
+      "player_rows_plus_team": 15,
+      "printed_total": 14
+    },
+    {
+      "game_id": 59,
+      "team": "UST",
+      "field": "blocks_received",
+      "player_rows_plus_team": 3,
+      "printed_total": 4
+    },
+    {
+      "game_id": 59,
+      "team": "UST",
+      "field": "source_ofd",
+      "player_rows_plus_team": 2,
+      "printed_total": 3
+    },
+    {
+      "game_id": 59,
+      "team": "UP",
+      "field": "ast",
+      "player_rows_plus_team": 14,
+      "printed_total": 13
+    },
+    {
+      "game_id": 59,
+      "team": "UP",
+      "field": "stl",
+      "player_rows_plus_team": 4,
+      "printed_total": 5
+    },
+    {
+      "game_id": 59,
+      "team": "UP",
+      "field": "source_ofd",
+      "player_rows_plus_team": 2,
+      "printed_total": 1
+    },
+    {
+      "game_id": 60,
+      "team": "ADMU",
+      "field": "stl",
+      "player_rows_plus_team": 8,
+      "printed_total": 7
+    },
+    {
+      "game_id": 60,
+      "team": "ADMU",
+      "field": "tov",
+      "player_rows_plus_team": 17,
+      "printed_total": 16
+    },
+    {
+      "game_id": 60,
+      "team": "UST",
+      "field": "pf",
+      "player_rows_plus_team": 17,
+      "printed_total": 16
+    },
+    {
+      "game_id": 61,
+      "team": "UST",
+      "field": "reb",
+      "player_rows_plus_team": 44,
+      "printed_total": 45
+    },
+    {
+      "game_id": 61,
+      "team": "UST",
+      "field": "oreb",
+      "player_rows_plus_team": 17,
+      "printed_total": 19
+    },
+    {
+      "game_id": 61,
+      "team": "UST",
+      "field": "ast",
+      "player_rows_plus_team": 12,
+      "printed_total": 16
+    },
+    {
+      "game_id": 61,
+      "team": "UST",
+      "field": "tov",
+      "player_rows_plus_team": 15,
+      "printed_total": 13
+    },
+    {
+      "game_id": 61,
+      "team": "UST",
+      "field": "blk",
+      "player_rows_plus_team": 1,
+      "printed_total": 3
+    },
+    {
+      "game_id": 61,
+      "team": "UST",
+      "field": "pf",
+      "player_rows_plus_team": 18,
+      "printed_total": 17
+    },
+    {
+      "game_id": 61,
+      "team": "UST",
+      "field": "blocks_received",
+      "player_rows_plus_team": 5,
+      "printed_total": 3
+    },
+    {
+      "game_id": 61,
+      "team": "ADMU",
+      "field": "oreb",
+      "player_rows_plus_team": 12,
+      "printed_total": 16
+    },
+    {
+      "game_id": 61,
+      "team": "ADMU",
+      "field": "stl",
+      "player_rows_plus_team": 2,
+      "printed_total": 1
+    },
+    {
+      "game_id": 61,
+      "team": "ADMU",
+      "field": "tov",
+      "player_rows_plus_team": 12,
+      "printed_total": 11
+    },
+    {
+      "game_id": 61,
+      "team": "ADMU",
+      "field": "blk",
+      "player_rows_plus_team": 1,
+      "printed_total": 3
+    },
+    {
+      "game_id": 61,
+      "team": "ADMU",
+      "field": "blocks_received",
+      "player_rows_plus_team": 4,
+      "printed_total": 3
+    },
+    {
+      "game_id": 61,
+      "team": "ADMU",
+      "field": "source_ofd",
+      "player_rows_plus_team": 3,
+      "printed_total": 2
+    }
+  ],
+  "source_exceptions": [
+    {
+      "game_id": 30,
+      "team": "ADMU",
+      "field": "seconds",
+      "player_rows_plus_team": 11410,
+      "printed_total": 11410,
+      "expected_regulation_total": 12000,
+      "note": "ADMU's printed player minutes and total are 190:10, leaving 9:50 unaccounted for in a regulation game. The missing minutes are not assigned to any player."
+    },
+    {
+      "game_id": 30,
+      "team": "ADMU",
+      "player": "P. Maagdenberg",
+      "field": "rebounds",
+      "reb": 0,
+      "oreb": 1,
+      "note": "Pat Maagdenberg's printed row has 0 total rebounds and 1 offensive rebound. Both are retained; defensive rebounds are unavailable for this row."
+    },
+    {
+      "game_id": 32,
+      "team": "FEU",
+      "field": "fta",
+      "player_rows_plus_team": 9,
+      "printed_total": 11,
+      "note": "FEU's printed total is 7/11 free throws; the player rows sum to 7/9. Both are preserved without assigning the extra attempts to a player."
+    },
+    {
+      "game_id": 41,
+      "team": "FEU",
+      "field": "fta",
+      "player_rows_plus_team": 3,
+      "printed_total": 0,
+      "note": "FEU's printed free-throw total is 3/0 (10%), which is internally inconsistent. Its individual rows sum to 3/3. Both the printed team line and the player attempts are preserved."
+    },
+    {
+      "game_id": 54,
+      "team": "UE",
+      "field": "seconds",
+      "player_rows_plus_team": 9752,
+      "printed_total": 9752,
+      "expected_regulation_total": 12000,
+      "note": "G54 UE's listed player minutes and printed total are 162:32, leaving 37:28 unaccounted for. Listed players and minutes are preserved without inventing missing appearances."
+    },
+    {
+      "game_id": 54,
+      "team": "NU",
+      "field": "seconds",
+      "player_rows_plus_team": 11588,
+      "printed_total": 11588,
+      "expected_regulation_total": 12000,
+      "note": "G54 NU's listed player minutes and printed total are 193:08, leaving 6:52 unaccounted for. Listed players and minutes are preserved without inventing missing appearances."
+    },
+    {
+      "game_id": 54,
+      "team": "NU",
+      "field": "plus_minus",
+      "player_rows_plus_team": -6,
+      "printed_total": -2,
+      "expected_sum": -10,
+      "note": "G54 NU's listed player plus/minus values sum to -6 rather than five times its -2 final margin (-10). The sheet also has incomplete minutes; the source values are retained."
+    },
+    {
+      "game_id": 57,
+      "team": "FEU",
+      "field": "plus_minus",
+      "player_rows_plus_team": -40,
+      "printed_total": -10,
+      "expected_sum": -50,
+      "note": "G57 FEU's listed player plus/minus values sum to -40 rather than five times its -10 final margin (-50). Printed player values are preserved without adjustment."
+    }
+  ],
+  "documented_penalty_fouls": [
+    {
+      "game_id": 21,
+      "id": "FEU|B. Ebona",
+      "count": 1,
+      "type": "unsportsmanlike",
+      "source": "https://www.philstar.com/sports/2019/09/22/1954005/tigers-turn-back-tams",
+      "reason": "Report identifies Ebona's late unsportsmanlike foul against Renzo Subido."
+    },
+    {
+      "game_id": 44,
+      "id": "DLSU|A. Melecio",
+      "count": 1,
+      "type": "technical",
+      "source": "https://thelasallian.com/2019/10/19/uaap-tamaraws-execute-wire-to-wire-victory-against-green-archers-81-60/",
+      "reason": "Report identifies a technical free throw after Melecio faked a foul on a three-point attempt."
+    },
+    {
+      "game_id": 45,
+      "id": "UE|N. Abanto",
+      "count": 2,
+      "type": "unsportsmanlike",
+      "source": "https://www.philstar.com/sports/2019/10/22/1962387/ues-abanto-suspended-1-game-unsportsmanlike-foul-ateneos-navarro/amp/",
+      "reason": "Commissioner's review upgraded the first-quarter non-call to an unsportsmanlike foul, in addition to an unsportsmanlike foul assessed at 2:03 in the same game. Printed personal fouls remain unchanged."
+    }
+  ],
+  "numbering_corrections": [
+    {
+      "game_id": 47,
+      "printed_game_number": 48,
+      "note": "The October 23 NU-UP sheet is printed as Game 48. It is the first scheduled game after verified G46, so it uses chronological ID 47; the original printed number is retained."
+    },
+    {
+      "game_id": 48,
+      "printed_game_number": 49,
+      "note": "The October 23 Adamson-FEU sheet is printed as Game 49. It is the second scheduled game after G46 and uses chronological ID 48; the original printed number is retained."
+    },
+    {
+      "game_id": 49,
+      "printed_game_number": 50,
+      "note": "The October 23 DLSU-UST sheet is printed as Game 50. It is the third scheduled game after G46 and uses chronological ID 49. The distinct October 26 NU-Ateneo sheet is also printed as Game 50 and retains ID 50."
+    }
+  ],
+  "missing_regular_season_box_scores": [],
+  "missing_playoff_box_scores": [],
+  "unknown_fields": [
+    "complete individual penalty-foul records",
+    "fouls drawn",
+    "unlisted player/DNP status"
+  ],
+  "schedule_note": "All 56 elimination games and five playoff games have verified chronological IDs and dates; original printed labels and numbering corrections are retained."
+}
