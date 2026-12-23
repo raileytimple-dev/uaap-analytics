@@ -6,7 +6,47 @@ const AWARD_HISTORY = {
   mvp: "Most Valuable Player", roy: "Rookie of the Year", mythical: "Mythical Five",
   foy: "Freshman of the Year", dpoy: "Defensive Player of the Year", mip: "Most Improved Player",
   fsa: "Best Foreign Student-Athlete", champion: "Champion", finals_mvp: "Finals MVP",
+  scoring: "Scoring Leader", rebounding: "Rebounding Leader", assists: "Assists Leader",
+  steals: "Steals Leader", blocks: "Blocks Leader", minutes: "Minutes Leader",
 };
+
+// Statistical titles: the regular-season per-game leader in each category among qualified players,
+// taken from the same league ranks as the Leaders page. Only exactly equal averages share a title.
+const STAT_TITLES = {
+  scoring: { stat: "pts", label: "Scoring leader", short: "PPG", nav: "Scoring" },
+  rebounding: { stat: "reb", label: "Rebounding leader", short: "RPG", nav: "Rebounding" },
+  assists: { stat: "ast", label: "Assists leader", short: "APG", nav: "Assists" },
+  steals: { stat: "stl", label: "Steals leader", short: "SPG", nav: "Steals" },
+  blocks: { stat: "blk", label: "Blocks leader", short: "BPG", nav: "Blocks" },
+  minutes: { stat: "min", label: "Minutes leader", short: "MPG", nav: "Minutes" },
+};
+const statTitleCache = new WeakMap();
+
+function statTitleWinners(data, key) {
+  if (!data?.stages?.season?.players?.length) return [];
+  if (!statTitleCache.has(data)) statTitleCache.set(data, {});
+  const cache = statTitleCache.get(data);
+  if (!cache[key]) {
+    const { stat } = STAT_TITLES[key];
+    const ranksOf = (p) => (data.meta.limited && p.available_ranks ? p.available_ranks : p.ranks) || {};
+    // Ranks use the rounded averages; the exact average (totals / games) decides a rounded tie.
+    const exact = (p) => (p.totals?.[stat] != null && p.gp ? p.totals[stat] / p.gp : p[stat]);
+    const leaders = data.stages.season.players.filter((p) => ranksOf(p)[stat] === 1);
+    const best = Math.max(...leaders.map(exact));
+    cache[key] = leaders.filter((p) => Math.abs(exact(p) - best) < 1e-9)
+      .map((p) => ({ id: p.id, player: p.player, team: p.team, fsa: p.fsa, value: p[stat], gp: p.gp }));
+  }
+  return cache[key];
+}
+
+// The titles a player-season won, as profile honors ({ key, label, team }).
+function statTitleHonors(data, id, team) {
+  if (!data || !id) return [];
+  return Object.entries(STAT_TITLES).flatMap(([key, title]) => {
+    const winner = statTitleWinners(data, key).find((w) => w.id === id);
+    return winner ? [{ key, label: `${title.label} · ${num(winner.value, data.meta.league === "NCAA" ? 2 : 1)} ${title.short}`, team: team || winner.team }] : [];
+  });
+}
 const awardInLeague = (key) => isNcaa() ? key !== "fsa" : !["foy", "dpoy", "mip"].includes(key);
 // Best FSA started with the Season 87 juniors and the Season 88 seniors.
 const firstFsaAwardSeason = (meta) => meta.division === "Men's" ? AWARDS.fsa.since : 87;
@@ -46,7 +86,7 @@ function awardHistoryNav(active = "", team = "") {
   return `<nav class="cat-pills award-history-nav" aria-label="Award winners by season">
     ${Object.entries(AWARD_HISTORY).filter(([key]) => awardInLeague(key)).map(([key, label]) => `<a class="cat-pill${active === key ? " active" : ""}"
       href="${href("awards/" + key, "season")}${team ? "&team=" + encodeURIComponent(team) : ""}"
-      ${active === key ? 'aria-current="page"' : ""}>${esc(({ mvp: "MVP", roy: "ROY", dpoy: "DPOY", mip: "MIP", fsa: "Best FSA" })[key] || label)}</a>`).join("")}
+      ${active === key ? 'aria-current="page"' : ""}>${esc(({ mvp: "MVP", roy: "ROY", dpoy: "DPOY", mip: "MIP", fsa: "Best FSA" })[key] || STAT_TITLES[key]?.nav || label)}</a>`).join("")}
   </nav>`;
 }
 
@@ -82,7 +122,7 @@ function awardHistoryRows(key, seasons, team = "") {
       return [{ ...base, series, champion, runnerUp, finalists, winner,
         finalsStats: awardFinalsStats(data, winner, series) }];
     }
-    const winners = [data.awards?.[key]].flat().filter(Boolean);
+    const winners = STAT_TITLES[key] ? statTitleWinners(data, key) : [data.awards?.[key]].flat().filter(Boolean);
     if (!winners.length) return team ? [] : [{ ...base, winner: null }];
     return winners.filter((winner) => !team || winner.team === team).map((winner) => {
       const published = data.official?.sp_leaders?.find((entry) => (winner.id && entry.id === winner.id)
@@ -100,7 +140,7 @@ function awardHistoryPlayerCard(data, winner, stage = "season") {
   const label = winner.co_winners ? winner.co_winners.join(" & ")
     : id ? playerDisplayName(id, winner.player || winner.full_name, data) : abbreviatePlayerName(name);
   const content = `${teamLogo(winner.team, "award-history-watermark")}${teamLogo(winner.team)}
-    <span><strong>${esc(label)}</strong>${id ? '<small>View player card</small>' : ""}</span>`;
+    <span><strong>${esc(label)}${id && data.stages?.season?.players?.length ? rookieBadge({ id }, data) : ""}</strong>${id ? '<small>View player card</small>' : ""}</span>`;
   return id ? `<a class="award-history-player" data-team="${esc(winner.team)}" title="${esc(name)}"
     href="${href("player/" + encodeURIComponent(id), stage, data.meta.key)}">${content}</a>`
     : `<div class="award-history-player" data-team="${esc(winner.team)}" title="${esc(name)}">${content}</div>`;
@@ -136,7 +176,9 @@ function pageAwardHistory(requestedKey) {
   const key = awardHistoryKey(requestedKey);
   if (!Object.hasOwn(AWARD_HISTORY, key) || !awardInLeague(key)) return '<h1>Award not found</h1>';
   const { seasons: loaded, partial } = awardHistoryArchive || { seasons: [DATA], partial: true };
-  const given = key === "fsa" ? loaded.filter(({ meta }) => meta.season >= firstFsaAwardSeason(meta)) : loaded;
+  const statTitle = STAT_TITLES[key];
+  const given = key === "fsa" ? loaded.filter(({ meta }) => meta.season >= firstFsaAwardSeason(meta))
+    : statTitle ? loaded.filter((data) => data.stages?.season?.players?.length) : loaded; // titles need box scores
   const seasons = given.length ? given : loaded;
   const team = current.params.get("team") || "";
   const rows = awardHistoryRows(key, seasons, team);
@@ -162,14 +204,19 @@ function pageAwardHistory(requestedKey) {
     cols.push({ key: "winner", label: key === "mythical" ? "Selection" : "Winner", left: true,
       render: (row) => key === "fsa" && !row.winner && row.data.meta.complete
         ? '<span class="muted">Not awarded: no FSA led the SP race</span>' : awardHistoryPlayerCard(row.data, row.winner) },
-    { key: "rating", label: rating, render: (row) => Number.isFinite(row.rating)
-      ? `<strong title="${row.published ? "Published" : "Calculated"} ${rating}">${num(row.rating, row.data.meta.rating?.decimals ?? (isNcaa() ? 2 : 3))}</strong>` : "—" });
+    statTitle
+      ? { key: "value", label: statTitle.short, render: (row) => Number.isFinite(row.winner?.value)
+        ? `<strong>${num(row.winner.value, row.data.meta.league === "NCAA" ? 2 : 1)}</strong>` : "—" }
+      : { key: "rating", label: rating, render: (row) => Number.isFinite(row.rating)
+        ? `<strong title="${row.published ? "Published" : "Calculated"} ${rating}">${num(row.rating, row.data.meta.rating?.decimals ?? (isNcaa() ? 2 : 3))}</strong>` : "—" });
     cols.push(...matchupAverageColumns(DATA).filter((col) => ["gp", "pts", "reb", "ast", "stl", "blk", "fg_pct", "fg3_pct", "ft_pct"].includes(col.key)).map((col) => ({ ...col, render: (row) => col.render({ averages: row.stats || {} }) })));
   }
   const numbers = seasons.map((data) => data.meta.season);
   return `<h1>${esc(AWARD_HISTORY[key])} · ${isNcaa() ? `NCAA ${esc(DATA.meta.division)}` : "UAAP"}</h1>
     <p class="muted">Seasons ${Math.min(...numbers)}–${Math.max(...numbers)}${key === "champion" ? " · Finalists, series results and Finals MVPs."
-      : finals ? " · Final series results and Finals MVP averages during the Finals." : ` · ${rating} figures use the elimination / group stage.`}</p>
+      : finals ? " · Final series results and Finals MVP averages during the Finals."
+      : statTitle ? ` · Highest ${esc(statTitle.short)} in the elimination / group stage among qualified players; rounded ties go to the higher exact average.`
+      : ` · ${rating} figures use the elimination / group stage.`}</p>
     ${awardHistoryNav(key, team)}
     ${seasons.some((data) => data.meta.awards_only) ? '<p class="muted small">Earlier seasons include published award winners. Unavailable SP values and player averages are shown as —.</p>' : ""}
     <div class="filters"><label>Winning team <select id="award-history-team" aria-label="Filter award winners by team">
@@ -178,6 +225,27 @@ function pageAwardHistory(requestedKey) {
     ${partial ? '<p class="muted small">Some seasons could not load. Reload to see the complete history.</p>' : ""}
     ${table("award-history", cols, rows, { sortable: false, scrollLabel: AWARD_HISTORY[key] + " winners by season",
       empty: "No recorded winners for this team in the available seasons." })}`;
+}
+
+// The season's statistical titles as award cards, on the Awards page.
+function statTitlesSection() {
+  const cards = Object.entries(STAT_TITLES).map(([key, title]) => {
+    const winners = statTitleWinners(DATA, key);
+    if (!winners.length) return "";
+    return `<article class="card award-card stat-title-card" data-team="${esc(winners[0].team)}">
+      ${teamLogo(winners[0].team, "award-watermark")}
+      <div class="award-head">${icon("star")}<div><h3>${awardTitleLink(key, title.label)}</h3>
+        <span>${esc(title.short)} · ${esc(stageLabel("season"))}</span></div></div>
+      <div class="award-winner">
+        ${winners.map((w) => `<strong>${playerLink(w)}</strong><span class="award-team">${esc(teamName(w.team))}${winners.length > 1 ? " · tied" : ""}</span>`).join("")}
+        <div class="award-sp-big"><strong>${num(winners[0].value)}</strong> ${esc(title.short)}</div>
+      </div>
+    </article>`;
+  }).join("");
+  if (!cards) return "";
+  return `<h2>Statistical leaders${DATA.meta.complete ? "" : " so far"}</h2>
+    <p class="muted small">Per-game leaders in the ${esc(stageLabel("season").toLowerCase())} among qualified players, from the same ranks as the Leaders page. Averages that round the same are decided by the exact average. Select a title to see every season's leader.</p>
+    <div class="award-grid official-grid">${cards}</div>`;
 }
 
 function bindAwardHistoryFilter() {
@@ -756,6 +824,7 @@ function pageAwards() {
           : `Rookies are players listed as 1st year.${R.sp_penalty_points ? " Player foul deductions use available LiveStats play-by-play and documented rulings." : ""}`}
       ${isNcaa() || isJuniors() ? "" : "One-and-done and two-and-through players are ineligible for Rookie of the Year."}</p>
     ${pendingRookieList}
+    ${statTitlesSection()}
     ${isNcaa() ? playersOfTheWeek() : ""}
     ${isNcaa() ? "" : official}
     ${!isNcaa() && DATA.official?.sp_leaders?.length ? `<h2>Official Statistical Points</h2>

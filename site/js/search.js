@@ -1,4 +1,4 @@
-// Rainalytics search: answers plain-English questions about UAAP and NCAA basketball.
+// RAInalytics search: answers plain-English questions about UAAP and NCAA basketball.
 //
 // Everything runs in the browser. data/search-index.json (season rows, games, standings) loads with the
 // home and answer pages; data/search-games.json (every player game and team game) loads only when a
@@ -109,7 +109,7 @@ function prepareGameIndex(raw, search) {
   const appearances = rowsOf(raw.appearances).map((row) => {
     const who = ids[row.pid];
     const person = search.personById.get(who.person);
-    return { ...attach(row), person: who.person, id: who.id, name: person?.name || who.name };
+    return { ...attach(row), person: who.person, id: who.id, name: person?.name || who.name, rookie: who.rookie };
   });
   const teamGames = rowsOf(raw.team_games).map((row) => ({ ...attach(row), margin: row.pts - row.opp_pts }));
   return { appearances, teamGames };
@@ -346,7 +346,7 @@ function teamChip(code, key, { full = false } = {}) {
 }
 
 function personLink(row, label = row.name) {
-  return `<a href="${playerUrl(row)}">${esc(label)}</a>${row.fsa ? ' <span class="badge" title="Foreign Student-Athlete">FSA</span>' : ""}`;
+  return `<a href="${playerUrl(row)}">${esc(label)}</a>${row.fsa ? ' <span class="badge" title="Foreign Student-Athlete">FSA</span>' : ""}${row.rookie ? ROOKIE_BADGE : ""}`;
 }
 
 function rankIn(row, key, rows) {
@@ -474,7 +474,7 @@ function spanText(q, seasons) {
   if (!seasons.length) return "";
   if (q.scope.explicit && seasons.length === 1) return `in ${seasonTitle(seasons[0])}`;
   const first = Math.min(...seasons.map((s) => s.number));
-  return q.allLeagues ? "across every league on Rainalytics" : `in ${leagueName(seasons[0])} since Season ${first}`;
+  return q.allLeagues ? "across every league on RAInalytics" : `in ${leagueName(seasons[0])} since Season ${first}`;
 }
 
 const pctOf = (made, att) => (att ? (made / att) * 100 : null);
@@ -515,7 +515,7 @@ const statLabel = (key) => STAT_CODES[key] || STAT_DEFS[key]?.short || key.toUpp
 function gameColumns(key, { player = true } = {}) {
   return [
     { key: "rank", label: "#", render: (r, i) => i + 1 },
-    ...(player ? [{ key: "name", label: "Player", left: true, sticky: true, render: (r) => `<a href="${appearanceUrl(r)}">${esc(r.name)}</a>` }] : []),
+    ...(player ? [{ key: "name", label: "Player", left: true, sticky: true, render: (r) => `<a href="${appearanceUrl(r)}">${esc(r.name)}</a>${r.rookie ? ROOKIE_BADGE : ""}` }] : []),
     { key: "team", label: "Team", left: true, render: (r) => teamChip(r.team, r.season) },
     { key: "date", label: "Game", left: true, render: (r) => `<a href="${gameUrl(r)}">${esc(r.game?.date || "Game " + r.game_id)}</a> <span class="muted small">${esc(seasonTag(r.meta))}</span>` },
     { key: "opp", label: "Opp", left: true, render: (r) => teamChip(r.opp, r.season) },
@@ -688,7 +688,7 @@ function answerSplits(q) {
     `<strong class="${goal && value >= goal ? "split-hit" : ""}">${value.toFixed(1)}</strong> <span class="muted small">${attempts} ${label}</span>`;
   const cols = [
     { key: "rank", label: "#", render: (r, i) => i + 1 },
-    { key: "name", label: "Player", left: true, sticky: true, render: (r) => `<a href="${r.link}">${esc(r.name)}</a>` },
+    { key: "name", label: "Player", left: true, sticky: true, render: (r) => `<a href="${r.link}">${esc(r.name)}</a>${!career && r.rookie ? ROOKIE_BADGE : ""}` },
     { key: "team", label: "Team", left: true, render: (r) => [...r.teams].map((t) => teamChip(t, r.season)).join(" ") },
     { key: "label", label: career ? "Seasons" : "Season", left: true, render: (r) => esc(r.label) },
     { key: "gp", label: "GP" },
@@ -1133,11 +1133,11 @@ function askForm(id, value = "", { large = false } = {}) {
 
 function pageAsk() {
   const question = current.params.get("q") || "";
-  document.title = question ? `${question} · Rainalytics` : "Ask · Rainalytics";
+  document.title = question ? `${question} · RAInalytics` : "Ask · RAInalytics";
   if (!SEARCH) return `<p class="card error">Search could not load. Reload the page to try again.</p>`;
   return `<section class="ask-page">
       ${askForm("ask-page-input", question)}
-      ${question ? `<p class="ask-echo">${esc(question)}</p>${answerQuestion(question)}` : `<h1>Ask Rainalytics</h1>${suggestionChips()}`}
+      ${question ? `<p class="ask-echo">${esc(question)}</p>${answerQuestion(question)}` : `<h1>Ask RAInalytics</h1>${suggestionChips()}`}
     </section>`;
 }
 

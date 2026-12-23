@@ -1,6 +1,6 @@
-# Rainalytics
+# RAInalytics
 
-**Ask anything about Philippine college basketball.** Rainalytics is a StatMuse-style stats site for the
+**Ask anything about Philippine college basketball.** RAInalytics is a StatMuse-style stats site for the
 UAAP and NCAA (Philippines): type a question like *"Who led UAAP Season 89 in scoring?"*, *"Lagat vs Llemit"*
 or *"UP vs La Salle"* and get a one-sentence answer with the table behind it, plus full standings, leaders,
 player careers, team pages, brackets, awards and box scores.
@@ -99,4 +99,4 @@ season/category boards.
 - See [docs/DATA_NOTES.md](docs/DATA_NOTES.md) for sources, eligibility rules, SP/PAV formulas and
   per-season caveats.
 
-Rainalytics is an independent fan project and is not affiliated with the UAAP or the NCAA.
+RAInalytics is an independent fan project and is not affiliated with the UAAP or the NCAA.

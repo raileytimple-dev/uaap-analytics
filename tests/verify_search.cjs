@@ -1,4 +1,4 @@
-// Checks that Rainalytics search understands typical questions and answers them from the real index.
+// Checks that RAInalytics search understands typical questions and answers them from the real index.
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');

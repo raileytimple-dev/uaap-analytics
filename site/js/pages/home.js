@@ -8,7 +8,7 @@ function homeCoverage() {
   };
   const people = SEARCH.people.length.toLocaleString("en-US");
   const games = SEARCH.games.length.toLocaleString("en-US");
-  return `<ul class="coverage" aria-label="What Rainalytics covers">
+  return `<ul class="coverage" aria-label="What RAInalytics covers">
       <li><strong>UAAP</strong> Seasons ${range("UAAP", "Men's")}</li>
       <li><strong>NCAA</strong> Seasons ${range("NCAA", "Men's")}</li>
       <li><strong>Juniors</strong> UAAP &amp; NCAA</li>
@@ -72,7 +72,7 @@ function homeLeaders() {
 }
 
 function pageHome() {
-  document.title = "Rainalytics · UAAP & NCAA basketball stats";
+  document.title = "RAInalytics · UAAP & NCAA basketball stats";
   const champion = DATA.playoffs?.champion;
   return `<section class="hero">
       <p class="hero-eyebrow">UAAP &amp; NCAA basketball, answered</p>

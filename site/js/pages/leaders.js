@@ -116,7 +116,7 @@ function qualifiedForPlayerColumn(player, key) {
 function playerRosterCols(showTeam = true, showEligibility = false) {
   const cols = [
     { key: "player", label: "Player", left: true, sticky: true,
-      render: (p) => playerLink(p) + (showEligibility ? rosterEligibilityBadges(p) : ""), sortValue: playerLabel },
+      render: (p) => playerLink(p) + (showEligibility ? rosterEligibilityBadges(p, { rookie: false }) : ""), sortValue: playerLabel },
   ];
   if (showTeam) cols.push({ key: "team", label: "Team", left: true, render: (p) => teamLink(p.team), sortValue: (p) => p.team });
   cols.push(
@@ -199,7 +199,7 @@ function dnpRoster(tableId, rows, showTeam = true) {
       ${table(tableId, cols, rows, { sortable: false, scrollLabel: "Reserves and other roster entries" })}`;
   }
   const cols = [{ key: "player", label: "Player", left: true,
-    render: (p) => playerLink(p) + (!showTeam ? rosterEligibilityBadges(p) : "") }];
+    render: (p) => playerLink(p) + (!showTeam ? rosterEligibilityBadges(p, { rookie: false }) : "") }];
   if (showTeam) cols.push({ key: "team", label: "Team", left: true, render: (p) => teamLink(p.team) });
   const showReserves = hasCompleteBoxScoreArchive();
   cols.push({ key: "status", label: "Status", render: () => `<span class="status-tag">${showReserves ? "Reserve" : "DNP"}</span>` });

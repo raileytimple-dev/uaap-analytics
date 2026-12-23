@@ -1,6 +1,6 @@
 # Data notes
 
-Detailed notes on sources, import rules and statistical definitions behind Rainalytics.
+Detailed notes on sources, import rules and statistical definitions behind RAInalytics.
 See the main [README](../README.md) for the project layout and everyday commands.
 
 ## Seasons on the site

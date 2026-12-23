@@ -4,7 +4,7 @@ Guidance for Claude (and any other contributor) working in this repository.
 
 ## What this is
 
-**Rainalytics** is a StatMuse-style stats site for Philippine college basketball: the UAAP (Seasons 57–89,
+**RAInalytics** is a StatMuse-style stats site for Philippine college basketball: the UAAP (Seasons 57–89,
 with full box scores for 82 and 84–89), UAAP juniors (87–88) and the NCAA men's and juniors (100–102).
 Visitors type questions ("Who led UAAP Season 89 in scoring?", "most assists in a Finals game", "50 40 90")
 and get a one-sentence answer with the table behind it, plus standings, leaders, player careers, team pages,
@@ -56,6 +56,7 @@ archive/               git-ignored leftovers from earlier work; nothing reads it
 - **Numbers**: per-game stats one decimal, UAAP SP three decimals, NCAA PAV two decimals, percentages one decimal.
 - **Leader rules**: qualified by games played plus each season's attempt minimums (`meta.rules`); search uses
   the same rule (`qualifiedFor`) and `tests/verify_search.cjs` checks all 135 boards match the site.
+- **Cache busting**: after changing site JS or CSS, bump the `?v=` tags in `site/index.html`, or visitors keep old files.
 - **Seeding/tiebreaker games** are "Extra Games": excluded from player stats, game logs and search.
 - **Design** (chosen by the owner, December 2026): warm "hardwood" look, burnt-orange brand (`--brand`),
   charcoal text, warm off-white surfaces, team-tinted cards kept, Inter for everything, light/dark follows the
@@ -79,6 +80,26 @@ teams, stat, shooting split) and intent. Intents: `leaders`, `gameHighs`, `caree
 
 ## Change log
 
+### 2026-12-24: rookie badges
+- Rookies carry an **R** wherever players are listed, in every season and league: `playerLink` adds
+  `rookieBadge()`, award history cards check the award's own season (`isRookie(p, data)`), and search answers
+  use the `rookie` flag in the search indexes (`is_rookie()` in `build_search_index.py`, same rules).
+  NCAA roster tables pass `{ rookie: false }` to `rosterEligibilityBadges` so the R is never doubled.
+  Checked by `tests/verify_rookie_badges.cjs` (all 2,185 player-seasons).
+
+### 2026-12-24: name
+- The site is now **RAInalytics** (Rain + AI + analytics); the logo highlights "AI" in orange. The
+  localStorage key `rainalytics-theme` and the git ref `refs/backup/pre-rainalytics` keep their old lowercase names.
+
+### 2026-12-24: statistical titles
+- New per-game titles for every box-score season (UAAP, juniors, NCAA): Scoring, Rebounding, Assists, Steals,
+  Blocks and Minutes leader (`STAT_TITLES` in `js/pages/awards.js`). Winners come from the Leaders-page ranks
+  (qualified players, regular season / group stage); rounded ties go to the higher exact average, and only
+  exactly equal averages share a title.
+- Titles appear in each player's Awards section (e.g. "Scoring leader · 14.7 PPG"), in a "Statistical leaders"
+  section on the season Awards page, and as award histories at `#/awards/scoring` (rebounding, assists, steals,
+  blocks, minutes). Checked by `tests/verify_stat_titles.cjs`.
+
 ### 2026-12-24: hardwood redesign, game-level search, career highs
 - Restyled to the owner's choice: warm hardwood palette, orange brand and logo, cream header, court-line hero,
   no blue/violet; dark mode follows the device.
@@ -93,8 +114,8 @@ teams, stat, shooting split) and intent. Intents: `leaders`, `gameHighs`, `caree
 - Player pages gained a **Career highs** section: best game per stat each season (each number links to the box
   score), the career high highlighted, Career and per-team rows, and Regular Season / Playoffs / Combined tabs.
 
-### 2026-12-23: Rainalytics rebuild and cleanup
-- Renamed the site Rainalytics; new home page with the Ask box; standings moved to `#/standings`.
+### 2026-12-23: RAInalytics rebuild and cleanup
+- Renamed the site RAInalytics; new home page with the Ask box; standings moved to `#/standings`.
 - Built the search engine and `search-index.json`; 135 leader boards verified against the site.
 - Player profiles show the same facts for every league (position, height, year, birthday) with a dash when
   unsourced; year shows "2nd year · Sophomore" to match Season history; summary sentence and ranked stat tiles.

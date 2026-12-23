@@ -167,6 +167,7 @@ function playerHistoryRows(id, profile, seasons) {
           && (team ? winner.team === team : data.meta.limited))
         .map((winner) => ({ key, label, team: winner.team }));
     });
+    honors.push(...statTitleHonors(data, stats?.id, team));
     if (!stats && !playoffStats && !note && !honors.length && !seasonProfile) return [];
 
     const seasonTeam = team || honors[0]?.team;
@@ -227,6 +228,7 @@ function ncaaPlayerHistoryRows(id, profile, seasons) {
     const honors = Object.entries(HISTORY_AWARD_LABELS).flatMap(([key, label]) =>
       [data.awards?.[key]].flat().filter((winner) => winner?.id === playerId)
         .map(() => ({ key, label, team })));
+    honors.push(...statTitleHonors(data, stats?.id, team));
     return [{ ...stats, id: playerId, season, seasonKey: data.meta.key, team,
       shortName: playerId.split("|")[1], displayName: playerDisplayName(playerId, null, data),
       year: listed?.year, honors, competed: Boolean(stats || playoffs),

@@ -74,7 +74,7 @@ vm.runInContext(`
       const html = pageTeam(code);
       if (!html.includes('R = Rookie')) throw new Error('Missing roster legend: ' + code);
       for (const player of DATA.stages[stage].players.filter(p => p.team === code)) {
-        if (!html.includes(playerLink(player) + rosterEligibilityBadges(player))) {
+        if (!html.includes(playerLink(player) + rosterEligibilityBadges(player, { rookie: false }))) { // playerLink shows the R
           throw new Error('Missing roster eligibility: ' + stage + '/' + player.id);
         }
       }

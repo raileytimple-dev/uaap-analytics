@@ -5,36 +5,41 @@
 // Mythical Team = top 5 overall. Everyone must meet the games-played rule.
 
 const isTwoAndThrough = (profile) => profile?.final_eligible_season?.label === "Two-and-through";
-const isRookie = (p) => {
-  if (isNcaa()) {
-    const entry = DATA.rookie_candidates?.[p.id];
+// A rookie by the site's eligibility rules, in the given season (the one on screen by default).
+const isRookie = (p, data = DATA) => {
+  const id = data.player_aliases?.[p.id] || p.id;
+  if (data.meta.league === "NCAA") {
+    const entry = data.rookie_candidates?.[id];
     return Boolean(entry && (entry.confirmed || !entry.evidence));
   }
-  const profile = DATA.player_profiles?.[p.id];
-  if (DATA.rookie_eligibility?.mode === "verified_high_school") {
-    return DATA.rookie_candidates?.[p.id]?.confirmed === true
-      && !DATA.rookie_eligibility.exclude?.includes(p.id);
+  const profile = data.player_profiles?.[id];
+  if (data.rookie_eligibility?.mode === "verified_high_school") {
+    return data.rookie_candidates?.[id]?.confirmed === true
+      && !data.rookie_eligibility.exclude?.includes(id);
   }
   return profile?.year === "1st year" && !profile.one_and_done_source && !isTwoAndThrough(profile)
-    && !DATA.rookie_eligibility?.exclude?.includes(p.id);
+    && !data.rookie_eligibility?.exclude?.includes(id);
 };
-// Season 82 keeps limited mode, but its documented rookies are marked wherever players are listed.
+const ROOKIE_BADGE = ' <span class="badge badge-rookie" title="Rookie" aria-label="Rookie">R</span>';
+// Season 82 keeps limited mode; its documented rookies are marked like every other season's.
 const marksArchiveRookies = () => !isNcaa() && isLimited() && DATA.rookie_eligibility?.mode === "verified_high_school";
-const archiveRookieBadge = (p) => marksArchiveRookies() && isRookie(p)
-  ? ' <span class="badge badge-rookie" title="Rookie" aria-label="Rookie">R</span>' : "";
-function rosterEligibilityBadges(p) {
+// Every player link carries an R for rookies, in every season and league.
+const rookieBadge = (p, data = DATA) => (p?.id && data?.meta && isRookie(p, data) ? ROOKIE_BADGE : "");
+const archiveRookieBadge = (p) => rookieBadge(p); // older name kept for existing callers
+// NCAA roster tags. Pass { rookie: false } after a playerLink, which already shows the R.
+function rosterEligibilityBadges(p, { rookie = true } = {}) {
   if (!isNcaa()) return "";
   const id = DATA.player_aliases?.[p.id] || p.id;
   const entry = DATA.freshman_candidates?.[id];
   const freshman = Boolean(entry && (entry.confirmed || !entry.evidence));
-  return (isRookie({ id }) || freshman
-    ? ' <span class="badge badge-rookie" title="Rookie" aria-label="Rookie">R</span>' : "")
+  return (rookie && (isRookie({ id }) || freshman) ? ROOKIE_BADGE : "")
     + (freshman
       ? ' <span class="badge badge-freshman" title="Freshman" aria-label="Freshman">F</span>' : "");
 }
 function rosterEligibilityLegend() {
   return isNcaa() ? '<p class="muted small">R = Rookie · F = Freshman. Freshmen are also rookies.</p>'
-    : marksArchiveRookies() ? '<p class="muted small">R = Rookie, straight from high school.</p>' : "";
+    : marksArchiveRookies() ? '<p class="muted small">R = Rookie, straight from high school.</p>'
+    : '<p class="muted small">R = Rookie (first season in the league).</p>';
 }
 const fullName = (p) => playerFullName(p);
 

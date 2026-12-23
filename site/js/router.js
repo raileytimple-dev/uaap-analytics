@@ -121,7 +121,7 @@ function navigateSeason(direction) {
 function showSeason(d) {
   DATA = d;
   const m = d.meta;
-  document.title = `${m.title || `UAAP Season ${m.season} Men's Basketball`} · Rainalytics`;
+  document.title = `${m.title || `UAAP Season ${m.season} Men's Basketball`} · RAInalytics`;
   document.getElementById("footer-meta").innerHTML =
     `${esc(m.title)} · ${m.games_played == null ? "Published standings" : m.games_played + " games"} · Data: ${esc(m.source)} · Updated ${esc(m.updated)}
       ${m.reference_url ? ` · <a href="${esc(m.reference_url)}" target="_blank" rel="noopener">Wikipedia season reference</a>` : ""}`;
