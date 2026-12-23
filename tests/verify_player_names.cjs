@@ -11,6 +11,8 @@ const context = vm.createContext({
 const source = require('./site-path.cjs').appSource();
 vm.runInContext(source.slice(0, source.indexOf('window.addEventListener("hashchange"')), context);
 let records = 0;
+// Season 81's box scores list some players by initial only; data/s81/full_names_pending.json names them until a source is found.
+const pendingNames = new Set(JSON.parse(fs.readFileSync(path.join(root, 'data/s81/full_names_pending.json'), 'utf8')).map((id) => `s81.json/${id}`));
 for (const file of fs.readdirSync(path.join(root, 'site/data')).filter(f => /^(?:ncaa\d+[mj]|s\d+)\.json$/.test(f))) {
   context.fixture = JSON.parse(fs.readFileSync(path.join(root, 'site/data', file), 'utf8'));
   vm.runInContext('DATA = fixture; current.stage = "season"; current.season = DATA.meta.key;', context);
@@ -18,9 +20,11 @@ for (const file of fs.readdirSync(path.join(root, 'site/data')).filter(f => /^(?
     ...Object.values(context.fixture.stages).flatMap(stage => stage.players.map(p => p.id))]);
   for (const id of ids) {
     const profile = context.fixture.player_profiles[id];
-    assert.ok(profile?.full_name && !/^[A-Z]\. /.test(profile.full_name), `${file}/${id}: full name missing`);
+    const pending = pendingNames.has(`${file}/${id}`);
+    if (!pending) assert.ok(profile?.full_name && !/^[A-Z]\. /.test(profile.full_name), `${file}/${id}: full name missing`);
+    else assert.ok(!profile?.full_name, `${file}/${id}: now has a full name; remove it from full_names_pending.json`);
     context.playerId = id;
-    const name = vm.runInContext('esc(DATA.player_profiles[playerId].full_name)', context);
+    const name = vm.runInContext(pending ? 'esc(playerId.split("|")[1])' : 'esc(DATA.player_profiles[playerId].full_name)', context);
     const short = vm.runInContext('playerLabel({ id: playerId })', context);
     assert.match(short, /^[\p{L}]{1,2}\./u, `${file}/${id}: not abbreviated: ${short}`);
     const html = vm.runInContext('pagePlayer(playerId)', context);

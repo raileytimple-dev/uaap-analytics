@@ -80,6 +80,31 @@ teams, stat, shooting split) and intent. Intents: `leaders`, `gameHighs`, `caree
 
 ## Change log
 
+### 2026-12-24: Season 81 elimination box scores from @ompongski
+- Transcribed five official UAAP game-statistics sheets posted by @ompongski (La Salle elimination games 17,
+  18, 21, 24, 38) into `data/s81/source/ompongski_official_sheets.csv`, keeping each sheet's Team and Totals
+  lines; `scripts/import_s81_box_scores.py` now merges both Season 81 sources and checks every column.
+  Sheet names supplied 12 missing full names (17 remain); "Santillian" corrected to Santillan.
+- Seasons whose regular-season box scores are incomplete (`stats_coverage.complete === false`, Season 81: 5 of 56)
+  get no statistical titles, no search leaders (`stats_complete` in the index) and no league ranks in the
+  profile summary and tiles; player pages and game logs still show the games on file.
+
+### 2026-12-24: Season 82 coaches, page notes
+- Season 82 coaches in `TEAM_COACHES` (core.js), as listed by the UAAP: Baldwin, Pumaren, Nazario, Racela,
+  Jarin, Tan, Perasol, Ayo; records and accolades are computed from the games. Coach entries can now carry
+  `consultant` (shown without a record: Byrd for DLSU, Chongson for UE) and a short `note`.
+- Data-coverage notices (`.limited-note`) are moved by `movePageNotes()` in router.js into a small "Notes"
+  section at the end of each page instead of boxes at the top. Notice text says "on this page", not "below".
+
+### 2026-12-24: Season 81 box scores
+- Imported user-supplied box scores for Season 81's No. 4 seed playoff and all five Final Four games
+  (`scripts/import_s81_box_scores.py`, notes in `data/s81/README.md`). The Final Four is fully covered;
+  elimination games remain score-only. The two UP "J. Gomez de Liaño" rows are split into the Season 82 ids.
+- Search counts any season with box scores for game-level questions (`has_games`) and adds Final Four-only
+  player rows (`stage: "playoffs"`), which never enter regular-season leader boards, splits or career averages.
+- 29 Season 81 players lack documented full names (`data/s81/full_names_pending.json`); the player-name test
+  allows exactly those until sources are added.
+
 ### 2026-12-24: rookie badges
 - Rookies carry an **R** wherever players are listed, in every season and league: `playerLink` adds
   `rookieBadge()`, award history cards check the award's own season (`isRookie(p, data)`), and search answers

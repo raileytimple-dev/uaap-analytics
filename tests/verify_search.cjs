@@ -77,6 +77,9 @@ assert.ok(run('typeaheadItems(value)').some((item) => item.label === 'Kevin Quia
 
 // Game-level questions, checked against values computed straight from search-games.json.
 const G = context.games;
+// game-level answers start at the first UAAP season with any box scores (Season 81 has its Final Four)
+const firstRows = Math.min(...context.raw.seasons.filter((s) => s.league === 'UAAP' && s.division === "Men's" && s.has_players).map((s) => s.number));
+const firstGames = Math.min(...context.raw.seasons.filter((s) => s.league === 'UAAP' && s.division === "Men's" && s.has_games).map((s) => s.number));
 const field = (section, name) => G[section].fields.indexOf(name);
 const ap = G.appearances.rows, A = (n) => field('appearances', n);
 const uaapSeniors = new Set(context.raw.seasons.filter((s) => s.league === 'UAAP' && s.division === "Men's").map((s) => s.key));
@@ -84,33 +87,35 @@ const roundOf = new Map(context.raw.games.rows.map((g) => [`${g[0]}|${g[1]}`, g[
 const finalsAssists = Math.max(...ap.filter((r) => uaapSeniors.has(r[A('season')]) && roundOf.get(`${r[A('season')]}|${r[A('game_id')]}`) === 'Finals').map((r) => r[A('ast')]));
 q = parse('most assists recorded in a game during finals');
 assert.deepEqual([q.intent, q.stat], ['gameHighs', 'ast']);
-assert.match(text(answer('most assists recorded in a game during finals')), new RegExp(`in a Finals game in UAAP since Season 82: ${finalsAssists} assists`));
+assert.match(text(answer('most assists recorded in a game during finals')), new RegExp(`in a Finals game in UAAP since Season ${firstGames}: ${finalsAssists} assists`));
 const careerPoints = new Map();
 for (const r of ap) if (uaapSeniors.has(r[A('season')])) { const person = G.ids.rows[r[A('pid')]][0]; careerPoints.set(person, (careerPoints.get(person) || 0) + r[A('pts')]); }
 const mostPoints = Math.max(...careerPoints.values());
 assert.equal(parse('who has the most points scored in history').intent, 'careerTotals');
-assert.match(text(answer('who has the most points scored in history')), new RegExp(`most career points in UAAP since Season 82: ${mostPoints.toLocaleString('en-US')} in`));
+assert.match(text(answer('who has the most points scored in history')), new RegExp(`most career points in UAAP since Season ${firstGames}: ${mostPoints.toLocaleString('en-US')} in`));
 assert.match(text(answer('most points in a game')), new RegExp(`: ${Math.max(...ap.filter((r) => uaapSeniors.has(r[A('season')])).map((r) => r[A('pts')]))} points vs`));
 const tg = G.team_games.rows, T = (n) => field('team_games', n);
 const teamHigh = Math.max(...tg.filter((r) => uaapSeniors.has(r[T('season')])).map((r) => r[T('pts')]));
 assert.equal(parse('highest scoring team in a game').intent, 'teamStats');
-assert.match(text(answer('highest scoring team in a game')), new RegExp(`most points in a game in UAAP since Season 82: ${teamHigh} points`));
-assert.match(text(answer('biggest win in history')), /had the biggest win in a game in UAAP since Season 82: \d+–\d+ vs/);
+assert.match(text(answer('highest scoring team in a game')), new RegExp(`most points in a game in UAAP since Season ${firstGames}: ${teamHigh} points`));
+assert.match(text(answer('biggest win in history')), new RegExp(`had the biggest win in a game in UAAP since Season ${firstGames}: \\d+–\\d+ vs`));
 assert.deepEqual(parse('50 40 90').split, [50, 40, 90]);
 assert.equal(parse('uaap 50-40-90').explicit, false, 'a split is not a season number');
-assert.match(text(answer('50 40 90')), /(shot 50\/40\/90 or better|No player shot 50\/40\/90) for a season in UAAP since Season 82/);
-assert.match(text(answer('best shooting split')), /has the best shooting split for a season in UAAP since Season 82: [\d.]+ \/ [\d.]+ \/ [\d.]+/);
+assert.match(text(answer('50 40 90')), new RegExp(`(shot 50/40/90 or better|No player shot 50/40/90) for a season in UAAP since Season ${firstRows}`));
+assert.match(text(answer('best shooting split')), new RegExp(`has the best shooting split for a season in UAAP since Season ${firstRows}: [\\d.]+ / [\\d.]+ / [\\d.]+`));
 assert.equal(parse('50 40 90 career').mode, 'career');
 assert.match(text(answer('kevin quiambao career high')), /Kevin Quiambao's career high in points is \d+ points, vs/);
 assert.equal(parse('most points in the finals').stage, 'finals');
 assert.equal(parse('most points in the final four').stage, 'playoffs');
+assert.equal(parse('most points in a finals game').intent, 'gameHighs', 'a stage word between "a" and "game"');
+assert.match(text(answer('thirdy ravena career high')), /career high in points is 38 points, vs UP Fighting Maroons on Dec 05, 2018 \(S81, Finals\)/);
 assert.match(text(answer('most points per game in the finals season 88')), /averaged the most points in the Finals of UAAP Season 88: [\d.]+ PPG in \d games/);
 assert.match(text(answer('most threes in a game ncaa')), /in a game in NCAA Men's since Season 100:/);
 
 // Search leaders must match the site's own leader-board #1 in every season and category.
 const leaderKeys = { pts: 'pts', reb: 'reb', ast: 'ast', stl: 'stl', blk: 'blk', fg_pct: 'fg_pct', fg3_pct: 'fg3_pct', ft_pct: 'ft_pct', rating: 'sp' };
 let compared = 0;
-for (const season of context.raw.seasons.filter((s) => s.has_players)) {
+for (const season of context.raw.seasons.filter((s) => s.has_players && s.stats_complete !== false)) { // partial seasons have no leader boards
   const data = JSON.parse(fs.readFileSync(path.join(root, 'site/data', context.list.find((x) => x.season === season.key).file), 'utf8'));
   for (const [key, siteKey] of Object.entries(leaderKeys)) {
     const firsts = data.stages.season.players.filter((p) => ((data.meta.limited && p.available_ranks) ? p.available_ranks : p.ranks)?.[siteKey] === 1).map((p) => p.id);

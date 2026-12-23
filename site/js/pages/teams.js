@@ -177,11 +177,15 @@ function teamCoachLines(code) {
         <span class="coach-record" title="Season win–loss record">(${coachRecordText(coachRecord(games, code))})</span>${coachAccoladeBadge(honor)}${coachAccoladeBadge(ttb)}</span>
     </p>`;
   };
-  return coachStints(coach).map(line).join("");
+  // consultants and notes are shown without a record: the listed head coach carries the season
+  const consultant = coach.consultant ? `
+    <p class="team-coach small muted">${icon("user")}<span>Active consultant: <strong>${esc(coach.consultant)}</strong></span></p>` : "";
+  const note = coach.note ? `<p class="team-coach small muted">${icon("info")}<span>${esc(coach.note)}</span></p>` : "";
+  return coachStints(coach).map(line).join("") + consultant + note;
 }
 
 function pageTeams() {
-  if (DATA.meta.standings_snapshot && current.stage === "season" && DATA.stages.season.teams.length !== DATA.stages.season.standings.length) return `<h1>${seasonName()} Teams</h1>${limitedNotice("Published team win-loss records are shown below.")}${table("historical-teams", [
+  if (DATA.meta.standings_snapshot && current.stage === "season" && DATA.stages.season.teams.length !== DATA.stages.season.standings.length) return `<h1>${seasonName()} Teams</h1>${limitedNotice("Team records on this page are the published win-loss records.")}${table("historical-teams", [
     {key:"team",label:"Team",left:true,render:(row)=>teamLink(row.team,{full:true})},
     {key:"w",label:"W"},{key:"l",label:"L"},{key:"pct",label:"PCT",render:(row)=>num(row.pct,3)}
   ], DATA.stages.season.standings, {sortable:false})}`;

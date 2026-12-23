@@ -188,7 +188,8 @@ function playerFacts(id, p, profile, birth, standing, data) {
 // One plain sentence, like a StatMuse answer, for the stage on screen.
 function playerSummaryLine(player, p) {
   if (!player?.gp) return "";
-  const ranks = playerStatRanks(player);
+  // with only some of the season's box scores (e.g. Season 81), ranks would not be league ranks
+  const ranks = partialBoxScoreStats() ? {} : playerStatRanks(player);
   const best = ["pts", "reb", "ast", "stl", "blk"].filter((key) => ranks[key] && ranks[key] <= 10)
     .sort((a, b) => ranks[a] - ranks[b])[0];
   const words = { pts: "scoring", reb: "rebounding", ast: "assists", stl: "steals", blk: "blocks" };
@@ -200,7 +201,7 @@ function playerSummaryLine(player, p) {
 
 function playerStatTiles(player, boxScoreArchive) {
   if (!player?.gp) return "";
-  const ranks = playerStatRanks(player);
+  const ranks = partialBoxScoreStats() ? {} : playerStatRanks(player);
   const tiles = [["pts", "Points"], ["reb", "Rebounds"], ["ast", "Assists"],
     ["sp", boxScoreArchive ? `Calculated ${RT().label}` : RT().label], ["fg_pct", "FG%"], ["gp", "Games"]];
   return `<div class="team-stage-grid player-stat-summary">${tiles.map(([key, label]) => `<div class="card team-stage-record">

@@ -179,7 +179,8 @@ function parseQuestion(question) {
   // mode: a single game, per-game averages, or totals across a career
   q.perGameWords = /\b(per game|ppg|rpg|apg|spg|bpg|mpg|average|averages|averaged|averaging|avg)\b/.test(text);
   q.seasonWords = /\b(in a season|single season|single-season|one season|season high)\b/.test(text);
-  if (/\b(in a game|in one game|single game|single-game|one game|a game|career[ -]highs?|game[ -]highs?|in game|highest game|best game|best games)\b/.test(text)) q.mode = "game";
+  // "in a game", "in a Finals game", "single playoff game", "career high", ...
+  if (/\b(?:a|one|single|in)\s+(?:(?:finals?|semi-?finals?|playoffs?|final four|elimination|regular[- ]season|1st[- ]round|2nd[- ]round)\s+)?game\b|\bsingle-game\b|\bcareer[ -]highs?\b|\bgame[ -]highs?\b|\b(?:highest|best) games?\b/.test(text)) q.mode = "game";
   else if (/\b(career|history|historically|all[ -]?time|ever|in total)\b/.test(text) && !q.perGameWords && !q.seasonWords) q.mode = "career";
   q.allLeagues = /\b(all leagues|every league|any league|across leagues|everyone|whole tournament|all tournaments)\b/.test(text);
   q.teamMode = /\b(team|teams|squad|squads|offense|defense|defensive|offensive|allowed|margin|blowouts?|biggest win|largest win)\b/.test(text);
@@ -336,7 +337,7 @@ const ordinal = (n) => {
   const suffixes = ["th", "st", "nd", "rd"], v = n % 100;
   return n + (suffixes[(v - 20) % 10] || suffixes[v] || suffixes[0]);
 };
-const playerUrl = (row) => `#/player/${encodeURIComponent(row.id)}?season=${encodeURIComponent(row.season)}&stage=season`;
+const playerUrl = (row) => `#/player/${encodeURIComponent(row.id)}?season=${encodeURIComponent(row.season)}&stage=${row.stage === "playoffs" ? "playoffs" : "season"}`;
 const searchTeamUrl = (code, key) => `#/team/${encodeURIComponent(code)}?season=${encodeURIComponent(key)}&stage=season`;
 
 function teamChip(code, key, { full = false } = {}) {
@@ -357,7 +358,8 @@ function rankIn(row, key, rows) {
   return better + 1;
 }
 
-const seasonRows = (key) => SEARCH.players.filter((p) => p.season === key);
+// Regular-season rows only; Season 81's Final Four-only rows never enter leader boards or splits.
+const seasonRows = (key) => SEARCH.players.filter((p) => p.season === key && p.stage !== "playoffs");
 const ATTEMPTS = { fg_pct: "fga_total", fg3_pct: "fg3a_total", ft_pct: "fta_total" };
 // Same rule as the site's leader boards: qualified by games, plus the season's attempt minimum for percentages.
 function qualifiedFor(row, key) {
@@ -401,6 +403,10 @@ function answerLeaders(q) {
   const allTime = q.allTime && !scope.explicit;
   const seasons = allTime ? scope.seasons.filter((s) => s.has_players) : [scope.explicit ? scope.seasons[0] : scope.latest].filter(Boolean);
   if (!seasons.length || !seasons.some((s) => s.has_players)) return answerNoStats(q, seasons[0]);
+  if (!allTime && seasons[0].stats_complete === false) {
+    const [available, total] = seasons[0].coverage || [];
+    return answerUnknown(q, `${seasonTitle(seasons[0])} has box scores for only ${available} of ${total} regular-season games, so it has no leaders. Its player pages show the games on file.`);
+  }
   let rows = seasons.flatMap((s) => seasonRows(s.key)).filter((r) => qualifiedFor(r, key) && valueOf(r) != null);
   if (q.teams.length) rows = rows.filter((r) => q.teams.includes(r.team));
   rows.sort((a, b) => (ascending ? valueOf(a) - valueOf(b) : valueOf(b) - valueOf(a)));
@@ -465,7 +471,7 @@ function inStage(row, stage) {
 
 function gameScopeSeasons(q) {
   const groups = q.allLeagues ? [...new Set(SEARCH.seasons.map(groupOf))] : [`${q.scope.league}|${q.scope.division}`];
-  let seasons = SEARCH.seasons.filter((s) => s.has_players && groups.includes(groupOf(s)));
+  let seasons = SEARCH.seasons.filter((s) => (s.has_games ?? s.has_players) && groups.includes(groupOf(s)));
   if (q.scope.explicit) seasons = seasons.filter((s) => q.scope.seasons.some((x) => x.key === s.key));
   return seasons;
 }
@@ -652,9 +658,10 @@ function answerStageStats(q) {
 function answerSplits(q) {
   const [a, b, c] = q.split;
   const any = a + b + c === 0;
-  const seasons = gameScopeSeasons(q);
   const career = q.mode === "career";
   const fromGames = career || (q.stage && q.stage !== "regular");
+  // season splits need regular-season rows (Season 81 has only Final Four box scores)
+  const seasons = gameScopeSeasons(q).filter((s) => fromGames || s.has_players);
   const minimum = fromGames ? (career && !q.stage ? PCT_MINIMUM.career : PCT_MINIMUM.stage) : null;
   let rows;
   if (fromGames) {
@@ -664,7 +671,7 @@ function answerSplits(q) {
         fgaShown: r.fga, fg3aShown: r.fg3a, ftaShown: r.fta }));
   } else {
     const keys = new Set(seasons.map((s) => s.key));
-    rows = SEARCH.players.filter((r) => keys.has(r.season) && (!q.teams.length || q.teams.includes(r.team))
+    rows = SEARCH.players.filter((r) => keys.has(r.season) && r.stage !== "playoffs" && (!q.teams.length || q.teams.includes(r.team))
       && ["fg_pct", "fg3_pct", "ft_pct"].every((k) => qualifiedFor(r, k)))
       .map((r) => ({ ...r, fg: r.fg_pct, fg3: r.fg3_pct, ft: r.ft_pct, link: playerUrl(r), label: seasonTag(r.meta), ppg: r.pts,
         teams: new Set([r.team]), fgaShown: r.fga_total, fg3aShown: r.fg3a_total, ftaShown: r.fta_total }));
@@ -858,23 +865,28 @@ function answerPlayer(q) {
   const latest = rows[0];
   const meta = latest.meta;
   const key = q.stat;
+  // a season with only Final Four box scores is described as that, not as a full season
+  const where = `${seasonTitle(meta)}${latest.stage === "playoffs" ? " Final Four" : ""}`
+    + (latest.stage !== "playoffs" && meta.stats_complete === false ? ` (${latest.gp} game${latest.gp === 1 ? "" : "s"} with box scores)` : "");
   let headline;
   if (key && rows.length === 1 || (key && q.scope.explicit)) {
     const def = STAT_DEFS[key];
     const perGame = q.perGame || !def.total;
     const value = statValue(latest, key, perGame);
     const rank = rankIn(latest, key, seasonRows(latest.season));
-    headline = `${personLink(latest)} ${perGame ? "averaged" : "had"} <strong>${fmtStat(value, key)}</strong>${key === "rating" || def.pct ? "" : ` ${esc(perGame ? statShort(key, meta) : def.label)}`}${key === "rating" ? ` ${esc(statShort(key, meta))}` : def.pct ? ` ${esc(def.label)}` : ""} for ${esc(searchTeamName(latest.team, latest.season))} in ${esc(seasonTitle(meta))}${rank ? `, ${ordinal(rank)} in the league` : ""}.`;
+    headline = `${personLink(latest)} ${perGame ? "averaged" : "had"} <strong>${fmtStat(value, key)}</strong>${key === "rating" || def.pct ? "" : ` ${esc(perGame ? statShort(key, meta) : def.label)}`}${key === "rating" ? ` ${esc(statShort(key, meta))}` : def.pct ? ` ${esc(def.label)}` : ""} for ${esc(searchTeamName(latest.team, latest.season))} in ${latest.stage === "playoffs" ? "the " : ""}${esc(where)}${rank ? `, ${ordinal(rank)} in the league` : ""}.`;
   } else if (key && rows.length > 1) {
     const def = STAT_DEFS[key];
     const best = [...rows].filter((r) => r[key] != null).sort((a, b) => (def.lowerIsBetter ? a[key] - b[key] : b[key] - a[key]))[0];
     headline = `${personLink(latest)}'s best ${esc(def.label)} season was Season ${best.meta.number}, with <strong>${fmtStat(best[key], key)}</strong>${def.pct || key === "rating" ? "" : " " + esc(statShort(key, best.meta))}.`;
   } else {
-    headline = `${personLink(latest)} averaged <strong>${fmtStat(latest.pts, "pts")}</strong> points, <strong>${fmtStat(latest.reb, "reb")}</strong> rebounds and <strong>${fmtStat(latest.ast, "ast")}</strong> assists for ${esc(searchTeamName(latest.team, latest.season))} in ${esc(seasonTitle(meta))}.`;
+    headline = `${personLink(latest)} averaged <strong>${fmtStat(latest.pts, "pts")}</strong> points, <strong>${fmtStat(latest.reb, "reb")}</strong> rebounds and <strong>${fmtStat(latest.ast, "ast")}</strong> assists for ${esc(searchTeamName(latest.team, latest.season))} in ${latest.stage === "playoffs" ? "the " : ""}${esc(where)}.`;
   }
-  const career = rows.length > 1 ? careerLine(rows) : null;
+  const regular = rows.filter((r) => r.stage !== "playoffs");
+  const career = regular.length > 1 ? careerLine(regular) : null;
   const cols = [
-    { key: "season", label: "Season", left: true, sticky: true, render: (r) => `<a href="${playerUrl(r)}">${esc(leagueName(r.meta))} S${r.meta.number}</a>` },
+    { key: "season", label: "Season", left: true, sticky: true, render: (r) => r.career ? "<strong>Career</strong>"
+      : `<a href="${playerUrl(r)}">${esc(leagueName(r.meta))} S${r.meta.number}</a>${r.stage === "playoffs" ? ' <span class="muted small">Final Four only</span>' : ""}` },
     { key: "team", label: "Team", left: true, render: (r) => r.career ? "" : teamChip(r.team, r.season) },
     ...SEASON_COLUMNS(meta, key),
   ];

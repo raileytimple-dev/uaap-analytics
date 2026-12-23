@@ -27,7 +27,7 @@ OUTPUT = SITE_DATA / "search-index.json"
 
 PLAYER_FIELDS = ["person", "id", "name", "short", "season", "team", "gp", "min", "pts", "reb", "ast",
                  "stl", "blk", "tov", "fg_pct", "fg3_pct", "ft_pct", "fg3m", "rating", "plus_minus",
-                 "qualified", "fsa", "pts_total", "reb_total", "ast_total", "fga_total", "fg3a_total", "fta_total", "rookie"]
+                 "qualified", "fsa", "pts_total", "reb_total", "ast_total", "fga_total", "fg3a_total", "fta_total", "rookie", "stage"]
 GAME_FIELDS = ["season", "game_id", "date", "stage", "team_a", "score_a", "team_b", "score_b", "round"]
 # search-games.json: one row per player appearance and per team game (box-score seasons only)
 GAME_OUTPUT = SITE_DATA / "search-games.json"
@@ -219,7 +219,8 @@ def main():
         data = loaded.get(entry["season"])
         if not data or (entry["league"], entry["division"]) != ("UAAP", "Men's"):
             continue
-        for p in (data["stages"].get("season") or {}).get("players", []):
+        listed = (data["stages"].get("season") or {}).get("players", []) + (data["stages"].get("playoffs") or {}).get("players", [])
+        for p in {p["id"]: p for p in listed}.values():  # playoff-only players (Season 81's Final Four) link too
             pid = (data.get("player_aliases") or {}).get(p["id"], p["id"])
             appearances.setdefault(pid, []).append((entry["number"], entry["season"], full_name(data, p)))
     for pid, seen in appearances.items():
@@ -243,6 +244,11 @@ def main():
             "label": entry["label"], "year": entry.get("academic_year"), "champion": entry.get("champion"),
             "runner_up": (data.get("playoffs") or {}).get("runner_up"), "complete": entry["complete"],
             "rating": rating.get("label", "SP"), "has_players": bool(data["stages"].get("season", {}).get("players")),
+            # box scores exist (Season 81 has only its Final Four, so it has games but no regular-season rows)
+            "has_games": bool(data.get("logs")),
+            # regular-season box-score coverage, e.g. Season 81 has 5 of 56 games: no leaders or titles from it
+            "stats_complete": (data["stages"].get("season") or {}).get("stats_coverage", {}).get("complete", True),
+            "coverage": [(data["stages"].get("season") or {}).get("stats_coverage", {}).get(k) for k in ("available", "total")],
             # shooting-percentage leaders need these attempt totals, as on the site's leader boards
             "min_attempts": {k: v for k, v in {"fg_pct": (meta.get("rules") or {}).get("min_fga_total"),
                              "fg3_pct": (meta.get("rules") or {}).get("min_3pa_total"),
@@ -252,7 +258,14 @@ def main():
         teams[key] = data.get("teams") or {}
         season_stage = data["stages"].get("season") or {}
         aliases = data.get("player_aliases") or {}
-        for p in season_stage.get("players", []):
+        # Seasons with only playoff box scores contribute their playoff lines, marked stage "playoffs";
+        # they never qualify for regular-season leader boards.
+        coverage_complete = season_stage.get("stats_coverage", {}).get("complete", True)
+        stage_rows = [("season", p) for p in season_stage.get("players", [])]
+        if not coverage_complete or not stage_rows:
+            in_season = {p["id"] for _, p in stage_rows}
+            stage_rows += [("playoffs", p) for p in (data["stages"].get("playoffs") or {}).get("players", []) if p["id"] not in in_season]
+        for stage_name, p in stage_rows:
             pid = aliases.get(p["id"], p["id"])
             root = people.find((key, pid))
             person = person_ids.setdefault(root, len(person_ids))
@@ -264,10 +277,10 @@ def main():
                 round_or_none(p.get("ast")), round_or_none(p.get("stl")), round_or_none(p.get("blk")),
                 round_or_none(p.get("tov")), round_or_none(p.get("fg_pct"), 1), round_or_none(p.get("fg3_pct"), 1),
                 round_or_none(p.get("ft_pct"), 1), round_or_none(p.get("fg3m")), round_or_none(p.get("sp"), 3),
-                round_or_none(p.get("plus_minus"), 1), 1 if p.get("qualified") else 0, 1 if p.get("fsa") else 0,
+                round_or_none(p.get("plus_minus"), 1), 1 if p.get("qualified") and stage_name == "season" and coverage_complete else 0, 1 if p.get("fsa") else 0,
                 totals.get("pts"), totals.get("reb"), totals.get("ast"),
                 totals.get("fga"), totals.get("fg3a"), totals.get("fta"),
-                1 if is_rookie(data, pid) else 0,
+                1 if is_rookie(data, pid) else 0, stage_name,
             ])
         for g in data.get("games") or []:
             if g.get("score_a") is None or g.get("score_b") is None:

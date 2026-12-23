@@ -24,6 +24,7 @@ const statTitleCache = new WeakMap();
 
 function statTitleWinners(data, key) {
   if (!data?.stages?.season?.players?.length) return [];
+  if (data.stages.season.stats_coverage?.complete === false) return []; // e.g. Season 81: 5 of 56 games on file
   if (!statTitleCache.has(data)) statTitleCache.set(data, {});
   const cache = statTitleCache.get(data);
   if (!cache[key]) {
@@ -352,7 +353,7 @@ function pageAwardsLimited() {
   ];
   return `
     <h1>${seasonName()} Awards</h1>
-    ${limitedNotice("The awards below are the official winners.")}
+    ${limitedNotice("The awards on this page are the official winners.")}
     ${officialAwards()}
     ${DATA.meta.box_score_archive ? `${statsCoverageNotice("season")}
       <h2>Calculated SP · uploaded games</h2>

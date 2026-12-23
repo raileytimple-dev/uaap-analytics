@@ -10,7 +10,7 @@ Posts from public X/Twitter accounts used to verify scores, standings, awards an
 | Path | What it is |
 | --- | --- |
 | `twitter/posts.json` | **Start here.** One row per post from every file below, deduplicated, with a consistent shape: `post_id`, `account`, `url`, `date` (Asia/Manila), `season`, `kinds`, `text`, `game` (teams and score), `media` (remote URL and local file), `verified_from`, `found_in` (source files). Generated; do not edit. |
-| `twitter/ompongski/` | Posts by @ompongski: box-score and standings images (`media/`), the Season 89 statistical summary PDF and its extracted Statistical Points, and hand-verified stat extracts. |
+| `twitter/ompongski/` | Posts by @ompongski, a UAAP statistician account. His official game-statistics sheets supply Season 81's La Salle elimination box scores (`data/s81/source/ompongski_official_sheets.csv`), and his Season 89 summary confirms the site's calculated SP. Contents: box-score and standings images (`media/`), the Season 89 statistical summary PDF and its extracted Statistical Points, and hand-verified stat extracts. |
 | `twitter/uaap_season80/` | Posts by @UAAP_Season80 covering Seasons 79–80 results, standings and updates. |
 
 After adding or correcting any source file, regenerate the catalog:

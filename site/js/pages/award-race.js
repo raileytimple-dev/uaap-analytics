@@ -58,7 +58,7 @@ const showsBoxScoreCoverage = () => Boolean(DATA.meta.box_score_archive)
 function statsCoverageNotice(stage = current.stage) {
   if (!showsBoxScoreCoverage()) return "";
   return `<p class="card limited-note" role="note">${esc(boxScoreCoverage(DATA, "", stage))}.
-    ${partialBoxScoreStats(stage) ? "Player averages, rankings and records below cover uploaded games only. Qualification uses 50% of each team's uploaded games. Calculated SP is provisional; missing foul records can affect it." : `Player statistics use the available box scores.${DATA.meta.box_score_archive ? " SP is calculated from them; missing foul records can affect it." : ""}`}</p>`;
+    ${partialBoxScoreStats(stage) ? "Player averages, rankings and records on this page cover uploaded games only. Qualification uses 50% of each team's uploaded games. Calculated SP is provisional; missing foul records can affect it." : `Player statistics use the available box scores.${DATA.meta.box_score_archive ? " SP is calculated from them; missing foul records can affect it." : ""}`}</p>`;
 }
 const formatTime = (seconds) => `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, "0")}`;
 

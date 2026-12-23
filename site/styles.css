@@ -1141,3 +1141,11 @@ a.bk-lost:hover { opacity: .85; }
 tbody tr.row-subtotal { --row-surface: var(--surface-2); }
 tbody tr.row-total > th, tbody tr.row-subtotal > th { font-weight: 800; }
 .split-hit { color: var(--win); }
+
+/* ---------- 16. Page notes (data coverage footnotes) ---------- */
+.page-notes { margin-top: var(--s6); padding-top: var(--s4); border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; }
+.page-notes h2 { margin: 0 0 var(--s2); font-size: 12px; font-weight: 750; letter-spacing: .08em; text-transform: uppercase; color: var(--faint); }
+.page-note { margin: 0 0 var(--s2); max-width: 900px; line-height: 1.55; }
+.page-note strong { color: var(--text); font-weight: 650; }
+.page-note > div { display: inline; }
+.page-note .limited-sources { display: inline; margin-left: 4px; font-size: 13px; }

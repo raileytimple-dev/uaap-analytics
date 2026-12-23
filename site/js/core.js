@@ -35,6 +35,18 @@ const SEASON_87_COACHES = {
   FEU: { name: "Sean Chambers" },
 };
 const TEAM_COACHES = {
+  // Season 82 head coaches as listed by the UAAP (Wikipedia, UAAP Season 82 basketball tournaments, "Coaches").
+  // La Salle's Jermaine Byrd and UE's Lawrence Chongson were recognized as active consultants.
+  82: {
+    ADMU: { name: "Tab Baldwin" },
+    ADU: { name: "Franz Pumaren" },
+    DLSU: { name: "Gian Nazario", consultant: "Jermaine Byrd" },
+    FEU: { name: "Olsen Racela" },
+    NU: { name: "Jamike Jarin" },
+    UE: { name: "Bong Tan", consultant: "Lawrence Chongson", note: "Replaced Joe Silva, who resigned the day before the opener." },
+    UP: { name: "Bo Perasol" },
+    UST: { name: "Aldin Ayo" },
+  },
   84: {
     ...SEASON_85_COACHES,
     UE: {

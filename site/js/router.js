@@ -309,6 +309,7 @@ function render() {
   const playoffCoverage = current.stage === "playoffs" && !["game", "coach", "archive"].includes(page) && missingPlayoffs
     ? `<p class="card limited-note" role="note">Player stats exclude ${missingPlayoffs} playoff games without a complete box score. The bracket and game results cover every game.</p>` : "";
   app.innerHTML = playoffCoverage + html;
+  movePageNotes(app);
   bindAskForms(app);
   if (page === "player") bindPlayerHistory(playerId);
   if (page === "awards" && arg) bindAwardHistoryFilter();
@@ -323,6 +324,23 @@ function render() {
     if (target) target.focus({ preventScroll: true });
     pendingPickFocus = null;
   }
+}
+
+// Data-coverage notices read as small footnotes at the end of the page instead of boxes at the top.
+function movePageNotes(root) {
+  const notes = [...root.querySelectorAll(".limited-note")];
+  if (!notes.length) return;
+  const aside = document.createElement("aside");
+  aside.className = "page-notes";
+  aside.setAttribute("aria-label", "Notes about this page's data");
+  aside.innerHTML = "<h2>Notes</h2>";
+  for (const note of notes) {
+    note.classList.remove("card", "limited-note");
+    note.classList.add("page-note");
+    note.querySelector(":scope > .icon")?.remove();
+    aside.append(note);
+  }
+  root.append(aside);
 }
 
 // keep the active tab visible when the nav scrolls sideways on phones
