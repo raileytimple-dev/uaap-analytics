@@ -1,11 +1,6 @@
 {
   "complete": true,
   "limited": true,
-  "rounds": [
-    14
-  ],
-  "elim_label": "Regular Season",
-  "elimination_order_unknown": true,
   "source": "Published historical UAAP results",
   "sources": [
     "https://en.wikipedia.org/wiki/UAAP_Season_81_basketball_tournaments"
@@ -48,7 +43,7 @@
       }
     ]
   },
-  "note": "All elimination and playoff scores are available. Box scores cover five La Salle elimination games, the No. 4 seed playoff and all five Final Four games. Elimination dates, round-by-round order, complete rosters and the other elimination-round box scores still need source records.",
+  "note": "All elimination and playoff scores are available. Box scores cover 27 of the 56 elimination games, the No. 4 seed playoff and all five Final Four games. Every game has a date and venue (schedule page, official sheets and news reports). Complete rosters and the other 29 elimination-round box scores still need source records.",
   "official_elimination_order": [
     {
       "rank": 1,
@@ -100,8 +95,16 @@
     }
   ],
   "official_elimination_order_source": "https://en.wikipedia.org/wiki/UAAP_Season_81_basketball_tournaments",
-  "box_score_source": "User-supplied UAAP Season 81 box scores for the No. 4 seed playoff and all five Final Four games (data/s81/source/UAAP_S81_mens_6games_boxscores.csv), and five official UAAP game-statistics sheets for La Salle elimination games posted by @ompongski (data/s81/source/ompongski_official_sheets.csv)",
+  "box_score_source": "User-supplied UAAP Season 81 box scores for the No. 4 seed playoff and all five Final Four games (data/s81/source/UAAP_S81_mens_6games_boxscores.csv), five official UAAP game-statistics sheets for La Salle elimination games posted by @ompongski (data/s81/source/ompongski_official_sheets.csv) and more official sheets supplied by the user (data/s81/source/user_official_sheets.csv, images in data/s81/source/images/), which replace the user file for the No. 4 seed playoff and Finals Game 1",
   "profile_overrides": {
+    "ADMU|A. Asistio": {
+      "full_name": "Antonio Asistio",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 4 (user-supplied image)"
+    },
+    "ADMU|A. Black": {
+      "full_name": "Aaron Black",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 4 (user-supplied image)"
+    },
     "ADMU|A. Kouame": {
       "full_name": "Kakou Ange Franck Williams Kouame",
       "full_name_source": "Same player id and name in later UAAP seasons"
@@ -126,9 +129,17 @@
       "full_name": "Jose Lorenzo \"Jolo\" Mendoza",
       "full_name_source": "Same player id and name in later UAAP seasons"
     },
+    "ADMU|J. Nieto": {
+      "full_name": "Matthew Nieto",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 4 (user-supplied image)"
+    },
     "ADMU|M. Daves": {
       "full_name": "Matthew Daves",
       "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "ADMU|M. Nieto": {
+      "full_name": "Michael Nieto",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 4 (user-supplied image)"
     },
     "ADMU|R. Verano": {
       "full_name": "Rafael Lorenzo “Raffy” Verano",
@@ -150,28 +161,68 @@
       "full_name": "Will Navarro",
       "full_name_source": "Same player id and name in later UAAP seasons"
     },
+    "ADU|C. Catapusan": {
+      "full_name": "Conrad Catapusan",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 4 (user-supplied image)"
+    },
     "ADU|E. Mojica": {
       "full_name": "Egie Mojica",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "ADU|I. Maata": {
+      "full_name": "Ivan Jay Maata",
       "full_name_source": "Same player id and name in later UAAP seasons"
     },
     "ADU|J. Ahanmisi": {
       "full_name": "Jerrick Ahanmisi",
       "full_name_source": "Same player id and name in later UAAP seasons"
     },
+    "ADU|J. Colonia": {
+      "full_name": "Jed Cedrick Colonia",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "ADU|J. Espeleta": {
+      "full_name": "Jonathan Espeleta",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 4 (user-supplied image)"
+    },
     "ADU|J. Lastimosa": {
       "full_name": "Jerom Lastimosa",
       "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "ADU|J. Pingoy": {
+      "full_name": "Jerie Pingoy",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 4 (user-supplied image)"
     },
     "ADU|K. Bernardo": {
       "full_name": "Kristian Bernardo",
       "full_name_source": "Same player id and name in later UAAP seasons"
     },
+    "ADU|K. Zaldivar": {
+      "full_name": "Keith Zaldivar",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 19 (user-supplied image)"
+    },
+    "ADU|M. Macion": {
+      "full_name": "Michael Macion",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 32 (user-supplied image)"
+    },
+    "ADU|P. Sarr": {
+      "full_name": "Papi Sarr",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 4 (user-supplied image)"
+    },
     "ADU|S. Camacho": {
       "full_name": "Simon Camacho",
       "full_name_source": "Same player id and name in later UAAP seasons"
     },
+    "ADU|S. Manganti": {
+      "full_name": "Sean Manganti",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 4 (user-supplied image)"
+    },
     "ADU|V. Magbuhos": {
       "full_name": "Vince Magbuhos",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "ADU|W. Magbuhos": {
+      "full_name": "Wilfrey Magbuhos",
       "full_name_source": "Same player id and name in later UAAP seasons"
     },
     "DLSU|A. Caracut": {
@@ -245,6 +296,10 @@
     "FEU|B. Ebona": {
       "full_name": "Barkley Ebona",
       "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "FEU|C. Jopia": {
+      "full_name": "Clifford Jopia",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 34 (user-supplied image)"
     },
     "FEU|H. Cani": {
       "full_name": "Hubert Cani",
@@ -334,6 +389,14 @@
       "full_name": "Michael John Malonzo",
       "full_name_source": "Same player id and name in later UAAP seasons"
     },
+    "NU|M. Salim": {
+      "full_name": "Mohammad Al-Yousouf Salim",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 48 (user-supplied image)"
+    },
+    "NU|R. Morido": {
+      "full_name": "Reggie Morido",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 19 (user-supplied image)"
+    },
     "NU|S. Ildefonso": {
       "full_name": "Shaun Danielle Ildefonso",
       "full_name_source": "Same player id and name in later UAAP seasons"
@@ -382,6 +445,10 @@
       "full_name": "Leo Guion",
       "full_name_source": "https://x.com/ompongski/status/1052467686687440896"
     },
+    "UE|M. Maloles": {
+      "full_name": "Mark Maloles",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 1 (user-supplied image)"
+    },
     "UE|P. Manalang": {
       "full_name": "Phillip Manalang",
       "full_name_source": "Same player id and name in later UAAP seasons"
@@ -389,6 +456,10 @@
     "UE|R. Acuno": {
       "full_name": "Rey Mark Acuno",
       "full_name_source": "https://x.com/ompongski/status/1052467686687440896"
+    },
+    "UE|R. Gallardo": {
+      "full_name": "Ric Gallardo",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 1 (user-supplied image)"
     },
     "UE|S. Gagate": {
       "full_name": "Shannon Gagate",
@@ -402,6 +473,18 @@
       "full_name": "Bright Akhuetie",
       "full_name_source": "Same player id and name in later UAAP seasons"
     },
+    "UP|C. Vito": {
+      "full_name": "Christopher Vito",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 1 (user-supplied image)"
+    },
+    "UP|D. Dario": {
+      "full_name": "Diego Dario",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 1 (user-supplied image)"
+    },
+    "UP|D. Longa": {
+      "full_name": "Dominic Longa",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 1 (user-supplied image)"
+    },
     "UP|D. Murrell": {
       "full_name": "David Murrell",
       "full_name_source": "Same player id and name in later UAAP seasons"
@@ -409,6 +492,18 @@
     "UP|F. Jaboneta": {
       "full_name": "Felix Jaboneta",
       "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UP|F. Tungcab": {
+      "full_name": "Frederick Tungcab",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 1 (user-supplied image)"
+    },
+    "UP|J. Espanola": {
+      "full_name": "John Espanola",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 1 (user-supplied image)"
+    },
+    "UP|J. Lim": {
+      "full_name": "Jarrell Lim",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 1 (user-supplied image)"
     },
     "UP|J. Manzo": {
       "full_name": "Jun Manzo",
@@ -430,6 +525,10 @@
       "full_name": "Juan Gomez de Liano",
       "full_name_source": "Same player id and name in later UAAP seasons"
     },
+    "UP|P. Desiderio": {
+      "full_name": "Paul Desiderio",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 1 (user-supplied image)"
+    },
     "UP|W. Gozum": {
       "full_name": "Will Gozum",
       "full_name_source": "Same player id and name in later UAAP seasons"
@@ -437,10 +536,6 @@
     "UST|C. Cansino": {
       "full_name": "CJ Cansino",
       "full_name_source": "Same player id and name in later UAAP seasons"
-    },
-    "UST|C. Enrique": {
-      "full_name": "Caunan Enrique Jr.",
-      "full_name_source": "https://x.com/ompongski/status/1047398793417711616"
     },
     "UST|D. Ando": {
       "full_name": "Arnold Dave Ando",
@@ -466,8 +561,16 @@
       "full_name": "John Kenneth Zamora",
       "full_name_source": "https://x.com/ompongski/status/1047398793417711616"
     },
+    "UST|M. Bonleon": {
+      "full_name": "Mario Bonleon II",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 7 (user-supplied image)"
+    },
     "UST|N. Consejo": {
       "full_name": "Nath Consejo",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UST|R. Caunan": {
+      "full_name": "Riq Caunan",
       "full_name_source": "Same player id and name in later UAAP seasons"
     },
     "UST|R. Subido": {
@@ -482,5 +585,8 @@
       "full_name": "Zach Huang",
       "full_name_source": "Same player id and name in later UAAP seasons"
     }
+  },
+  "date_sources": {
+    "schedule": "https://philippinebasketballteam.com/uaap/uaap-season-81-2018-schedule-standings-scores-update/"
   }
 }

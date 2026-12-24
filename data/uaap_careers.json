@@ -1257,10 +1257,13 @@
     "id": "UP|R. Rivero",
     "full_name": "Ricci Paolo Rivero",
     "played": [
+      80,
       82,
       84
     ],
-    "ids": {},
+    "ids": {
+      "80": "DLSU|Ri. Rivero"
+    },
     "history_only": true
   },
   {
@@ -1593,10 +1596,13 @@
     "id": "DLSU|K. Lojera",
     "full_name": "Kurt Alfors Lojera",
     "played": [
+      80,
       82,
       84
     ],
-    "ids": {},
+    "ids": {
+      "80": "ADU|K. Lojera"
+    },
     "history_only": true
   },
   {
@@ -1691,10 +1697,13 @@
     "id": "UE|L. Lorenzana",
     "full_name": "Leon Alfonzo Lorenzana",
     "played": [
+      80,
       82,
       84
     ],
-    "ids": {},
+    "ids": {
+      "80": "UST|L. Lorenzana"
+    },
     "history_only": true
   },
   {
@@ -1707,6 +1716,30 @@
       86
     ],
     "ids": {},
+    "history_only": true
+  },
+  {
+    "id": "DLSU|T. Hill",
+    "full_name": "Tyrus Hill",
+    "played": [
+      80,
+      82
+    ],
+    "ids": {
+      "80": "ADU|T. Hill"
+    },
+    "history_only": true
+  },
+  {
+    "id": "UST|B. Paraiso",
+    "full_name": "Brent Paraiso",
+    "played": [
+      80,
+      82
+    ],
+    "ids": {
+      "80": "DLSU|B. Paraiso"
+    },
     "history_only": true
   }
 ]

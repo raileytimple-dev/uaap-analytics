@@ -1,0 +1,281 @@
+site_game_id,sheet_game_no,date,venue,round,team,opponent,team_score,opp_score,player_id,sheet_name,number,starter,min,pts,fgm,fga,fg3m,fg3a,ftm,fta,reb,oreb,ast,stl,tov,blk,blk_rec,pf,plus_minus
+2,12,2017-09-20,Mall of Asia Arena,1st Round,ADU,DLSU,73,85,ADU|R. Manalang,"Manalang, Robbie",0,Yes,28.83,16,3,14,3,11,7,7,2,2,0,0,1,0,0,1,-16
+2,12,2017-09-20,Mall of Asia Arena,1st Round,ADU,DLSU,73,85,ADU|P. Sarr,"Sarr, Papi",21,Yes,26.33,12,5,11,0,0,2,2,16,5,0,0,2,0,1,4,-6
+2,12,2017-09-20,Mall of Asia Arena,1st Round,ADU,DLSU,73,85,ADU|J. Ahanmisi,"Ahanmisi,, Jerrick",2,Yes,30.50,10,3,11,2,5,2,2,3,2,3,3,2,0,2,1,-14
+2,12,2017-09-20,Mall of Asia Arena,1st Round,ADU,DLSU,73,85,ADU|J. Pingoy,"Pingoy, Jerie",14,No,19.17,9,3,8,1,5,2,2,1,0,7,3,3,0,0,3,5
+2,12,2017-09-20,Mall of Asia Arena,1st Round,ADU,DLSU,73,85,ADU|S. Manganti,"Manganti, Sean",1,No,25.17,8,4,9,0,2,0,0,5,1,3,1,4,1,0,2,2
+2,12,2017-09-20,Mall of Asia Arena,1st Round,ADU,DLSU,73,85,ADU|K. Bernardo,"Bernardo, Kristian",20,No,19.33,8,4,7,0,0,0,0,4,3,0,0,2,0,1,5,7
+2,12,2017-09-20,Mall of Asia Arena,1st Round,ADU,DLSU,73,85,ADU|T. Hill,"Hill, Tyrus",33,Yes,19.00,6,2,7,1,2,1,2,3,0,0,0,1,1,0,2,-14
+2,12,2017-09-20,Mall of Asia Arena,1st Round,ADU,DLSU,73,85,ADU|D. Ochea,"Ochea, Dawn",5,No,3.17,3,1,2,0,1,1,2,2,2,0,0,0,0,0,0,-7
+2,12,2017-09-20,Mall of Asia Arena,1st Round,ADU,DLSU,73,85,ADU|K. Lojera,"Lojera, Kurt",30,No,14.00,1,0,4,0,0,1,2,3,1,1,1,2,0,2,2,5
+2,12,2017-09-20,Mall of Asia Arena,1st Round,ADU,DLSU,73,85,ADU|J. Espeleta,"Espeleta, Jonathan",11,No,6.17,0,0,1,0,1,0,0,0,0,1,0,2,0,0,0,-9
+2,12,2017-09-20,Mall of Asia Arena,1st Round,ADU,DLSU,73,85,ADU|S. Camacho,"Camacho, Simon",10,Yes,3.33,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,-9
+2,12,2017-09-20,Mall of Asia Arena,1st Round,ADU,DLSU,73,85,ADU|T. Mustre,"Mustre, Terrence",7,No,3.00,0,0,2,0,2,0,0,0,0,0,0,0,0,0,0,1
+2,12,2017-09-20,Mall of Asia Arena,1st Round,ADU,DLSU,73,85,ADU|K. Zaldivar,"Zaldivar, Keith",25,No,2.00,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,-5
+2,12,2017-09-20,Mall of Asia Arena,1st Round,ADU,DLSU,73,85,TEAM,Team,,,,0,0,0,0,0,0,0,3,1,0,0,0,0,0,0,
+2,12,2017-09-20,Mall of Asia Arena,1st Round,ADU,DLSU,73,85,TOTALS,Totals,,,200.00,73,25,76,7,29,16,19,42,17,15,8,21,2,6,21,-60
+2,12,2017-09-20,Mall of Asia Arena,1st Round,DLSU,ADU,85,73,DLSU|B. Mbala,"Mbala, Ben",23,Yes,32.50,32,11,16,2,4,8,12,10,1,0,1,8,4,0,1,13
+2,12,2017-09-20,Mall of Asia Arena,1st Round,DLSU,ADU,85,73,DLSU|L. Santillan,"Santillian, Leonard",29,Yes,23.17,10,2,8,0,2,6,8,7,3,2,0,1,0,0,1,13
+2,12,2017-09-20,Mall of Asia Arena,1st Round,DLSU,ADU,85,73,DLSU|A. Tratter,"Tratter, Abu",5,No,14.50,9,3,4,0,0,3,3,2,0,0,0,1,0,0,1,9
+2,12,2017-09-20,Mall of Asia Arena,1st Round,DLSU,ADU,85,73,DLSU|Ra. Rivero,"Rivero, Rasleigh",9,No,8.67,8,3,5,0,0,2,2,3,1,0,1,0,0,0,1,0
+2,12,2017-09-20,Mall of Asia Arena,1st Round,DLSU,ADU,85,73,DLSU|Ri. Rivero,"Rivero, Ricci",6,Yes,30.67,6,3,10,0,1,0,0,13,5,2,0,2,1,1,5,5
+2,12,2017-09-20,Mall of Asia Arena,1st Round,DLSU,ADU,85,73,DLSU|K. Montalbo,"Montalbo, Kib",15,No,21.50,5,2,5,1,3,0,0,2,0,3,1,5,1,0,4,4
+2,12,2017-09-20,Mall of Asia Arena,1st Round,DLSU,ADU,85,73,DLSU|A. Caracut,"Caracut, Andrei",30,Yes,19.17,5,2,4,1,2,0,0,0,0,2,1,2,0,0,4,14
+2,12,2017-09-20,Mall of Asia Arena,1st Round,DLSU,ADU,85,73,DLSU|J. Go,"Go, Jolo",16,No,4.33,3,1,1,1,1,0,0,0,0,1,0,1,0,0,1,8
+2,12,2017-09-20,Mall of Asia Arena,1st Round,DLSU,ADU,85,73,DLSU|J. Baltazar,"Baltazar, Justine",35,No,4.00,3,1,1,0,0,1,2,0,0,0,0,0,0,0,0,-6
+2,12,2017-09-20,Mall of Asia Arena,1st Round,DLSU,ADU,85,73,DLSU|A. Melecio,"Melecio, Aljun",11,Yes,32.33,2,1,7,0,3,0,0,2,0,1,1,3,0,0,1,1
+2,12,2017-09-20,Mall of Asia Arena,1st Round,DLSU,ADU,85,73,DLSU|C. Gonzales,"Gonzales, Christian",45,No,9.17,2,1,3,0,0,0,0,5,2,1,0,2,0,1,1,-1
+2,12,2017-09-20,Mall of Asia Arena,1st Round,DLSU,ADU,85,73,TEAM,Team,,,,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,
+2,12,2017-09-20,Mall of Asia Arena,1st Round,DLSU,ADU,85,73,TOTALS,Totals,,,200.00,85,30,64,5,16,20,27,45,12,12,5,26,6,2,20,60
+20,14,2017-09-23,Mall of Asia Arena,1st Round,DLSU,UP,87,98,DLSU|B. Mbala,"Mbala, Ben",23,Yes,33.17,34,11,19,4,8,8,10,12,4,1,1,2,0,1,1,-8
+20,14,2017-09-23,Mall of Asia Arena,1st Round,DLSU,UP,87,98,DLSU|A. Caracut,"Caracut, Andrei",30,Yes,24.33,15,4,11,2,6,5,7,2,1,3,0,1,0,1,1,-1
+20,14,2017-09-23,Mall of Asia Arena,1st Round,DLSU,UP,87,98,DLSU|Ri. Rivero,"Rivero, Ricci",6,Yes,27.17,12,5,12,2,7,0,2,9,5,1,2,3,2,0,3,-5
+20,14,2017-09-23,Mall of Asia Arena,1st Round,DLSU,UP,87,98,DLSU|Ra. Rivero,"Rivero, Rasleigh",9,No,18.17,9,4,4,0,0,1,2,6,3,3,0,1,0,0,0,-10
+20,14,2017-09-23,Mall of Asia Arena,1st Round,DLSU,UP,87,98,DLSU|A. Melecio,"Melecio, Aljun",11,Yes,34.17,5,2,12,1,8,0,0,2,0,2,1,3,0,0,2,-16
+20,14,2017-09-23,Mall of Asia Arena,1st Round,DLSU,UP,87,98,DLSU|K. Montalbo,"Montalbo, Kib",15,No,26.50,5,2,7,1,5,0,0,3,1,5,0,1,1,0,4,-13
+20,14,2017-09-23,Mall of Asia Arena,1st Round,DLSU,UP,87,98,DLSU|L. Santillan,"Santillian, Leonard",29,Yes,21.67,5,2,6,0,1,1,2,6,2,1,1,0,0,1,3,5
+20,14,2017-09-23,Mall of Asia Arena,1st Round,DLSU,UP,87,98,DLSU|B. Paraiso,"Paraiso, Brent",8,No,5.17,2,1,2,0,0,0,0,3,0,2,0,0,0,0,2,-5
+20,14,2017-09-23,Mall of Asia Arena,1st Round,DLSU,UP,87,98,DLSU|A. Tratter,"Tratter, Abu",5,No,6.00,0,0,3,0,0,0,0,1,0,0,0,0,0,0,0,-3
+20,14,2017-09-23,Mall of Asia Arena,1st Round,DLSU,UP,87,98,DLSU|J. Go,"Go, Jolo",16,No,3.67,0,0,2,0,2,0,0,1,0,1,0,0,0,0,0,1
+20,14,2017-09-23,Mall of Asia Arena,1st Round,DLSU,UP,87,98,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+20,14,2017-09-23,Mall of Asia Arena,1st Round,DLSU,UP,87,98,TOTALS,Totals,,,200.00,87,31,78,10,37,15,23,45,16,19,5,12,3,3,16,-55
+20,14,2017-09-23,Mall of Asia Arena,1st Round,UP,DLSU,98,87,UP|P. Desiderio,"Desiderio, Paul",18,Yes,35.83,30,8,15,6,10,8,9,6,1,5,0,2,0,1,2,6
+20,14,2017-09-23,Mall of Asia Arena,1st Round,UP,DLSU,98,87,UP|J. Manzo,"Manzo, Jun",13,Yes,26.17,17,7,15,1,3,2,2,1,0,4,0,0,0,1,4,4
+20,14,2017-09-23,Mall of Asia Arena,1st Round,UP,DLSU,98,87,UP|Ju. Gomez de Liano,"Gomez de Liano, Juan",1,Yes,28.17,10,4,12,2,7,0,1,5,1,4,0,2,0,0,0,-2
+20,14,2017-09-23,Mall of Asia Arena,1st Round,UP,DLSU,98,87,UP|Ja. Gomez de Liano,"Gomez de Liano, Javier",6,Yes,19.33,10,4,9,2,4,0,0,7,2,0,0,3,1,1,0,-7
+20,14,2017-09-23,Mall of Asia Arena,1st Round,UP,DLSU,98,87,UP|J. Lim,"Lim, Jarrell",12,No,18.67,6,2,5,2,4,0,0,4,1,2,0,2,0,0,2,12
+20,14,2017-09-23,Mall of Asia Arena,1st Round,UP,DLSU,98,87,UP|I. Ouattara,"Quattara, Ibrahim",11,Yes,18.33,6,3,5,0,0,0,0,11,2,0,1,2,2,0,3,0
+20,14,2017-09-23,Mall of Asia Arena,1st Round,UP,DLSU,98,87,UP|F. Jaboneta,"Jaboneta, Felix",17,No,8.67,6,2,3,2,2,0,0,2,0,0,0,0,0,0,1,11
+20,14,2017-09-23,Mall of Asia Arena,1st Round,UP,DLSU,98,87,UP|D. Dario,"Dario, Diego",5,No,10.00,5,2,4,1,3,0,0,1,1,1,0,1,0,0,1,11
+20,14,2017-09-23,Mall of Asia Arena,1st Round,UP,DLSU,98,87,UP|P. Romero,"Romero, Paolo",19,No,6.17,4,2,3,0,1,0,0,2,2,0,0,0,0,0,2,5
+20,14,2017-09-23,Mall of Asia Arena,1st Round,UP,DLSU,98,87,UP|R. Ricafort,"Ricafort, Robert",2,No,10.50,2,1,2,0,0,0,0,0,0,1,0,0,0,0,0,10
+20,14,2017-09-23,Mall of Asia Arena,1st Round,UP,DLSU,98,87,UP|J. Prado,"Prado, Jerson",20,No,5.83,2,1,2,0,0,0,0,2,2,0,0,0,0,0,0,4
+20,14,2017-09-23,Mall of Asia Arena,1st Round,UP,DLSU,98,87,UP|A. Harris,"Harris, Andrew",21,No,5.00,0,0,0,0,0,0,0,2,1,0,0,1,0,0,4,1
+20,14,2017-09-23,Mall of Asia Arena,1st Round,UP,DLSU,98,87,UP|C. Vito,"Vito, Chris",15,No,4.33,0,0,0,0,0,0,0,2,0,1,0,1,0,0,1,0
+20,14,2017-09-23,Mall of Asia Arena,1st Round,UP,DLSU,98,87,UP|K. Lao,"Lao, Kyles",4,No,3.00,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0
+20,14,2017-09-23,Mall of Asia Arena,1st Round,UP,DLSU,98,87,TEAM,Team,,,,0,0,0,0,0,0,0,1,0,0,0,2,0,0,0,
+20,14,2017-09-23,Mall of Asia Arena,1st Round,UP,DLSU,98,87,TOTALS,Totals,,,200.00,98,36,76,16,35,10,12,46,13,18,1,16,3,3,20,55
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,DLSU,UST,115,86,DLSU|B. Mbala,"Mbala, Ben",23,Yes,27.33,29,11,22,0,4,7,8,9,4,2,2,3,3,1,2,24
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,DLSU,UST,115,86,DLSU|A. Caracut,"Caracut, Andrei",30,Yes,28.00,14,5,9,2,5,2,2,1,0,5,2,1,0,0,1,26
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,DLSU,UST,115,86,DLSU|L. Santillan,"Santillian, Leonard",29,Yes,14.67,13,5,10,2,4,1,1,4,3,4,2,1,0,0,1,7
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,DLSU,UST,115,86,DLSU|Ra. Rivero,"Rivero, Rasleigh",9,No,17.50,11,5,9,1,2,0,0,6,0,2,0,4,0,1,3,2
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,DLSU,UST,115,86,DLSU|K. Montalbo,"Montalbo, Kib",15,Yes,21.50,8,3,7,0,2,2,2,4,2,2,5,2,0,0,4,25
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,DLSU,UST,115,86,DLSU|A. Tratter,"Tratter, Abu",5,No,14.83,8,3,6,0,0,2,4,6,4,2,0,4,0,1,4,2
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,DLSU,UST,115,86,DLSU|J. Go,"Go, Jolo",16,No,14.00,7,3,5,1,2,0,0,0,0,3,2,3,0,0,2,4
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,DLSU,UST,115,86,DLSU|G. Capacio,"Capacio, Gab",24,No,13.50,7,2,4,2,3,1,2,0,0,1,0,1,0,0,3,-2
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,DLSU,UST,115,86,DLSU|Ri. Rivero,"Rivero, Ricci",6,No,5.00,7,3,3,0,0,1,1,0,0,1,0,0,0,0,0,8
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,DLSU,UST,115,86,DLSU|R. Tero,"Tero, Ramil",28,No,10.00,5,2,5,0,1,1,2,3,2,3,2,1,0,0,3,4
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,DLSU,UST,115,86,DLSU|J. Baltazar,"Baltazar, Justine",35,No,8.50,4,2,3,0,0,0,2,3,0,0,0,0,1,0,2,16
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,DLSU,UST,115,86,DLSU|B. Paraiso,"Paraiso, Brent",8,Yes,15.17,2,1,1,0,0,0,0,2,0,0,1,1,1,0,2,12
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,DLSU,UST,115,86,DLSU|C. Gonzales,"Gonzales, Christian",45,No,10.00,0,0,2,0,0,0,0,5,1,1,0,2,0,0,3,12
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,DLSU,UST,115,86,TEAM,Team,,,,0,0,0,0,0,0,0,2,0,0,0,1,0,0,0,
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,DLSU,UST,115,86,TOTALS,Totals,,,200.00,115,45,86,8,23,17,24,45,16,26,16,24,5,3,30,140
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,UST,DLSU,86,115,UST|W. De Guzman,"De Guzman, Wendell",8,No,21.83,18,7,14,2,7,2,2,1,0,4,0,3,0,0,0,-14
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,UST,DLSU,86,115,UST|S. Akomo,"Akomo, Steve",0,Yes,26.83,15,7,10,0,0,1,1,13,6,1,0,4,0,0,3,-18
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,UST,DLSU,86,115,UST|J. Sta Ana,"Sta Ana, Jordan",7,Yes,23.83,14,6,13,0,0,2,9,2,0,3,1,7,0,2,2,-17
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,UST,DLSU,86,115,UST|J. Macasaet,"Macasaet, Jon",21,Yes,27.33,8,3,7,0,1,2,2,4,3,2,0,1,1,1,3,-19
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,UST,DLSU,86,115,UST|D. Lee,"Lee, Marvin",9,Yes,24.50,8,3,8,0,3,2,2,5,1,6,1,5,0,0,2,-20
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,UST,DLSU,86,115,UST|J. Faundo,"Faundo, Jeepy",15,No,13.67,8,4,8,0,0,0,2,6,3,0,1,0,0,0,1,-10
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,UST,DLSU,86,115,UST|M. Romero,"Romero, Marvin",10,No,16.17,4,2,5,0,0,0,0,3,1,1,0,3,0,1,3,-11
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,UST,DLSU,86,115,UST|G. Kwawukumey,"Kwawukumey, Godwin",14,No,9.67,4,2,5,0,0,0,0,3,2,0,1,3,0,0,0,-3
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,UST,DLSU,86,115,UST|C. Escalambre,"Escalambre, Carlos",17,No,8.17,2,0,2,0,2,2,4,0,0,0,1,2,1,0,0,-2
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,UST,DLSU,86,115,UST|Z. Huang,"Huang, Zach",13,No,4.00,2,1,2,0,0,0,0,0,0,0,0,1,0,1,0,-3
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,UST,DLSU,86,115,UST|R. Caunan,"Caunan, Eric",11,No,3.33,2,1,1,0,0,0,0,1,1,0,0,0,0,0,0,2
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,UST,DLSU,86,115,UST|J. Arana,"Arana, Justin",16,No,12.17,1,0,3,0,0,1,4,5,2,1,1,0,1,0,2,-9
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,UST,DLSU,86,115,UST|C. Garcia,"Garcia, Cristian",19,No,4.00,0,0,1,0,0,0,0,1,0,0,0,1,0,0,1,-4
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,UST,DLSU,86,115,UST|L. Lorenzana,"Lorenzana, Leon",18,Yes,3.83,0,0,1,0,1,0,0,4,2,0,0,2,0,0,2,-8
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,UST,DLSU,86,115,UST|J. Soriano,"Soriano, Jorem",20,No,0.67,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,-4
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,UST,DLSU,86,115,TEAM,Team,,,,0,0,0,0,0,0,0,2,2,0,0,2,0,0,0,
+21,19,2017-09-30,Smart Araneta Coliseum,1st Round,UST,DLSU,86,115,TOTALS,Totals,,,200.00,86,36,80,2,14,12,26,51,23,18,6,35,3,5,19,-140
+19,24,2017-10-04,Smart Araneta Coliseum,1st Round,UE,DLSU,100,106,UE|A. Pasaol,"Pasaol, Alvin",23,Yes,32.17,49,20,30,5,12,4,9,8,4,0,4,2,1,0,3,7
+19,24,2017-10-04,Smart Araneta Coliseum,1st Round,UE,DLSU,100,106,UE|P. Manalang,"Manalang, Philip",18,Yes,30.50,14,3,5,0,1,8,10,2,0,9,2,6,0,0,4,8
+19,24,2017-10-04,Smart Araneta Coliseum,1st Round,UE,DLSU,100,106,UE|M. Olayon,"Olayon, Mark",6,Yes,35.83,13,5,13,0,1,3,4,6,1,6,3,2,0,1,3,4
+19,24,2017-10-04,Smart Araneta Coliseum,1st Round,UE,DLSU,100,106,UE|W. Bartolome,"Bartolome, Wilson",21,No,16.33,6,3,6,0,0,0,0,3,0,0,0,0,0,0,3,-4
+19,24,2017-10-04,Smart Araneta Coliseum,1st Round,UE,DLSU,100,106,UE|J. Varilla,"Varilla, Jason",9,No,22.83,5,2,4,1,3,0,0,0,0,1,0,1,0,0,0,12
+19,24,2017-10-04,Smart Araneta Coliseum,1st Round,UE,DLSU,100,106,UE|C. Derige,"Derige, Clark",11,No,19.33,4,1,4,0,2,2,4,1,0,2,1,0,0,0,3,3
+19,24,2017-10-04,Smart Araneta Coliseum,1st Round,UE,DLSU,100,106,UE|R. Acuno,"Acuno, Rey",17,Yes,5.67,4,1,2,0,0,2,2,0,0,0,0,0,0,1,2,-10
+19,24,2017-10-04,Smart Araneta Coliseum,1st Round,UE,DLSU,100,106,UE|M. Maloles,"Maloles, Mark",2,Yes,11.83,2,1,5,0,2,0,0,2,1,1,0,1,0,0,2,-12
+19,24,2017-10-04,Smart Araneta Coliseum,1st Round,UE,DLSU,100,106,UE|N. Abanto,"Abanto, Nick",3,No,6.50,2,0,0,0,0,2,2,3,1,0,0,0,0,0,3,-8
+19,24,2017-10-04,Smart Araneta Coliseum,1st Round,UE,DLSU,100,106,UE|J. Cullar,"Cullar, Jc",26,No,9.50,1,0,0,0,0,1,2,0,0,1,0,2,0,0,2,-14
+19,24,2017-10-04,Smart Araneta Coliseum,1st Round,UE,DLSU,100,106,UE|C. Conner,"Conner, Chris",1,No,9.50,0,0,0,0,0,0,0,1,0,1,0,2,1,0,2,-16
+19,24,2017-10-04,Smart Araneta Coliseum,1st Round,UE,DLSU,100,106,TEAM,Team,,,,0,0,0,0,0,0,0,3,2,0,0,2,0,0,0,
+19,24,2017-10-04,Smart Araneta Coliseum,1st Round,UE,DLSU,100,106,TOTALS,Totals,,,200.00,100,36,69,6,21,22,33,29,9,21,10,18,2,2,27,-30
+19,24,2017-10-04,Smart Araneta Coliseum,1st Round,DLSU,UE,106,100,DLSU|B. Mbala,"Mbala, Ben",23,Yes,23.00,39,10,12,0,1,19,20,15,4,2,1,3,2,0,1,14
+19,24,2017-10-04,Smart Araneta Coliseum,1st Round,DLSU,UE,106,100,DLSU|A. Tratter,"Tratter, Abu",5,No,22.00,24,9,14,0,0,6,6,10,6,0,0,4,0,0,2,-1
+19,24,2017-10-04,Smart Araneta Coliseum,1st Round,DLSU,UE,106,100,DLSU|A. Caracut,"Caracut, Andrei",30,Yes,18.33,11,3,8,3,4,2,2,1,0,2,0,0,0,1,3,23
+19,24,2017-10-04,Smart Araneta Coliseum,1st Round,DLSU,UE,106,100,DLSU|Ra. Rivero,"Rivero, Rasleigh",9,No,18.00,8,3,3,0,0,2,2,4,2,3,0,3,0,0,1,4
+19,24,2017-10-04,Smart Araneta Coliseum,1st Round,DLSU,UE,106,100,DLSU|Ri. Rivero,"Rivero, Ricci",6,No,16.50,8,3,8,1,2,1,2,5,3,1,1,3,0,0,4,11
+19,24,2017-10-04,Smart Araneta Coliseum,1st Round,DLSU,UE,106,100,DLSU|K. Montalbo,"Montalbo, Kib",15,Yes,22.33,5,2,8,1,5,0,0,2,0,6,1,3,0,0,3,1
+19,24,2017-10-04,Smart Araneta Coliseum,1st Round,DLSU,UE,106,100,DLSU|L. Santillan,"Santillian, Leonard",29,Yes,11.17,4,2,5,0,2,0,0,2,1,2,0,0,0,0,2,8
+19,24,2017-10-04,Smart Araneta Coliseum,1st Round,DLSU,UE,106,100,DLSU|B. Paraiso,"Paraiso, Brent",8,Yes,12.33,3,1,2,0,1,1,2,1,1,2,0,3,0,0,2,10
+19,24,2017-10-04,Smart Araneta Coliseum,1st Round,DLSU,UE,106,100,DLSU|R. Tero,"Tero, Ramil",28,No,14.00,2,0,2,0,1,2,2,1,0,3,1,2,0,0,2,0
+19,24,2017-10-04,Smart Araneta Coliseum,1st Round,DLSU,UE,106,100,DLSU|J. Baltazar,"Baltazar, Justine",35,No,7.67,2,1,1,0,0,0,0,2,1,0,0,1,0,0,0,-17
+19,24,2017-10-04,Smart Araneta Coliseum,1st Round,DLSU,UE,106,100,DLSU|G. Capacio,"Capacio, Gab",24,No,15.67,0,0,4,0,0,0,0,2,0,3,0,2,0,1,1,-15
+19,24,2017-10-04,Smart Araneta Coliseum,1st Round,DLSU,UE,106,100,DLSU|J. Go,"Go, Jolo",16,No,12.00,0,0,4,0,4,0,0,0,0,2,1,0,0,0,0,11
+19,24,2017-10-04,Smart Araneta Coliseum,1st Round,DLSU,UE,106,100,DLSU|C. Gonzales,"Gonzales, Christian",45,No,7.00,0,0,1,0,0,0,0,0,0,2,0,1,0,0,5,-19
+19,24,2017-10-04,Smart Araneta Coliseum,1st Round,DLSU,UE,106,100,TEAM,Team,,,,0,0,0,0,0,0,0,3,2,0,0,0,0,0,0,
+19,24,2017-10-04,Smart Araneta Coliseum,1st Round,DLSU,UE,106,100,TOTALS,Totals,,,200.00,106,34,72,5,20,33,36,48,20,28,5,25,2,2,26,30
+9,28,2017-10-08,Mall of Asia Arena,1st Round,ADMU,DLSU,76,75,ADMU|J. Nieto,"Nieto, Matt",12,Yes,28.83,16,5,11,3,6,3,4,4,1,2,2,2,1,0,2,5
+9,28,2017-10-08,Mall of Asia Arena,1st Round,ADMU,DLSU,76,75,ADMU|A. Asistio,"Asistio, Anton",4,Yes,26.17,14,5,16,4,12,0,0,0,0,1,2,1,0,0,2,6
+9,28,2017-10-08,Mall of Asia Arena,1st Round,ADMU,DLSU,76,75,ADMU|J. Mendoza,"Mendoza, Jolo",10,No,11.17,10,4,8,2,3,0,0,0,0,2,0,2,0,0,0,-2
+9,28,2017-10-08,Mall of Asia Arena,1st Round,ADMU,DLSU,76,75,ADMU|T. Ravena,"Ravena, Thirdy",0,Yes,30.00,9,4,11,0,2,1,2,7,2,1,1,1,0,0,1,1
+9,28,2017-10-08,Mall of Asia Arena,1st Round,ADMU,DLSU,76,75,ADMU|R. Verano,"Verano, Rafael",22,No,18.67,6,3,7,0,2,0,0,2,2,1,0,0,0,1,3,-6
+9,28,2017-10-08,Mall of Asia Arena,1st Round,ADMU,DLSU,76,75,ADMU|I. Go,"Go, Isaac",11,No,22.83,4,1,4,0,0,2,2,8,5,2,3,2,1,0,0,-5
+9,28,2017-10-08,Mall of Asia Arena,1st Round,ADMU,DLSU,76,75,ADMU|V. Tolentino,"Tolentino, Vince",5,Yes,16.50,4,2,2,0,0,0,0,2,2,0,1,1,0,0,2,12
+9,28,2017-10-08,Mall of Asia Arena,1st Round,ADMU,DLSU,76,75,ADMU|M. Nieto,"Nieto, Michael",7,No,15.50,4,2,5,0,2,0,0,2,1,0,0,1,0,0,1,2
+9,28,2017-10-08,Mall of Asia Arena,1st Round,ADMU,DLSU,76,75,ADMU|A. Black,"Black, Aaron",8,No,5.17,4,2,3,0,0,0,0,1,1,1,0,0,0,0,2,2
+9,28,2017-10-08,Mall of Asia Arena,1st Round,ADMU,DLSU,76,75,ADMU|G. Mamuyac,"Mamuyac, Gian",3,No,8.00,3,0,3,0,0,3,4,3,2,1,0,0,0,1,0,-8
+9,28,2017-10-08,Mall of Asia Arena,1st Round,ADMU,DLSU,76,75,ADMU|C. Ikeh,"Ikeh, Chiz",21,Yes,17.17,2,0,1,0,1,2,2,5,0,3,1,0,1,0,4,8
+9,28,2017-10-08,Mall of Asia Arena,1st Round,ADMU,DLSU,76,75,TEAM,Team,,,,0,0,0,0,0,0,0,2,1,0,0,1,0,0,0,
+9,28,2017-10-08,Mall of Asia Arena,1st Round,ADMU,DLSU,76,75,TOTALS,Totals,,,200.00,76,28,71,9,28,11,14,36,17,14,10,11,3,2,17,15
+9,28,2017-10-08,Mall of Asia Arena,1st Round,DLSU,ADMU,75,76,DLSU|Ri. Rivero,"Rivero, Ricci",6,No,31.00,19,9,11,1,2,0,2,4,0,3,3,4,1,0,0,9
+9,28,2017-10-08,Mall of Asia Arena,1st Round,DLSU,ADMU,75,76,DLSU|B. Mbala,"Mbala, Ben",23,Yes,28.33,18,8,18,0,3,2,5,13,7,0,1,3,1,1,4,-3
+9,28,2017-10-08,Mall of Asia Arena,1st Round,DLSU,ADMU,75,76,DLSU|J. Go,"Go, Jolo",16,No,16.00,11,4,6,3,5,0,0,0,0,0,0,2,0,0,2,5
+9,28,2017-10-08,Mall of Asia Arena,1st Round,DLSU,ADMU,75,76,DLSU|Ra. Rivero,"Rivero, Rasleigh",9,No,19.00,8,3,5,0,0,2,4,7,3,1,0,1,0,1,5,-7
+9,28,2017-10-08,Mall of Asia Arena,1st Round,DLSU,ADMU,75,76,DLSU|A. Caracut,"Caracut, Andrei",30,Yes,28.33,5,2,8,1,6,0,0,5,2,2,0,0,0,0,0,-9
+9,28,2017-10-08,Mall of Asia Arena,1st Round,DLSU,ADMU,75,76,DLSU|B. Paraiso,"Paraiso, Brent",8,Yes,17.67,5,2,4,0,2,1,2,5,2,2,0,0,0,0,1,-1
+9,28,2017-10-08,Mall of Asia Arena,1st Round,DLSU,ADMU,75,76,DLSU|A. Tratter,"Tratter, Abu",5,No,16.50,4,2,2,0,0,0,0,6,2,1,0,2,0,0,1,0
+9,28,2017-10-08,Mall of Asia Arena,1st Round,DLSU,ADMU,75,76,DLSU|K. Montalbo,"Montalbo, Kib",15,Yes,27.00,3,1,8,1,5,0,0,4,1,0,0,5,0,1,3,-4
+9,28,2017-10-08,Mall of Asia Arena,1st Round,DLSU,ADMU,75,76,DLSU|L. Santillan,"Santillian, Leonard",29,Yes,10.83,2,1,2,0,0,0,0,2,1,1,0,1,0,0,1,-4
+9,28,2017-10-08,Mall of Asia Arena,1st Round,DLSU,ADMU,75,76,DLSU|C. Gonzales,"Gonzales, Christian",45,No,5.33,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,-1
+9,28,2017-10-08,Mall of Asia Arena,1st Round,DLSU,ADMU,75,76,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+9,28,2017-10-08,Mall of Asia Arena,1st Round,DLSU,ADMU,75,76,TOTALS,Totals,,,200.00,75,32,64,6,23,5,13,46,18,10,4,20,2,3,18,-15
+24,30,2017-10-11,Smart Araneta Coliseum,2nd Round,FEU,DLSU,73,75,FEU|K. Tuffin,"Tuffin, Ken",20,Yes,21.67,14,6,10,2,3,0,0,4,4,0,0,2,0,0,3,8
+24,30,2017-10-11,Smart Araneta Coliseum,2nd Round,FEU,DLSU,73,75,FEU|H. Cani,"Cani, Hubert",18,Yes,24.50,13,5,13,2,6,1,2,5,1,5,0,3,0,0,0,9
+24,30,2017-10-11,Smart Araneta Coliseum,2nd Round,FEU,DLSU,73,75,FEU|R. Dennison,"Dennison, Ron",7,Yes,25.50,10,3,10,2,6,2,2,4,1,5,2,4,0,0,4,7
+24,30,2017-10-11,Smart Araneta Coliseum,2nd Round,FEU,DLSU,73,75,FEU|J. Parker,"Parker, Jasper",3,Yes,31.67,9,3,6,0,2,3,6,1,0,4,5,3,0,0,2,-6
+24,30,2017-10-11,Smart Araneta Coliseum,2nd Round,FEU,DLSU,73,75,FEU|B. Ebona,"Ebona, Barkley",8,No,22.50,8,4,9,0,0,0,0,13,5,1,1,2,1,1,4,-12
+24,30,2017-10-11,Smart Araneta Coliseum,2nd Round,FEU,DLSU,73,75,FEU|R. Escoto,"Escoto, Richard",0,No,18.33,7,3,6,0,1,1,1,8,5,1,2,2,0,0,3,-11
+24,30,2017-10-11,Smart Araneta Coliseum,2nd Round,FEU,DLSU,73,75,FEU|P. Orizu,"Orizu, Prince",17,Yes,17.50,7,2,2,0,0,3,6,8,1,0,1,1,0,0,4,9
+24,30,2017-10-11,Smart Araneta Coliseum,2nd Round,FEU,DLSU,73,75,FEU|A. Inigo,"Inigo, Alejandro",5,No,14.67,3,1,2,1,1,0,0,3,0,2,0,3,0,0,0,2
+24,30,2017-10-11,Smart Araneta Coliseum,2nd Round,FEU,DLSU,73,75,FEU|R. Ramirez,"Ramirez, Ron",21,No,5.67,2,1,3,0,1,0,0,0,0,1,0,4,0,0,1,-7
+24,30,2017-10-11,Smart Araneta Coliseum,2nd Round,FEU,DLSU,73,75,FEU|A. Stockton,"Stockton, Alec",2,No,7.17,0,0,3,0,1,0,0,0,0,1,2,1,0,0,2,-5
+24,30,2017-10-11,Smart Araneta Coliseum,2nd Round,FEU,DLSU,73,75,FEU|A. Trinidad,"Trinidad, Allen",4,No,6.00,0,0,1,0,1,0,1,2,0,0,1,1,0,0,0,5
+24,30,2017-10-11,Smart Araneta Coliseum,2nd Round,FEU,DLSU,73,75,FEU|W. Comboy,"Comboy, Wendell",10,No,4.83,0,0,1,0,1,0,0,0,0,0,1,1,0,0,2,-14
+24,30,2017-10-11,Smart Araneta Coliseum,2nd Round,FEU,DLSU,73,75,TEAM,Team,,,,0,0,0,0,0,0,0,1,0,0,0,2,0,0,0,
+24,30,2017-10-11,Smart Araneta Coliseum,2nd Round,FEU,DLSU,73,75,TOTALS,Totals,,,200.00,73,28,66,7,23,10,18,49,17,20,15,29,1,1,25,-15
+24,30,2017-10-11,Smart Araneta Coliseum,2nd Round,DLSU,FEU,75,73,DLSU|Ri. Rivero,"Rivero, Ricci",6,No,28.00,20,9,15,1,3,1,5,2,2,4,5,4,0,0,2,-4
+24,30,2017-10-11,Smart Araneta Coliseum,2nd Round,DLSU,FEU,75,73,DLSU|B. Mbala,"Mbala, Ben",23,Yes,31.83,18,5,16,2,4,6,12,17,5,2,1,4,1,1,3,5
+24,30,2017-10-11,Smart Araneta Coliseum,2nd Round,DLSU,FEU,75,73,DLSU|J. Go,"Go, Jolo",16,No,24.33,14,5,6,4,5,0,0,1,0,3,1,2,0,0,3,7
+24,30,2017-10-11,Smart Araneta Coliseum,2nd Round,DLSU,FEU,75,73,DLSU|Ra. Rivero,"Rivero, Rasleigh",9,No,20.67,8,3,7,0,0,2,4,4,2,2,1,6,0,0,2,2
+24,30,2017-10-11,Smart Araneta Coliseum,2nd Round,DLSU,FEU,75,73,DLSU|A. Caracut,"Caracut, Andrei",30,Yes,30.00,7,3,7,1,3,0,0,3,1,1,1,0,0,0,2,7
+24,30,2017-10-11,Smart Araneta Coliseum,2nd Round,DLSU,FEU,75,73,DLSU|L. Santillan,"Santillian, Leonard",29,Yes,14.33,3,1,4,0,1,1,1,6,3,0,0,2,0,0,0,-1
+24,30,2017-10-11,Smart Araneta Coliseum,2nd Round,DLSU,FEU,75,73,DLSU|A. Tratter,"Tratter, Abu",5,No,9.67,3,1,2,0,0,1,2,2,1,1,0,1,0,0,0,-6
+24,30,2017-10-11,Smart Araneta Coliseum,2nd Round,DLSU,FEU,75,73,DLSU|K. Montalbo,"Montalbo, Kib",15,Yes,23.50,2,1,7,0,5,0,0,2,1,3,2,1,0,0,2,5
+24,30,2017-10-11,Smart Araneta Coliseum,2nd Round,DLSU,FEU,75,73,DLSU|B. Paraiso,"Paraiso, Brent",8,Yes,12.83,0,0,2,0,1,0,0,1,0,0,1,2,0,0,1,-1
+24,30,2017-10-11,Smart Araneta Coliseum,2nd Round,DLSU,FEU,75,73,DLSU|C. Gonzales,"Gonzales, Christian",45,No,4.83,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1
+24,30,2017-10-11,Smart Araneta Coliseum,2nd Round,DLSU,FEU,75,73,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,
+24,30,2017-10-11,Smart Araneta Coliseum,2nd Round,DLSU,FEU,75,73,TOTALS,Totals,,,200.00,75,28,66,8,22,11,24,38,15,16,12,23,1,1,16,15
+15,37,2017-10-21,Smart Araneta Coliseum,2nd Round,ADU,DLSU,74,80,ADU|J. Ahanmisi,"Ahanmisi,, Jerrick",2,Yes,33.00,17,7,16,3,8,0,0,2,0,3,0,0,0,1,1,-4
+15,37,2017-10-21,Smart Araneta Coliseum,2nd Round,ADU,DLSU,74,80,ADU|P. Sarr,"Sarr, Papi",21,Yes,30.83,17,8,18,0,0,1,6,12,6,1,0,3,0,3,4,10
+15,37,2017-10-21,Smart Araneta Coliseum,2nd Round,ADU,DLSU,74,80,ADU|J. Espeleta,"Espeleta, Jonathan",11,No,16.00,12,4,6,2,2,2,2,3,0,1,1,4,0,0,1,-5
+15,37,2017-10-21,Smart Araneta Coliseum,2nd Round,ADU,DLSU,74,80,ADU|R. Manalang,"Manalang, Robbie",0,No,26.83,11,4,11,3,5,0,0,3,1,1,3,1,0,0,2,-5
+15,37,2017-10-21,Smart Araneta Coliseum,2nd Round,ADU,DLSU,74,80,ADU|T. Hill,"Hill, Tyrus",33,No,18.00,8,4,6,0,0,0,1,2,2,2,0,0,1,0,3,4
+15,37,2017-10-21,Smart Araneta Coliseum,2nd Round,ADU,DLSU,74,80,ADU|K. Lojera,"Lojera, Kurt",30,No,9.33,3,1,4,0,0,1,2,4,4,1,0,1,0,0,0,-9
+15,37,2017-10-21,Smart Araneta Coliseum,2nd Round,ADU,DLSU,74,80,ADU|S. Manganti,"Manganti, Sean",1,No,14.67,2,1,4,0,1,0,0,2,0,0,0,1,0,1,2,-16
+15,37,2017-10-21,Smart Araneta Coliseum,2nd Round,ADU,DLSU,74,80,ADU|D. Ochea,"Ochea, Dawn",5,Yes,12.17,2,1,3,0,0,0,0,1,0,3,0,0,0,0,0,6
+15,37,2017-10-21,Smart Araneta Coliseum,2nd Round,ADU,DLSU,74,80,ADU|K. Bernardo,"Bernardo, Kristian",20,Yes,9.00,2,1,2,0,0,0,0,1,1,0,0,1,0,0,3,4
+15,37,2017-10-21,Smart Araneta Coliseum,2nd Round,ADU,DLSU,74,80,ADU|J. Pingoy,"Pingoy, Jerie",14,Yes,20.33,0,0,7,0,3,0,0,5,2,8,2,2,0,0,4,8
+15,37,2017-10-21,Smart Araneta Coliseum,2nd Round,ADU,DLSU,74,80,ADU|K. Zaldivar,"Zaldivar, Keith",25,No,6.17,0,0,0,0,0,0,0,0,0,0,0,2,0,0,4,-9
+15,37,2017-10-21,Smart Araneta Coliseum,2nd Round,ADU,DLSU,74,80,ADU|T. Mustre,"Mustre, Terrence",7,No,2.67,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,-8
+15,37,2017-10-21,Smart Araneta Coliseum,2nd Round,ADU,DLSU,74,80,ADU|R. Chua,"Chua, Ralph",8,No,0.50,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,-4
+15,37,2017-10-21,Smart Araneta Coliseum,2nd Round,ADU,DLSU,74,80,ADU|L. Frias,"Frias, Leo",34,No,0.50,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,-2
+15,37,2017-10-21,Smart Araneta Coliseum,2nd Round,ADU,DLSU,74,80,TEAM,Team,,,,0,0,0,0,0,0,0,2,2,0,0,0,0,0,0,
+15,37,2017-10-21,Smart Araneta Coliseum,2nd Round,ADU,DLSU,74,80,TOTALS,Totals,,,200.00,74,31,80,8,21,4,11,37,18,20,6,15,1,5,25,-30
+15,37,2017-10-21,Smart Araneta Coliseum,2nd Round,DLSU,ADU,80,74,DLSU|Ri. Rivero,"Rivero, Ricci",6,No,28.33,17,6,15,1,3,4,4,4,2,1,0,3,0,1,4,9
+15,37,2017-10-21,Smart Araneta Coliseum,2nd Round,DLSU,ADU,80,74,DLSU|L. Santillan,"Santillian, Leonard",29,Yes,17.67,16,7,10,1,3,1,2,10,5,2,0,2,0,0,0,7
+15,37,2017-10-21,Smart Araneta Coliseum,2nd Round,DLSU,ADU,80,74,DLSU|B. Mbala,"Mbala, Ben",23,Yes,33.50,15,3,10,0,2,9,12,17,5,2,0,6,5,0,5,4
+15,37,2017-10-21,Smart Araneta Coliseum,2nd Round,DLSU,ADU,80,74,DLSU|K. Montalbo,"Montalbo, Kib",15,No,27.67,10,4,6,2,4,0,0,5,0,2,3,4,0,0,2,10
+15,37,2017-10-21,Smart Araneta Coliseum,2nd Round,DLSU,ADU,80,74,DLSU|Ra. Rivero,"Rivero, Rasleigh",9,No,18.67,7,2,4,0,1,3,5,6,2,2,0,0,0,0,5,-2
+15,37,2017-10-21,Smart Araneta Coliseum,2nd Round,DLSU,ADU,80,74,DLSU|A. Melecio,"Melecio, Aljun",11,Yes,18.00,5,2,6,1,3,0,0,0,0,3,1,2,0,0,2,-5
+15,37,2017-10-21,Smart Araneta Coliseum,2nd Round,DLSU,ADU,80,74,DLSU|A. Tratter,"Tratter, Abu",5,No,9.33,5,1,2,0,0,3,4,3,1,0,0,0,0,0,0,3
+15,37,2017-10-21,Smart Araneta Coliseum,2nd Round,DLSU,ADU,80,74,DLSU|A. Caracut,"Caracut, Andrei",30,Yes,28.00,3,1,1,1,1,0,2,3,1,3,0,4,0,0,1,6
+15,37,2017-10-21,Smart Araneta Coliseum,2nd Round,DLSU,ADU,80,74,DLSU|J. Baltazar,"Baltazar, Justine",35,Yes,4.33,2,1,2,0,0,0,0,1,0,0,0,0,0,0,0,-4
+15,37,2017-10-21,Smart Araneta Coliseum,2nd Round,DLSU,ADU,80,74,DLSU|J. Go,"Go, Jolo",16,No,14.50,0,0,2,0,1,0,0,1,0,1,1,1,0,0,0,2
+15,37,2017-10-21,Smart Araneta Coliseum,2nd Round,DLSU,ADU,80,74,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+15,37,2017-10-21,Smart Araneta Coliseum,2nd Round,DLSU,ADU,80,74,TOTALS,Totals,,,200.00,80,27,58,6,18,20,29,50,16,16,5,23,5,1,19,30
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,UST,DLSU,59,94,UST|D. Lee,"Lee, Marvin",9,Yes,34.67,25,10,20,2,5,3,3,7,2,0,1,8,0,0,3,-29
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,UST,DLSU,59,94,UST|S. Akomo,"Akomo, Steve",0,Yes,32.67,14,7,12,0,1,0,2,10,5,4,5,4,0,1,0,-27
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,UST,DLSU,59,94,UST|J. Sta Ana,"Sta Ana, Jordan",7,Yes,30.33,4,2,9,0,0,0,2,5,3,5,0,2,0,3,1,-24
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,UST,DLSU,59,94,UST|W. De Guzman,"De Guzman, Wendell",8,No,18.67,4,2,9,0,2,0,0,3,2,2,0,1,0,0,0,-22
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,UST,DLSU,59,94,UST|R. Basibas,"Basibas, Regie",5,Yes,15.83,4,2,8,0,3,0,0,2,0,1,0,1,0,1,2,-7
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,UST,DLSU,59,94,UST|C. Escalambre,"Escalambre, Carlos",17,No,7.00,4,2,6,0,2,0,0,0,0,0,0,1,0,0,2,-10
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,UST,DLSU,59,94,UST|J. Macasaet,"Macasaet, Jon",21,Yes,13.67,2,1,2,0,1,0,0,1,0,0,0,0,0,0,5,-11
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,UST,DLSU,59,94,UST|J. Soriano,"Soriano, Jorem",20,No,5.17,2,1,3,0,0,0,0,3,2,0,0,0,0,0,2,-8
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,UST,DLSU,59,94,UST|J. Faundo,"Faundo, Jeepy",15,No,16.17,0,0,6,0,0,0,0,8,4,0,1,3,0,0,0,-22
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,UST,DLSU,59,94,UST|R. Caunan,"Caunan, Eric",11,No,15.67,0,0,3,0,0,0,0,5,1,0,0,2,1,1,0,-8
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,UST,DLSU,59,94,UST|M. Romero,"Romero, Marvin",10,No,5.33,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,-3
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,UST,DLSU,59,94,UST|G. Kwawukumey,"Kwawukumey, Godwin",14,No,4.83,0,0,2,0,0,0,0,1,0,0,0,2,0,1,3,-4
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,UST,DLSU,59,94,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,UST,DLSU,59,94,TOTALS,Totals,,,200.00,59,27,80,2,14,3,7,45,19,12,7,24,1,7,19,-175
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,DLSU,UST,94,59,DLSU|B. Mbala,"Mbala, Ben",23,Yes,19.33,17,6,12,0,0,5,6,9,5,1,1,3,3,0,3,24
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,DLSU,UST,94,59,DLSU|Ri. Rivero,"Rivero, Ricci",6,Yes,19.50,16,5,10,2,4,4,4,7,3,3,2,2,1,0,1,26
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,DLSU,UST,94,59,DLSU|J. Go,"Go, Jolo",16,No,13.33,12,4,12,4,10,0,0,0,0,2,1,1,0,0,0,14
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,DLSU,UST,94,59,DLSU|Ra. Rivero,"Rivero, Rasleigh",9,No,14.00,10,4,4,0,0,2,2,5,2,1,1,2,0,0,0,20
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,DLSU,UST,94,59,DLSU|A. Tratter,"Tratter, Abu",5,No,20.67,8,3,6,0,0,2,2,15,8,0,1,5,0,0,3,11
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,DLSU,UST,94,59,DLSU|A. Caracut,"Caracut, Andrei",30,Yes,18.50,7,3,4,1,1,0,0,3,1,1,1,0,0,0,0,22
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,DLSU,UST,94,59,DLSU|A. Melecio,"Melecio, Aljun",11,Yes,22.50,6,2,12,2,8,0,0,4,1,1,0,1,0,1,3,27
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,DLSU,UST,94,59,DLSU|L. Santillan,"Santillian, Leonard",29,Yes,14.83,6,3,7,0,2,0,0,6,2,1,1,0,0,0,0,11
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,DLSU,UST,94,59,DLSU|G. Capacio,"Capacio, Gab",24,No,6.33,5,1,3,0,1,3,3,1,1,1,0,1,0,0,1,-5
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,DLSU,UST,94,59,DLSU|J. Baltazar,"Baltazar, Justine",35,No,11.17,4,2,6,0,1,0,0,3,1,1,0,0,2,0,0,4
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,DLSU,UST,94,59,DLSU|K. Montalbo,"Montalbo, Kib",15,No,14.83,2,1,4,0,2,0,0,2,0,3,2,2,0,0,3,18
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,DLSU,UST,94,59,DLSU|B. Paraiso,"Paraiso, Brent",8,No,13.50,1,0,3,0,1,1,2,4,1,0,3,1,0,0,1,2
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,DLSU,UST,94,59,DLSU|R. Tero,"Tero, Ramil",28,No,6.33,0,0,2,0,0,0,0,1,0,2,0,1,0,0,0,-5
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,DLSU,UST,94,59,DLSU|C. Gonzales,"Gonzales, Christian",45,No,5.17,0,0,0,0,0,0,0,1,1,2,0,0,0,0,1,6
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,DLSU,UST,94,59,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+52,45,2017-10-29,Mall of Asia Arena,2nd Round,DLSU,UST,94,59,TOTALS,Totals,,,200.00,94,34,85,9,30,17,19,61,26,19,13,20,6,1,16,175
+57,57,2017-11-18,Smart Araneta Coliseum,Final Four,DLSU,ADU,82,75,DLSU|B. Mbala,"Mbala, Ben",23,Yes,33.67,27,8,13,0,1,11,14,14,5,0,2,4,0,0,1,2
+57,57,2017-11-18,Smart Araneta Coliseum,Final Four,DLSU,ADU,82,75,DLSU|L. Santillan,"Santillian, Leonard",29,Yes,24.17,15,6,10,1,3,2,4,8,3,1,0,1,0,0,0,3
+57,57,2017-11-18,Smart Araneta Coliseum,Final Four,DLSU,ADU,82,75,DLSU|Ri. Rivero,"Rivero, Ricci",6,Yes,34.00,14,5,11,0,2,4,8,6,2,6,2,8,2,2,1,17
+57,57,2017-11-18,Smart Araneta Coliseum,Final Four,DLSU,ADU,82,75,DLSU|A. Melecio,"Melecio, Aljun",11,Yes,24.50,7,3,8,0,4,1,2,5,3,3,0,2,0,0,2,12
+57,57,2017-11-18,Smart Araneta Coliseum,Final Four,DLSU,ADU,82,75,DLSU|K. Montalbo,"Montalbo, Kib",15,No,23.17,5,1,7,0,4,3,4,2,0,1,1,2,0,2,4,-5
+57,57,2017-11-18,Smart Araneta Coliseum,Final Four,DLSU,ADU,82,75,DLSU|A. Caracut,"Caracut, Andrei",30,Yes,19.83,4,0,4,0,3,4,6,2,2,5,1,0,0,1,1,3
+57,57,2017-11-18,Smart Araneta Coliseum,Final Four,DLSU,ADU,82,75,DLSU|A. Tratter,"Tratter, Abu",5,No,17.17,3,1,2,0,0,1,1,4,0,0,0,1,2,0,0,-1
+57,57,2017-11-18,Smart Araneta Coliseum,Final Four,DLSU,ADU,82,75,DLSU|J. Go,"Go, Jolo",16,No,8.67,3,1,3,1,3,0,0,1,1,1,0,0,0,0,2,1
+57,57,2017-11-18,Smart Araneta Coliseum,Final Four,DLSU,ADU,82,75,DLSU|Ra. Rivero,"Rivero, Rasleigh",9,No,5.67,2,1,1,0,0,0,0,2,0,0,0,2,1,0,0,7
+57,57,2017-11-18,Smart Araneta Coliseum,Final Four,DLSU,ADU,82,75,DLSU|J. Baltazar,"Baltazar, Justine",35,No,4.00,2,1,3,0,1,0,0,3,2,0,0,1,0,0,0,4
+57,57,2017-11-18,Smart Araneta Coliseum,Final Four,DLSU,ADU,82,75,DLSU|B. Paraiso,"Paraiso, Brent",8,No,5.17,0,0,1,0,0,0,0,1,0,0,1,1,0,0,1,-8
+57,57,2017-11-18,Smart Araneta Coliseum,Final Four,DLSU,ADU,82,75,TEAM,Team,,,,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,
+57,57,2017-11-18,Smart Araneta Coliseum,Final Four,DLSU,ADU,82,75,TOTALS,Totals,,,200.00,82,27,63,2,21,26,39,50,18,17,7,22,5,5,12,35
+57,57,2017-11-18,Smart Araneta Coliseum,Final Four,ADU,DLSU,75,82,ADU|J. Ahanmisi,"Ahanmisi,, Jerrick",2,Yes,30.67,17,6,12,5,11,0,0,2,0,0,2,1,1,0,1,-11
+57,57,2017-11-18,Smart Araneta Coliseum,Final Four,ADU,DLSU,75,82,ADU|R. Manalang,"Manalang, Robbie",0,Yes,29.50,16,6,14,4,12,0,0,0,0,4,1,3,0,0,2,-14
+57,57,2017-11-18,Smart Araneta Coliseum,Final Four,ADU,DLSU,75,82,ADU|T. Hill,"Hill, Tyrus",33,No,25.67,10,4,6,0,0,2,3,9,7,1,2,1,2,0,4,-8
+57,57,2017-11-18,Smart Araneta Coliseum,Final Four,ADU,DLSU,75,82,ADU|K. Lojera,"Lojera, Kurt",30,No,11.17,7,3,6,1,1,0,2,0,0,0,1,3,1,1,2,2
+57,57,2017-11-18,Smart Araneta Coliseum,Final Four,ADU,DLSU,75,82,ADU|P. Sarr,"Sarr, Papi",21,Yes,21.17,6,3,7,0,0,0,0,9,3,0,0,3,0,1,4,-1
+57,57,2017-11-18,Smart Araneta Coliseum,Final Four,ADU,DLSU,75,82,ADU|K. Bernardo,"Bernardo, Kristian",20,Yes,16.50,6,3,5,0,0,0,0,3,1,1,0,1,0,0,5,2
+57,57,2017-11-18,Smart Araneta Coliseum,Final Four,ADU,DLSU,75,82,ADU|S. Manganti,"Manganti, Sean",1,No,15.83,5,2,8,1,4,0,0,5,2,1,4,5,1,2,2,-4
+57,57,2017-11-18,Smart Araneta Coliseum,Final Four,ADU,DLSU,75,82,ADU|J. Espeleta,"Espeleta, Jonathan",11,No,16.67,4,2,7,0,2,0,0,2,0,2,0,0,0,0,3,5
+57,57,2017-11-18,Smart Araneta Coliseum,Final Four,ADU,DLSU,75,82,ADU|J. Pingoy,"Pingoy, Jerie",14,No,15.17,2,1,8,0,5,0,0,2,0,6,2,0,0,1,4,3
+57,57,2017-11-18,Smart Araneta Coliseum,Final Four,ADU,DLSU,75,82,ADU|K. Zaldivar,"Zaldivar, Keith",25,No,7.83,2,1,1,0,0,0,0,1,1,0,0,0,0,0,3,-14
+57,57,2017-11-18,Smart Araneta Coliseum,Final Four,ADU,DLSU,75,82,ADU|D. Ochea,"Ochea, Dawn",5,Yes,9.83,0,0,1,0,1,0,0,2,0,0,0,2,0,0,2,5
+57,57,2017-11-18,Smart Araneta Coliseum,Final Four,ADU,DLSU,75,82,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+57,57,2017-11-18,Smart Araneta Coliseum,Final Four,ADU,DLSU,75,82,TOTALS,Totals,,,200.00,75,31,75,11,36,2,5,35,14,15,12,19,5,5,33,-35
+60,60,2017-11-25,Mall of Asia Arena,Finals,ADMU,DLSU,76,70,ADMU|T. Ravena,"Ravena, Thirdy",0,Yes,30.50,12,3,9,1,2,5,10,6,3,4,0,2,0,0,2,-4
+60,60,2017-11-25,Mall of Asia Arena,Finals,ADMU,DLSU,76,70,ADMU|J. Nieto,"Nieto, Matt",12,Yes,25.67,11,5,11,1,5,0,0,2,0,3,1,3,0,0,3,-3
+60,60,2017-11-25,Mall of Asia Arena,Finals,ADMU,DLSU,76,70,ADMU|M. Nieto,"Nieto, Michael",7,No,11.50,11,5,9,0,1,1,3,5,2,0,0,2,0,1,0,3
+60,60,2017-11-25,Mall of Asia Arena,Finals,ADMU,DLSU,76,70,ADMU|A. Asistio,"Asistio, Anton",4,Yes,23.33,10,2,9,2,7,4,4,2,1,1,1,0,0,0,1,1
+60,60,2017-11-25,Mall of Asia Arena,Finals,ADMU,DLSU,76,70,ADMU|V. Tolentino,"Tolentino, Vince",5,Yes,22.83,9,2,4,1,1,4,6,7,2,1,2,2,0,0,3,4
+60,60,2017-11-25,Mall of Asia Arena,Finals,ADMU,DLSU,76,70,ADMU|A. Black,"Black, Aaron",8,No,6.00,7,2,4,1,1,2,2,0,0,0,0,0,1,0,0,7
+60,60,2017-11-25,Mall of Asia Arena,Finals,ADMU,DLSU,76,70,ADMU|R. Verano,"Verano, Rafael",22,No,17.33,5,1,5,0,2,3,4,8,3,0,1,1,0,0,3,2
+60,60,2017-11-25,Mall of Asia Arena,Finals,ADMU,DLSU,76,70,ADMU|I. Go,"Go, Isaac",11,No,15.67,5,2,3,0,1,1,1,2,1,2,0,2,0,0,4,12
+60,60,2017-11-25,Mall of Asia Arena,Finals,ADMU,DLSU,76,70,ADMU|C. Ikeh,"Ikeh, Chiz",21,Yes,22.67,4,2,9,0,2,0,0,9,6,0,0,2,0,0,5,-3
+60,60,2017-11-25,Mall of Asia Arena,Finals,ADMU,DLSU,76,70,ADMU|T. Tio,"Tio, Tyler",19,No,7.67,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,6
+60,60,2017-11-25,Mall of Asia Arena,Finals,ADMU,DLSU,76,70,ADMU|G. Mamuyac,"Mamuyac, Gian",3,No,8.67,0,0,0,0,0,0,0,2,1,1,0,1,1,0,0,5
+60,60,2017-11-25,Mall of Asia Arena,Finals,ADMU,DLSU,76,70,ADMU|J. Mendoza,"Mendoza, Jolo",10,No,6.67,0,0,0,0,0,0,0,1,0,2,0,1,0,0,1,3
+60,60,2017-11-25,Mall of Asia Arena,Finals,ADMU,DLSU,76,70,ADMU|Kr. Porter,"Porter, Kris",14,No,1.50,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-3
+60,60,2017-11-25,Mall of Asia Arena,Finals,ADMU,DLSU,76,70,TEAM,Team,,,,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,
+60,60,2017-11-25,Mall of Asia Arena,Finals,ADMU,DLSU,76,70,TOTALS,Totals,,,200.00,76,25,64,6,22,20,30,45,20,14,5,16,2,1,22,30
+60,60,2017-11-25,Mall of Asia Arena,Finals,DLSU,ADMU,70,76,DLSU|A. Melecio,"Melecio, Aljun",11,Yes,36.00,24,8,19,5,13,3,4,2,0,3,3,1,0,0,3,3
+60,60,2017-11-25,Mall of Asia Arena,Finals,DLSU,ADMU,70,76,DLSU|Ri. Rivero,"Rivero, Ricci",6,Yes,28.50,10,4,11,0,4,2,2,3,2,1,0,2,0,0,3,1
+60,60,2017-11-25,Mall of Asia Arena,Finals,DLSU,ADMU,70,76,DLSU|B. Mbala,"Mbala, Ben",23,Yes,31.17,8,3,7,0,1,2,6,12,4,4,0,3,1,0,4,9
+60,60,2017-11-25,Mall of Asia Arena,Finals,DLSU,ADMU,70,76,DLSU|A. Tratter,"Tratter, Abu",5,No,23.67,7,2,3,0,0,3,6,5,1,0,0,1,0,0,4,-5
+60,60,2017-11-25,Mall of Asia Arena,Finals,DLSU,ADMU,70,76,DLSU|L. Santillan,"Santillian, Leonard",29,Yes,15.17,7,3,3,1,1,0,0,2,0,0,1,0,0,0,0,-8
+60,60,2017-11-25,Mall of Asia Arena,Finals,DLSU,ADMU,70,76,DLSU|Ra. Rivero,"Rivero, Rasleigh",9,No,11.67,7,3,7,1,2,0,0,4,2,3,0,0,0,1,2,-3
+60,60,2017-11-25,Mall of Asia Arena,Finals,DLSU,ADMU,70,76,DLSU|J. Baltazar,"Baltazar, Justine",35,No,4.00,4,2,2,0,0,0,0,3,1,0,0,0,0,0,1,2
+60,60,2017-11-25,Mall of Asia Arena,Finals,DLSU,ADMU,70,76,DLSU|K. Montalbo,"Montalbo, Kib",15,No,24.33,3,1,5,0,2,1,1,3,0,0,3,4,0,0,3,-6
+60,60,2017-11-25,Mall of Asia Arena,Finals,DLSU,ADMU,70,76,DLSU|A. Caracut,"Caracut, Andrei",30,Yes,16.33,0,0,1,0,0,0,0,1,1,0,0,2,0,0,2,-3
+60,60,2017-11-25,Mall of Asia Arena,Finals,DLSU,ADMU,70,76,DLSU|J. Go,"Go, Jolo",16,No,5.50,0,0,1,0,1,0,0,0,0,1,0,0,0,0,1,-11
+60,60,2017-11-25,Mall of Asia Arena,Finals,DLSU,ADMU,70,76,DLSU|R. Tero,"Tero, Ramil",28,No,2.17,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,-2
+60,60,2017-11-25,Mall of Asia Arena,Finals,DLSU,ADMU,70,76,DLSU|B. Paraiso,"Paraiso, Brent",8,No,1.50,0,0,1,0,1,0,0,0,0,0,0,1,0,0,2,-7
+60,60,2017-11-25,Mall of Asia Arena,Finals,DLSU,ADMU,70,76,TEAM,Team,,,,0,0,0,0,0,0,0,2,2,0,0,3,0,0,0,
+60,60,2017-11-25,Mall of Asia Arena,Finals,DLSU,ADMU,70,76,TOTALS,Totals,,,200.00,70,26,61,7,25,11,19,37,13,12,7,17,1,2,25,-30

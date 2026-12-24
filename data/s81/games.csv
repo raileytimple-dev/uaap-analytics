@@ -1,60 +1,60 @@
 game_id,date,venue,team_a,score_a,team_b,score_b,ot
-1,,,ADU,74,ADMU,70,0
-2,,,ADU,78,DLSU,79,1
-3,,,ADU,85,FEU,88,1
-4,,,ADU,63,NU,58,0
-5,,,ADU,90,UE,76,0
-6,,,ADU,69,UP,68,0
-7,,,ADU,79,UST,71,0
-8,,,ADMU,62,ADU,48,0
-9,,,ADMU,71,DLSU,55,0
-10,,,ADMU,60,FEU,63,0
-11,,,ADMU,72,NU,46,0
-12,,,ADMU,89,UE,62,0
-13,,,ADMU,87,UP,79,0
-14,,,ADMU,85,UST,53,0
-15,,,DLSU,50,ADU,57,0
-16,,,DLSU,62,ADMU,71,0
-17,09/09/18,Mall of Asia Arena,DLSU,61,FEU,68,0
-18,09/19/18,Mall of Asia Arena,DLSU,80,NU,76,0
-19,,,DLSU,82,UE,72,0
-20,,,DLSU,61,UP,67,0
-21,10/03/18,San Juan Arena,DLSU,99,UST,72,0
-22,,,FEU,82,ADU,56,0
-23,,,FEU,62,ADMU,82,0
-24,10/27/18,Smart Araneta Coliseum,FEU,57,DLSU,65,0
-25,,,FEU,73,NU,68,0
-26,,,FEU,65,UE,90,0
-27,,,FEU,89,UP,73,0
-28,,,FEU,74,UST,76,0
-29,,,NU,58,ADU,69,0
-30,,,NU,64,ADMU,79,0
-31,,,NU,77,DLSU,84,0
-32,,,NU,74,FEU,79,0
-33,,,NU,88,UE,61,0
-34,,,NU,88,UP,89,0
-35,,,NU,75,UST,70,0
-36,,,UE,72,ADU,85,0
-37,,,UE,70,ADMU,90,0
-38,10/17/18,Mall of Asia Arena,UE,59,DLSU,79,0
-39,,,UE,61,FEU,80,0
-40,,,UE,71,NU,79,0
-41,,,UE,58,UP,87,0
-42,,,UE,66,UST,80,0
-43,,,UP,72,ADU,80,0
-44,,,UP,66,ADMU,83,0
-45,,,UP,97,DLSU,81,0
-46,,,UP,95,FEU,82,0
-47,,,UP,82,NU,71,0
-48,,,UP,94,UE,81,0
-49,,,UP,72,UST,86,0
-50,,,UST,83,ADU,96,0
-51,,,UST,62,ADMU,102,0
-52,,,UST,69,DLSU,110,0
-53,,,UST,78,FEU,70,0
-54,,,UST,61,NU,69,0
-55,,,UST,79,UE,68,0
-56,,,UST,69,UP,83,0
+1,09/08/18,Mall of Asia Arena,UE,58,UP,87,0
+2,09/08/18,Mall of Asia Arena,NU,75,UST,70,0
+3,09/09/18,Mall of Asia Arena,DLSU,61,FEU,68,0
+4,09/09/18,Mall of Asia Arena,ADU,74,ADMU,70,0
+5,09/12/18,Smart Araneta Coliseum,FEU,74,UST,76,0
+6,09/12/18,Smart Araneta Coliseum,ADMU,87,UP,79,0
+7,10/10/18,Mall of Asia Arena,UP,72,UST,86,0
+8,10/10/18,Mall of Asia Arena,ADMU,60,FEU,63,0
+9,10/13/18,Mall of Asia Arena,NU,88,UE,61,0
+10,10/13/18,Mall of Asia Arena,ADU,78,DLSU,79,1
+11,09/19/18,Mall of Asia Arena,ADU,90,UE,76,0
+12,09/19/18,Mall of Asia Arena,DLSU,80,NU,76,0
+13,09/22/18,Smart Araneta Coliseum,ADU,79,UST,71,0
+14,09/22/18,Smart Araneta Coliseum,ADMU,72,NU,46,0
+15,09/23/18,San Juan Arena,FEU,89,UP,73,0
+16,09/23/18,San Juan Arena,DLSU,82,UE,72,0
+17,09/26/18,Filoil Flying V Centre,ADMU,89,UE,62,0
+18,09/26/18,San Juan Arena,ADU,69,UP,68,0
+19,09/29/18,San Juan Arena,ADU,63,NU,58,0
+20,09/29/18,Filoil Flying V Centre,ADMU,85,UST,53,0
+21,09/30/18,Mall of Asia Arena,DLSU,61,UP,67,0
+22,09/30/18,Mall of Asia Arena,FEU,65,UE,90,0
+23,10/03/18,San Juan Arena,DLSU,99,UST,72,0
+24,10/03/18,Mall of Asia Arena,FEU,73,NU,68,0
+25,10/06/18,Mall of Asia Arena,UE,66,UST,80,0
+26,10/06/18,Mall of Asia Arena,ADMU,71,DLSU,55,0
+27,10/07/18,Smart Araneta Coliseum,NU,88,UP,89,0
+28,10/07/18,Smart Araneta Coliseum,ADU,85,FEU,88,1
+29,10/14/18,Mall of Asia Arena,UST,78,FEU,70,0
+30,10/14/18,Mall of Asia Arena,UP,66,ADMU,83,0
+31,10/17/18,Mall of Asia Arena,UE,59,DLSU,79,0
+32,10/17/18,Mall of Asia Arena,NU,58,ADU,69,0
+33,10/20/18,Smart Araneta Coliseum,DLSU,50,ADU,57,0
+34,10/20/18,Smart Araneta Coliseum,FEU,62,ADMU,82,0
+35,10/21/18,Filoil Flying V Centre,UST,61,NU,69,0
+36,10/21/18,Filoil Flying V Centre,UP,94,UE,81,0
+37,10/24/18,Smart Araneta Coliseum,UE,70,ADMU,90,0
+38,10/24/18,Smart Araneta Coliseum,UP,95,FEU,82,0
+39,10/27/18,Smart Araneta Coliseum,NU,64,ADMU,79,0
+40,10/27/18,Smart Araneta Coliseum,FEU,57,DLSU,65,0
+41,10/28/18,Filoil Flying V Centre,UST,79,UE,68,0
+42,10/28/18,Filoil Flying V Centre,UP,72,ADU,80,0
+43,11/03/18,Ynares Center,UST,69,DLSU,110,0
+44,11/03/18,Ynares Center,UP,82,NU,71,0
+45,11/04/18,Ynares Center,UE,61,FEU,80,0
+46,11/04/18,Ynares Center,ADMU,62,ADU,48,0
+47,11/07/18,Smart Araneta Coliseum,UST,83,ADU,96,0
+48,11/07/18,Smart Araneta Coliseum,NU,77,DLSU,84,0
+49,11/10/18,Smart Araneta Coliseum,UE,72,ADU,85,0
+50,11/10/18,Smart Araneta Coliseum,UST,69,UP,83,0
+51,11/11/18,Smart Araneta Coliseum,NU,74,FEU,79,0
+52,11/11/18,Smart Araneta Coliseum,DLSU,62,ADMU,71,0
+53,11/14/18,Mall of Asia Arena,UST,62,ADMU,102,0
+54,11/14/18,Mall of Asia Arena,UP,97,DLSU,81,0
+55,11/18/18,Mall of Asia Arena,UE,71,NU,79,0
+56,11/18/18,Mall of Asia Arena,FEU,82,ADU,56,0
 57,11/21/18,Smart Araneta Coliseum,FEU,71,DLSU,70,0
 58,11/24/18,Mall of Asia Arena,ADU,71,UP,73,0
 59,11/25/18,Smart Araneta Coliseum,ADMU,80,FEU,61,0

@@ -1,0 +1,534 @@
+{
+ "source": "https://philippinebasketballteam.com/uaap/uaap-season-81-2018-schedule-standings-scores-update/",
+ "title": "UAAP Season 81 2018 Schedule, Standings and Scores Update (Philippine Basketball News Team, last updated December 6, 2018)",
+ "retrieved": "2026-12-24",
+ "note": "Parsed from the rendered page. Used for game dates and venues only; scores come from data/s81/games.csv. Scorer lines (points only) are kept for reference; all 168 entries for games with box scores match those box scores.",
+ "games": {
+  "1": {
+   "date": "2018-09-08",
+   "venue": "MOA Arena - Pasay",
+   "winner": "UP",
+   "sa": 87,
+   "scorers_a": "Gomez de Liano Ju. 16, Akhuetie 15, Manzo 13, Desiderio 12, Gomez de Liano Ja. 10, Vito 7, Murrell 6, Prado 2, Gozum 2, Tungcab 2, Lim 2, Spencer 0, Dario 0, Jaboneta 0, Espanola 0, Longa 0.",
+   "sb": 58,
+   "scorers_b": "Pasaol 14, Antiporda 9, Beltran 8, Varilla 6, Manalang 6, Maloles 4, Bartolome 4, Cullar 3, Acuno 2, Conner 2, Lacap 0, Gallardo 0."
+  },
+  "2": {
+   "date": "2018-09-08",
+   "venue": "MOA Arena - Pasay",
+   "winner": "NU",
+   "sa": 75,
+   "scorers_a": "Ildefonso D. 19, Ildefonso S. 10, Joson 8, Rike 6, Gaye 6, Clemente 6, Aquino 4, Galinato 4, Sinclair 4, Gallego 3, Yu 3, Diputado 2, Morido 0.",
+   "sb": 70,
+   "scorers_b": "Cansino 20, Subido 15, Akomo 12, Caunan 6, Lee 6, Zamora 5, Huang 4, Bataller 2, Bonleon 0, Marcos 0, Cosejo 0."
+  },
+  "3": {
+   "date": "2018-09-09",
+   "venue": "MOA Arena - Pasay",
+   "winner": "FEU",
+   "sa": 68,
+   "scorers_a": "Tolentino 13, Tuffin 11, Iñigo 10, Stockton 9, Comboy 9, Cani 7, Parker 5, Ebona 2, Escoto 2, Orizu 0.",
+   "sb": 61,
+   "scorers_b": "Santillan 19, Melecio 11, Caracut 9, Baltazar 8, Montalbo 5, Serrano 3, Bates 2, Samuel 2, Dyke 1, Manuel 1, Capacio 0, Go 0, Corteza 0."
+  },
+  "4": {
+   "date": "2018-09-09",
+   "venue": "MOA Arena - Pasay",
+   "winner": "Ateneo",
+   "printed": "ATENEO 74 vs ADAMSON",
+   "note": "Page prints Ateneo 74, Adamson 70 (winner Ateneo); the published result is Adamson 74, Ateneo 70, which the official standings require (Ateneo 12-2, Adamson 10-4). Date and venue used; score not."
+  },
+  "5": {
+   "date": "2018-09-12",
+   "venue": "Araneta Coliseum - Quezon City",
+   "winner": "UST",
+   "sa": 76,
+   "scorers_a": null,
+   "sb": 74,
+   "scorers_b": null
+  },
+  "6": {
+   "date": "2018-09-12",
+   "venue": "Araneta Coliseum - Quezon City",
+   "winner": "Ateneo",
+   "sa": 87,
+   "scorers_a": null,
+   "sb": 79,
+   "scorers_b": null
+  },
+  "7": {
+   "date": "2018-10-10",
+   "venue": "Mall of Asia Arena - Pasay",
+   "winner": "UST",
+   "sa": 86,
+   "scorers_a": null,
+   "sb": 72,
+   "scorers_b": null
+  },
+  "8": {
+   "date": "2018-10-10",
+   "venue": "Mall of Asia Arena - Pasay",
+   "winner": "FEU",
+   "sa": 60,
+   "scorers_a": null,
+   "sb": 63,
+   "scorers_b": null
+  },
+  "9": {
+   "date": "2018-10-13",
+   "venue": "Mall of Asia Arena - Pasay",
+   "winner": "NU",
+   "sa": 61,
+   "scorers_a": null,
+   "sb": 88,
+   "scorers_b": null
+  },
+  "10": {
+   "date": "2018-10-13",
+   "venue": "Mall of Asia Arena - Pasay",
+   "winner": "La Salle",
+   "sa": 78,
+   "scorers_a": null,
+   "sb": 79,
+   "scorers_b": null
+  },
+  "11": {
+   "date": "2018-09-19",
+   "venue": "MOA Arena - Pasay",
+   "winner": "Adamson",
+   "printed": "ADAMSON 76 vs UE",
+   "note": "Page prints \"Winner: Adamson\" but lists Adamson 76, UE 90; the published result is Adamson 90, UE 76. Date and venue used; score not."
+  },
+  "12": {
+   "date": "2018-09-19",
+   "venue": "MOA Arena - Pasay",
+   "winner": "La Salle",
+   "sa": 80,
+   "scorers_a": null,
+   "sb": 76,
+   "scorers_b": null
+  },
+  "13": {
+   "date": "2018-09-22",
+   "venue": "Araneta Coliseum - Quezon City",
+   "winner": "Adamson",
+   "sa": 79,
+   "scorers_a": "Ahanmisi 20, Magbuhos 15, Espeleta 12, Camacho 9, Bernardo 7, Lastimosa 6, Sarr 4, Pingoy 4, Catapusan 2, Colonia 0, Manganti 0, Mojica 0.",
+   "sb": 71,
+   "scorers_b": "Cansino 18, Lee 16, Akomo 8, Subido 8, Cosejo 6, Huang 4, Marcos 4, Zamora 3, Mahinay 2, Lagumen 2, Caunan 0."
+  },
+  "14": {
+   "date": "2018-09-22",
+   "venue": "Araneta Coliseum - Quezon City",
+   "winner": "Ateneo",
+   "sa": 72,
+   "scorers_a": "Ravena 13, Asistio 9, Nieto Mi. 7, Wong 7, Verano 6, Go 6, Black 6, Belangel 5, Kouame 5, Andrade 3, Nieto Ma. 2, Daves 2, Mamuyac 1, Mendoza 0, Navarro 0, Tio 0.",
+   "sb": 46,
+   "scorers_b": "Joson 11, Tibayan 8, Clemente 7, Gallego 6, Ildefonso D. 4, Ildefonso S. 4, Malonzo 2, Rike 2, Galinato 2, Sinclair 0, Diputado 0, Morido 0, Aquino 0, Yu 0, Gaye 0, Salim 0."
+  },
+  "15": {
+   "date": "2018-09-23",
+   "venue": "FilOil Flying V Centre - Quezon City",
+   "winner": "FEU",
+   "sa": 73,
+   "scorers_a": null,
+   "sb": 89,
+   "scorers_b": null
+  },
+  "16": {
+   "date": "2018-09-23",
+   "venue": "FilOil Flying V Centre - Quezon City",
+   "winner": "La Salle",
+   "sa": 82,
+   "scorers_a": "Melecio 16, Baltazar 16, Serrano 11, Go 10, Caracut 9, Santillan 6, Dyke 5, Bates 3, Manuel 2, Corteza 2, Montalbo 2, Capacio 0.",
+   "sb": 72,
+   "scorers_b": "Pasaol 22, Varilla 14, Manalang 11, Bartolome 6, Maloles 5, Gallardo 4, Cullar 4, Acuno 2, Lacap 2, Strait 2, Beltran 0, Antiporda 0, Guion 0."
+  },
+  "17": {
+   "date": "2018-09-26",
+   "venue": "FilOil Flying V Centre - Quezon City",
+   "winner": "Ateneo",
+   "sa": 89,
+   "scorers_a": null,
+   "sb": 62,
+   "scorers_b": null
+  },
+  "18": {
+   "date": "2018-09-26",
+   "venue": "FilOil Flying V Centre - Quezon City",
+   "winner": "Adamson",
+   "sa": 69,
+   "scorers_a": null,
+   "sb": 68,
+   "scorers_b": null
+  },
+  "19": {
+   "date": "2018-09-29",
+   "venue": "FilOil Flying V Centre - Quezon City",
+   "winner": "Adamson",
+   "sa": 63,
+   "scorers_a": null,
+   "sb": 58,
+   "scorers_b": null
+  },
+  "20": {
+   "date": "2018-09-29",
+   "venue": "FilOil Flying V Centre - Quezon City",
+   "winner": "Ateneo",
+   "sa": 85,
+   "scorers_a": null,
+   "sb": 53,
+   "scorers_b": null
+  },
+  "21": {
+   "date": "2018-09-30",
+   "venue": "Mall of Asia Arena - Pasay",
+   "winner": "UP",
+   "sa": 67,
+   "scorers_a": "Akhuetie 19, Gomez de Liano Ju. 17, Desiderio 12, Gomez de Liano Ja. 7, Manzo 6, Tungcab 2, Vito 2, Dario 2, Spencer 0, Gozum 0, Murrell 0, Jaboneta 0, Lim 0.",
+   "sb": 61,
+   "scorers_b": "Baltazar 13, Santillan 12, Melecio 12, Caracut 9, Dyke 8, Go 5, Serrano 2, Bates 0, Capacio 0, Manuel 0, Corteza 0"
+  },
+  "22": {
+   "date": "2018-09-30",
+   "venue": "Mall of Asia Arena - Pasay",
+   "winner": "UE",
+   "sa": 90,
+   "scorers_a": "Pasaol 25, Varilla 17, Manalang 13, Maloles 8, Bartolome 8, Conner 7, Antiporda 3, Beltran 3, Strait 2, Gallardo 2, Cullar 2, Sobrevega 0, Lacap 0.",
+   "sb": 65,
+   "scorers_b": "Cani 12, Tolentino 11, Ramirez 7, Bienes 6, Comboy 6, Tuffin 5, Orizu 5, Escoto 5, Gonzales 4, Parker 4, Inigo 0, Stockton 0, Ebona 0, Jopia 0, Bayquin 0."
+  },
+  "23": {
+   "date": "2018-10-03",
+   "venue": "Mall of Asia Arena - Pasay",
+   "winner": "La Salle",
+   "sa": 99,
+   "scorers_a": "Baltazar 22, Melecio 19, Caracut 13, Go 11, Santillan 11, Serrano 10, Bates 6, Manuel 5, Dyke 2, Capacio 0, Corteza 0.",
+   "sb": 72,
+   "scorers_b": "Subido 16, Lee 13, Huang 13, Caunan 8, Cansino 7, Cosejo 5, Bataller 3, Marcos 3, Zamora 2, Mahinay 2, Ando 0, Agustin 0.",
+   "note": "Page venue (Mall of Asia Arena) differs from the official game sheet (San Juan Arena); the sheet is used."
+  },
+  "24": {
+   "date": "2018-10-03",
+   "venue": "Mall of Asia Arena - Pasay",
+   "winner": "FEU",
+   "sa": 68,
+   "scorers_a": null,
+   "sb": 73,
+   "scorers_b": null
+  },
+  "25": {
+   "date": "2018-10-06",
+   "venue": "Mall of Asia Arena - Pasay",
+   "winner": "UST",
+   "sa": 80,
+   "scorers_a": null,
+   "sb": 66,
+   "scorers_b": null
+  },
+  "26": {
+   "date": "2018-10-06",
+   "venue": "Mall of Asia Arena - Pasay",
+   "winner": "Ateneo",
+   "sa": 71,
+   "scorers_a": null,
+   "sb": 55,
+   "scorers_b": null
+  },
+  "27": {
+   "date": "2018-10-07",
+   "venue": "Araneta Coliseum - Quezon City",
+   "winner": "UP",
+   "sa": 89,
+   "scorers_a": null,
+   "sb": 88,
+   "scorers_b": null
+  },
+  "28": {
+   "date": "2018-10-07",
+   "venue": "Araneta Coliseum - Quezon City",
+   "winner": "Adamson",
+   "sa": 85,
+   "scorers_a": null,
+   "sb": 88,
+   "scorers_b": null
+  },
+  "29": {
+   "date": "2018-10-14",
+   "venue": "Mall of Asia Arena - Pasay",
+   "winner": "UST",
+   "sa": 78,
+   "scorers_a": null,
+   "sb": 70,
+   "scorers_b": null
+  },
+  "30": {
+   "date": "2018-10-14",
+   "venue": "Mall of Asia Arena - Pasay",
+   "winner": "Ateneo",
+   "sa": 83,
+   "scorers_a": null,
+   "sb": 66,
+   "scorers_b": null
+  },
+  "31": {
+   "date": "2018-10-17",
+   "venue": "Mall of Asia Arena - Pasay",
+   "winner": "La Salle",
+   "sa": 79,
+   "scorers_a": null,
+   "sb": 59,
+   "scorers_b": null
+  },
+  "32": {
+   "date": "2018-10-17",
+   "venue": "Mall of Asia Arena - Pasay",
+   "winner": "Adamson",
+   "sa": 58,
+   "scorers_a": null,
+   "sb": 69,
+   "scorers_b": null
+  },
+  "33": {
+   "date": "2018-10-20",
+   "venue": "Araneta Coliseum - Quezon City",
+   "winner": "Adamson",
+   "sa": 50,
+   "scorers_a": null,
+   "sb": 57,
+   "scorers_b": null
+  },
+  "34": {
+   "date": "2018-10-20",
+   "venue": "Araneta Coliseum - Quezon City",
+   "winner": "Ateneo",
+   "sa": 62,
+   "scorers_a": null,
+   "sb": 82,
+   "scorers_b": null
+  },
+  "35": {
+   "date": "2018-10-21",
+   "venue": "FilOil Flying V Centre",
+   "winner": "NU",
+   "sa": 61,
+   "scorers_a": null,
+   "sb": 69,
+   "scorers_b": null
+  },
+  "36": {
+   "date": "2018-10-21",
+   "venue": "FilOil Flying V Centre",
+   "winner": "UP",
+   "sa": 94,
+   "scorers_a": null,
+   "sb": 81,
+   "scorers_b": null
+  },
+  "37": {
+   "date": "2018-10-24",
+   "venue": "Araneta Coliseum - Quezon City",
+   "winner": "Ateneo",
+   "sa": 90,
+   "scorers_a": null,
+   "sb": 70,
+   "scorers_b": null
+  },
+  "38": {
+   "date": "2018-10-24",
+   "venue": "Araneta Coliseum - Quezon City",
+   "winner": "UP",
+   "sa": 95,
+   "scorers_a": null,
+   "sb": 82,
+   "scorers_b": null
+  },
+  "39": {
+   "date": "2018-10-27",
+   "venue": "Araneta Coliseum - Quezon City",
+   "winner": "Ateneo",
+   "sa": 79,
+   "scorers_a": null,
+   "sb": 64,
+   "scorers_b": null
+  },
+  "40": {
+   "date": "2018-10-27",
+   "venue": "Araneta Coliseum - Quezon City",
+   "winner": "La Salle",
+   "sa": 57,
+   "scorers_a": null,
+   "sb": 65,
+   "scorers_b": null
+  },
+  "41": {
+   "date": "2018-10-28",
+   "venue": "FilOil Flying V Centre",
+   "winner": "UST",
+   "sa": 68,
+   "scorers_a": null,
+   "sb": 79,
+   "scorers_b": null
+  },
+  "42": {
+   "date": "2018-10-28",
+   "venue": "FilOil Flying V Centre",
+   "winner": "Adamson",
+   "sa": 80,
+   "scorers_a": null,
+   "sb": 72,
+   "scorers_b": null
+  },
+  "43": {
+   "date": "2018-11-03",
+   "venue": "Ynares Center - Antipolo",
+   "winner": "La Salle",
+   "sa": 110,
+   "scorers_a": "Melecio 22, Dyke 16, Caracut 15, Go 14, Serrano 13, Baltazar 13, Santillan 6, Montalbo 4, Manuel 3, Capacio 2, Bates 2, Corteza 0.",
+   "sb": 69,
+   "scorers_b": "Lee 26, Cansino 14, Cosejo 5, Mahinay 5, Marcos 5, Zamora 4, Huang 3, Bataller 3, Bonleon 2, Agustin 2, Subido 0, Caunan 0."
+  },
+  "44": {
+   "date": "2018-11-03",
+   "venue": "Ynares Center - Antipolo",
+   "winner": "NU",
+   "sa": 71,
+   "scorers_a": "D. Ildefonso 24, Sinclair 13, Gallego 9, Rike 7, Salim 6, S. Ildefonso 6, Clemente 5, Gaye 1, Yu 0, Diputado 0, Galinato 0, Tibayan 0.",
+   "sb": 82,
+   "scorers_b": "Akhuetie 21, Desiderio 12, Vito 10, Ju. Gomez de Liaño 10, Murrell 8, Manzo 8, Prado 6, Gozum 4, Ja. Gomez de Liaño 2, Diego 1, Jaboneta 0, Lim 0, Tungcab 0, Spencer 0."
+  },
+  "45": {
+   "date": "2018-11-04",
+   "venue": "Ynares Center - Antipolo",
+   "winner": "FEU",
+   "sa": 80,
+   "scorers_a": "Tolentino 18, Tuffin 17, Ebona 12, Bienes 9, Inigo 6, Escoto 6, Gonzales 3, Nunag 3, Parker 2, Stockton 2, Comboy 2, Cani 0, Ramirez 0, Jopia 0.",
+   "sb": 61,
+   "scorers_b": "Pasaol 24, Cullar 6, Manalang 6, Varilla 6, Maloles 4, Gallardo 3, Bartolome 3, Antiporda 3, Sobrevega 3, Gagate 2, Conner 1, Beltran 0, Acuno 0."
+  },
+  "46": {
+   "date": "2018-11-04",
+   "venue": "Ynares Center - Antipolo",
+   "winner": "Ateneo",
+   "sa": 62,
+   "scorers_a": "Go 12, Ravena 10, Asistio 9, Tio 6, Kouame 6, Nieto Ma 5, Verano 5, Mamuyac 4, Nieto Mi 3, Belangel 2, Mendoza 0, Wong 0, Navarro 0.",
+   "sb": 48,
+   "scorers_b": "Lastimosa 13, Ahanmisi 10, Sarr 9, Manganti 6, Mojica 3, Zaldivar 2, Camacho 2, Magbuhos V 2, Macion 1, Catapusan 0, Colonia 0, Bernardo 0, Maata 0, Pingoy 0, Magbuhos W 0."
+  },
+  "47": {
+   "date": "2018-11-06",
+   "venue": "Araneta Coliseum",
+   "winner": "Adamson",
+   "sa": 96,
+   "scorers_a": null,
+   "sb": 83,
+   "scorers_b": null
+  },
+  "48": {
+   "date": "2018-11-06",
+   "venue": "Araneta Coliseum",
+   "winner": "La Salle",
+   "sa": 84,
+   "scorers_a": null,
+   "sb": 77,
+   "scorers_b": null
+  },
+  "51": {
+   "date": "2018-11-11",
+   "venue": "Araneta Coliseum",
+   "winner": "FEU",
+   "sa": 79,
+   "scorers_a": "Tolentino 16, Tuffin 15, Gonzales 9, Stockton 7, Inigo 6, Parker 6, Orizu 6, Bienes 5, Ebona 4, Comboy 3, Bayquin 2, Escoto 0, Cani 0.",
+   "sb": 74,
+   "scorers_b": "Clemente 38, Ildefonso D 12, Yu 4, Diputado 4, Aquino 2, Rike 2, Galinato 2, Tibayan 2, Salim 2, Gallego 2, Gaye 2, Malonzo 1, Ildefonso S 1, Joson 0, Sinclair 0."
+  },
+  "52": {
+   "date": "2018-11-11",
+   "venue": "Araneta Coliseum",
+   "winner": "Ateneo",
+   "sa": 62,
+   "scorers_a": "Melecio 13, Baltazar 12, Santillan 10, Samuel 8, Caracut 8, Manuel 5, Serrano 2, Montalbo 2, Bates 2, Go 0.",
+   "sb": 71,
+   "scorers_b": "Ravena 14, Kouame 11, Verano 9, Nieto Mi 7, Navarro 7, Nieto Ma 6, Mamuyac 5, Tio 5, Asistio 3, Go 3, Daves 1, Wong 0, Mendoza 0."
+  },
+  "53": {
+   "date": "2018-11-14",
+   "venue": "Mall of Asia Arena",
+   "winner": "Ateneo",
+   "sa": 62,
+   "scorers_a": "Subido 18, Agustin 15, Marcos 13, Mahinay 6, Huang 4, Cosejo 2, Lee 2, Ando 2, Bonleon 0, Caunan 0, Zamora 0, Bataller 0.",
+   "sb": 102,
+   "scorers_b": "Kouame 22, Navarro 17, Mendoza 9, Andrade 9, Go 8, Asistio 6, Ravena 6, Nieto Mi 5, Nieto Ma 5, Daves 4, Black 4, Verano 4, Belangel 3, Mamuyac 0, Tio 0, Wong 0."
+  },
+  "54": {
+   "date": "2018-11-14",
+   "venue": "Mall of Asia Arena",
+   "winner": "UP",
+   "sa": 81,
+   "scorers_a": "Baltazar 22, Melecio 19, Caracut 12, Samuel 8, Santillan 6, Serrano 5, Montalbo 5, Manuel 2, Bates 2, Dyke 0.",
+   "sb": 97,
+   "scorers_b": "Ju. Gomez de Liaño 27, Ja. Gomez de Liaño 19, Akhuetie 16, Desiderio 10, Manzo 6, Dario 5, Jaboneta 5, Tungcab 3, Prado 2, Gozum 2, Lim 2, Vito 0, Murrell 0."
+  },
+  "55": {
+   "date": "2018-11-18",
+   "venue": "Mall of Asia Arena",
+   "winner": "UE",
+   "sa": 79,
+   "scorers_a": null,
+   "sb": 71,
+   "scorers_b": null
+  },
+  "57": {
+   "date": "2018-11-21",
+   "venue": "Araneta Coliseum",
+   "winner": "FEU",
+   "sa": 70,
+   "scorers_a": "Santillan 20, Caracut 9, Melecio 9, Montalbo 7, Baltazar 6, Manuel 5, Samuel 4, Go 3, Dyke 3, Serrano 2, Bates 2.",
+   "sb": 71,
+   "scorers_b": "Tolentino 15, Ebona 12, Tuffin 11, Escoto 10, Comboy 8, Parker 7, Inigo 5, Cani 2, Orizu 1, Bienes 0, Stockton 0, Gonzales 0."
+  },
+  "58": {
+   "date": "2018-11-24",
+   "venue": "Mall of Asia Arena",
+   "winner": "UP",
+   "sa": 71,
+   "scorers_a": "Sarr 23, Manganti 15, Ahanmisi 9, Camacho 8, Lastimosa 7, Espeleta 5, Magbuhos V 4, Mojica 0, Bernardo 0, Pingoy 0, Catapusan 0.",
+   "sb": 73,
+   "scorers_b": "Desiderio 19, Gomez de Liaño Ju 19, Gomez de Liaño Ja 9, Manzo 9, Akhuetie 6, Prado 4, Dario 3, Vito 2, Jaboneta 2, Tungcab 0, Gozum 0, Murrell 0, Lim 0."
+  },
+  "59": {
+   "date": "2018-11-25",
+   "venue": "Araneta Coliseum",
+   "winner": "Ateneo",
+   "printed": "ateneo 80 vs FEU",
+   "note": "Page prints FEU 63; the box score and published result have FEU 61. Score not used."
+  },
+  "60": {
+   "date": "2018-11-28",
+   "venue": "Araneta Coliseum",
+   "winner": "UP",
+   "sa": 87,
+   "scorers_a": "Ahanmisi 20, Lastimosa 17, Sarr 16, Camacho 10, Pingoy 7, Magbuhos V. 6, Manganti 6, Mojica 2, Espeleta 2, Bernardo 1.",
+   "sb": 89,
+   "scorers_b": "Gomez de Liaño Ju. 30, Desiderio 16, Akhuetie 13, Gomez de Liaño Ja. 8, Prado 6, Tungcab 6, Dario 5, Manzo 4, Jaboneta 1, Vito 0, Lim 0."
+  },
+  "61": {
+   "date": "2018-12-01",
+   "venue": "Mall of Asia Arena",
+   "winner": "Ateneo",
+   "sa": 88,
+   "scorers_a": "Nieto Ma. 27, Ravena 21, Kouame 7, Tio 6, Verano 6, Mamuyac 5, Nieto Mi. 4, Asistio 4, Mendoza 3, Wong 3, Go 2, Navarro 0.",
+   "sb": 79,
+   "scorers_b": "Manzo 19, Gomez de Liaño Ju. 17, Gomez de Liaño Ja. 11, Akhuetie 10, Dario 9, Desiderio 5, Vito 3, Tungcab 3, Prado 2, Gozum 0, Jaboneta 0, Murrell 0."
+  },
+  "62": {
+   "date": "2018-12-05",
+   "venue": "Araneta Coliseum",
+   "winner": "Ateneo - Champions",
+   "sa": 99,
+   "scorers_a": "Ravena 38, Kouame 22, Verano 11, Tio 7, Belangel 6, Nieto Ma. 6, Asistio 6, Go 3, Wong 0, Mendoza 0, Andrade 0, Black 0, Nieto Mi. 0, Daves 0, Mamuyac 0, Navarro 0.",
+   "sb": 81,
+   "scorers_b": "Gomez de Liaño Ju. 24, Akhuetie 19, Desiderio 15, Gomez de Liaño Ja. 11, Dario 8, Vito 2, Lim 2, Española 0, Prado 0, Jaboneta 0, Murrell 0, Manzo 0, Spencer 0, Longa 0."
+  }
+ }
+}

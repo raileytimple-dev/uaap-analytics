@@ -1,13 +1,26 @@
 """Import the Season 81 box scores we have.
 
-Sources (both kept in data/s81/source/):
+Sources (all kept in data/s81/source/):
   * UAAP_S81_mens_6games_boxscores.csv: user-supplied; the No. 4 seed playoff and all five Final Four games.
   * ompongski_official_sheets.csv: transcribed from five official UAAP "Official Game Statistics" sheets posted
-    by @ompongski (images in site/assets/uaap-archive/media): La Salle elimination games 17, 18, 21, 24 and 38.
-    Each team box keeps its printed Team and Totals lines, and every column is checked against them.
+    by @ompongski (images in site/assets/uaap-archive/media): La Salle elimination games 3, 12, 23, 31 and 40.
+  * user_official_sheets.csv: transcribed from official sheets supplied by the user as images
+    (data/s81/source/images/): elimination games 1, 4, 6, 7, 8, 10, 15, 16, 18, 19, 26, 28, 30, 32, 33, 34, 43,
+    48, 52, 53, 54 and 56, plus the No. 4 seed playoff (57) and Finals Game 1 (61).
+    Each team box keeps its printed Team and Totals lines, and every column is checked against them. The Team
+    line's fouls are the bench or coach fouls the printed totals include.
+    Where a game is in both the user file and an official sheet (57 and 61), the sheet wins; the user file's
+    DNP rows for players the sheet does not list are kept.
+
+Game numbers are the official UAAP game numbers, as printed on the sheets and on the UAAP's 1st- and
+2nd-round schedules (images in data/s81/source/images/; data/s81/README.md lists the old site ids).
+Dates and venues for every game come from the official sheets, the user file, the schedule page
+(philippinebasketballteam_schedule.json, parsed from philippinebasketballteam.com), news reports for three games
+the page omits (NEWS_DATES) and the UAAP schedule where the page date is wrong (UAAP_SCHEDULE_DATES).
+Scores always come from data/s81/games.csv.
 
 Writes data/s81/player_game_stats.csv (Season 82 column layout), data/s81/fsa.csv and
-data/s81/full_names_pending.json; fills those games' dates and venues in data/s81/games.csv; adds the box-score
+data/s81/full_names_pending.json; fills every game's date and venue in data/s81/games.csv; adds the box-score
 source and documented full names to data/s81/season.json and data/uaap_player_names.json.
 
 Corrections, all recorded in data/s81/README.md:
@@ -25,53 +38,61 @@ import csv
 import json
 from pathlib import Path
 
+from official_sheets import COLUMNS, box_row, read_records, score_of, sheet_rows
+
 ROOT = Path(__file__).resolve().parents[1]
 FOLDER = ROOT / "data" / "s81"
 USER_SOURCE = FOLDER / "source" / "UAAP_S81_mens_6games_boxscores.csv"
 SHEET_SOURCE = FOLDER / "source" / "ompongski_official_sheets.csv"
-SOURCE_NOTE = ("User-supplied UAAP Season 81 box scores for the No. 4 seed playoff and all five Final Four games "
-               "(data/s81/source/UAAP_S81_mens_6games_boxscores.csv), and five official UAAP game-statistics sheets "
-               "for La Salle elimination games posted by @ompongski (data/s81/source/ompongski_official_sheets.csv)")
-SHEET_POSTS = {  # site game id -> the @ompongski post with the official sheet
-    "17": "https://x.com/ompongski/status/1038668446051889158",
-    "18": "https://x.com/ompongski/status/1042361931363889153",
-    "21": "https://x.com/ompongski/status/1047398793417711616",
-    "38": "https://x.com/ompongski/status/1052467686687440896",
-    "24": "https://x.com/ompongski/status/1056129742125047808",
+USER_SHEET_SOURCE = FOLDER / "source" / "user_official_sheets.csv"
+SCHEDULE_SOURCE = FOLDER / "source" / "philippinebasketballteam_schedule.json"
+# The three elimination games missing from the schedule page, dated by news reports.
+NEWS_DATES = {
+    "56": ("2018-11-18", "Mall of Asia Arena", "https://www.rappler.com/sports/uaap/216973-results-feu-tamaraws-adamson-falcons-november-18-2018/"),
+    "49": ("2018-11-10", "Smart Araneta Coliseum", "https://www.gmanetwork.com/news/sports/basketball/674279/adamson-escapes-ue-s-hot-start-tightens-hold-on-second-spot/story/"),
+    "50": ("2018-11-10", "Smart Araneta Coliseum", "https://www.gmanetwork.com/news/topstories/nation/674285/up-s-final-4-bid-still-alive-after-beating-ust-for-7th-win/story/"),
 }
+# The UAAP's own schedules (data/s81/source/images/uaap_schedule_1st_round.jpg, uaap_schedule_2nd_round.jpg) win
+# over the schedule page where the page is wrong and no sheet covers the game.
+UAAP_SCHEDULE_DATES = {"47": ("2018-11-07", "Smart Araneta Coliseum")}  # the page prints Nov 6
+VENUES = {"Mall of Asia": "Mall of Asia Arena", "MOA Arena": "Mall of Asia Arena", "Araneta": "Smart Araneta Coliseum",
+          "FilOil": "Filoil Flying V Centre", "Ynares": "Ynares Center"}
+
+
+def venue_name(printed):
+    return next((name for key, name in VENUES.items() if key.lower() in printed.lower()), printed)
+SOURCE_NOTE = ("User-supplied UAAP Season 81 box scores for the No. 4 seed playoff and all five Final Four games "
+               "(data/s81/source/UAAP_S81_mens_6games_boxscores.csv), five official UAAP game-statistics sheets "
+               "for La Salle elimination games posted by @ompongski (data/s81/source/ompongski_official_sheets.csv) "
+               "and more official sheets supplied by the user (data/s81/source/user_official_sheets.csv, images in "
+               "data/s81/source/images/), which replace the user file for the No. 4 seed playoff and Finals Game 1")
+SHEET_POSTS = {  # official game number -> the @ompongski post with the official sheet
+    "3": "https://x.com/ompongski/status/1038668446051889158",
+    "12": "https://x.com/ompongski/status/1042361931363889153",
+    "23": "https://x.com/ompongski/status/1047398793417711616",
+    "31": "https://x.com/ompongski/status/1052467686687440896",
+    "40": "https://x.com/ompongski/status/1056129742125047808",
+}
+USER_SHEET_NOTE = "Official UAAP game-statistics sheet, Season 81 game {} (user-supplied image)"
+
+
+def sheet_source(game_id):
+    """Where a sheet's printed names come from: the @ompongski post, or the user-supplied image."""
+    return SHEET_POSTS.get(game_id) or USER_SHEET_NOTE.format(game_id)
+
+
+def sheet_records():
+    return read_records((SHEET_SOURCE, USER_SHEET_SOURCE))
+
+
 TEAM_CODES = {"AdU": "ADU"}
 USER_RENAMES = {("UP", "J. Gomez de Liaño", "1"): "Ju. Gomez de Liano", ("UP", "J. Gomez de Liaño", "6"): "Ja. Gomez de Liano",
                 ("DLSU", "L. Santillian", "25"): "L. Santillan"}
 FSA = ["ADMU|A. Kouame", "ADU|P. Sarr", "FEU|P. Orizu", "NU|I. Gaye", "UP|B. Akhuetie"]
-COLUMNS = ["season", "game_id", "date", "team", "opponent", "player", "jersey", "pos", "starter", "dnp", "min", "pts",
-           "fgm", "fga", "fg2m", "fg2a", "fg3m", "fg3a", "ftm", "fta", "oreb", "dreb", "reb", "ast", "tov", "stl", "blk",
-           "pf", "fouls_drawn", "plus_minus", "penalty_fouls", "blocks_received", "source_ofd", "source_player"]
-SHEET_TOTAL_COLUMNS = ["pts", "fgm", "fga", "fg3m", "fg3a", "ftm", "fta", "reb", "oreb", "ast", "stl", "tov", "blk", "blk_rec", "pf"]
-
-
 def read_games():
     with open(FOLDER / "games.csv", encoding="utf-8", newline="") as f:
         reader = csv.DictReader(f)
         return reader.fieldnames, list(reader)
-
-
-def score_of(game, team):
-    return int(game["score_a"] if game["team_a"] == team else game["score_b"])
-
-
-def box_row(game, team, opp, player, jersey, pos, starter, mins, n, source_player, blocks_received=""):
-    """One player-game row in the Season 82 column layout."""
-    dnp = mins == 0 and not any(n[k] for k in n if k != "pm")
-    assert n["pts"] == 2 * (n["fgm"] - n["fg3m"]) + 3 * n["fg3m"] + n["ftm"], f"points do not add up: {game['game_id']} {player}"
-    return {
-        "season": 81, "game_id": game["game_id"], "date": game["date"], "team": team, "opponent": opp,
-        "player": player, "jersey": jersey, "pos": pos, "starter": starter, "dnp": dnp, "min": round(mins, 6),
-        "pts": n["pts"], "fgm": n["fgm"], "fga": n["fga"], "fg2m": n["fgm"] - n["fg3m"], "fg2a": n["fga"] - n["fg3a"],
-        "fg3m": n["fg3m"], "fg3a": n["fg3a"], "ftm": n["ftm"], "fta": n["fta"], "oreb": n["oreb"],
-        "dreb": n["reb"] - n["oreb"], "reb": n["reb"], "ast": n["ast"], "tov": n["tov"], "stl": n["stl"],
-        "blk": n["blk"], "pf": n["pf"], "fouls_drawn": "", "plus_minus": n["pm"], "penalty_fouls": "",
-        "blocks_received": blocks_received, "source_ofd": "", "source_player": source_player,
-    }
 
 
 def user_rows(games_by_key):
@@ -87,52 +108,40 @@ def user_rows(games_by_key):
                  "tov": r["TO"], "pf": r["PF"], "pm": r["+/-"]}
             n = {k: int(v or 0) for k, v in n.items()}
             player = USER_RENAMES.get((team, r["Player"], r["Number"]), r["Player"])
-            rows.append(box_row(game, team, opp, player, r["Number"], r["Position"], r["Starter"] == "Yes",
+            rows.append(box_row(81, game, team, opp, player, r["Number"], r["Position"], r["Starter"] == "Yes",
                                 m + s / 60, n, r["Player"]))  # "1:60" becomes 2.0
     return rows
-
-
-def sheet_rows(games_by_id):
-    rows, sheet_names = [], {}
-    with open(SHEET_SOURCE, encoding="utf-8") as f:
-        records = list(csv.DictReader(f))
-    boxes = {}
-    for r in records:
-        boxes.setdefault((r["site_game_id"], r["team"]), []).append(r)
-    for (game_id, team), box in boxes.items():
-        game = games_by_id[game_id]
-        players = [r for r in box if r["player_id"] not in ("TEAM", "TOTALS")]
-        team_line = next(r for r in box if r["player_id"] == "TEAM")
-        totals = next(r for r in box if r["player_id"] == "TOTALS")
-        for column in SHEET_TOTAL_COLUMNS:  # every column must reproduce the printed totals
-            total = sum(int(r[column]) for r in players) + int(team_line[column] or 0)
-            assert total == int(totals[column]), f"game {game_id} {team} {column}: {total} vs printed {totals[column]}"
-        assert int(totals["pts"]) == score_of(game, team), f"game {game_id} {team}: total vs final score"
-        assert abs(sum(float(r["min"]) for r in players) - 200) < 0.1, f"game {game_id} {team}: minutes"
-        for r in players:
-            n = {k: int(r[k]) for k in ("pts", "fgm", "fga", "fg3m", "fg3a", "ftm", "fta", "oreb", "reb", "ast", "stl",
-                                         "blk", "tov", "pf")}
-            n["pm"] = int(r["plus_minus"])
-            player = r["player_id"].split("|", 1)[1]
-            rows.append(box_row(game, team, r["opponent"], player, r["number"], "", r["starter"] == "Yes",
-                                float(r["min"]), n, r["sheet_name"], int(r["blk_rec"])))
-            last, _, first = r["sheet_name"].partition(", ")
-            suffix = ""
-            if last.endswith(" Jr."):
-                last, suffix = last[:-4], " Jr."
-            sheet_names.setdefault(r["player_id"], (f"{first} {last}{suffix}".strip(), SHEET_POSTS[game_id]))
-    return rows, sheet_names
 
 
 def main():
     fields, games = read_games()
     games_by_id = {g["game_id"]: g for g in games}
-    # the official sheets supply dates and venues for their elimination games
-    with open(SHEET_SOURCE, encoding="utf-8") as f:
-        for r in csv.DictReader(f):
-            game = games_by_id[r["site_game_id"]]
-            year, month, day = r["date"].split("-")
-            game["date"], game["venue"] = f"{month}/{day}/{year[2:]}", r["venue"]
+    # Dates and venues: official sheets first, then the user file (already in games.csv for its games),
+    # then the schedule page, then news reports for the three games the page omits.
+    def set_date(game, iso, venue):
+        year, month, day = iso.split("-")
+        game["date"], game["venue"] = f"{month}/{day}/{year[2:]}", venue
+    records = sheet_records()
+    for r in records:
+        set_date(games_by_id[r["site_game_id"]], r["date"], r["venue"])
+    sheet_ids = {r["site_game_id"] for r in records}
+    schedule = json.loads(SCHEDULE_SOURCE.read_text(encoding="utf-8"))["games"]
+    for game_id, game in games_by_id.items():
+        if game_id in sheet_ids:
+            continue
+        if game_id in UAAP_SCHEDULE_DATES:
+            set_date(game, *UAAP_SCHEDULE_DATES[game_id])
+            continue
+        if game_id in schedule:
+            entry = schedule[game_id]
+            if game["date"]:  # the user file's own dates must agree with the page
+                month, day, year = game["date"].split("/")
+                assert f"20{year}-{month}-{day}" == entry["date"], f"game {game_id}: date differs from the schedule page"
+            else:
+                set_date(game, entry["date"], venue_name(entry["venue"]))
+        elif game_id in NEWS_DATES and not game["date"]:
+            set_date(game, *NEWS_DATES[game_id][:2])
+    assert all(g["date"] for g in games), "every Season 81 game should have a date"
     with open(FOLDER / "games.csv", "w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=fields, lineterminator="\r\n")
         writer.writeheader()
@@ -143,8 +152,19 @@ def main():
             month, day, year = g["date"].split("/")
             games_by_key[(f"20{year}-{month}-{day}", frozenset((g["team_a"], g["team_b"])))] = g
 
-    sheet, sheet_names = sheet_rows(games_by_id)
-    rows = user_rows(games_by_key) + sheet
+    sheet, sheet_names = sheet_rows(81, sheet_records(), games_by_id, sheet_source)
+    # An official sheet replaces the user file for the same game; the user file's DNP rows stay for players
+    # the sheet does not list (sheets print only players who played).
+    sheet_games = {r["game_id"] for r in sheet}
+    on_sheet = {(r["game_id"], r["team"], r["player"]) for r in sheet}
+    user = []
+    for r in user_rows(games_by_key):
+        if r["game_id"] not in sheet_games:
+            user.append(r)
+        elif (r["game_id"], r["team"], r["player"]) not in on_sheet:
+            assert r["dnp"], f"game {r['game_id']}: {r['team']} {r['player']} played but is not on the official sheet"
+            user.append(r)
+    rows = user + sheet
     seen = set()
     for r in rows:
         key = (r["game_id"], r["team"], r["player"])
@@ -189,9 +209,12 @@ def main():
     config["box_score_source"] = SOURCE_NOTE
     config["profile_overrides"] = {player_id: {"full_name": name, "full_name_source": sources[player_id]}
                                    for player_id, name in documented.items()}
-    config["note"] = ("All elimination and playoff scores are available. Box scores cover five La Salle elimination games, "
-                      "the No. 4 seed playoff and all five Final Four games. Elimination dates, round-by-round order, complete "
-                      "rosters and the other elimination-round box scores still need source records.")
+    elimination = [g for g in games if int(g["game_id"]) <= 56]  # games 57-62 are the No. 4 seed playoff and the Final Four
+    covered = len({r["game_id"] for r in rows if int(r["game_id"]) <= 56})
+    config["note"] = (f"All elimination and playoff scores are available. Box scores cover {covered} of the {len(elimination)} "
+                      "elimination games, the No. 4 seed playoff and all five Final Four games. Every game has a date and venue "
+                      "(schedule page, official sheets and news reports). Complete rosters and the other "
+                      f"{len(elimination) - covered} elimination-round box scores still need source records.")
     config_path.write_text(json.dumps(config, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\r\n")
 
     dnp = sum(r["dnp"] for r in rows)

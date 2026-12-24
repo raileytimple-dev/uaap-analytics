@@ -1,0 +1,701 @@
+site_game_id,sheet_game_no,date,venue,round,team,opponent,team_score,opp_score,player_id,sheet_name,number,starter,min,pts,fgm,fga,fg3m,fg3a,ftm,fta,reb,oreb,ast,stl,tov,blk,blk_rec,pf,plus_minus
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UP,UE,87,58,UP|Ju. Gomez de Liano,"Gomez De Liano, Juan",1,Yes,31.50,16,6,9,3,5,1,2,7,2,6,0,2,0,0,1,25
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UP,UE,87,58,UP|B. Akhuetie,"Akhuetie, Bright",0,Yes,30.17,15,6,11,0,0,3,6,18,7,2,0,3,3,0,3,27
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UP,UE,87,58,UP|J. Manzo,"Manzo, Jun",13,Yes,19.83,13,4,6,1,2,4,4,1,0,2,0,3,0,0,3,28
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UP,UE,87,58,UP|P. Desiderio,"Desiderio, Paul",18,Yes,29.00,12,5,18,1,8,1,3,10,6,3,1,1,0,1,3,23
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UP,UE,87,58,UP|Ja. Gomez de Liano,"Gomez De Liano, Javier",6,No,15.83,10,4,6,1,3,1,1,1,0,0,1,1,1,0,0,17
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UP,UE,87,58,UP|C. Vito,"Vito, Christopher",15,No,4.67,7,3,3,1,1,0,0,1,1,0,0,0,1,0,0,4
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UP,UE,87,58,UP|D. Murrell,"Murrell, David",10,Yes,19.50,6,3,8,0,1,0,0,6,2,1,2,1,0,2,0,9
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UP,UE,87,58,UP|J. Lim,"Lim, Jarrell",12,No,8.67,2,1,1,0,0,0,0,1,0,1,0,0,0,0,1,-7
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UP,UE,87,58,UP|F. Tungcab,"Tungcab, Frederick",11,No,7.83,2,1,2,0,1,0,0,0,0,1,1,2,0,0,3,-4
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UP,UE,87,58,UP|J. Prado,"Prado, Jerson",20,No,6.83,2,0,0,0,0,2,2,4,1,0,0,0,0,0,1,2
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UP,UE,87,58,UP|W. Gozum,"Gozum, Will",19,No,6.33,2,1,3,0,0,0,0,2,0,0,0,0,1,0,1,6
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UP,UE,87,58,UP|D. Dario,"Dario, Diego",5,No,8.33,0,0,2,0,0,0,0,0,0,0,0,1,0,0,0,6
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UP,UE,87,58,UP|J. Spencer,"Spencer, James",3,No,3.83,0,0,1,0,0,0,0,1,0,0,0,0,0,0,1,6
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UP,UE,87,58,UP|F. Jaboneta,"Jaboneta, Felixberto",17,No,3.67,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,3
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UP,UE,87,58,UP|J. Espanola,"Espanola, John",7,No,2.17,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,4
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UP,UE,87,58,UP|D. Longa,"Longa, Dominic",33,No,1.83,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UP,UE,87,58,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UP,UE,87,58,TOTALS,Totals,,,200.00,87,34,70,7,21,12,18,53,19,17,5,15,6,3,17,152
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UE,UP,58,87,UE|A. Pasaol,"Pasaol, Alvin",23,Yes,31.67,14,5,18,2,7,2,3,7,3,1,0,4,0,1,1,-25
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UE,UP,58,87,UE|J. Antiporda,"Antiporda, Jose",81,No,21.33,9,4,5,0,1,1,3,2,0,2,1,4,0,0,1,-9
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UE,UP,58,87,UE|A. Beltran,"Beltran, Allan",7,No,16.67,8,3,3,0,0,2,2,2,0,0,0,0,0,0,1,-10
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UE,UP,58,87,UE|P. Manalang,"Manalang, Philip",18,Yes,26.83,6,3,12,0,4,0,2,2,2,4,0,1,0,1,0,-32
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UE,UP,58,87,UE|J. Varilla,"Varilla, Jason",9,No,24.17,6,2,9,0,4,2,2,2,1,5,1,0,1,1,1,-6
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UE,UP,58,87,UE|W. Bartolome,"Bartolome, Wilson",21,No,22.17,4,2,5,0,0,0,0,6,5,0,0,1,1,0,2,2
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UE,UP,58,87,UE|M. Maloles,"Maloles, Mark",2,No,6.83,4,1,2,1,1,1,2,2,0,0,1,0,0,0,0,7
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UE,UP,58,87,UE|J. Cullar,"Cullar, Jose Carlos",26,No,8.17,3,0,3,0,2,3,4,2,1,1,1,0,0,1,1,-7
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UE,UP,58,87,UE|C. Conner,"Conner, Christopher",1,Yes,15.33,2,1,4,0,1,0,0,2,0,1,0,1,1,0,2,-21
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UE,UP,58,87,UE|R. Acuno,"Acuno, Rey Mark",17,Yes,10.17,2,1,4,0,1,0,0,1,0,0,0,1,0,2,2,-25
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UE,UP,58,87,UE|R. Gallardo,"Gallardo, Ric",84,Yes,11.33,0,0,1,0,1,0,0,4,2,0,0,1,0,0,4,-22
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UE,UP,58,87,UE|C. Lacap,"Lacap, Carl Brian",8,No,5.33,0,0,1,0,1,0,0,3,1,0,0,0,0,0,1,-2
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UE,UP,58,87,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+1,1,2018-09-08,Mall of Asia Arena,1st Round,UE,UP,58,87,TOTALS,Totals,,,200.00,58,22,67,3,23,11,18,35,15,14,4,14,3,6,16,-150
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADMU,ADU,70,74,ADMU|J. Nieto,"Nieto, Matthew",12,Yes,26.50,21,5,12,1,6,10,12,4,0,1,2,0,0,0,2,12
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADMU,ADU,70,74,ADMU|R. Verano,"Verano, Rafael",22,No,17.00,10,2,7,1,3,5,6,8,4,0,1,0,0,0,2,2
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADMU,ADU,70,74,ADMU|T. Ravena,"Ravena, Ferdinand",0,Yes,20.83,7,3,12,1,5,0,2,3,1,0,0,2,1,0,4,1
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADMU,ADU,70,74,ADMU|A. Asistio,"Asistio, Antonio",4,Yes,20.17,7,2,6,1,3,2,3,1,1,0,0,0,0,0,2,-12
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADMU,ADU,70,74,ADMU|I. Go,"Go, Isaac",11,No,21.17,6,2,6,2,6,0,0,4,0,2,0,1,1,0,3,-13
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADMU,ADU,70,74,ADMU|W. Navarro,"Navarro, Willam",13,Yes,21.00,5,2,8,0,2,1,1,6,2,1,0,3,0,0,0,-3
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADMU,ADU,70,74,ADMU|J. Mendoza,"Mendoza, Jose Lorenzo",10,No,13.83,5,1,4,1,3,2,2,1,0,0,0,1,0,1,3,4
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADMU,ADU,70,74,ADMU|M. Nieto,"Nieto, Michael",7,No,15.83,4,1,6,1,4,1,2,6,4,1,0,2,0,0,2,-1
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADMU,ADU,70,74,ADMU|A. Black,"Black, Aaron",8,No,7.83,4,2,3,0,0,0,0,0,0,0,1,1,0,0,0,-1
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADMU,ADU,70,74,ADMU|A. Kouame,"Kouame, Kakou",34,Yes,18.83,1,0,4,0,1,1,2,11,4,2,0,2,4,0,3,8
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADMU,ADU,70,74,ADMU|A. Wong,"Wong, Adrian",3,No,10.50,0,0,2,0,1,0,0,0,0,1,0,2,0,0,2,-10
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADMU,ADU,70,74,ADMU|T. Tio,"Tio, Christian",19,No,5.00,0,0,1,0,1,0,0,1,0,0,0,1,0,0,0,-5
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADMU,ADU,70,74,ADMU|S. Belangel,"Belangel, Samjosef",27,No,1.50,0,0,0,0,0,0,0,0,0,0,0,2,0,0,2,-7
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADMU,ADU,70,74,TEAM,Team,,,,0,0,0,0,0,0,0,3,2,0,0,2,0,0,1,
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADMU,ADU,70,74,TOTALS,Totals,,,200.00,70,20,71,8,35,22,30,48,18,8,4,19,6,1,26,-25
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADU,ADMU,74,70,ADU|J. Ahanmisi,"Ahanmisi, Jerrick",2,Yes,31.83,23,8,17,4,10,3,5,4,3,1,0,1,0,1,2,2
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADU,ADMU,74,70,ADU|V. Magbuhos,"Magbuhos, Vince",29,Yes,25.50,10,4,5,0,0,2,3,10,2,0,1,2,0,1,3,-5
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADU,ADMU,74,70,ADU|P. Sarr,"Sarr, Papi",21,Yes,28.50,8,4,13,0,0,0,2,9,5,1,1,3,0,2,4,9
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADU,ADMU,74,70,ADU|J. Espeleta,"Espeleta, Jonathan",11,No,16.67,7,3,5,0,2,1,2,8,1,1,3,2,0,0,2,12
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADU,ADMU,74,70,ADU|C. Catapusan,"Catapusan, Conrad",4,No,12.83,7,3,4,0,1,1,1,2,1,0,0,2,0,0,4,-1
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADU,ADMU,74,70,ADU|J. Lastimosa,"Lastimosa, Jerom",7,No,12.17,6,2,6,0,2,2,3,3,2,4,1,2,0,0,5,7
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADU,ADMU,74,70,ADU|S. Manganti,"Manganti, Sean",1,Yes,24.17,4,0,9,0,4,4,5,6,1,1,2,2,0,2,2,-9
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADU,ADMU,74,70,ADU|J. Pingoy,"Pingoy, Jerie",14,No,12.00,3,1,3,1,2,0,0,0,0,1,0,1,0,0,2,6
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADU,ADMU,74,70,ADU|E. Mojica,"Mojica, Egie Boy",19,No,6.17,3,1,2,1,2,0,0,0,0,0,0,1,0,0,0,-4
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADU,ADMU,74,70,ADU|S. Camacho,"Camacho, Simon",10,No,12.83,2,0,1,0,0,2,2,2,0,0,0,2,0,0,4,7
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADU,ADMU,74,70,ADU|J. Colonia,"Colonia, Jed Cedrick",17,Yes,10.83,1,0,1,0,0,1,2,7,1,2,0,1,1,0,1,2
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADU,ADMU,74,70,ADU|K. Bernardo,"Bernardo, Kristian",20,No,6.50,0,0,1,0,0,0,0,1,0,0,0,0,0,1,1,-1
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADU,ADMU,74,70,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,2,0,0,1,
+4,4,2018-09-09,Mall of Asia Arena,1st Round,ADU,ADMU,74,70,TOTALS,Totals,,,200.00,74,26,67,6,23,16,25,52,16,11,8,21,1,7,31,25
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,UP,ADMU,79,87,UP|Ju. Gomez de Liano,"Gomez De Liano, Juan",1,Yes,35.33,29,12,19,4,7,1,2,6,1,2,1,6,0,0,3,-11
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,UP,ADMU,79,87,UP|P. Desiderio,"Desiderio, Paul",18,Yes,31.50,15,7,13,0,3,1,2,6,3,6,0,3,0,1,3,-4
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,UP,ADMU,79,87,UP|J. Manzo,"Manzo, Jun",13,Yes,26.50,9,3,10,2,4,1,2,1,0,3,1,3,0,1,4,-10
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,UP,ADMU,79,87,UP|B. Akhuetie,"Akhuetie, Bright",0,Yes,33.83,8,4,10,0,1,0,0,11,4,9,2,0,0,2,4,-6
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,UP,ADMU,79,87,UP|Ja. Gomez de Liano,"Gomez De Liano, Javier",6,No,11.17,5,2,6,1,2,0,0,1,0,0,0,0,0,1,0,-4
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,UP,ADMU,79,87,UP|D. Murrell,"Murrell, David",10,Yes,18.33,4,2,6,0,0,0,0,4,3,0,0,1,0,2,3,-7
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,UP,ADMU,79,87,UP|D. Dario,"Dario, Diego",5,No,8.67,3,1,3,0,1,1,1,1,0,0,0,1,0,0,0,-4
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,UP,ADMU,79,87,UP|W. Gozum,"Gozum, Will",19,No,8.00,2,1,3,0,0,0,0,3,1,0,0,0,0,0,1,3
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,UP,ADMU,79,87,UP|J. Prado,"Prado, Jerson",20,No,6.17,2,1,2,0,0,0,0,2,1,0,0,1,0,0,1,-2
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,UP,ADMU,79,87,UP|C. Vito,"Vito, Christopher",15,No,4.17,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,1
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,UP,ADMU,79,87,UP|F. Jaboneta,"Jaboneta, Felixberto",17,No,6.17,0,0,1,0,0,0,0,1,1,0,0,0,0,0,1,1
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,UP,ADMU,79,87,UP|J. Lim,"Lim, Jarrell",12,No,6.00,0,0,1,0,1,0,0,2,0,0,0,1,0,0,2,5
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,UP,ADMU,79,87,UP|F. Tungcab,"Tungcab, Frederick",11,No,2.17,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,3
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,UP,ADMU,79,87,UP|J. Spencer,"Spencer, James",3,No,2.00,0,0,1,0,1,0,0,0,0,0,0,1,0,0,1,-5
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,UP,ADMU,79,87,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,UP,ADMU,79,87,TOTALS,Totals,,,200.00,79,34,76,7,20,4,7,38,14,20,5,17,0,7,24,-40
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,ADMU,UP,87,79,ADMU|T. Ravena,"Ravena, Ferdinand",0,Yes,27.17,17,4,10,0,3,9,11,11,1,4,0,2,1,0,1,4
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,ADMU,UP,87,79,ADMU|A. Asistio,"Asistio, Antonio",4,Yes,21.33,16,6,10,4,5,0,0,0,0,0,1,0,0,0,2,16
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,ADMU,UP,87,79,ADMU|A. Kouame,"Kouame, Kakou",34,Yes,23.50,14,4,8,0,0,6,8,9,5,0,0,3,5,0,1,5
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,ADMU,UP,87,79,ADMU|J. Nieto,"Nieto, Matthew",12,Yes,26.83,12,3,6,1,3,5,6,1,0,4,0,2,0,0,2,6
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,ADMU,UP,87,79,ADMU|M. Nieto,"Nieto, Michael",7,No,12.83,7,2,5,1,2,2,2,5,1,1,1,0,0,0,0,4
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,ADMU,UP,87,79,ADMU|A. Wong,"Wong, Adrian",3,No,17.83,5,1,4,1,3,2,2,0,0,4,0,1,0,0,0,9
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,ADMU,UP,87,79,ADMU|I. Go,"Go, Isaac",11,No,16.50,5,2,7,1,5,0,0,5,2,1,0,0,1,0,0,3
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,ADMU,UP,87,79,ADMU|J. Mendoza,"Mendoza, Jose Lorenzo",10,No,11.83,5,2,6,1,3,0,0,1,0,0,1,0,0,0,0,-7
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,ADMU,UP,87,79,ADMU|R. Verano,"Verano, Rafael",22,Yes,23.33,4,1,3,0,0,2,2,4,1,0,5,5,0,0,5,12
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,ADMU,UP,87,79,ADMU|A. Black,"Black, Aaron",8,No,4.50,2,1,1,0,0,0,0,2,1,0,0,0,0,0,0,0
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,ADMU,UP,87,79,ADMU|W. Navarro,"Navarro, Willam",13,No,10.00,0,0,2,0,1,0,0,2,2,2,0,2,0,0,0,-9
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,ADMU,UP,87,79,ADMU|S. Belangel,"Belangel, Samjosef",27,No,4.33,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,-3
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,ADMU,UP,87,79,TEAM,Team,,,,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,
+6,6,2018-09-12,Smart Araneta Coliseum,1st Round,ADMU,UP,87,79,TOTALS,Totals,,,200.00,87,26,63,9,25,26,31,41,13,16,8,16,7,0,11,40
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UST,UP,86,72,UST|C. Cansino,"Cansino, Crispin John",27,Yes,29.50,16,5,6,2,3,4,6,10,4,7,2,3,0,0,2,7
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UST,UP,86,72,UST|R. Subido,"Subido, Henri",5,No,24.83,13,4,16,2,10,3,5,3,1,6,0,1,0,0,1,7
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UST,UP,86,72,UST|J. Zamora,"Zamora, John Kenneth",8,Yes,16.83,12,4,6,4,6,0,0,2,0,0,0,0,0,0,0,3
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UST,UP,86,72,UST|D. Lee,"Lee, Dean Marvin",6,Yes,30.33,11,3,10,3,9,2,2,4,1,1,0,0,0,0,1,6
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UST,UP,86,72,UST|Z. Huang,"Huang, Zachary Lance",13,Yes,23.67,9,3,11,0,1,3,4,13,4,1,0,1,0,0,4,13
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UST,UP,86,72,UST|R. Caunan,"Enrique Jr., Caunan",11,Yes,22.17,8,3,7,0,0,2,2,5,3,1,0,2,1,0,3,18
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UST,UP,86,72,UST|M. Bonleon,"Bonleon II, Mario",4,No,8.50,7,3,5,0,1,1,2,0,0,0,0,0,1,0,2,-3
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UST,UP,86,72,UST|T. Agustin,"Agustin, Tobi Bryan",15,No,3.17,5,2,3,0,0,1,2,1,0,0,0,0,0,0,0,6
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UST,UP,86,72,UST|G. Mahinay,"Mahinay, Garmy",26,No,13.67,2,1,1,0,0,0,0,4,2,1,0,2,0,0,5,-8
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UST,UP,86,72,UST|I. Bataller,"Bataller, Ira",2,No,11.67,2,1,3,0,1,0,0,6,1,0,0,2,0,0,1,-5
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UST,UP,86,72,UST|J. Marcos,"Marcos, Joshua",7,No,9.17,1,0,1,0,0,1,2,2,2,1,0,1,0,0,1,11
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UST,UP,86,72,UST|N. Consejo,"Consejo, Nat",16,No,6.50,0,0,1,0,0,0,0,1,1,0,0,1,0,1,1,10
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UST,UP,86,72,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UST,UP,86,72,TOTALS,Totals,,,200.00,86,29,70,11,31,17,25,51,19,18,2,14,2,1,21,65
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UP,UST,72,86,UP|B. Akhuetie,"Akhuetie, Bright",0,Yes,34.17,18,9,16,0,0,0,0,11,3,4,2,4,0,0,1,-13
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UP,UST,72,86,UP|Ja. Gomez de Liano,"Gomez De Liano, Javier",6,No,24.00,12,5,9,1,3,1,1,3,1,2,1,1,1,0,2,-1
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UP,UST,72,86,UP|D. Dario,"Dario, Diego",5,No,11.50,10,4,7,2,5,0,2,2,0,2,0,0,0,0,4,3
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UP,UST,72,86,UP|Ju. Gomez de Liano,"Gomez De Liano, Juan",1,Yes,32.17,9,4,10,1,5,0,0,4,0,4,1,2,0,1,4,-2
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UP,UST,72,86,UP|P. Desiderio,"Desiderio, Paul",18,Yes,21.67,6,3,11,0,3,0,1,5,3,2,1,1,0,0,2,-22
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UP,UST,72,86,UP|D. Murrell,"Murrell, David",10,No,9.33,6,2,3,0,0,2,6,3,1,0,0,0,0,0,1,-1
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UP,UST,72,86,UP|C. Vito,"Vito, Christopher",15,No,6.67,3,1,2,1,1,0,0,1,0,0,0,1,0,0,2,-1
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UP,UST,72,86,UP|J. Lim,"Lim, Jarrell",12,No,12.00,2,0,3,0,0,2,2,2,0,1,0,0,0,0,1,-8
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UP,UST,72,86,UP|J. Spencer,"Spencer, James",3,No,9.50,2,1,1,0,0,0,0,3,2,2,0,0,0,0,1,6
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UP,UST,72,86,UP|F. Tungcab,"Tungcab, Frederick",11,No,6.17,2,1,2,0,1,0,0,1,1,0,0,0,0,0,1,-4
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UP,UST,72,86,UP|W. Gozum,"Gozum, Will",19,Yes,5.83,2,1,5,0,0,0,0,2,2,0,0,1,0,1,2,-10
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UP,UST,72,86,UP|J. Manzo,"Manzo, Jun",13,Yes,24.17,0,0,3,0,2,0,0,1,0,4,0,2,0,0,3,-15
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UP,UST,72,86,UP|F. Jaboneta,"Jaboneta, Felixberto",17,No,2.83,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,3
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UP,UST,72,86,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+7,7,2018-10-10,Mall of Asia Arena,1st Round,UP,UST,72,86,TOTALS,Totals,,,200.00,72,31,73,5,20,5,12,38,13,22,5,12,1,2,24,-65
+8,8,2018-10-10,Mall of Asia Arena,1st Round,ADMU,FEU,60,63,ADMU|A. Kouame,"Kouame, Kakou",34,Yes,26.00,16,7,12,0,1,2,2,12,10,3,1,0,4,0,1,4
+8,8,2018-10-10,Mall of Asia Arena,1st Round,ADMU,FEU,60,63,ADMU|R. Verano,"Verano, Rafael",22,Yes,21.33,8,3,9,1,4,1,2,3,0,0,0,3,0,0,2,2
+8,8,2018-10-10,Mall of Asia Arena,1st Round,ADMU,FEU,60,63,ADMU|T. Ravena,"Ravena, Ferdinand",0,Yes,18.83,8,3,10,0,4,2,2,1,0,4,2,1,1,0,5,8
+8,8,2018-10-10,Mall of Asia Arena,1st Round,ADMU,FEU,60,63,ADMU|M. Nieto,"Nieto, Michael",7,No,16.67,8,3,6,1,2,1,2,7,2,3,0,1,0,0,0,9
+8,8,2018-10-10,Mall of Asia Arena,1st Round,ADMU,FEU,60,63,ADMU|A. Asistio,"Asistio, Antonio",4,Yes,20.33,6,2,10,2,7,0,0,4,1,1,0,0,0,0,2,6
+8,8,2018-10-10,Mall of Asia Arena,1st Round,ADMU,FEU,60,63,ADMU|G. Mamuyac,"Mamuyac, Gian",5,No,9.50,6,3,4,0,0,0,1,0,0,0,0,0,0,0,0,-10
+8,8,2018-10-10,Mall of Asia Arena,1st Round,ADMU,FEU,60,63,ADMU|J. Mendoza,"Mendoza, Jose Lorenzo",10,No,13.67,4,1,4,1,2,1,2,1,0,0,0,0,0,0,1,-2
+8,8,2018-10-10,Mall of Asia Arena,1st Round,ADMU,FEU,60,63,ADMU|I. Go,"Go, Isaac",11,No,16.00,2,0,4,0,1,2,4,4,3,0,0,0,0,0,2,-6
+8,8,2018-10-10,Mall of Asia Arena,1st Round,ADMU,FEU,60,63,ADMU|A. Wong,"Wong, Adrian",3,No,10.83,2,0,3,0,2,2,2,0,0,0,1,0,0,0,0,-7
+8,8,2018-10-10,Mall of Asia Arena,1st Round,ADMU,FEU,60,63,ADMU|T. Tio,"Tio, Christian",19,No,13.67,0,0,3,0,3,0,0,0,0,0,2,2,0,0,0,-9
+8,8,2018-10-10,Mall of Asia Arena,1st Round,ADMU,FEU,60,63,ADMU|W. Navarro,"Navarro, Willam",13,No,10.83,0,0,3,0,2,0,0,1,1,0,1,1,0,0,1,-9
+8,8,2018-10-10,Mall of Asia Arena,1st Round,ADMU,FEU,60,63,ADMU|S. Belangel,"Belangel, Samjosef",27,No,7.83,0,0,3,0,1,0,0,2,1,0,0,0,0,0,1,-8
+8,8,2018-10-10,Mall of Asia Arena,1st Round,ADMU,FEU,60,63,ADMU|J. Nieto,"Nieto, Matthew",12,Yes,7.67,0,0,3,0,2,0,0,2,1,1,1,0,0,0,0,13
+8,8,2018-10-10,Mall of Asia Arena,1st Round,ADMU,FEU,60,63,ADMU|A. Black,"Black, Aaron",8,No,6.83,0,0,0,0,0,0,0,1,0,1,0,1,0,0,0,-6
+8,8,2018-10-10,Mall of Asia Arena,1st Round,ADMU,FEU,60,63,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,
+8,8,2018-10-10,Mall of Asia Arena,1st Round,ADMU,FEU,60,63,TOTALS,Totals,,,200.00,60,22,74,5,31,11,17,38,19,13,8,11,5,0,15,-15
+8,8,2018-10-10,Mall of Asia Arena,1st Round,FEU,ADMU,63,60,FEU|H. Cani,"Cani, Hubert",9,No,28.17,12,5,12,1,4,1,1,5,0,6,0,3,0,1,2,2
+8,8,2018-10-10,Mall of Asia Arena,1st Round,FEU,ADMU,63,60,FEU|J. Parker,"Parker, Jasper",3,Yes,22.50,9,3,4,1,1,2,4,8,0,0,0,3,0,0,2,-9
+8,8,2018-10-10,Mall of Asia Arena,1st Round,FEU,ADMU,63,60,FEU|A. Inigo,"Inigo, Alejandrino",5,No,16.17,9,3,8,3,5,0,0,1,1,1,2,1,0,1,0,8
+8,8,2018-10-10,Mall of Asia Arena,1st Round,FEU,ADMU,63,60,FEU|W. Comboy,"Comboy, Wendell",10,Yes,29.50,8,3,7,2,3,0,0,4,1,0,0,7,0,2,2,-9
+8,8,2018-10-10,Mall of Asia Arena,1st Round,FEU,ADMU,63,60,FEU|P. Orizu,"Orizu, Prince",17,Yes,26.83,8,3,4,0,0,2,2,8,5,0,0,0,0,0,2,-4
+8,8,2018-10-10,Mall of Asia Arena,1st Round,FEU,ADMU,63,60,FEU|B. Bienes,"Bienes, Brandey",15,No,18.33,8,3,8,2,5,0,0,2,0,2,0,0,0,0,3,9
+8,8,2018-10-10,Mall of Asia Arena,1st Round,FEU,ADMU,63,60,FEU|A. Stockton,"Stockton, Alec",2,No,11.17,5,2,2,1,1,0,0,2,0,2,0,2,0,0,3,15
+8,8,2018-10-10,Mall of Asia Arena,1st Round,FEU,ADMU,63,60,FEU|R. Escoto,"Escoto, Richard",21,Yes,24.00,4,1,4,0,1,2,4,6,2,0,1,4,0,1,4,-5
+8,8,2018-10-10,Mall of Asia Arena,1st Round,FEU,ADMU,63,60,FEU|B. Ebona,"Ebona, Kevin",8,No,9.50,0,0,0,0,0,0,0,4,1,0,1,1,0,0,4,7
+8,8,2018-10-10,Mall of Asia Arena,1st Round,FEU,ADMU,63,60,FEU|K. Tuffin,"Tuffin, Kenneth",20,Yes,9.50,0,0,2,0,2,0,0,3,0,1,0,1,0,0,3,-3
+8,8,2018-10-10,Mall of Asia Arena,1st Round,FEU,ADMU,63,60,FEU|L. Gonzales,"Gonzales, Louell",13,No,3.83,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,4
+8,8,2018-10-10,Mall of Asia Arena,1st Round,FEU,ADMU,63,60,FEU|K. Bayquin,"Bayquin, Kimlee",0,No,0.50,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+8,8,2018-10-10,Mall of Asia Arena,1st Round,FEU,ADMU,63,60,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,
+8,8,2018-10-10,Mall of Asia Arena,1st Round,FEU,ADMU,63,60,TOTALS,Totals,,,200.00,63,23,51,10,22,7,11,43,10,12,4,27,0,5,25,15
+10,10,2018-10-13,Mall of Asia Arena,1st Round,ADU,DLSU,78,79,ADU|J. Ahanmisi,"Ahanmisi, Jerrick",2,Yes,40.00,27,10,21,5,15,2,3,7,3,1,0,1,0,1,2,5
+10,10,2018-10-13,Mall of Asia Arena,1st Round,ADU,DLSU,78,79,ADU|S. Manganti,"Manganti, Sean",1,Yes,34.67,23,10,21,2,6,1,2,7,1,4,0,3,0,1,1,-2
+10,10,2018-10-13,Mall of Asia Arena,1st Round,ADU,DLSU,78,79,ADU|P. Sarr,"Sarr, Papi",21,Yes,39.00,9,3,11,0,0,3,4,14,8,2,1,5,0,1,5,-10
+10,10,2018-10-13,Mall of Asia Arena,1st Round,ADU,DLSU,78,79,ADU|C. Catapusan,"Catapusan, Conrad",4,No,8.67,5,2,4,0,0,1,2,4,1,1,0,1,0,0,3,-4
+10,10,2018-10-13,Mall of Asia Arena,1st Round,ADU,DLSU,78,79,ADU|S. Camacho,"Camacho, Simon",10,No,9.67,4,2,3,0,0,0,0,2,1,0,0,0,0,0,4,-15
+10,10,2018-10-13,Mall of Asia Arena,1st Round,ADU,DLSU,78,79,ADU|J. Lastimosa,"Lastimosa, Jerom",7,No,20.00,3,1,6,1,4,0,0,1,0,2,0,2,0,0,3,4
+10,10,2018-10-13,Mall of Asia Arena,1st Round,ADU,DLSU,78,79,ADU|J. Espeleta,"Espeleta, Jonathan",11,No,21.33,2,1,11,0,4,0,0,7,5,3,1,2,0,2,1,0
+10,10,2018-10-13,Mall of Asia Arena,1st Round,ADU,DLSU,78,79,ADU|J. Colonia,"Colonia, Jed Cedrick",17,Yes,10.17,2,1,3,0,0,0,0,1,0,1,1,2,0,0,1,-5
+10,10,2018-10-13,Mall of Asia Arena,1st Round,ADU,DLSU,78,79,ADU|K. Bernardo,"Bernardo, Kristian",20,No,9.33,2,1,1,0,0,0,0,2,1,1,0,1,0,0,4,3
+10,10,2018-10-13,Mall of Asia Arena,1st Round,ADU,DLSU,78,79,ADU|V. Magbuhos,"Magbuhos, Vince",29,Yes,20.83,1,0,3,0,1,1,4,9,6,0,2,0,0,3,2,1
+10,10,2018-10-13,Mall of Asia Arena,1st Round,ADU,DLSU,78,79,ADU|J. Pingoy,"Pingoy, Jerie",14,No,9.67,0,0,2,0,2,0,0,1,0,4,1,0,0,0,3,2
+10,10,2018-10-13,Mall of Asia Arena,1st Round,ADU,DLSU,78,79,ADU|E. Mojica,"Mojica, Egie Boy",19,No,1.67,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,1
+10,10,2018-10-13,Mall of Asia Arena,1st Round,ADU,DLSU,78,79,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,
+10,10,2018-10-13,Mall of Asia Arena,1st Round,ADU,DLSU,78,79,TOTALS,Totals,,,225.00,78,31,87,8,33,8,15,55,26,19,6,20,0,8,29,-20
+10,10,2018-10-13,Mall of Asia Arena,1st Round,DLSU,ADU,79,78,DLSU|A. Melecio,"Melecio, Aljun",11,Yes,35.00,22,8,18,2,7,4,8,4,2,2,1,2,0,0,1,16
+10,10,2018-10-13,Mall of Asia Arena,1st Round,DLSU,ADU,79,78,DLSU|L. Santillan,"Santillan, Leonard",25,No,34.17,16,6,8,1,2,3,5,9,4,3,0,5,2,0,4,8
+10,10,2018-10-13,Mall of Asia Arena,1st Round,DLSU,ADU,79,78,DLSU|J. Baltazar,"Baltazar, Justine",19,Yes,30.67,16,5,12,0,3,6,9,10,1,1,1,3,5,0,4,8
+10,10,2018-10-13,Mall of Asia Arena,1st Round,DLSU,ADU,79,78,DLSU|A. Caracut,"Caracut, Andrei",30,Yes,33.17,8,2,6,0,2,4,6,4,0,4,1,4,0,0,2,-9
+10,10,2018-10-13,Mall of Asia Arena,1st Round,DLSU,ADU,79,78,DLSU|K. Montalbo,"Montalbo, Kirell",15,No,31.83,8,2,3,0,0,4,9,5,0,0,1,0,0,0,3,7
+10,10,2018-10-13,Mall of Asia Arena,1st Round,DLSU,ADU,79,78,DLSU|F. Serrano,"Serrano, Florencio",18,No,16.67,5,2,7,0,1,1,2,3,2,0,0,1,0,0,2,-1
+10,10,2018-10-13,Mall of Asia Arena,1st Round,DLSU,ADU,79,78,DLSU|B. Bates,"Bates, Brandon",32,Yes,22.33,2,0,0,0,0,2,2,3,0,0,1,3,0,0,3,0
+10,10,2018-10-13,Mall of Asia Arena,1st Round,DLSU,ADU,79,78,DLSU|J. Manuel,"Manuel, Joaquin",6,Yes,17.33,2,1,2,0,0,0,0,1,0,1,0,1,0,0,2,-1
+10,10,2018-10-13,Mall of Asia Arena,1st Round,DLSU,ADU,79,78,DLSU|M. Dyke,"Dyke, Mark",7,No,2.50,0,0,1,0,0,0,0,0,0,0,0,0,1,0,0,-5
+10,10,2018-10-13,Mall of Asia Arena,1st Round,DLSU,ADU,79,78,DLSU|J. Go,"Go, Jose",16,No,1.33,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-3
+10,10,2018-10-13,Mall of Asia Arena,1st Round,DLSU,ADU,79,78,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,
+10,10,2018-10-13,Mall of Asia Arena,1st Round,DLSU,ADU,79,78,TOTALS,Totals,,,225.00,79,26,57,3,15,24,41,39,9,11,5,21,8,0,21,20
+15,15,2018-09-23,San Juan Arena,1st Round,UP,FEU,73,89,UP|Ja. Gomez de Liano,"Gomez De Liano, Javier",6,No,24.00,15,6,11,3,5,0,0,3,1,1,0,1,1,0,0,0
+15,15,2018-09-23,San Juan Arena,1st Round,UP,FEU,73,89,UP|Ju. Gomez de Liano,"Gomez De Liano, Juan",1,Yes,32.00,13,5,12,1,4,2,2,4,1,4,0,1,1,0,2,-8
+15,15,2018-09-23,San Juan Arena,1st Round,UP,FEU,73,89,UP|J. Manzo,"Manzo, Jun",13,Yes,31.33,11,4,9,0,0,3,3,4,1,5,0,2,0,1,1,-9
+15,15,2018-09-23,San Juan Arena,1st Round,UP,FEU,73,89,UP|P. Desiderio,"Desiderio, Paul",18,Yes,33.00,10,4,11,1,7,1,2,5,3,2,0,0,0,0,3,-22
+15,15,2018-09-23,San Juan Arena,1st Round,UP,FEU,73,89,UP|B. Akhuetie,"Akhuetie, Bright",0,Yes,25.33,9,4,11,0,0,1,3,11,2,4,0,2,0,1,1,-8
+15,15,2018-09-23,San Juan Arena,1st Round,UP,FEU,73,89,UP|J. Prado,"Prado, Jerson",20,No,14.33,8,4,6,0,0,0,1,5,5,2,0,3,0,1,2,-5
+15,15,2018-09-23,San Juan Arena,1st Round,UP,FEU,73,89,UP|C. Vito,"Vito, Christopher",15,No,6.67,3,1,2,1,2,0,0,1,1,0,0,0,0,0,0,-3
+15,15,2018-09-23,San Juan Arena,1st Round,UP,FEU,73,89,UP|D. Murrell,"Murrell, David",10,Yes,4.67,2,1,1,0,0,0,0,1,0,0,0,1,0,0,2,-12
+15,15,2018-09-23,San Juan Arena,1st Round,UP,FEU,73,89,UP|J. Lim,"Lim, Jarrell",12,No,4.50,2,1,2,0,1,0,0,0,0,0,0,0,0,0,0,-3
+15,15,2018-09-23,San Juan Arena,1st Round,UP,FEU,73,89,UP|F. Jaboneta,"Jaboneta, Felixberto",17,No,7.17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2
+15,15,2018-09-23,San Juan Arena,1st Round,UP,FEU,73,89,UP|F. Tungcab,"Tungcab, Frederick",11,No,6.33,0,0,2,0,0,0,0,1,0,0,0,0,0,0,0,-6
+15,15,2018-09-23,San Juan Arena,1st Round,UP,FEU,73,89,UP|W. Gozum,"Gozum, Will",19,No,4.50,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,-2
+15,15,2018-09-23,San Juan Arena,1st Round,UP,FEU,73,89,UP|D. Dario,"Dario, Diego",5,No,4.33,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,-3
+15,15,2018-09-23,San Juan Arena,1st Round,UP,FEU,73,89,UP|J. Spencer,"Spencer, James",3,No,1.83,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,-1
+15,15,2018-09-23,San Juan Arena,1st Round,UP,FEU,73,89,TEAM,Team,,,,0,0,0,0,0,0,0,1,0,0,0,2,0,0,0,
+15,15,2018-09-23,San Juan Arena,1st Round,UP,FEU,73,89,TOTALS,Totals,,,200.00,73,30,68,6,19,7,11,37,14,18,0,12,2,3,14,-80
+15,15,2018-09-23,San Juan Arena,1st Round,FEU,UP,89,73,FEU|P. Orizu,"Orizu, Prince",17,Yes,24.33,15,7,7,0,0,1,1,7,1,0,0,0,1,0,2,16
+15,15,2018-09-23,San Juan Arena,1st Round,FEU,UP,89,73,FEU|A. Tolentino,"Tolentino, Arvin",41,No,24.67,13,5,9,3,3,0,0,3,0,2,0,0,0,0,1,23
+15,15,2018-09-23,San Juan Arena,1st Round,FEU,UP,89,73,FEU|W. Comboy,"Comboy, Wendell",10,Yes,29.67,12,4,10,2,4,2,2,5,3,5,1,0,0,0,0,14
+15,15,2018-09-23,San Juan Arena,1st Round,FEU,UP,89,73,FEU|J. Parker,"Parker, Jasper",3,Yes,23.50,11,4,8,1,3,2,2,6,1,6,1,2,0,2,2,16
+15,15,2018-09-23,San Juan Arena,1st Round,FEU,UP,89,73,FEU|A. Inigo,"Inigo, Alejandrino",5,No,16.83,11,3,7,1,3,4,4,4,0,2,0,0,0,0,0,3
+15,15,2018-09-23,San Juan Arena,1st Round,FEU,UP,89,73,FEU|H. Cani,"Cani, Hubert",9,No,18.17,8,3,9,1,4,1,1,1,0,4,0,0,0,0,0,-2
+15,15,2018-09-23,San Juan Arena,1st Round,FEU,UP,89,73,FEU|B. Ebona,"Ebona, Kevin",8,No,15.50,8,3,3,0,0,2,3,4,1,0,0,1,1,0,2,2
+15,15,2018-09-23,San Juan Arena,1st Round,FEU,UP,89,73,FEU|K. Tuffin,"Tuffin, Kenneth",20,Yes,23.83,5,2,5,1,4,0,0,2,1,1,0,1,1,0,0,15
+15,15,2018-09-23,San Juan Arena,1st Round,FEU,UP,89,73,FEU|A. Stockton,"Stockton, Alec",2,No,4.67,3,1,1,0,0,1,2,0,0,0,0,0,0,0,4,1
+15,15,2018-09-23,San Juan Arena,1st Round,FEU,UP,89,73,FEU|L. Gonzales,"Gonzales, Louell",13,No,1.17,2,1,1,0,0,0,0,0,0,0,0,0,0,0,0,-2
+15,15,2018-09-23,San Juan Arena,1st Round,FEU,UP,89,73,FEU|R. Escoto,"Escoto, Richard",21,Yes,13.50,1,0,3,0,1,1,2,2,1,2,0,0,0,0,3,1
+15,15,2018-09-23,San Juan Arena,1st Round,FEU,UP,89,73,FEU|K. Bayquin,"Bayquin, Kimlee",0,No,4.17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,-3
+15,15,2018-09-23,San Juan Arena,1st Round,FEU,UP,89,73,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,5,0,0,0,
+15,15,2018-09-23,San Juan Arena,1st Round,FEU,UP,89,73,TOTALS,Totals,,,200.00,89,33,63,9,22,14,17,34,8,22,2,9,3,2,15,84
+16,16,2018-09-23,San Juan Arena,1st Round,UE,DLSU,72,82,UE|A. Pasaol,"Pasaol, Alvin",23,Yes,20.33,22,8,20,3,8,3,3,8,5,0,0,3,0,2,4,-6
+16,16,2018-09-23,San Juan Arena,1st Round,UE,DLSU,72,82,UE|J. Varilla,"Varilla, Jason",9,Yes,30.83,14,4,14,0,6,6,8,7,3,3,0,1,0,1,4,-2
+16,16,2018-09-23,San Juan Arena,1st Round,UE,DLSU,72,82,UE|P. Manalang,"Manalang, Philip",18,Yes,22.00,11,2,7,2,3,5,5,4,0,5,1,3,0,1,4,10
+16,16,2018-09-23,San Juan Arena,1st Round,UE,DLSU,72,82,UE|W. Bartolome,"Bartolome, Wilson",21,No,25.67,6,3,5,0,0,0,0,8,6,0,0,1,1,0,0,-7
+16,16,2018-09-23,San Juan Arena,1st Round,UE,DLSU,72,82,UE|M. Maloles,"Maloles, Mark",2,No,16.33,5,2,12,1,7,0,0,4,1,0,0,1,0,0,0,-2
+16,16,2018-09-23,San Juan Arena,1st Round,UE,DLSU,72,82,UE|J. Cullar,"Cullar, Jose Carlos",26,No,17.17,4,1,3,0,0,2,2,4,1,3,2,0,0,0,2,-11
+16,16,2018-09-23,San Juan Arena,1st Round,UE,DLSU,72,82,UE|R. Gallardo,"Gallardo, Ric",84,Yes,14.00,4,2,3,0,0,0,0,3,2,0,0,0,0,0,5,8
+16,16,2018-09-23,San Juan Arena,1st Round,UE,DLSU,72,82,UE|R. Acuno,"Acuno, Rey Mark",17,Yes,12.00,2,1,3,0,0,0,0,1,1,3,0,0,0,0,2,-7
+16,16,2018-09-23,San Juan Arena,1st Round,UE,DLSU,72,82,UE|J. Strait,"Strait, Jason",13,No,9.00,2,1,1,0,0,0,0,0,0,0,0,2,0,0,1,-6
+16,16,2018-09-23,San Juan Arena,1st Round,UE,DLSU,72,82,UE|C. Lacap,"Lacap, Carl Brian",8,No,3.33,2,0,1,0,0,2,2,0,0,0,1,2,0,0,0,-4
+16,16,2018-09-23,San Juan Arena,1st Round,UE,DLSU,72,82,UE|J. Antiporda,"Antiporda, Jose",81,No,15.00,0,0,2,0,2,0,0,2,0,1,0,2,0,0,0,-10
+16,16,2018-09-23,San Juan Arena,1st Round,UE,DLSU,72,82,UE|A. Beltran,"Beltran, Allan",7,No,13.00,0,0,3,0,0,0,0,1,0,0,0,2,2,1,4,-11
+16,16,2018-09-23,San Juan Arena,1st Round,UE,DLSU,72,82,UE|L. Guion,"Guion, Leo",5,No,1.33,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-2
+16,16,2018-09-23,San Juan Arena,1st Round,UE,DLSU,72,82,TEAM,Team,,,,0,0,0,0,0,0,0,2,2,0,0,3,0,0,0,
+16,16,2018-09-23,San Juan Arena,1st Round,UE,DLSU,72,82,TOTALS,Totals,,,200.00,72,24,74,6,26,18,20,44,21,15,4,20,3,5,26,-50
+16,16,2018-09-23,San Juan Arena,1st Round,DLSU,UE,82,72,DLSU|J. Baltazar,"Baltazar, Justine",19,Yes,28.50,16,3,8,0,1,10,13,14,7,1,1,2,3,0,3,9
+16,16,2018-09-23,San Juan Arena,1st Round,DLSU,UE,82,72,DLSU|A. Melecio,"Melecio, Aljun",11,Yes,27.33,16,5,9,5,7,1,1,2,1,1,0,2,0,0,1,6
+16,16,2018-09-23,San Juan Arena,1st Round,DLSU,UE,82,72,DLSU|F. Serrano,"Serrano, Florencio",18,No,13.00,11,4,8,2,3,1,6,4,4,0,1,2,0,0,2,-4
+16,16,2018-09-23,San Juan Arena,1st Round,DLSU,UE,82,72,DLSU|J. Go,"Go, Jose",16,No,14.50,10,3,5,2,4,2,2,4,0,0,0,2,0,0,1,-3
+16,16,2018-09-23,San Juan Arena,1st Round,DLSU,UE,82,72,DLSU|A. Caracut,"Caracut, Andrei",30,Yes,23.17,9,3,9,1,6,2,2,2,0,4,2,3,0,0,2,10
+16,16,2018-09-23,San Juan Arena,1st Round,DLSU,UE,82,72,DLSU|L. Santillan,"Santillan, Leonard",25,No,23.17,6,3,11,0,2,0,0,7,3,1,0,1,1,3,1,8
+16,16,2018-09-23,San Juan Arena,1st Round,DLSU,UE,82,72,DLSU|M. Dyke,"Dyke, Mark",7,Yes,16.00,5,2,6,0,2,1,1,4,2,3,1,2,0,0,2,-2
+16,16,2018-09-23,San Juan Arena,1st Round,DLSU,UE,82,72,DLSU|B. Bates,"Bates, Brandon",32,No,12.33,3,1,1,0,0,1,3,6,2,0,0,1,0,0,2,5
+16,16,2018-09-23,San Juan Arena,1st Round,DLSU,UE,82,72,DLSU|J. Manuel,"Manuel, Joaquin",6,Yes,15.17,2,0,1,0,0,2,4,4,0,2,0,1,0,0,2,7
+16,16,2018-09-23,San Juan Arena,1st Round,DLSU,UE,82,72,DLSU|K. Montalbo,"Montalbo, Kirell",15,No,15.00,2,1,3,0,2,0,0,2,0,5,2,4,1,0,3,13
+16,16,2018-09-23,San Juan Arena,1st Round,DLSU,UE,82,72,DLSU|M. Corteza,"Corteza, Miguel",3,No,7.17,2,1,2,0,1,0,0,1,1,0,0,0,0,0,3,-2
+16,16,2018-09-23,San Juan Arena,1st Round,DLSU,UE,82,72,DLSU|G. Capacio,"Capacio, Gabrielle",24,No,4.67,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,3
+16,16,2018-09-23,San Juan Arena,1st Round,DLSU,UE,82,72,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+16,16,2018-09-23,San Juan Arena,1st Round,DLSU,UE,82,72,TOTALS,Totals,,,200.00,82,26,64,10,28,20,32,50,20,17,7,22,5,3,22,50
+18,18,2018-09-26,San Juan Arena,1st Round,UP,ADU,68,69,UP|Ju. Gomez de Liano,"Gomez De Liano, Juan",1,Yes,37.67,21,8,20,3,7,2,4,8,2,2,0,2,0,0,0,9
+18,18,2018-09-26,San Juan Arena,1st Round,UP,ADU,68,69,UP|B. Akhuetie,"Akhuetie, Bright",0,Yes,36.17,20,9,18,0,0,2,4,20,9,1,1,3,1,2,4,7
+18,18,2018-09-26,San Juan Arena,1st Round,UP,ADU,68,69,UP|Ja. Gomez de Liano,"Gomez De Liano, Javier",6,No,17.00,7,3,6,1,2,0,0,1,1,0,0,2,1,0,1,-11
+18,18,2018-09-26,San Juan Arena,1st Round,UP,ADU,68,69,UP|P. Desiderio,"Desiderio, Paul",18,Yes,28.83,6,3,11,0,4,0,0,4,2,2,0,2,0,0,1,-3
+18,18,2018-09-26,San Juan Arena,1st Round,UP,ADU,68,69,UP|J. Manzo,"Manzo, Jun",13,Yes,25.67,6,2,6,0,1,2,2,4,2,4,0,2,0,0,1,0
+18,18,2018-09-26,San Juan Arena,1st Round,UP,ADU,68,69,UP|D. Murrell,"Murrell, David",10,No,14.83,4,2,5,0,1,0,0,5,2,1,0,0,2,1,0,5
+18,18,2018-09-26,San Juan Arena,1st Round,UP,ADU,68,69,UP|F. Jaboneta,"Jaboneta, Felixberto",17,No,9.67,2,1,5,0,1,0,0,3,2,0,0,1,0,1,2,1
+18,18,2018-09-26,San Juan Arena,1st Round,UP,ADU,68,69,UP|J. Prado,"Prado, Jerson",20,Yes,6.17,2,1,2,0,0,0,1,0,0,1,0,2,0,0,2,-9
+18,18,2018-09-26,San Juan Arena,1st Round,UP,ADU,68,69,UP|J. Lim,"Lim, Jarrell",12,No,12.17,0,0,1,0,0,0,0,3,0,0,0,0,0,0,2,-1
+18,18,2018-09-26,San Juan Arena,1st Round,UP,ADU,68,69,UP|C. Vito,"Vito, Christopher",15,No,4.17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3
+18,18,2018-09-26,San Juan Arena,1st Round,UP,ADU,68,69,UP|F. Tungcab,"Tungcab, Frederick",11,No,3.00,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,-4
+18,18,2018-09-26,San Juan Arena,1st Round,UP,ADU,68,69,UP|D. Dario,"Dario, Diego",5,No,2.33,0,0,1,0,0,0,0,0,0,0,0,0,0,1,0,-3
+18,18,2018-09-26,San Juan Arena,1st Round,UP,ADU,68,69,UP|W. Gozum,"Gozum, Will",19,No,2.33,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,-4
+18,18,2018-09-26,San Juan Arena,1st Round,UP,ADU,68,69,TEAM,Team,,,,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,
+18,18,2018-09-26,San Juan Arena,1st Round,UP,ADU,68,69,TOTALS,Totals,,,200.00,68,29,75,4,16,6,11,49,20,12,1,15,4,5,15,-10
+18,18,2018-09-26,San Juan Arena,1st Round,ADU,UP,69,68,ADU|S. Manganti,"Manganti, Sean",1,Yes,26.83,18,6,11,1,4,5,7,1,0,2,0,1,1,0,2,4
+18,18,2018-09-26,San Juan Arena,1st Round,ADU,UP,69,68,ADU|J. Ahanmisi,"Ahanmisi, Jerrick",2,Yes,31.00,15,6,12,3,7,0,0,2,0,3,1,1,0,1,4,3
+18,18,2018-09-26,San Juan Arena,1st Round,ADU,UP,69,68,ADU|P. Sarr,"Sarr, Papi",21,Yes,36.00,11,4,18,0,0,3,5,11,2,2,1,2,1,1,1,6
+18,18,2018-09-26,San Juan Arena,1st Round,ADU,UP,69,68,ADU|J. Espeleta,"Espeleta, Jonathan",11,No,21.00,10,4,6,2,2,0,0,3,1,0,0,0,0,0,1,10
+18,18,2018-09-26,San Juan Arena,1st Round,ADU,UP,69,68,ADU|J. Pingoy,"Pingoy, Jerie",14,No,14.67,9,3,6,3,4,0,0,2,0,2,1,4,0,0,2,19
+18,18,2018-09-26,San Juan Arena,1st Round,ADU,UP,69,68,ADU|S. Camacho,"Camacho, Simon",10,No,21.50,2,1,6,0,0,0,0,9,5,1,0,1,2,1,1,-9
+18,18,2018-09-26,San Juan Arena,1st Round,ADU,UP,69,68,ADU|V. Magbuhos,"Magbuhos, Vince",29,Yes,15.17,2,0,3,0,0,2,2,7,1,2,1,0,0,1,2,0
+18,18,2018-09-26,San Juan Arena,1st Round,ADU,UP,69,68,ADU|J. Lastimosa,"Lastimosa, Jerom",7,No,14.00,2,1,2,0,1,0,0,2,2,1,0,2,0,0,0,-16
+18,18,2018-09-26,San Juan Arena,1st Round,ADU,UP,69,68,ADU|C. Catapusan,"Catapusan, Conrad",4,No,6.17,0,0,1,0,1,0,0,1,0,0,0,0,0,0,1,-1
+18,18,2018-09-26,San Juan Arena,1st Round,ADU,UP,69,68,ADU|E. Mojica,"Mojica, Egie Boy",19,No,5.00,0,0,0,0,0,0,0,1,1,0,0,0,1,0,0,2
+18,18,2018-09-26,San Juan Arena,1st Round,ADU,UP,69,68,ADU|J. Colonia,"Colonia, Jed Cedrick",17,Yes,4.67,0,0,1,0,0,0,0,2,0,0,0,0,0,0,1,-5
+18,18,2018-09-26,San Juan Arena,1st Round,ADU,UP,69,68,ADU|K. Bernardo,"Bernardo, Kristian",20,No,4.00,0,0,1,0,0,0,0,0,0,1,0,1,0,0,0,-3
+18,18,2018-09-26,San Juan Arena,1st Round,ADU,UP,69,68,TEAM,Team,,,,0,0,0,0,0,0,0,3,2,0,0,3,0,0,0,
+18,18,2018-09-26,San Juan Arena,1st Round,ADU,UP,69,68,TOTALS,Totals,,,200.00,69,25,67,9,19,10,14,44,14,14,4,15,5,4,15,10
+19,19,2018-09-29,San Juan Arena,1st Round,ADU,NU,63,58,ADU|S. Manganti,"Manganti, Sean",1,Yes,23.83,14,5,10,1,3,3,4,3,1,4,2,1,1,0,2,6
+19,19,2018-09-29,San Juan Arena,1st Round,ADU,NU,63,58,ADU|P. Sarr,"Sarr, Papi",21,Yes,31.83,11,4,10,0,0,3,5,10,4,1,0,3,1,0,3,5
+19,19,2018-09-29,San Juan Arena,1st Round,ADU,NU,63,58,ADU|J. Ahanmisi,"Ahanmisi, Jerrick",2,Yes,29.33,11,5,12,1,3,0,0,2,0,0,0,2,0,0,1,14
+19,19,2018-09-29,San Juan Arena,1st Round,ADU,NU,63,58,ADU|S. Camacho,"Camacho, Simon",10,No,19.83,8,4,6,0,0,0,0,5,0,1,1,1,3,0,2,-12
+19,19,2018-09-29,San Juan Arena,1st Round,ADU,NU,63,58,ADU|J. Espeleta,"Espeleta, Jonathan",11,No,17.67,4,2,7,0,1,0,0,7,0,2,0,0,0,0,1,-1
+19,19,2018-09-29,San Juan Arena,1st Round,ADU,NU,63,58,ADU|J. Lastimosa,"Lastimosa, Jerom",7,No,16.00,4,2,3,0,0,0,0,2,1,3,2,0,0,0,1,-6
+19,19,2018-09-29,San Juan Arena,1st Round,ADU,NU,63,58,ADU|K. Zaldivar,"Zaldivar, Keith",25,No,8.17,4,2,3,0,0,0,0,1,1,0,0,2,1,0,3,-4
+19,19,2018-09-29,San Juan Arena,1st Round,ADU,NU,63,58,ADU|E. Mojica,"Mojica, Egie Boy",19,No,2.33,3,1,2,1,2,0,0,0,0,0,0,0,0,0,1,-6
+19,19,2018-09-29,San Juan Arena,1st Round,ADU,NU,63,58,ADU|J. Colonia,"Colonia, Jed Cedrick",17,Yes,15.00,2,1,4,0,0,0,0,1,1,3,0,1,0,0,1,14
+19,19,2018-09-29,San Juan Arena,1st Round,ADU,NU,63,58,ADU|K. Bernardo,"Bernardo, Kristian",20,No,5.33,2,1,1,0,0,0,0,1,0,0,0,0,0,0,1,4
+19,19,2018-09-29,San Juan Arena,1st Round,ADU,NU,63,58,ADU|V. Magbuhos,"Magbuhos, Vince",29,Yes,13.50,0,0,1,0,0,0,2,3,1,2,1,0,0,0,1,6
+19,19,2018-09-29,San Juan Arena,1st Round,ADU,NU,63,58,ADU|J. Pingoy,"Pingoy, Jerie",14,No,9.00,0,0,1,0,1,0,0,1,0,0,1,3,0,0,0,-1
+19,19,2018-09-29,San Juan Arena,1st Round,ADU,NU,63,58,ADU|C. Catapusan,"Catapusan, Conrad",4,No,8.17,0,0,3,0,0,0,0,1,0,0,0,1,0,0,0,6
+19,19,2018-09-29,San Juan Arena,1st Round,ADU,NU,63,58,TEAM,Team,,,,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,
+19,19,2018-09-29,San Juan Arena,1st Round,ADU,NU,63,58,TOTALS,Totals,,,200.00,63,27,63,3,10,6,11,38,9,16,7,15,6,0,17,25
+19,19,2018-09-29,San Juan Arena,1st Round,NU,ADU,58,63,NU|D. Ildefonso,"Ildefonso, Sean",1,Yes,24.67,14,6,16,1,7,1,2,3,1,1,0,3,0,0,4,-3
+19,19,2018-09-29,San Juan Arena,1st Round,NU,ADU,58,63,NU|E. Joson,"Joson, Antonio",8,Yes,24.67,11,3,5,0,0,5,5,3,0,4,1,2,0,1,1,-3
+19,19,2018-09-29,San Juan Arena,1st Round,NU,ADU,58,63,NU|T. Rike,"Rike, Troy",21,No,27.50,8,4,11,0,0,0,0,11,5,0,1,2,0,1,3,-3
+19,19,2018-09-29,San Juan Arena,1st Round,NU,ADU,58,63,NU|S. Ildefonso,"Ildefonso, Shaun",0,No,19.33,6,2,7,0,1,2,2,9,2,1,0,2,0,1,2,-3
+19,19,2018-09-29,San Juan Arena,1st Round,NU,ADU,58,63,NU|R. Morido,"Morido, Reggie",23,Yes,17.17,6,2,4,0,1,2,2,2,2,0,0,1,0,0,1,-14
+19,19,2018-09-29,San Juan Arena,1st Round,NU,ADU,58,63,NU|J. Galinato,"Galinato, John Martin",14,No,8.00,4,2,5,0,1,0,0,0,0,1,0,1,0,0,0,3
+19,19,2018-09-29,San Juan Arena,1st Round,NU,ADU,58,63,NU|D. Yu,"Yu, Dave Wilson",15,No,13.00,3,1,4,1,4,0,0,1,0,0,1,1,0,0,0,7
+19,19,2018-09-29,San Juan Arena,1st Round,NU,ADU,58,63,NU|I. Gaye,"Gaye, Issa Seny",10,Yes,16.67,2,1,5,0,0,0,0,4,2,0,1,2,0,0,1,-4
+19,19,2018-09-29,San Juan Arena,1st Round,NU,ADU,58,63,NU|J. Tibayan,"Tibayan, Jonas",27,Yes,14.33,2,1,3,0,0,0,0,3,2,0,1,1,0,1,1,-6
+19,19,2018-09-29,San Juan Arena,1st Round,NU,ADU,58,63,NU|J. Clemente,"Clemente, John Lloyd",9,No,13.83,2,1,8,0,2,0,0,3,0,1,0,1,0,2,0,2
+19,19,2018-09-29,San Juan Arena,1st Round,NU,ADU,58,63,NU|J. Diputado,"Diputado, Jess",5,No,15.17,0,0,1,0,0,0,0,4,3,2,0,0,0,0,0,-2
+19,19,2018-09-29,San Juan Arena,1st Round,NU,ADU,58,63,NU|J. Gallego,"Gallego, John Vincent",19,No,3.50,0,0,1,0,0,0,0,2,1,0,0,0,0,0,0,3
+19,19,2018-09-29,San Juan Arena,1st Round,NU,ADU,58,63,NU|J. Sinclair,"Sinclair, Joshua",6,No,2.17,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,-2
+19,19,2018-09-29,San Juan Arena,1st Round,NU,ADU,58,63,TEAM,Team,,,,0,0,0,0,0,0,0,1,1,0,0,2,0,0,0,
+19,19,2018-09-29,San Juan Arena,1st Round,NU,ADU,58,63,TOTALS,Totals,,,200.00,58,23,71,2,17,10,11,46,19,10,5,18,0,6,13,-25
+26,26,2018-10-06,Mall of Asia Arena,1st Round,ADMU,DLSU,71,55,ADMU|A. Kouame,"Kouame, Kakou",34,Yes,27.50,20,7,10,1,2,5,5,13,5,0,3,2,5,0,1,24
+26,26,2018-10-06,Mall of Asia Arena,1st Round,ADMU,DLSU,71,55,ADMU|A. Asistio,"Asistio, Antonio",4,Yes,19.17,12,4,7,4,5,0,0,1,0,0,3,0,0,1,2,6
+26,26,2018-10-06,Mall of Asia Arena,1st Round,ADMU,DLSU,71,55,ADMU|T. Ravena,"Ravena, Ferdinand",0,Yes,25.00,9,3,8,2,4,1,2,4,1,6,0,3,1,1,2,15
+26,26,2018-10-06,Mall of Asia Arena,1st Round,ADMU,DLSU,71,55,ADMU|R. Verano,"Verano, Rafael",22,No,9.50,8,3,6,2,3,0,0,1,0,0,0,0,0,0,5,11
+26,26,2018-10-06,Mall of Asia Arena,1st Round,ADMU,DLSU,71,55,ADMU|W. Navarro,"Navarro, Willam",13,Yes,27.33,6,3,11,0,2,0,0,6,3,1,2,1,1,0,1,9
+26,26,2018-10-06,Mall of Asia Arena,1st Round,ADMU,DLSU,71,55,ADMU|I. Go,"Go, Isaac",11,No,13.83,6,3,8,0,2,0,0,6,5,0,1,1,0,0,3,-8
+26,26,2018-10-06,Mall of Asia Arena,1st Round,ADMU,DLSU,71,55,ADMU|T. Tio,"Tio, Christian",19,No,8.83,5,2,5,1,1,0,0,0,0,2,0,0,0,0,1,6
+26,26,2018-10-06,Mall of Asia Arena,1st Round,ADMU,DLSU,71,55,ADMU|M. Nieto,"Nieto, Michael",7,No,13.17,3,1,6,0,1,1,2,6,2,0,1,0,0,1,0,3
+26,26,2018-10-06,Mall of Asia Arena,1st Round,ADMU,DLSU,71,55,ADMU|J. Nieto,"Nieto, Matthew",12,Yes,27.17,2,0,5,0,2,2,2,1,0,5,0,2,0,0,1,16
+26,26,2018-10-06,Mall of Asia Arena,1st Round,ADMU,DLSU,71,55,ADMU|A. Wong,"Wong, Adrian",3,No,9.67,0,0,5,0,2,0,0,0,0,0,0,0,0,0,2,6
+26,26,2018-10-06,Mall of Asia Arena,1st Round,ADMU,DLSU,71,55,ADMU|G. Mamuyac,"Mamuyac, Gian",5,No,8.17,0,0,1,0,0,0,0,3,1,0,0,0,0,1,2,-1
+26,26,2018-10-06,Mall of Asia Arena,1st Round,ADMU,DLSU,71,55,ADMU|S. Belangel,"Belangel, Samjosef",27,No,5.83,0,0,1,0,0,0,0,1,0,0,0,3,0,0,1,-10
+26,26,2018-10-06,Mall of Asia Arena,1st Round,ADMU,DLSU,71,55,ADMU|J. Mendoza,"Mendoza, Jose Lorenzo",10,No,4.83,0,0,2,0,1,0,0,1,0,0,1,0,0,0,1,3
+26,26,2018-10-06,Mall of Asia Arena,1st Round,ADMU,DLSU,71,55,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,
+26,26,2018-10-06,Mall of Asia Arena,1st Round,ADMU,DLSU,71,55,TOTALS,Totals,,,200.00,71,26,75,10,25,9,11,43,17,14,11,15,7,4,22,80
+26,26,2018-10-06,Mall of Asia Arena,1st Round,DLSU,ADMU,55,71,DLSU|A. Melecio,"Melecio, Aljun",11,Yes,28.50,21,5,18,2,5,9,11,7,3,1,1,5,0,1,2,-12
+26,26,2018-10-06,Mall of Asia Arena,1st Round,DLSU,ADMU,55,71,DLSU|L. Santillan,"Santillan, Leonard",25,No,22.00,7,2,7,0,3,3,3,7,2,0,0,3,1,1,1,-17
+26,26,2018-10-06,Mall of Asia Arena,1st Round,DLSU,ADMU,55,71,DLSU|M. Dyke,"Dyke, Mark",7,No,9.33,6,3,4,0,0,0,0,4,0,0,1,1,0,0,1,4
+26,26,2018-10-06,Mall of Asia Arena,1st Round,DLSU,ADMU,55,71,DLSU|J. Baltazar,"Baltazar, Justine",19,Yes,30.67,4,2,4,0,1,0,0,10,5,0,1,2,2,1,1,-15
+26,26,2018-10-06,Mall of Asia Arena,1st Round,DLSU,ADMU,55,71,DLSU|K. Montalbo,"Montalbo, Kirell",15,No,24.50,4,2,7,0,3,0,1,3,0,1,1,1,0,0,1,-5
+26,26,2018-10-06,Mall of Asia Arena,1st Round,DLSU,ADMU,55,71,DLSU|A. Caracut,"Caracut, Andrei",30,No,19.83,4,2,9,0,4,0,0,4,2,1,1,2,0,0,2,-4
+26,26,2018-10-06,Mall of Asia Arena,1st Round,DLSU,ADMU,55,71,DLSU|B. Bates,"Bates, Brandon",32,Yes,21.50,3,1,1,0,0,1,2,9,2,0,0,1,1,0,2,-14
+26,26,2018-10-06,Mall of Asia Arena,1st Round,DLSU,ADMU,55,71,DLSU|F. Serrano,"Serrano, Florencio",18,No,14.50,3,0,4,0,0,3,6,3,2,0,0,2,0,3,4,0
+26,26,2018-10-06,Mall of Asia Arena,1st Round,DLSU,ADMU,55,71,DLSU|J. Manuel,"Manuel, Joaquin",6,Yes,14.33,3,1,5,1,3,0,0,4,3,0,0,3,0,0,3,-6
+26,26,2018-10-06,Mall of Asia Arena,1st Round,DLSU,ADMU,55,71,DLSU|J. Go,"Go, Jose",16,Yes,14.83,0,0,3,0,2,0,0,2,1,0,0,6,0,1,2,-11
+26,26,2018-10-06,Mall of Asia Arena,1st Round,DLSU,ADMU,55,71,TEAM,Team,,,,0,0,0,0,0,0,0,1,0,0,0,2,0,0,0,
+26,26,2018-10-06,Mall of Asia Arena,1st Round,DLSU,ADMU,55,71,TOTALS,Totals,,,200.00,55,18,62,3,21,16,23,54,20,3,5,28,4,7,19,-80
+28,28,2018-10-07,Smart Araneta Coliseum,1st Round,ADU,FEU,85,88,ADU|J. Ahanmisi,"Ahanmisi, Jerrick",2,Yes,37.33,21,7,18,4,11,3,3,6,1,1,0,1,0,1,0,5
+28,28,2018-10-07,Smart Araneta Coliseum,1st Round,ADU,FEU,85,88,ADU|S. Manganti,"Manganti, Sean",1,Yes,36.67,20,7,24,2,9,4,4,6,0,3,4,4,1,2,1,4
+28,28,2018-10-07,Smart Araneta Coliseum,1st Round,ADU,FEU,85,88,ADU|P. Sarr,"Sarr, Papi",21,Yes,38.33,15,4,10,0,0,7,11,14,7,0,0,1,1,0,3,-1
+28,28,2018-10-07,Smart Araneta Coliseum,1st Round,ADU,FEU,85,88,ADU|S. Camacho,"Camacho, Simon",10,No,26.50,10,4,7,0,0,2,3,11,5,2,0,0,1,1,3,-3
+28,28,2018-10-07,Smart Araneta Coliseum,1st Round,ADU,FEU,85,88,ADU|J. Lastimosa,"Lastimosa, Jerom",7,No,22.33,8,3,4,1,2,1,2,3,2,2,2,1,0,0,1,9
+28,28,2018-10-07,Smart Araneta Coliseum,1st Round,ADU,FEU,85,88,ADU|V. Magbuhos,"Magbuhos, Vince",29,Yes,9.33,4,2,2,0,0,0,1,3,2,0,0,1,0,0,0,2
+28,28,2018-10-07,Smart Araneta Coliseum,1st Round,ADU,FEU,85,88,ADU|J. Espeleta,"Espeleta, Jonathan",11,No,16.50,3,1,6,1,3,0,0,2,2,1,0,1,0,0,4,-14
+28,28,2018-10-07,Smart Araneta Coliseum,1st Round,ADU,FEU,85,88,ADU|J. Pingoy,"Pingoy, Jerie",14,No,7.33,2,0,2,0,2,2,2,0,0,0,1,0,0,0,0,-14
+28,28,2018-10-07,Smart Araneta Coliseum,1st Round,ADU,FEU,85,88,ADU|K. Zaldivar,"Zaldivar, Keith",25,No,3.67,2,1,1,0,0,0,0,1,0,0,0,1,0,0,3,0
+28,28,2018-10-07,Smart Araneta Coliseum,1st Round,ADU,FEU,85,88,ADU|J. Colonia,"Colonia, Jed Cedrick",17,Yes,12.33,0,0,2,0,0,0,0,3,0,2,0,0,0,1,1,8
+28,28,2018-10-07,Smart Araneta Coliseum,1st Round,ADU,FEU,85,88,ADU|K. Bernardo,"Bernardo, Kristian",20,No,5.33,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+28,28,2018-10-07,Smart Araneta Coliseum,1st Round,ADU,FEU,85,88,ADU|E. Mojica,"Mojica, Egie Boy",19,No,5.17,0,0,3,0,3,0,0,0,0,0,1,0,0,0,0,-6
+28,28,2018-10-07,Smart Araneta Coliseum,1st Round,ADU,FEU,85,88,ADU|C. Catapusan,"Catapusan, Conrad",4,No,4.17,0,0,1,0,0,0,0,1,1,1,0,0,0,0,0,-5
+28,28,2018-10-07,Smart Araneta Coliseum,1st Round,ADU,FEU,85,88,TEAM,Team,,,,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,
+28,28,2018-10-07,Smart Araneta Coliseum,1st Round,ADU,FEU,85,88,TOTALS,Totals,,,225.00,85,29,80,8,30,19,26,51,20,12,8,11,3,5,17,-15
+28,28,2018-10-07,Smart Araneta Coliseum,1st Round,FEU,ADU,88,85,FEU|A. Tolentino,"Tolentino, Arvin",41,No,18.83,19,8,15,2,3,1,1,4,2,2,0,0,0,1,3,5
+28,28,2018-10-07,Smart Araneta Coliseum,1st Round,FEU,ADU,88,85,FEU|H. Cani,"Cani, Hubert",9,No,25.50,14,6,15,2,5,0,0,3,0,2,0,3,0,0,1,10
+28,28,2018-10-07,Smart Araneta Coliseum,1st Round,FEU,ADU,88,85,FEU|W. Comboy,"Comboy, Wendell",10,Yes,33.67,13,6,16,0,4,1,2,5,0,3,0,3,3,2,2,-9
+28,28,2018-10-07,Smart Araneta Coliseum,1st Round,FEU,ADU,88,85,FEU|B. Ebona,"Ebona, Kevin",8,No,12.00,9,4,4,0,0,1,2,3,1,1,0,2,0,0,1,7
+28,28,2018-10-07,Smart Araneta Coliseum,1st Round,FEU,ADU,88,85,FEU|R. Escoto,"Escoto, Richard",21,Yes,26.17,8,3,5,0,0,2,4,5,2,0,0,2,1,0,2,-2
+28,28,2018-10-07,Smart Araneta Coliseum,1st Round,FEU,ADU,88,85,FEU|L. Gonzales,"Gonzales, Louell",13,No,12.50,8,3,7,1,1,1,2,1,0,1,0,2,0,0,1,7
+28,28,2018-10-07,Smart Araneta Coliseum,1st Round,FEU,ADU,88,85,FEU|J. Parker,"Parker, Jasper",3,Yes,31.67,7,2,8,1,1,2,2,9,4,0,0,2,1,0,2,-11
+28,28,2018-10-07,Smart Araneta Coliseum,1st Round,FEU,ADU,88,85,FEU|P. Orizu,"Orizu, Prince",17,Yes,31.83,6,2,3,0,0,2,5,18,7,0,0,1,0,0,5,-6
+28,28,2018-10-07,Smart Araneta Coliseum,1st Round,FEU,ADU,88,85,FEU|K. Tuffin,"Tuffin, Kenneth",20,Yes,21.17,2,1,4,0,3,0,0,2,1,0,1,1,0,0,5,2
+28,28,2018-10-07,Smart Araneta Coliseum,1st Round,FEU,ADU,88,85,FEU|A. Inigo,"Inigo, Alejandrino",5,No,4.83,2,0,1,0,1,2,2,1,0,2,0,0,0,0,0,5
+28,28,2018-10-07,Smart Araneta Coliseum,1st Round,FEU,ADU,88,85,FEU|A. Stockton,"Stockton, Alec",2,No,6.83,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,7
+28,28,2018-10-07,Smart Araneta Coliseum,1st Round,FEU,ADU,88,85,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+28,28,2018-10-07,Smart Araneta Coliseum,1st Round,FEU,ADU,88,85,TOTALS,Totals,,,225.00,88,35,78,6,18,12,20,52,17,11,1,17,5,3,23,15
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,ADMU,UP,83,66,ADMU|T. Ravena,"Ravena, Ferdinand",0,Yes,34.33,21,9,22,0,3,3,4,11,4,1,2,3,2,0,3,22
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,ADMU,UP,83,66,ADMU|T. Tio,"Tio, Christian",19,Yes,26.83,12,5,9,2,4,0,0,2,0,5,1,0,0,0,3,19
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,ADMU,UP,83,66,ADMU|R. Verano,"Verano, Rafael",22,Yes,29.17,10,4,10,1,2,1,1,7,5,0,2,2,1,1,2,11
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,ADMU,UP,83,66,ADMU|J. Mendoza,"Mendoza, Jose Lorenzo",10,No,9.17,10,3,5,2,3,2,2,0,0,1,0,0,0,0,0,4
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,ADMU,UP,83,66,ADMU|A. Asistio,"Asistio, Antonio",4,Yes,24.67,9,3,7,2,3,1,2,0,0,2,0,3,0,0,1,13
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,ADMU,UP,83,66,ADMU|A. Kouame,"Kouame, Kakou",34,Yes,19.83,9,4,10,0,0,1,1,16,8,0,0,1,1,0,3,10
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,ADMU,UP,83,66,ADMU|G. Mamuyac,"Mamuyac, Gian",5,No,13.33,6,2,2,1,1,1,2,1,0,1,2,1,0,0,1,4
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,ADMU,UP,83,66,ADMU|S. Belangel,"Belangel, Samjosef",27,No,13.17,4,2,5,0,2,0,0,0,0,0,0,1,0,0,0,-2
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,ADMU,UP,83,66,ADMU|I. Go,"Go, Isaac",11,No,14.83,2,1,3,0,1,0,0,4,1,2,0,0,2,0,3,1
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,ADMU,UP,83,66,ADMU|W. Navarro,"Navarro, Willam",13,No,9.50,0,0,3,0,1,0,0,0,0,0,0,0,0,0,0,5
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,ADMU,UP,83,66,ADMU|A. Black,"Black, Aaron",8,No,4.17,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,0
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,ADMU,UP,83,66,ADMU|A. Wong,"Wong, Adrian",3,No,1.00,0,0,0,0,0,0,0,1,0,0,0,1,1,0,1,-2
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,ADMU,UP,83,66,TEAM,Team,,,,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,ADMU,UP,83,66,TOTALS,Totals,,,200.00,83,33,76,8,20,9,12,44,18,12,7,13,7,1,17,85
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,UP,ADMU,66,83,UP|B. Akhuetie,"Akhuetie, Bright",0,No,27.17,20,8,10,0,0,4,6,8,4,1,1,5,0,0,4,-10
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,UP,ADMU,66,83,UP|P. Desiderio,"Desiderio, Paul",18,Yes,33.17,16,6,19,1,7,3,4,7,3,3,1,1,0,2,3,-6
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,UP,ADMU,66,83,UP|J. Manzo,"Manzo, Jun",13,Yes,34.50,8,3,5,0,0,2,2,3,0,2,2,3,0,0,3,-10
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,UP,ADMU,66,83,UP|Ju. Gomez de Liano,"Gomez De Liano, Juan",1,Yes,28.33,5,2,10,0,6,1,1,8,0,5,2,4,0,1,0,-9
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,UP,ADMU,66,83,UP|Ja. Gomez de Liano,"Gomez De Liano, Javier",6,Yes,18.33,4,2,6,0,1,0,0,5,2,0,0,1,0,2,2,-8
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,UP,ADMU,66,83,UP|D. Dario,"Dario, Diego",5,No,7.00,3,1,3,1,2,0,0,0,0,1,0,0,0,0,0,-13
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,UP,ADMU,66,83,UP|F. Jaboneta,"Jaboneta, Felixberto",17,No,16.00,2,1,5,0,4,0,0,3,1,1,2,2,0,0,4,-7
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,UP,ADMU,66,83,UP|J. Prado,"Prado, Jerson",20,Yes,9.00,2,1,1,0,0,0,0,2,1,0,0,0,0,0,3,-4
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,UP,ADMU,66,83,UP|D. Murrell,"Murrell, David",10,No,7.83,2,1,2,0,0,0,0,0,0,1,0,0,0,1,0,-10
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,UP,ADMU,66,83,UP|C. Vito,"Vito, Christopher",15,No,6.17,2,1,2,0,1,0,0,0,0,0,0,0,0,0,1,-3
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,UP,ADMU,66,83,UP|W. Gozum,"Gozum, Will",19,No,3.83,2,0,1,0,0,2,2,1,1,0,0,0,1,1,0,-3
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,UP,ADMU,66,83,UP|J. Spencer,"Spencer, James",3,No,5.00,0,0,1,0,0,0,0,2,1,0,0,0,0,0,1,0
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,UP,ADMU,66,83,UP|J. Lim,"Lim, Jarrell",12,No,3.67,0,0,0,0,0,0,0,1,1,1,0,1,0,0,1,-2
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,UP,ADMU,66,83,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+30,30,2018-10-14,Mall of Asia Arena,2nd Round,UP,ADMU,66,83,TOTALS,Totals,,,200.00,66,26,65,2,21,12,15,40,14,15,8,17,1,7,22,-85
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,NU,ADU,58,69,NU|D. Ildefonso,"Ildefonso, Sean",1,Yes,33.67,21,8,20,2,9,3,4,6,1,0,1,3,1,0,3,-5
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,NU,ADU,58,69,NU|I. Gaye,"Gaye, Issa Seny",10,Yes,22.17,8,2,4,0,0,4,4,7,4,0,1,1,2,0,1,5
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,NU,ADU,58,69,NU|J. Diputado,"Diputado, Jess",5,No,14.33,6,2,2,0,0,2,2,3,2,0,1,1,0,0,2,0
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,NU,ADU,58,69,NU|J. Clemente,"Clemente, John Lloyd",9,No,28.17,5,2,9,1,5,0,0,4,2,0,0,1,0,0,2,2
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,NU,ADU,58,69,NU|S. Ildefonso,"Ildefonso, Shaun",0,No,13.33,5,2,6,0,0,1,2,4,4,0,1,1,0,0,1,-10
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,NU,ADU,58,69,NU|D. Yu,"Yu, Dave Wilson",15,No,13.17,3,1,5,1,5,0,0,1,1,0,0,0,0,0,1,-12
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,NU,ADU,58,69,NU|T. Rike,"Rike, Troy",21,No,19.00,2,0,5,0,2,2,2,5,0,4,0,2,0,0,1,-4
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,NU,ADU,58,69,NU|E. Joson,"Joson, Antonio",8,Yes,15.00,2,1,5,0,1,0,0,2,1,0,1,3,0,2,0,-2
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,NU,ADU,58,69,NU|J. Sinclair,"Sinclair, Joshua",6,Yes,10.83,2,1,3,0,1,0,0,4,2,0,0,0,0,0,0,-10
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,NU,ADU,58,69,NU|M. Malonzo,"Malonzo, Michael",29,No,6.17,2,1,1,0,0,0,0,4,2,0,0,0,0,0,0,-4
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,NU,ADU,58,69,NU|J. Gallego,"Gallego, John Vincent",19,No,5.67,2,1,5,0,0,0,0,1,0,0,0,3,0,0,0,-9
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,NU,ADU,58,69,NU|M. Aquino,"Aquino, Matthew",13,No,7.33,0,0,4,0,0,0,0,3,1,1,1,1,0,0,3,-3
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,NU,ADU,58,69,NU|R. Morido,"Morido, Reggie",23,Yes,5.00,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,-7
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,NU,ADU,58,69,NU|J. Galinato,"Galinato, John Martin",14,No,4.00,0,0,1,0,0,0,0,0,0,1,0,1,0,1,0,-2
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,NU,ADU,58,69,NU|J. Tibayan,"Tibayan, Jonas",27,No,2.17,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,6
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,NU,ADU,58,69,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,NU,ADU,58,69,TOTALS,Totals,,,200.00,58,21,70,4,23,12,14,45,20,7,6,18,3,3,16,-55
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,ADU,NU,69,58,ADU|J. Ahanmisi,"Ahanmisi, Jerrick",2,Yes,26.17,21,8,13,3,4,2,2,3,0,1,1,0,0,0,0,1
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,ADU,NU,69,58,ADU|P. Sarr,"Sarr, Papi",21,Yes,31.83,16,7,14,0,1,2,4,11,3,1,2,2,0,1,2,9
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,ADU,NU,69,58,ADU|S. Manganti,"Manganti, Sean",1,Yes,25.50,11,4,10,1,3,2,2,2,1,2,1,1,1,1,0,14
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,ADU,NU,69,58,ADU|J. Espeleta,"Espeleta, Jonathan",11,No,16.33,8,4,7,0,2,0,0,1,0,0,1,0,1,0,2,9
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,ADU,NU,69,58,ADU|J. Lastimosa,"Lastimosa, Jerom",7,No,17.00,5,2,4,1,2,0,1,3,0,2,1,3,0,0,1,14
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,ADU,NU,69,58,ADU|V. Magbuhos,"Magbuhos, Vince",29,Yes,11.67,4,2,2,0,0,0,0,1,0,0,0,3,0,0,2,5
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,ADU,NU,69,58,ADU|S. Camacho,"Camacho, Simon",10,No,19.67,2,1,2,0,0,0,0,6,2,0,0,3,1,0,2,6
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,ADU,NU,69,58,ADU|E. Mojica,"Mojica, Egie Boy",19,No,7.00,2,1,4,0,2,0,2,2,2,1,1,0,0,1,2,-4
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,ADU,NU,69,58,ADU|J. Pingoy,"Pingoy, Jerie",14,Yes,19.17,0,0,2,0,1,0,0,4,0,8,1,3,0,0,2,1
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,ADU,NU,69,58,ADU|C. Catapusan,"Catapusan, Conrad",4,No,15.83,0,0,1,0,1,0,0,3,0,0,0,2,0,0,3,3
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,ADU,NU,69,58,ADU|K. Zaldivar,"Zaldivar, Keith",25,No,4.83,0,0,0,0,0,0,0,1,0,1,0,0,0,0,3,3
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,ADU,NU,69,58,ADU|J. Colonia,"Colonia, Jed Cedrick",17,No,3.67,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,-4
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,ADU,NU,69,58,ADU|M. Macion,"Macion, Michael",28,No,1.33,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-2
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,ADU,NU,69,58,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,
+32,32,2018-10-17,Mall of Asia Arena,2nd Round,ADU,NU,69,58,TOTALS,Totals,,,200.00,69,29,59,5,16,6,11,38,8,16,8,20,3,3,19,55
+33,33,2018-10-20,Smart Araneta Coliseum,2nd Round,DLSU,ADU,50,57,DLSU|A. Melecio,"Melecio, Aljun",11,Yes,30.83,18,8,23,2,8,0,0,8,5,1,1,2,0,1,2,-8
+33,33,2018-10-20,Smart Araneta Coliseum,2nd Round,DLSU,ADU,50,57,DLSU|F. Serrano,"Serrano, Florencio",18,No,23.50,10,3,8,0,0,4,8,5,2,2,1,3,0,1,4,8
+33,33,2018-10-20,Smart Araneta Coliseum,2nd Round,DLSU,ADU,50,57,DLSU|J. Baltazar,"Baltazar, Justine",19,Yes,32.33,6,3,8,0,1,0,0,15,6,1,0,3,5,2,2,-6
+33,33,2018-10-20,Smart Araneta Coliseum,2nd Round,DLSU,ADU,50,57,DLSU|L. Santillan,"Santillan, Leonard",25,No,26.83,5,2,7,0,1,1,3,6,2,0,0,2,1,1,0,-3
+33,33,2018-10-20,Smart Araneta Coliseum,2nd Round,DLSU,ADU,50,57,DLSU|K. Montalbo,"Montalbo, Kirell",15,Yes,28.33,4,1,7,0,3,2,4,2,0,3,0,2,0,0,3,-8
+33,33,2018-10-20,Smart Araneta Coliseum,2nd Round,DLSU,ADU,50,57,DLSU|M. Dyke,"Dyke, Mark",7,No,6.33,4,1,4,0,1,2,2,2,2,1,0,0,0,0,1,-1
+33,33,2018-10-20,Smart Araneta Coliseum,2nd Round,DLSU,ADU,50,57,DLSU|J. Manuel,"Manuel, Joaquin",6,Yes,10.00,2,0,3,0,1,2,2,3,0,0,0,2,0,0,0,-8
+33,33,2018-10-20,Smart Araneta Coliseum,2nd Round,DLSU,ADU,50,57,DLSU|A. Caracut,"Caracut, Andrei",30,No,14.00,1,0,6,0,1,1,2,2,0,0,0,0,0,1,0,-6
+33,33,2018-10-20,Smart Araneta Coliseum,2nd Round,DLSU,ADU,50,57,DLSU|B. Bates,"Bates, Brandon",32,Yes,25.00,0,0,2,0,0,0,0,10,2,0,0,0,4,1,3,-1
+33,33,2018-10-20,Smart Araneta Coliseum,2nd Round,DLSU,ADU,50,57,DLSU|M. Corteza,"Corteza, Miguel",3,No,2.83,0,0,1,0,0,0,0,2,1,0,0,0,0,1,0,-2
+33,33,2018-10-20,Smart Araneta Coliseum,2nd Round,DLSU,ADU,50,57,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+33,33,2018-10-20,Smart Araneta Coliseum,2nd Round,DLSU,ADU,50,57,TOTALS,Totals,,,200.00,50,18,69,2,16,12,21,55,20,8,2,15,10,8,15,-35
+33,33,2018-10-20,Smart Araneta Coliseum,2nd Round,ADU,DLSU,57,50,ADU|S. Manganti,"Manganti, Sean",1,Yes,33.33,19,7,14,1,5,4,4,12,2,4,2,1,1,1,2,12
+33,33,2018-10-20,Smart Araneta Coliseum,2nd Round,ADU,DLSU,57,50,ADU|P. Sarr,"Sarr, Papi",21,Yes,32.33,12,5,16,0,0,2,5,15,8,2,0,1,1,5,3,7
+33,33,2018-10-20,Smart Araneta Coliseum,2nd Round,ADU,DLSU,57,50,ADU|J. Ahanmisi,"Ahanmisi, Jerrick",2,Yes,32.83,9,3,12,3,7,0,0,3,0,4,0,0,0,0,3,7
+33,33,2018-10-20,Smart Araneta Coliseum,2nd Round,ADU,DLSU,57,50,ADU|J. Pingoy,"Pingoy, Jerie",14,Yes,24.50,6,2,7,2,6,0,0,5,0,5,0,1,0,0,3,7
+33,33,2018-10-20,Smart Araneta Coliseum,2nd Round,ADU,DLSU,57,50,ADU|S. Camacho,"Camacho, Simon",10,No,15.83,4,2,5,0,0,0,0,5,1,0,2,0,1,0,3,-2
+33,33,2018-10-20,Smart Araneta Coliseum,2nd Round,ADU,DLSU,57,50,ADU|J. Lastimosa,"Lastimosa, Jerom",7,No,14.67,3,1,5,1,4,0,0,3,1,1,0,1,2,0,0,0
+33,33,2018-10-20,Smart Araneta Coliseum,2nd Round,ADU,DLSU,57,50,ADU|V. Magbuhos,"Magbuhos, Vince",29,No,12.17,2,1,2,0,0,0,0,2,0,0,2,3,1,0,1,7
+33,33,2018-10-20,Smart Araneta Coliseum,2nd Round,ADU,DLSU,57,50,ADU|K. Zaldivar,"Zaldivar, Keith",25,Yes,7.67,2,1,2,0,0,0,0,1,1,0,0,1,0,1,1,2
+33,33,2018-10-20,Smart Araneta Coliseum,2nd Round,ADU,DLSU,57,50,ADU|C. Catapusan,"Catapusan, Conrad",4,No,10.67,0,0,5,0,0,0,0,1,0,0,0,0,2,2,0,-6
+33,33,2018-10-20,Smart Araneta Coliseum,2nd Round,ADU,DLSU,57,50,ADU|E. Mojica,"Mojica, Egie Boy",19,No,7.33,0,0,2,0,2,0,0,0,0,0,0,1,0,0,1,1
+33,33,2018-10-20,Smart Araneta Coliseum,2nd Round,ADU,DLSU,57,50,ADU|J. Espeleta,"Espeleta, Jonathan",11,No,6.33,0,0,1,0,0,0,0,1,0,0,0,0,0,1,0,-2
+33,33,2018-10-20,Smart Araneta Coliseum,2nd Round,ADU,DLSU,57,50,ADU|K. Bernardo,"Bernardo, Kristian",20,No,2.33,0,0,1,0,0,0,0,0,0,0,0,0,0,0,2,2
+33,33,2018-10-20,Smart Araneta Coliseum,2nd Round,ADU,DLSU,57,50,TEAM,Team,,,,0,0,0,0,0,0,0,1,1,0,0,6,0,0,0,
+33,33,2018-10-20,Smart Araneta Coliseum,2nd Round,ADU,DLSU,57,50,TOTALS,Totals,,,200.00,57,22,72,7,24,6,9,49,14,16,6,15,8,10,19,35
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,FEU,ADMU,62,82,FEU|R. Escoto,"Escoto, Richard",21,Yes,25.50,13,4,12,0,3,5,6,12,8,1,1,3,0,1,1,-6
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,FEU,ADMU,62,82,FEU|H. Cani,"Cani, Hubert",9,No,17.67,13,6,15,1,5,0,0,2,0,1,0,1,0,0,3,0
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,FEU,ADMU,62,82,FEU|B. Bienes,"Bienes, Brandey",15,No,22.50,8,3,10,2,7,0,0,3,0,1,2,0,0,0,1,-11
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,FEU,ADMU,62,82,FEU|J. Parker,"Parker, Jasper",3,Yes,28.00,7,2,11,1,7,2,2,2,1,3,1,1,0,0,2,-28
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,FEU,ADMU,62,82,FEU|W. Comboy,"Comboy, Wendell",10,Yes,23.67,6,2,8,1,4,1,1,6,1,0,0,0,1,0,1,-14
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,FEU,ADMU,62,82,FEU|J. Nunag,"Nunag, Joseph",1,No,2.00,4,1,1,1,1,1,1,0,0,0,0,0,0,0,0,-1
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,FEU,ADMU,62,82,FEU|B. Ebona,"Ebona, Kevin",8,No,22.00,3,1,1,0,0,1,7,6,6,2,0,0,1,0,4,-11
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,FEU,ADMU,62,82,FEU|A. Stockton,"Stockton, Alec",2,Yes,17.50,2,1,5,0,1,0,0,3,0,2,0,2,0,0,3,-6
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,FEU,ADMU,62,82,FEU|K. Tuffin,"Tuffin, Kenneth",20,No,14.50,2,0,4,0,2,2,2,3,1,0,0,0,0,0,1,-9
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,FEU,ADMU,62,82,FEU|P. Orizu,"Orizu, Prince",17,Yes,6.83,2,1,1,0,0,0,0,1,0,0,0,0,0,0,0,-1
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,FEU,ADMU,62,82,FEU|A. Inigo,"Inigo, Alejandrino",5,No,6.33,2,0,2,0,2,2,2,1,0,0,0,0,0,0,0,1
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,FEU,ADMU,62,82,FEU|L. Gonzales,"Gonzales, Louell",13,No,9.67,0,0,2,0,0,0,2,2,2,1,0,1,0,0,0,-2
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,FEU,ADMU,62,82,FEU|C. Jopia,"Jopia, Clifford",23,No,3.00,0,0,0,0,0,0,0,0,0,0,0,1,0,0,4,-7
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,FEU,ADMU,62,82,FEU|R. Ramirez,"Ramirez, Ronnel",11,No,0.83,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,FEU,ADMU,62,82,TEAM,Team,,,,0,0,0,0,0,0,0,1,1,0,0,2,0,0,1,
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,FEU,ADMU,62,82,TOTALS,Totals,,,200.00,62,21,72,6,32,14,23,42,20,11,4,11,2,1,21,-95
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,ADMU,FEU,82,62,ADMU|A. Kouame,"Kouame, Kakou",34,Yes,33.33,33,15,18,0,1,3,9,27,14,1,1,0,1,0,4,14
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,ADMU,FEU,82,62,ADMU|A. Asistio,"Asistio, Antonio",4,Yes,20.33,15,4,8,2,5,5,5,0,0,3,0,1,0,1,3,26
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,ADMU,FEU,82,62,ADMU|T. Tio,"Tio, Christian",19,Yes,25.33,8,3,13,1,6,1,1,3,0,3,0,0,0,1,1,28
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,ADMU,FEU,82,62,ADMU|A. Wong,"Wong, Adrian",3,Yes,23.50,7,3,5,1,3,0,0,4,1,1,0,2,0,0,0,27
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,ADMU,FEU,82,62,ADMU|G. Mamuyac,"Mamuyac, Gian",5,No,13.67,6,3,5,0,0,0,0,0,0,0,0,4,0,0,1,-3
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,ADMU,FEU,82,62,ADMU|R. Verano,"Verano, Rafael",22,Yes,19.50,4,2,8,0,1,0,0,7,2,1,0,1,0,0,2,22
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,ADMU,FEU,82,62,ADMU|J. Mendoza,"Mendoza, Jose Lorenzo",10,No,14.50,3,1,5,1,3,0,0,3,0,0,0,2,0,0,2,-10
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,ADMU,FEU,82,62,ADMU|S. Belangel,"Belangel, Samjosef",27,No,14.67,2,1,3,0,2,0,0,0,0,0,1,1,0,0,4,-9
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,ADMU,FEU,82,62,ADMU|I. Go,"Go, Isaac",11,No,11.83,2,1,5,0,2,0,0,4,2,0,0,0,0,0,2,8
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,ADMU,FEU,82,62,ADMU|B. Andrade,"Andrade, Bryan",2,No,3.83,2,1,2,0,1,0,0,1,0,0,0,0,0,0,1,1
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,ADMU,FEU,82,62,ADMU|W. Navarro,"Navarro, Willam",13,No,12.67,0,0,1,0,1,0,0,5,0,1,0,0,0,0,1,-7
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,ADMU,FEU,82,62,ADMU|A. Black,"Black, Aaron",8,No,4.17,0,0,1,0,0,0,0,0,0,1,0,0,0,0,0,-3
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,ADMU,FEU,82,62,ADMU|M. Daves,"Daves, Matthew",21,No,2.67,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,1
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,ADMU,FEU,82,62,TEAM,Team,,,,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,
+34,34,2018-10-20,Smart Araneta Coliseum,2nd Round,ADMU,FEU,82,62,TOTALS,Totals,,,200.00,82,34,74,5,25,9,15,55,19,12,2,12,1,2,21,95
+43,43,2018-11-03,Ynares Center,2nd Round,DLSU,UST,110,69,DLSU|A. Melecio,"Melecio, Aljun",11,Yes,23.00,22,7,14,6,10,2,2,5,1,6,0,1,0,0,3,37
+43,43,2018-11-03,Ynares Center,2nd Round,DLSU,UST,110,69,DLSU|M. Dyke,"Dyke, Mark",7,Yes,17.17,16,5,8,2,2,4,4,6,3,1,0,1,1,1,5,17
+43,43,2018-11-03,Ynares Center,2nd Round,DLSU,UST,110,69,DLSU|A. Caracut,"Caracut, Andrei",30,Yes,27.83,15,6,10,2,3,1,1,3,1,3,0,1,0,0,5,23
+43,43,2018-11-03,Ynares Center,2nd Round,DLSU,UST,110,69,DLSU|J. Go,"Go, Jose",16,No,15.67,14,4,5,3,4,3,3,1,0,2,0,0,0,0,3,18
+43,43,2018-11-03,Ynares Center,2nd Round,DLSU,UST,110,69,DLSU|J. Baltazar,"Baltazar, Justine",19,Yes,18.17,13,6,11,0,1,1,2,6,3,1,0,0,1,0,1,33
+43,43,2018-11-03,Ynares Center,2nd Round,DLSU,UST,110,69,DLSU|F. Serrano,"Serrano, Florencio",18,No,17.67,13,5,9,2,3,1,1,0,0,3,0,0,0,1,3,-1
+43,43,2018-11-03,Ynares Center,2nd Round,DLSU,UST,110,69,DLSU|L. Santillan,"Santillan, Leonard",25,No,19.67,6,2,5,0,1,2,6,6,2,0,1,0,1,0,2,28
+43,43,2018-11-03,Ynares Center,2nd Round,DLSU,UST,110,69,DLSU|K. Montalbo,"Montalbo, Kirell",15,No,5.67,4,2,2,0,0,0,0,1,0,1,0,1,0,0,2,10
+43,43,2018-11-03,Ynares Center,2nd Round,DLSU,UST,110,69,DLSU|J. Manuel,"Manuel, Joaquin",6,Yes,20.67,3,0,3,0,1,3,4,3,0,3,0,5,0,0,3,22
+43,43,2018-11-03,Ynares Center,2nd Round,DLSU,UST,110,69,DLSU|B. Bates,"Bates, Brandon",32,No,16.67,2,1,1,0,0,0,0,5,2,0,1,2,0,0,2,7
+43,43,2018-11-03,Ynares Center,2nd Round,DLSU,UST,110,69,DLSU|G. Capacio,"Capacio, Gabrielle",24,No,10.50,2,0,2,0,1,2,4,1,0,1,0,0,0,1,3,-3
+43,43,2018-11-03,Ynares Center,2nd Round,DLSU,UST,110,69,DLSU|M. Corteza,"Corteza, Miguel",3,No,7.33,0,0,1,0,1,0,0,0,0,0,0,0,0,0,2,14
+43,43,2018-11-03,Ynares Center,2nd Round,DLSU,UST,110,69,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,
+43,43,2018-11-03,Ynares Center,2nd Round,DLSU,UST,110,69,TOTALS,Totals,,,200.00,110,38,71,15,27,19,27,37,12,21,2,12,3,3,35,205
+43,43,2018-11-03,Ynares Center,2nd Round,UST,DLSU,69,110,UST|D. Lee,"Lee, Dean Marvin",6,Yes,29.83,26,7,18,5,15,7,7,2,1,0,0,4,0,0,2,-34
+43,43,2018-11-03,Ynares Center,2nd Round,UST,DLSU,69,110,UST|C. Cansino,"Cansino, Crispin John",27,Yes,22.83,14,5,7,0,0,4,8,9,3,3,0,3,0,1,0,-29
+43,43,2018-11-03,Ynares Center,2nd Round,UST,DLSU,69,110,UST|G. Mahinay,"Mahinay, Garmy",26,No,20.83,5,2,4,0,0,1,2,5,2,0,0,3,1,1,4,-17
+43,43,2018-11-03,Ynares Center,2nd Round,UST,DLSU,69,110,UST|J. Marcos,"Marcos, Joshua",7,No,10.00,5,1,2,0,0,3,4,4,1,1,0,0,0,0,2,-1
+43,43,2018-11-03,Ynares Center,2nd Round,UST,DLSU,69,110,UST|N. Consejo,"Consejo, Nat",16,No,6.67,5,2,2,1,1,0,0,2,1,0,0,0,0,0,1,3
+43,43,2018-11-03,Ynares Center,2nd Round,UST,DLSU,69,110,UST|J. Zamora,"Zamora, John Kenneth",8,Yes,23.50,4,1,9,1,9,1,1,2,0,4,1,2,0,0,2,-16
+43,43,2018-11-03,Ynares Center,2nd Round,UST,DLSU,69,110,UST|I. Bataller,"Bataller, Ira",2,No,22.00,3,1,5,0,1,1,2,6,3,1,0,1,0,1,5,-25
+43,43,2018-11-03,Ynares Center,2nd Round,UST,DLSU,69,110,UST|Z. Huang,"Huang, Zachary Lance",13,Yes,15.50,3,1,2,0,0,1,2,2,0,0,0,2,0,0,4,-17
+43,43,2018-11-03,Ynares Center,2nd Round,UST,DLSU,69,110,UST|T. Agustin,"Agustin, Tobi Bryan",15,No,10.50,2,0,3,0,0,2,2,3,2,0,0,2,2,0,1,-10
+43,43,2018-11-03,Ynares Center,2nd Round,UST,DLSU,69,110,UST|M. Bonleon,"Bonleon II, Mario",4,No,4.83,2,0,1,0,1,2,2,0,0,1,0,0,0,0,0,-5
+43,43,2018-11-03,Ynares Center,2nd Round,UST,DLSU,69,110,UST|R. Subido,"Subido, Henri",5,No,18.50,0,0,6,0,3,0,0,1,1,0,0,3,0,0,1,-28
+43,43,2018-11-03,Ynares Center,2nd Round,UST,DLSU,69,110,UST|R. Caunan,"Enrique Jr., Caunan",11,Yes,15.00,0,0,1,0,0,0,0,0,0,0,0,1,0,0,2,-26
+43,43,2018-11-03,Ynares Center,2nd Round,UST,DLSU,69,110,TEAM,Team,,,,0,0,0,0,0,0,0,2,1,0,0,2,0,0,1,
+43,43,2018-11-03,Ynares Center,2nd Round,UST,DLSU,69,110,TOTALS,Totals,,,200.00,69,20,60,7,30,22,30,38,15,10,1,23,3,3,25,-205
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,NU,DLSU,77,84,NU|D. Ildefonso,"Ildefonso, Sean",1,Yes,24.83,20,7,16,3,8,3,5,3,1,1,0,2,1,0,4,-18
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,NU,DLSU,77,84,NU|J. Clemente,"Clemente, John Lloyd",9,No,31.00,19,7,9,5,7,0,0,2,1,1,0,1,0,0,2,1
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,NU,DLSU,77,84,NU|D. Yu,"Yu, Dave Wilson",15,No,21.17,7,2,4,1,3,2,2,2,0,3,0,2,1,0,0,8
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,NU,DLSU,77,84,NU|J. Gallego,"Gallego, John Vincent",19,No,19.17,7,3,10,1,3,0,0,0,0,1,0,3,0,0,0,-8
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,NU,DLSU,77,84,NU|S. Ildefonso,"Ildefonso, Shaun",0,Yes,28.67,5,2,7,0,1,1,3,10,3,1,0,0,0,1,1,0
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,NU,DLSU,77,84,NU|T. Rike,"Rike, Troy",21,No,17.00,4,2,5,0,0,0,0,4,1,0,1,0,0,0,3,-4
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,NU,DLSU,77,84,NU|I. Gaye,"Gaye, Issa Seny",10,No,12.67,4,1,5,0,0,2,2,7,2,1,0,0,2,0,0,6
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,NU,DLSU,77,84,NU|E. Joson,"Joson, Antonio",8,No,8.33,4,1,3,0,1,2,3,1,0,2,0,0,0,0,0,8
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,NU,DLSU,77,84,NU|J. Sinclair,"Sinclair, Joshua",6,Yes,11.00,3,1,5,0,1,1,2,4,4,0,1,0,0,0,0,-11
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,NU,DLSU,77,84,NU|J. Diputado,"Diputado, Jess",5,Yes,12.50,2,1,2,0,0,0,0,1,0,2,0,0,0,0,0,-8
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,NU,DLSU,77,84,NU|M. Malonzo,"Malonzo, Michael",29,No,3.83,2,1,2,0,0,0,0,3,2,0,0,0,0,1,0,-2
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,NU,DLSU,77,84,NU|M. Aquino,"Aquino, Matthew",13,Yes,9.33,0,0,3,0,2,0,0,1,1,0,0,0,0,0,1,-12
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,NU,DLSU,77,84,NU|J. Galinato,"Galinato, John Martin",14,No,0.17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,NU,DLSU,77,84,NU|R. Morido,"Morido, Reggie",23,No,0.17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,NU,DLSU,77,84,NU|M. Salim,"Salim, Mohammad Al-Yousouf",7,No,0.17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,NU,DLSU,77,84,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,NU,DLSU,77,84,TOTALS,Totals,,,200.00,77,28,71,10,26,11,17,38,15,12,2,8,4,2,12,-40
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,DLSU,NU,84,77,DLSU|L. Santillan,"Santillan, Leonard",25,Yes,32.67,18,8,14,0,0,2,2,5,3,1,0,0,0,0,2,12
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,DLSU,NU,84,77,DLSU|A. Melecio,"Melecio, Aljun",11,Yes,32.17,13,6,14,1,3,0,0,6,1,3,1,4,0,1,2,10
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,DLSU,NU,84,77,DLSU|A. Caracut,"Caracut, Andrei",30,Yes,30.67,13,4,9,2,4,3,3,2,0,2,0,1,0,0,3,12
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,DLSU,NU,84,77,DLSU|J. Baltazar,"Baltazar, Justine",19,No,30.67,11,3,8,0,1,5,6,11,1,3,2,0,1,1,2,-1
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,DLSU,NU,84,77,DLSU|J. Manuel,"Manuel, Joaquin",6,Yes,24.17,10,4,8,2,5,0,0,2,1,3,0,2,0,0,2,16
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,DLSU,NU,84,77,DLSU|J. Go,"Go, Jose",16,No,15.17,6,2,7,2,6,0,0,4,2,0,0,0,0,1,1,-2
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,DLSU,NU,84,77,DLSU|M. Dyke,"Dyke, Mark",7,No,7.33,6,3,4,0,0,0,0,4,4,0,1,1,0,0,0,-4
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,DLSU,NU,84,77,DLSU|B. Bates,"Bates, Brandon",32,Yes,9.33,4,2,2,0,0,0,0,4,1,0,0,0,0,0,5,9
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,DLSU,NU,84,77,DLSU|F. Serrano,"Serrano, Florencio",18,No,12.83,3,1,3,1,3,0,0,4,1,1,0,1,0,0,1,-8
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,DLSU,NU,84,77,DLSU|M. Corteza,"Corteza, Miguel",3,No,4.83,0,0,1,0,0,0,0,1,0,0,0,0,1,1,0,-4
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,DLSU,NU,84,77,DLSU|G. Capacio,"Capacio, Gabrielle",24,No,0.17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,DLSU,NU,84,77,TEAM,Team,,,,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,
+48,48,2018-11-07,Smart Araneta Coliseum,2nd Round,DLSU,NU,84,77,TOTALS,Totals,,,200.00,84,33,70,8,22,10,11,44,14,13,4,9,2,4,18,40
+52,52,2018-11-11,Smart Araneta Coliseum,2nd Round,DLSU,ADMU,62,71,DLSU|A. Melecio,"Melecio, Aljun",11,Yes,30.50,13,4,11,2,6,3,9,7,1,3,0,2,0,1,3,3
+52,52,2018-11-11,Smart Araneta Coliseum,2nd Round,DLSU,ADMU,62,71,DLSU|J. Baltazar,"Baltazar, Justine",19,No,23.67,12,5,11,0,2,2,2,8,2,2,0,0,1,0,2,-6
+52,52,2018-11-11,Smart Araneta Coliseum,2nd Round,DLSU,ADMU,62,71,DLSU|L. Santillan,"Santillan, Leonard",25,Yes,23.67,10,4,11,0,0,2,4,8,5,0,0,1,0,1,3,-8
+52,52,2018-11-11,Smart Araneta Coliseum,2nd Round,DLSU,ADMU,62,71,DLSU|A. Caracut,"Caracut, Andrei",30,Yes,28.50,8,3,9,2,4,0,0,2,1,0,0,2,0,0,1,-10
+52,52,2018-11-11,Smart Araneta Coliseum,2nd Round,DLSU,ADMU,62,71,DLSU|K. Samuel,"Samuel, Taane Te Kira",2,No,17.33,8,3,7,0,2,2,4,3,2,1,0,2,1,2,3,3
+52,52,2018-11-11,Smart Araneta Coliseum,2nd Round,DLSU,ADMU,62,71,DLSU|J. Manuel,"Manuel, Joaquin",6,Yes,24.00,5,2,5,1,3,0,0,3,0,1,1,1,0,0,1,1
+52,52,2018-11-11,Smart Araneta Coliseum,2nd Round,DLSU,ADMU,62,71,DLSU|K. Montalbo,"Montalbo, Kirell",15,No,26.33,2,1,5,0,2,0,0,1,0,5,2,1,0,0,3,-6
+52,52,2018-11-11,Smart Araneta Coliseum,2nd Round,DLSU,ADMU,62,71,DLSU|B. Bates,"Bates, Brandon",32,Yes,13.33,2,1,1,0,0,0,0,1,0,0,0,1,1,0,3,-2
+52,52,2018-11-11,Smart Araneta Coliseum,2nd Round,DLSU,ADMU,62,71,DLSU|F. Serrano,"Serrano, Florencio",18,No,9.00,2,1,4,0,2,0,0,1,0,0,0,1,0,0,2,-10
+52,52,2018-11-11,Smart Araneta Coliseum,2nd Round,DLSU,ADMU,62,71,DLSU|J. Go,"Go, Jose",16,No,3.67,0,0,1,0,1,0,0,0,0,0,0,0,0,0,1,-5
+52,52,2018-11-11,Smart Araneta Coliseum,2nd Round,DLSU,ADMU,62,71,TEAM,Team,,,,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,
+52,52,2018-11-11,Smart Araneta Coliseum,2nd Round,DLSU,ADMU,62,71,TOTALS,Totals,,,200.00,62,24,65,5,22,9,19,35,11,12,3,12,3,4,22,-40
+52,52,2018-11-11,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,71,62,ADMU|T. Ravena,"Ravena, Ferdinand",0,No,28.17,14,4,11,2,7,4,4,10,4,1,0,1,2,0,2,6
+52,52,2018-11-11,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,71,62,ADMU|A. Kouame,"Kouame, Kakou",34,Yes,20.17,11,5,11,0,0,1,2,10,5,1,2,2,1,1,3,4
+52,52,2018-11-11,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,71,62,ADMU|R. Verano,"Verano, Rafael",22,Yes,14.67,9,4,7,0,1,1,2,6,2,0,1,3,0,0,3,5
+52,52,2018-11-11,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,71,62,ADMU|W. Navarro,"Navarro, Willam",13,No,17.83,7,2,4,0,1,3,4,5,3,0,0,1,0,0,3,4
+52,52,2018-11-11,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,71,62,ADMU|M. Nieto,"Nieto, Michael",7,No,15.83,7,3,7,1,4,0,0,7,2,0,0,1,0,1,0,10
+52,52,2018-11-11,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,71,62,ADMU|J. Nieto,"Nieto, Matthew",12,No,14.83,6,2,8,0,4,2,2,2,1,2,0,0,0,1,0,-7
+52,52,2018-11-11,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,71,62,ADMU|T. Tio,"Tio, Christian",19,Yes,26.17,5,2,10,1,8,0,0,3,0,4,1,0,0,0,2,15
+52,52,2018-11-11,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,71,62,ADMU|G. Mamuyac,"Mamuyac, Gian",5,No,15.50,5,2,3,0,0,1,2,2,0,0,1,0,0,0,0,10
+52,52,2018-11-11,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,71,62,ADMU|A. Asistio,"Asistio, Antonio",4,Yes,14.83,3,1,5,1,5,0,0,0,0,3,1,1,0,0,3,-13
+52,52,2018-11-11,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,71,62,ADMU|I. Go,"Go, Isaac",11,No,13.67,3,1,2,1,1,0,0,5,0,2,0,3,1,0,3,1
+52,52,2018-11-11,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,71,62,ADMU|M. Daves,"Daves, Matthew",21,No,3.50,1,0,1,0,0,1,2,2,1,0,0,0,0,0,0,-2
+52,52,2018-11-11,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,71,62,ADMU|J. Mendoza,"Mendoza, Jose Lorenzo",10,No,8.67,0,0,3,0,2,0,0,0,0,0,1,0,0,0,2,11
+52,52,2018-11-11,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,71,62,ADMU|A. Wong,"Wong, Adrian",3,Yes,6.17,0,0,0,0,0,0,0,2,2,1,0,1,0,0,0,-4
+52,52,2018-11-11,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,71,62,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,2,0,0,1,
+52,52,2018-11-11,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,71,62,TOTALS,Totals,,,200.00,71,26,72,6,33,13,18,54,20,14,7,15,4,3,22,40
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,ADMU,UST,102,62,ADMU|A. Kouame,"Kouame, Kakou",34,Yes,13.17,22,8,13,0,3,6,8,10,5,0,2,0,3,0,0,33
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,ADMU,UST,102,62,ADMU|W. Navarro,"Navarro, Willam",13,No,14.83,17,7,7,0,0,3,3,5,2,2,1,1,0,0,2,7
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,ADMU,UST,102,62,ADMU|J. Mendoza,"Mendoza, Jose Lorenzo",10,No,14.83,9,3,6,3,5,0,0,0,0,1,0,1,0,0,2,4
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,ADMU,UST,102,62,ADMU|B. Andrade,"Andrade, Bryan",2,No,8.17,9,3,6,3,4,0,0,4,3,1,1,0,0,0,0,4
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,ADMU,UST,102,62,ADMU|I. Go,"Go, Isaac",11,No,14.50,8,3,5,0,2,2,4,6,4,1,0,1,0,0,2,8
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,ADMU,UST,102,62,ADMU|T. Ravena,"Ravena, Ferdinand",0,Yes,13.33,6,2,5,0,1,2,2,4,2,2,1,0,0,0,1,34
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,ADMU,UST,102,62,ADMU|A. Asistio,"Asistio, Antonio",4,Yes,10.33,6,2,3,2,3,0,0,2,0,2,0,0,0,0,1,29
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,ADMU,UST,102,62,ADMU|J. Nieto,"Nieto, Matthew",12,Yes,15.83,5,2,5,1,4,0,0,2,0,4,0,0,0,0,0,34
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,ADMU,UST,102,62,ADMU|M. Nieto,"Nieto, Michael",7,No,15.33,5,2,6,1,3,0,0,2,1,1,0,1,0,1,0,5
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,ADMU,UST,102,62,ADMU|A. Black,"Black, Aaron",8,No,14.00,4,0,4,0,1,4,4,0,0,0,0,0,0,0,1,5
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,ADMU,UST,102,62,ADMU|R. Verano,"Verano, Rafael",22,Yes,10.50,4,2,4,0,0,0,0,3,2,1,0,0,0,0,2,28
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,ADMU,UST,102,62,ADMU|M. Daves,"Daves, Matthew",21,No,10.33,4,1,1,0,0,2,2,3,1,0,1,0,0,0,0,0
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,ADMU,UST,102,62,ADMU|S. Belangel,"Belangel, Samjosef",27,No,16.17,3,1,7,1,4,0,0,2,0,4,1,2,0,0,0,2
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,ADMU,UST,102,62,ADMU|A. Wong,"Wong, Adrian",3,No,13.67,0,0,6,0,6,0,0,0,0,1,0,0,0,0,0,1
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,ADMU,UST,102,62,ADMU|T. Tio,"Tio, Christian",19,No,8.00,0,0,1,0,1,0,0,1,0,1,0,0,0,0,3,4
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,ADMU,UST,102,62,ADMU|G. Mamuyac,"Mamuyac, Gian",5,No,7.00,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,2
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,ADMU,UST,102,62,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,ADMU,UST,102,62,TOTALS,Totals,,,200.00,102,36,79,11,37,19,23,44,20,21,7,6,3,1,16,200
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,UST,ADMU,62,102,UST|R. Subido,"Subido, Henri",5,Yes,28.17,18,6,16,4,12,2,4,3,1,0,1,4,0,1,2,-23
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,UST,ADMU,62,102,UST|T. Agustin,"Agustin, Tobi Bryan",15,No,31.50,15,6,9,1,2,2,3,9,3,3,1,2,1,0,2,-28
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,UST,ADMU,62,102,UST|J. Marcos,"Marcos, Joshua",7,No,23.67,13,5,8,0,1,3,4,5,2,0,0,4,0,1,4,-12
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,UST,ADMU,62,102,UST|G. Mahinay,"Mahinay, Garmy",26,No,28.83,6,3,4,0,0,0,0,7,2,0,0,5,0,0,4,-28
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,UST,ADMU,62,102,UST|Z. Huang,"Huang, Zachary Lance",13,Yes,21.50,4,1,2,0,0,2,2,3,2,0,0,0,0,1,3,-8
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,UST,ADMU,62,102,UST|D. Lee,"Lee, Dean Marvin",6,Yes,19.17,2,1,4,0,1,0,0,3,0,2,0,3,0,0,2,-34
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,UST,ADMU,62,102,UST|D. Ando,"Ando, Arnold",41,No,6.17,2,1,3,0,0,0,0,1,0,0,0,0,0,0,0,-7
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,UST,ADMU,62,102,UST|N. Consejo,"Consejo, Nat",16,No,5.17,2,1,1,0,0,0,0,1,1,0,0,1,0,0,2,-5
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,UST,ADMU,62,102,UST|I. Bataller,"Bataller, Ira",2,No,13.33,0,0,4,0,1,0,0,1,0,0,0,2,0,0,2,-27
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,UST,ADMU,62,102,UST|J. Zamora,"Zamora, John Kenneth",8,Yes,11.50,0,0,3,0,3,0,0,2,0,0,0,1,0,0,1,-21
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,UST,ADMU,62,102,UST|M. Bonleon,"Bonleon II, Mario",4,No,6.00,0,0,1,0,1,0,0,0,0,1,1,1,0,0,0,-2
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,UST,ADMU,62,102,UST|R. Caunan,"Enrique Jr., Caunan",11,Yes,5.00,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,-5
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,UST,ADMU,62,102,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,
+53,53,2018-11-14,Mall of Asia Arena,2nd Round,UST,ADMU,62,102,TOTALS,Totals,,,200.00,62,24,57,5,21,9,13,35,11,6,3,25,1,3,22,-200
+54,54,2018-11-14,Mall of Asia Arena,2nd Round,UP,DLSU,97,81,UP|Ju. Gomez de Liano,"Gomez De Liano, Juan",1,No,30.00,27,6,12,4,7,11,11,3,1,4,1,5,0,0,2,29
+54,54,2018-11-14,Mall of Asia Arena,2nd Round,UP,DLSU,97,81,UP|Ja. Gomez de Liano,"Gomez De Liano, Javier",6,No,25.17,19,7,11,4,5,1,3,2,1,1,0,1,1,1,2,29
+54,54,2018-11-14,Mall of Asia Arena,2nd Round,UP,DLSU,97,81,UP|B. Akhuetie,"Akhuetie, Bright",0,Yes,29.83,16,7,12,0,0,2,5,20,6,0,0,2,0,0,2,1
+54,54,2018-11-14,Mall of Asia Arena,2nd Round,UP,DLSU,97,81,UP|P. Desiderio,"Desiderio, Paul",18,Yes,31.67,10,4,12,2,7,0,0,4,2,4,2,1,0,0,3,3
+54,54,2018-11-14,Mall of Asia Arena,2nd Round,UP,DLSU,97,81,UP|J. Manzo,"Manzo, Jun",13,Yes,23.50,6,3,10,0,2,0,0,2,1,4,0,1,0,1,4,1
+54,54,2018-11-14,Mall of Asia Arena,2nd Round,UP,DLSU,97,81,UP|F. Jaboneta,"Jaboneta, Felixberto",17,Yes,12.17,5,1,2,1,2,2,2,2,2,1,0,0,0,0,2,-8
+54,54,2018-11-14,Mall of Asia Arena,2nd Round,UP,DLSU,97,81,UP|D. Dario,"Dario, Diego",5,No,5.83,5,1,2,0,1,3,4,0,0,1,1,0,0,0,0,2
+54,54,2018-11-14,Mall of Asia Arena,2nd Round,UP,DLSU,97,81,UP|F. Tungcab,"Tungcab, Frederick",11,No,6.17,3,1,1,1,1,0,0,2,0,0,0,0,0,0,1,16
+54,54,2018-11-14,Mall of Asia Arena,2nd Round,UP,DLSU,97,81,UP|J. Lim,"Lim, Jarrell",12,No,11.17,2,1,2,0,1,0,0,1,1,4,1,0,0,0,3,6
+54,54,2018-11-14,Mall of Asia Arena,2nd Round,UP,DLSU,97,81,UP|J. Prado,"Prado, Jerson",20,No,9.33,2,1,2,0,0,0,0,2,1,1,0,0,1,0,1,7
+54,54,2018-11-14,Mall of Asia Arena,2nd Round,UP,DLSU,97,81,UP|W. Gozum,"Gozum, Will",19,No,3.67,2,1,2,0,0,0,0,1,0,0,0,1,0,0,2,10
+54,54,2018-11-14,Mall of Asia Arena,2nd Round,UP,DLSU,97,81,UP|C. Vito,"Vito, Christopher",15,No,5.83,0,0,1,0,1,0,0,0,0,1,0,0,0,0,1,-3
+54,54,2018-11-14,Mall of Asia Arena,2nd Round,UP,DLSU,97,81,UP|D. Murrell,"Murrell, David",10,Yes,5.67,0,0,2,0,0,0,0,0,0,0,0,1,0,1,0,-8
+54,54,2018-11-14,Mall of Asia Arena,2nd Round,UP,DLSU,97,81,TEAM,Team,,,,0,0,0,0,0,0,0,3,1,0,0,4,0,0,0,
+54,54,2018-11-14,Mall of Asia Arena,2nd Round,UP,DLSU,97,81,TOTALS,Totals,,,200.00,97,33,71,12,27,19,25,42,16,21,5,16,2,3,23,85
+54,54,2018-11-14,Mall of Asia Arena,2nd Round,DLSU,UP,81,97,DLSU|J. Baltazar,"Baltazar, Justine",19,Yes,34.00,22,9,14,0,1,4,6,7,4,2,0,1,1,0,2,-13
+54,54,2018-11-14,Mall of Asia Arena,2nd Round,DLSU,UP,81,97,DLSU|A. Melecio,"Melecio, Aljun",11,Yes,37.33,19,7,17,3,8,2,3,3,0,6,1,3,0,0,3,-7
+54,54,2018-11-14,Mall of Asia Arena,2nd Round,DLSU,UP,81,97,DLSU|A. Caracut,"Caracut, Andrei",30,Yes,20.33,12,5,12,1,4,1,3,3,2,2,0,1,1,1,4,-6
+54,54,2018-11-14,Mall of Asia Arena,2nd Round,DLSU,UP,81,97,DLSU|K. Samuel,"Samuel, Taane Te Kira",2,No,15.83,8,4,8,0,2,0,1,2,1,1,0,0,0,0,1,-8
+54,54,2018-11-14,Mall of Asia Arena,2nd Round,DLSU,UP,81,97,DLSU|L. Santillan,"Santillan, Leonard",25,No,24.83,6,2,8,1,3,1,4,15,4,2,1,6,0,1,1,-13
+54,54,2018-11-14,Mall of Asia Arena,2nd Round,DLSU,UP,81,97,DLSU|K. Montalbo,"Montalbo, Kirell",15,No,20.33,5,2,5,1,2,0,0,1,0,3,1,2,0,0,5,-26
+54,54,2018-11-14,Mall of Asia Arena,2nd Round,DLSU,UP,81,97,DLSU|F. Serrano,"Serrano, Florencio",18,No,12.50,5,2,5,0,2,1,3,4,1,1,0,1,0,0,0,-3
+54,54,2018-11-14,Mall of Asia Arena,2nd Round,DLSU,UP,81,97,DLSU|J. Manuel,"Manuel, Joaquin",6,Yes,26.83,2,0,0,0,0,2,3,3,2,2,0,3,0,0,3,-5
+54,54,2018-11-14,Mall of Asia Arena,2nd Round,DLSU,UP,81,97,DLSU|B. Bates,"Bates, Brandon",32,Yes,6.17,2,1,1,0,0,0,0,1,0,0,0,1,1,0,0,-4
+54,54,2018-11-14,Mall of Asia Arena,2nd Round,DLSU,UP,81,97,DLSU|M. Dyke,"Dyke, Mark",7,No,1.83,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,0
+54,54,2018-11-14,Mall of Asia Arena,2nd Round,DLSU,UP,81,97,TEAM,Team,,,,0,0,0,0,0,0,0,2,2,0,0,1,0,0,0,
+54,54,2018-11-14,Mall of Asia Arena,2nd Round,DLSU,UP,81,97,TOTALS,Totals,,,200.00,81,32,71,6,22,11,23,41,16,19,3,19,3,2,20,-85
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,FEU,ADU,82,56,FEU|W. Comboy,"Comboy, Wendell",10,No,15.00,11,4,5,3,4,0,0,4,1,2,0,1,0,0,2,8
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,FEU,ADU,82,56,FEU|A. Tolentino,"Tolentino, Arvin",41,Yes,13.50,10,3,7,2,3,2,2,5,1,0,0,3,0,1,2,19
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,FEU,ADU,82,56,FEU|H. Cani,"Cani, Hubert",9,No,10.67,10,4,6,2,2,0,0,2,0,2,0,0,0,0,2,12
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,FEU,ADU,82,56,FEU|A. Stockton,"Stockton, Alec",2,Yes,14.33,8,3,5,0,0,2,2,6,0,1,0,3,1,1,3,19
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,FEU,ADU,82,56,FEU|J. Parker,"Parker, Jasper",3,Yes,16.83,7,3,6,1,2,0,0,2,0,5,1,1,0,1,0,18
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,FEU,ADU,82,56,FEU|K. Tuffin,"Tuffin, Kenneth",20,Yes,14.83,7,3,4,1,1,0,0,3,1,0,0,0,0,1,0,19
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,FEU,ADU,82,56,FEU|B. Ebona,"Ebona, Kevin",8,No,11.00,6,3,5,0,0,0,0,6,2,0,1,1,0,1,2,1
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,FEU,ADU,82,56,FEU|A. Inigo,"Inigo, Alejandrino",5,No,16.50,4,1,4,0,0,2,2,1,0,0,0,0,0,1,1,9
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,FEU,ADU,82,56,FEU|P. Orizu,"Orizu, Prince",17,Yes,22.33,3,1,4,0,0,1,2,6,2,0,0,0,2,1,1,26
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,FEU,ADU,82,56,FEU|B. Bienes,"Bienes, Brandey",15,No,13.67,3,1,3,1,2,0,0,1,0,0,0,0,0,0,2,6
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,FEU,ADU,82,56,FEU|L. Gonzales,"Gonzales, Louell",13,No,9.00,3,1,2,1,1,0,0,3,2,2,0,1,0,0,1,-3
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,FEU,ADU,82,56,FEU|R. Ramirez,"Ramirez, Ronnel",11,No,8.83,3,1,4,1,1,0,0,0,0,2,0,1,0,0,1,-4
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,FEU,ADU,82,56,FEU|J. Nunag,"Nunag, Joseph",1,No,8.00,3,1,2,0,0,1,2,2,0,1,0,0,0,1,2,-2
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,FEU,ADU,82,56,FEU|R. Escoto,"Escoto, Richard",21,No,9.33,2,1,3,0,2,0,1,2,0,0,0,2,0,0,0,2
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,FEU,ADU,82,56,FEU|C. Jopia,"Jopia, Clifford",23,No,6.67,2,1,1,0,0,0,0,3,1,0,0,0,1,0,0,-3
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,FEU,ADU,82,56,FEU|K. Bayquin,"Bayquin, Kimlee",0,No,9.50,0,0,3,0,1,0,0,0,0,1,0,1,0,0,1,-7
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,FEU,ADU,82,56,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,FEU,ADU,82,56,TOTALS,Totals,,,200.00,82,31,64,12,19,8,11,46,10,16,2,17,4,8,20,120
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,ADU,FEU,56,82,ADU|J. Lastimosa,"Lastimosa, Jerom",7,No,19.17,11,4,12,1,6,2,3,4,0,2,2,2,0,0,3,-11
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,ADU,FEU,56,82,ADU|J. Espeleta,"Espeleta, Jonathan",11,Yes,25.83,8,3,12,0,5,2,2,3,1,0,0,2,3,0,1,-24
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,ADU,FEU,56,82,ADU|K. Bernardo,"Bernardo, Kristian",20,No,11.00,8,3,4,0,0,2,4,0,0,0,0,0,0,0,0,-4
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,ADU,FEU,56,82,ADU|P. Sarr,"Sarr, Papi",21,Yes,23.33,6,3,5,0,2,0,1,4,0,1,1,0,0,0,0,-18
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,ADU,FEU,56,82,ADU|S. Camacho,"Camacho, Simon",10,Yes,16.50,6,1,5,0,0,4,5,0,0,0,2,1,2,1,0,-12
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,ADU,FEU,56,82,ADU|C. Catapusan,"Catapusan, Conrad",4,No,12.33,4,2,4,0,0,0,0,3,2,1,1,0,0,0,0,-7
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,ADU,FEU,56,82,ADU|K. Zaldivar,"Zaldivar, Keith",25,No,10.00,4,2,3,0,0,0,0,3,2,1,0,0,0,0,2,-9
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,ADU,FEU,56,82,ADU|J. Colonia,"Colonia, Jed Cedrick",17,No,15.17,2,0,4,0,0,2,2,4,1,1,0,1,0,2,0,-7
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,ADU,FEU,56,82,ADU|J. Pingoy,"Pingoy, Jerie",14,Yes,15.00,2,0,5,0,4,2,2,2,1,1,0,3,0,0,2,-14
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,ADU,FEU,56,82,ADU|M. Macion,"Macion, Michael",28,No,8.67,2,1,4,0,0,0,0,2,2,0,0,0,0,0,1,-2
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,ADU,FEU,56,82,ADU|V. Magbuhos,"Magbuhos, Vince",29,Yes,10.67,1,0,0,0,0,1,1,4,0,0,0,1,1,0,0,-7
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,ADU,FEU,56,82,ADU|W. Magbuhos,"Magbuhos, Wilfrey",9,No,6.83,1,0,1,0,0,1,2,1,1,0,0,0,0,0,0,2
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,ADU,FEU,56,82,ADU|I. Maata,"Maata, Ivan Jay",0,No,6.00,1,0,1,0,0,1,2,2,1,0,0,0,0,0,0,-2
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,ADU,FEU,56,82,ADU|E. Mojica,"Mojica, Egie Boy",19,No,19.50,0,0,4,0,3,0,0,2,1,1,0,1,2,1,2,-5
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,ADU,FEU,56,82,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+56,56,2018-11-18,Mall of Asia Arena,2nd Round,ADU,FEU,56,82,TOTALS,Totals,,,200.00,56,19,64,1,20,17,24,34,12,8,6,12,8,4,11,-120
+57,57,2018-11-21,Smart Araneta Coliseum,Playoff,DLSU,FEU,70,71,DLSU|L. Santillan,"Santillan, Leonard",25,Yes,28.50,20,6,12,0,2,8,12,6,3,0,0,0,0,1,3,3
+57,57,2018-11-21,Smart Araneta Coliseum,Playoff,DLSU,FEU,70,71,DLSU|A. Melecio,"Melecio, Aljun",11,Yes,28.67,9,3,11,0,4,3,4,5,0,6,0,1,0,0,2,-2
+57,57,2018-11-21,Smart Araneta Coliseum,Playoff,DLSU,FEU,70,71,DLSU|A. Caracut,"Caracut, Andrei",30,Yes,20.50,9,2,5,2,2,3,3,0,0,2,2,5,0,0,2,4
+57,57,2018-11-21,Smart Araneta Coliseum,Playoff,DLSU,FEU,70,71,DLSU|K. Montalbo,"Montalbo, Kirell",15,No,28.33,7,1,4,1,2,4,4,2,0,1,1,4,0,0,3,3
+57,57,2018-11-21,Smart Araneta Coliseum,Playoff,DLSU,FEU,70,71,DLSU|J. Baltazar,"Baltazar, Justine",19,No,26.33,6,3,10,0,2,0,0,9,1,1,0,2,2,0,3,-5
+57,57,2018-11-21,Smart Araneta Coliseum,Playoff,DLSU,FEU,70,71,DLSU|J. Manuel,"Manuel, Joaquin",6,Yes,23.33,5,1,3,1,2,2,2,4,2,2,1,1,0,0,4,3
+57,57,2018-11-21,Smart Araneta Coliseum,Playoff,DLSU,FEU,70,71,DLSU|K. Samuel,"Samuel, Taane Te Kira",2,No,15.67,4,1,3,0,1,2,2,5,2,0,0,1,0,1,1,2
+57,57,2018-11-21,Smart Araneta Coliseum,Playoff,DLSU,FEU,70,71,DLSU|M. Dyke,"Dyke, Mark",7,No,7.67,3,1,1,1,1,0,0,3,1,0,0,1,0,0,1,1
+57,57,2018-11-21,Smart Araneta Coliseum,Playoff,DLSU,FEU,70,71,DLSU|J. Go,"Go, Jose",16,No,6.00,3,1,3,1,2,0,0,1,0,0,0,0,0,0,0,-2
+57,57,2018-11-21,Smart Araneta Coliseum,Playoff,DLSU,FEU,70,71,DLSU|B. Bates,"Bates, Brandon",32,Yes,12.83,2,0,0,0,0,2,6,4,1,0,0,1,2,0,4,-11
+57,57,2018-11-21,Smart Araneta Coliseum,Playoff,DLSU,FEU,70,71,DLSU|F. Serrano,"Serrano, Florencio",18,No,2.17,2,0,1,0,1,2,2,1,0,0,0,0,0,0,0,-6
+57,57,2018-11-21,Smart Araneta Coliseum,Playoff,DLSU,FEU,70,71,TEAM,Team,,,,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,
+57,57,2018-11-21,Smart Araneta Coliseum,Playoff,DLSU,FEU,70,71,TOTALS,Totals,,,200.00,70,19,53,6,19,26,35,41,11,12,4,16,4,2,23,-10
+57,57,2018-11-21,Smart Araneta Coliseum,Playoff,FEU,DLSU,71,70,FEU|A. Tolentino,"Tolentino, Arvin",41,Yes,28.33,15,6,17,3,9,0,0,5,2,0,2,3,2,0,2,11
+57,57,2018-11-21,Smart Araneta Coliseum,Playoff,FEU,DLSU,71,70,FEU|B. Ebona,"Ebona, Kevin",8,No,28.33,12,4,8,0,0,4,10,16,10,1,0,1,0,1,3,1
+57,57,2018-11-21,Smart Araneta Coliseum,Playoff,FEU,DLSU,71,70,FEU|K. Tuffin,"Tuffin, Kenneth",20,Yes,20.00,11,4,8,3,5,0,0,2,1,1,0,0,0,1,2,2
+57,57,2018-11-21,Smart Araneta Coliseum,Playoff,FEU,DLSU,71,70,FEU|R. Escoto,"Escoto, Richard",21,No,14.50,10,3,6,0,1,4,5,8,5,0,1,1,0,1,0,-10
+57,57,2018-11-21,Smart Araneta Coliseum,Playoff,FEU,DLSU,71,70,FEU|W. Comboy,"Comboy, Wendell",10,No,24.00,8,2,11,2,9,2,2,5,1,3,0,1,0,0,2,6
+57,57,2018-11-21,Smart Araneta Coliseum,Playoff,FEU,DLSU,71,70,FEU|J. Parker,"Parker, Jasper",3,Yes,23.83,7,1,5,0,0,5,6,3,1,5,2,1,0,0,3,-1
+57,57,2018-11-21,Smart Araneta Coliseum,Playoff,FEU,DLSU,71,70,FEU|A. Inigo,"Inigo, Alejandrino",5,No,16.67,5,1,4,1,3,2,2,4,2,2,1,1,0,0,2,3
+57,57,2018-11-21,Smart Araneta Coliseum,Playoff,FEU,DLSU,71,70,FEU|H. Cani,"Cani, Hubert",9,No,23.00,2,1,11,0,6,0,0,4,0,4,0,0,0,0,2,-3
+57,57,2018-11-21,Smart Araneta Coliseum,Playoff,FEU,DLSU,71,70,FEU|P. Orizu,"Orizu, Prince",17,Yes,8.00,1,0,4,0,0,1,2,5,3,0,0,0,0,1,5,2
+57,57,2018-11-21,Smart Araneta Coliseum,Playoff,FEU,DLSU,71,70,FEU|A. Stockton,"Stockton, Alec",2,Yes,10.33,0,0,3,0,1,0,0,0,0,1,1,1,0,0,3,3
+57,57,2018-11-21,Smart Araneta Coliseum,Playoff,FEU,DLSU,71,70,FEU|L. Gonzales,"Gonzales, Louell",13,No,2.17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-4
+57,57,2018-11-21,Smart Araneta Coliseum,Playoff,FEU,DLSU,71,70,FEU|B. Bienes,"Bienes, Brandey",15,No,0.83,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+57,57,2018-11-21,Smart Araneta Coliseum,Playoff,FEU,DLSU,71,70,TEAM,Team,,,,0,0,0,0,0,0,0,2,2,0,0,4,0,0,0,
+57,57,2018-11-21,Smart Araneta Coliseum,Playoff,FEU,DLSU,71,70,TOTALS,Totals,,,200.00,71,22,77,9,34,18,27,54,27,17,7,13,2,4,24,10
+61,61,2018-12-01,Mall of Asia Arena,Finals,UP,ADMU,79,88,UP|J. Manzo,"Manzo, Jun",13,Yes,31.17,19,8,11,3,5,0,0,4,1,3,0,4,0,0,1,-10
+61,61,2018-12-01,Mall of Asia Arena,Finals,UP,ADMU,79,88,UP|Ju. Gomez de Liano,"Gomez De Liano, Juan",1,No,32.67,17,5,14,3,7,4,6,8,1,1,0,6,0,0,2,-4
+61,61,2018-12-01,Mall of Asia Arena,Finals,UP,ADMU,79,88,UP|Ja. Gomez de Liano,"Gomez De Liano, Javier",6,No,23.17,11,4,6,3,4,0,0,2,0,3,0,0,0,1,2,7
+61,61,2018-12-01,Mall of Asia Arena,Finals,UP,ADMU,79,88,UP|B. Akhuetie,"Akhuetie, Bright",0,Yes,24.00,10,2,6,0,0,6,8,5,3,0,3,3,0,1,2,-8
+61,61,2018-12-01,Mall of Asia Arena,Finals,UP,ADMU,79,88,UP|D. Dario,"Dario, Diego",5,No,17.17,9,3,6,3,6,0,0,2,0,1,1,1,0,0,1,5
+61,61,2018-12-01,Mall of Asia Arena,Finals,UP,ADMU,79,88,UP|P. Desiderio,"Desiderio, Paul",18,Yes,31.17,5,2,6,0,3,1,2,6,1,8,1,3,0,0,5,-16
+61,61,2018-12-01,Mall of Asia Arena,Finals,UP,ADMU,79,88,UP|F. Tungcab,"Tungcab, Frederick",11,No,8.33,3,1,4,0,0,1,2,2,2,1,0,0,0,1,3,-5
+61,61,2018-12-01,Mall of Asia Arena,Finals,UP,ADMU,79,88,UP|C. Vito,"Vito, Christopher",15,No,6.83,3,1,3,1,3,0,0,1,0,0,0,1,0,0,3,-2
+61,61,2018-12-01,Mall of Asia Arena,Finals,UP,ADMU,79,88,UP|J. Prado,"Prado, Jerson",20,No,10.50,2,1,5,0,0,0,0,4,2,0,0,1,1,1,0,1
+61,61,2018-12-01,Mall of Asia Arena,Finals,UP,ADMU,79,88,UP|D. Murrell,"Murrell, David",10,Yes,7.17,0,0,1,0,0,0,0,2,0,0,0,0,0,1,1,-6
+61,61,2018-12-01,Mall of Asia Arena,Finals,UP,ADMU,79,88,UP|F. Jaboneta,"Jaboneta, Felixberto",17,Yes,5.50,0,0,0,0,0,0,0,1,1,0,0,0,0,0,2,-2
+61,61,2018-12-01,Mall of Asia Arena,Finals,UP,ADMU,79,88,UP|W. Gozum,"Gozum, Will",19,No,2.33,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,-5
+61,61,2018-12-01,Mall of Asia Arena,Finals,UP,ADMU,79,88,TEAM,Team,,,,0,0,0,0,0,0,0,1,1,0,0,0,0,0,1,
+61,61,2018-12-01,Mall of Asia Arena,Finals,UP,ADMU,79,88,TOTALS,Totals,,,200.00,79,27,63,13,28,12,18,38,12,17,5,19,1,5,23,-45
+61,61,2018-12-01,Mall of Asia Arena,Finals,ADMU,UP,88,79,ADMU|J. Nieto,"Nieto, Matthew",12,Yes,26.83,27,9,16,4,5,5,7,0,0,1,3,3,0,0,2,0
+61,61,2018-12-01,Mall of Asia Arena,Finals,ADMU,UP,88,79,ADMU|T. Ravena,"Ravena, Ferdinand",0,Yes,32.67,21,6,14,1,5,8,8,10,4,9,2,3,2,0,2,21
+61,61,2018-12-01,Mall of Asia Arena,Finals,ADMU,UP,88,79,ADMU|A. Kouame,"Kouame, Kakou",34,Yes,32.33,7,2,6,0,0,3,6,12,4,1,1,1,1,0,4,14
+61,61,2018-12-01,Mall of Asia Arena,Finals,ADMU,UP,88,79,ADMU|R. Verano,"Verano, Rafael",22,Yes,23.50,6,2,5,1,2,1,2,4,1,0,1,1,0,0,1,11
+61,61,2018-12-01,Mall of Asia Arena,Finals,ADMU,UP,88,79,ADMU|T. Tio,"Tio, Christian",19,No,13.17,6,2,5,2,3,0,0,1,0,1,0,0,0,0,1,9
+61,61,2018-12-01,Mall of Asia Arena,Finals,ADMU,UP,88,79,ADMU|G. Mamuyac,"Mamuyac, Gian",5,No,19.33,5,2,6,1,2,0,0,4,4,4,0,1,0,0,0,1
+61,61,2018-12-01,Mall of Asia Arena,Finals,ADMU,UP,88,79,ADMU|A. Asistio,"Asistio, Antonio",4,Yes,15.50,4,2,5,0,2,0,0,2,0,2,1,1,0,0,3,21
+61,61,2018-12-01,Mall of Asia Arena,Finals,ADMU,UP,88,79,ADMU|M. Nieto,"Nieto, Michael",7,No,10.33,4,2,4,0,1,0,1,7,3,1,0,0,0,0,0,-13
+61,61,2018-12-01,Mall of Asia Arena,Finals,ADMU,UP,88,79,ADMU|A. Wong,"Wong, Adrian",3,No,9.83,3,1,4,1,3,0,0,1,0,0,0,1,0,0,2,-6
+61,61,2018-12-01,Mall of Asia Arena,Finals,ADMU,UP,88,79,ADMU|J. Mendoza,"Mendoza, Jose Lorenzo",10,No,5.00,3,1,1,1,1,0,0,0,0,0,0,0,0,0,2,-3
+61,61,2018-12-01,Mall of Asia Arena,Finals,ADMU,UP,88,79,ADMU|I. Go,"Go, Isaac",11,No,7.67,2,1,6,0,2,0,0,4,2,0,0,2,2,1,1,-5
+61,61,2018-12-01,Mall of Asia Arena,Finals,ADMU,UP,88,79,ADMU|W. Navarro,"Navarro, Willam",13,No,3.83,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,-5
+61,61,2018-12-01,Mall of Asia Arena,Finals,ADMU,UP,88,79,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+61,61,2018-12-01,Mall of Asia Arena,Finals,ADMU,UP,88,79,TOTALS,Totals,,,200.00,88,30,73,11,27,17,24,45,18,19,8,13,5,1,18,45

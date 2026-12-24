@@ -31,10 +31,13 @@ for(const key of ['s76','s79','s80','s81','s82']){
  assert(context.fixture.meta.complete);
  assert.equal(context.fixture.stages.season.standings.reduce((n,t)=>n+t.w,0),56);
  assert.equal(context.fixture.awards.mythical.length,5);
- if(key==='s82') assert(context.fixture.stages.season.standings.every(row => row.streak));
- else assert(context.fixture.stages.season.standings.every(row => row.streak === null));
- if(key==='s82') assert(context.fixture.meta.box_score_archive && Object.keys(context.fixture.box_scores).length >= 11);
- else assert(context.fixture.meta.note.includes('Elimination dates'));
+ // streaks need the real game order: only seasons with every elimination game dated (Seasons 81 and 82) show them
+ const dated = context.fixture.games.filter(g => g.stage === 'r1' || g.stage === 'r2' || g.round === 'Regular Season').every(g => g.date);
+ if(dated) assert(context.fixture.stages.season.standings.every(row => row.streak), `${key}: dated season has streaks`);
+ else assert(context.fixture.stages.season.standings.every(row => row.streak === null), `${key}: undated season has no streaks`);
+ if(['s80','s81','s82'].includes(key)) assert(context.fixture.meta.box_score_archive && Object.keys(context.fixture.box_scores).length >= 10, `${key}: box-score archive`);
+ if(!dated) assert(context.fixture.meta.note.includes('Elimination dates'));
+ else assert(!context.fixture.meta.note.includes('Elimination dates'), `${key}: note should not say dates are missing`);
  for(const fn of ['pageStandings()','pageAwards()','pageExtraGames()','pageTeams()','pagePlayers()']) assert(evaluate(fn).length>100,`${key}: ${fn}`);
  assert(evaluate('DATA.playoffs.rounds ? pagePlayoffRounds() : pagePlayoffs()').includes('champion'));
 }

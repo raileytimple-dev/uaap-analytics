@@ -80,6 +80,51 @@ teams, stat, shooting split) and intent. Intents: `leaders`, `gameHighs`, `caree
 
 ## Change log
 
+### 2026-12-24: Season 81 official game numbers
+- Season 81 game ids are now the official UAAP game numbers printed on the sheets (owner's request), not the old
+  site ids: `games.csv`, both sheet files, the schedule file and the images (`game<no>_official.jpg`) use them, and
+  `site_game_id == sheet_game_no` on every sheet row. Numbers come from the sheets and the UAAP's 1st- and 2nd-round
+  schedules (`data/s81/source/images/uaap_schedule_1st_round.jpg`, `uaap_schedule_2nd_round.jpg`); every number
+  is confirmed. The 2nd-round schedule moves game 47 (UST–ADU) to Nov 7. `data/s81/README.md` lists the
+  old-to-new mapping. Game numbers in the Season 81 entries below are the old site ids.
+- Three more elimination sheets (official 4, 32, 56): Season 81 has 27 of 56 elimination box scores.
+
+### 2026-12-24: Season 81 images folder and thirteen more sheets
+- Every image the user sent for Season 81 is in `data/s81/source/images/` (renamed from `sheets/`): official sheets
+  and quarter sheets (now named `game<official no>_...`), the team-ranking sheets and a full-page capture of
+  the philippinebasketballteam.com schedule. Eleven new elimination games are transcribed (2, 3, 6, 9, 15, 19, 23,
+  27, 31, 44, 51): Season 81 has 24 of 56 elimination box scores and no pending full names.
+- Official sheets for games 57 and 61 replace the user CSV's numbers for those games (the CSV had plus-minus,
+  minute and a few shooting errors); the import keeps the CSV's DNP rows. Sheet totals checks allow 25 minutes per
+  overtime (`official_sheets.py` reads `ot` from games.csv).
+
+### 2026-12-24: Season 80 box scores from the archive
+- The ten @ompongski official sheets already in the X archive (`site/assets/uaap-archive/media/`) are transcribed
+  into `data/s80/source/ompongski_official_sheets.csv` and imported by the new `scripts/import_s80_box_scores.py`:
+  La Salle's eight elimination games, its Final Four game and Finals Game 1. 29 of 62 Season 80 games now have
+  dates (the sheets plus the @UAAP_Season80 result posts in `season-80-results.json`). Partial like Season 81: no
+  stat titles or search leaders. Ids, name corrections and transfers are listed in `data/s80/README.md`.
+- Shared sheet code (column layout, total checks, row building, printed-name parsing) moved to
+  `scripts/official_sheets.py`; both import scripts use it (Season 81 output was unchanged by the move).
+- Five transfers linked in `data/uaap_careers.json` (Rivero, Hill, Lojera, Paraiso, Lorenzana). UST's Caunan uses
+  `UST|R. Caunan` in Seasons 80–82 (the Season 81 sheets reverse his name). Ateneo's Kris Porter is
+  `ADMU|Kr. Porter` so he does not merge with his brother `ADMU|K. Porter` (Season 87): the player page treats the
+  same id in any season as the same player unless `history_ids` say otherwise, so check new ids for collisions.
+
+### 2026-12-24: eight more Season 81 official sheets
+- Transcribed eight user-supplied official UAAP sheets (elimination games 1, 10, 13, 16, 41, 45, 49, 52) into
+  `data/s81/source/user_official_sheets.csv`; images now in `data/s81/source/images/`. The import reads both sheet
+  files and checks every column against the printed totals. Season 81 now has 13 of 56 elimination box scores
+  (still partial: no stat titles or search leaders). Pending full names fell from 17 to 1 (FEU's C. Jopia). The
+  season note's counts are now computed by the import script.
+
+### 2026-12-24: Season 81 schedule
+- Every Season 81 game now has a date and venue: `data/s81/source/philippinebasketballteam_schedule.json` (parsed
+  from the user-supplied philippinebasketballteam.com page, 59 games) plus news reports for three games
+  (`NEWS_DATES` in `scripts/import_s81_box_scores.py`). Scores still come from `games.csv`; the page's three typos
+  are documented. With the real order known, Season 81 uses two 7-game rounds (1st/2nd Round splits, streaks);
+  `tests/verify_awards_archive.cjs` now expects streaks exactly for seasons whose elimination games are all dated.
+
 ### 2026-12-24: Season 81 elimination box scores from @ompongski
 - Transcribed five official UAAP game-statistics sheets posted by @ompongski (La Salle elimination games 17,
   18, 21, 24, 38) into `data/s81/source/ompongski_official_sheets.csv`, keeping each sheet's Team and Totals
