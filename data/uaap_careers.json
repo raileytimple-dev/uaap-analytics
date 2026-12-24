@@ -1741,5 +1741,41 @@
       "80": "DLSU|B. Paraiso"
     },
     "history_only": true
+  },
+  {
+    "id": "ADU|J. Fuentabella",
+    "full_name": "Joseph Joshua Fuentabella",
+    "played": [
+      84,
+      85
+    ],
+    "ids": {
+      "85": "ADU|J. Fuentebella"
+    },
+    "history_only": true
+  },
+  {
+    "id": "NU|E. Dela Cruz",
+    "full_name": "Edmund dela Cruz",
+    "played": [
+      87,
+      88
+    ],
+    "ids": {
+      "88": "NU|M. Dela Cruz"
+    },
+    "history_only": true
+  },
+  {
+    "id": "ADMU|M. Reyes",
+    "full_name": "Mark Samuel Reyes",
+    "played": [
+      87,
+      89
+    ],
+    "ids": {
+      "89": "ADMU|S. Reyes"
+    },
+    "history_only": true
   }
 ]

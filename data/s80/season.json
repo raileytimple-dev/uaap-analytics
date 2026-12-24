@@ -14,25 +14,30 @@
     "mvp": {
       "full_name": "Benoit Mbala",
       "fsa": true,
-      "team": "DLSU"
+      "team": "DLSU",
+      "id": "DLSU|B. Mbala"
     },
     "roy": {
       "full_name": "Juan Gómez de Liaño",
-      "team": "UP"
+      "team": "UP",
+      "id": "UP|Ju. Gomez de Liano"
     },
     "finals_mvp": {
       "full_name": "Thirdy Ravena",
-      "team": "ADMU"
+      "team": "ADMU",
+      "id": "ADMU|T. Ravena"
     },
     "mythical": [
       {
         "full_name": "Benoit Mbala",
         "fsa": true,
-        "team": "DLSU"
+        "team": "DLSU",
+        "id": "DLSU|B. Mbala"
       },
       {
         "full_name": "Thirdy Ravena",
-        "team": "ADMU"
+        "team": "ADMU",
+        "id": "ADMU|T. Ravena"
       },
       {
         "full_name": "Jjay Alejandro",
@@ -40,11 +45,13 @@
       },
       {
         "full_name": "Alvin Pasaol",
-        "team": "UE"
+        "team": "UE",
+        "id": "UE|A. Pasaol"
       },
       {
         "full_name": "Ricci Paolo Rivero",
-        "team": "DLSU"
+        "team": "DLSU",
+        "id": "DLSU|Ri. Rivero"
       }
     ]
   },

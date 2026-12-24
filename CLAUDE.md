@@ -80,6 +80,15 @@ teams, stat, shooting split) and intent. Intents: `leaders`, `gameHighs`, `caree
 
 ## Change log
 
+### 2026-12-24: Seasons 80–89 audit
+- `reports/uaap-s80-s89-research-list.md` lists what the owner needs to research for Seasons 80–82 and 84–89
+  (contradictory box-score cells, possible same-player ids, missing games, coaches, Player of the Week, profile
+  facts). Scores and standings match Wikipedia in all nine seasons.
+- Seasons 80 and 81 award entries in `season.json` now carry player ids, so the winners' pages show them (linked
+  awards use the player page's name). Three split ids joined in `data/uaap_careers.json` (Fuentabella,
+  Edmund dela Cruz, Mark Samuel Reyes). OT for games whose `games.csv` lacks an `ot` column comes from the quarter
+  scores (more than four periods).
+
 ### 2026-12-24: Season 81 official game numbers
 - Season 81 game ids are now the official UAAP game numbers printed on the sheets (owner's request), not the old
   site ids: `games.csv`, both sheet files, the schedule file and the images (`game<no>_official.jpg`) use them, and

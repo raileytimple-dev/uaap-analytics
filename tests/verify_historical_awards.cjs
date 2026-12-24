@@ -12,7 +12,9 @@ for (const row of archive.seasons) {
 assert.equal(read('s76').awards.mvp.full_name, 'Terrence Romeo');
 assert.equal(read('s76').awards.finals_mvp.full_name, 'Jeron Teng');
 assert.equal(read('s79').awards.mvp.full_name, 'Ben Mbala');
-assert.equal(read('s80').awards.mvp.full_name, 'Benoit Mbala');
+assert.equal(read('s80').awards.mvp.full_name, 'Ben Mbala'); // linked to his player page, so the page's name
+assert.equal(read('s80').awards.mvp.id, 'DLSU|B. Mbala');
+assert.equal(read('s81').awards.roy.id, 'ADMU|A. Kouame');
 assert.equal(read('s81').awards.mvp.full_name, 'Bright Akhuetie');
 assert.equal(archive.seasons.find(row => row.season === 65).awards.finals_mvp.co_winners.length, 2);
 assert.equal(archive.seasons.find(row => row.season === 70).awards.finals_mvp.co_winners.length, 2);

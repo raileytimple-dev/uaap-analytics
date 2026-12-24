@@ -9,37 +9,45 @@
     "mvp": {
       "full_name": "Bright Akhuetie",
       "fsa": true,
-      "team": "UP"
+      "team": "UP",
+      "id": "UP|B. Akhuetie"
     },
     "roy": {
       "full_name": "Ange Kouame",
-      "team": "ADMU"
+      "team": "ADMU",
+      "id": "ADMU|A. Kouame"
     },
     "finals_mvp": {
       "full_name": "Thirdy Ravena",
-      "team": "ADMU"
+      "team": "ADMU",
+      "id": "ADMU|T. Ravena"
     },
     "mythical": [
       {
         "full_name": "Bright Akhuetie",
         "fsa": true,
-        "team": "UP"
+        "team": "UP",
+        "id": "UP|B. Akhuetie"
       },
       {
         "full_name": "Juan Gómez de Liaño",
-        "team": "UP"
+        "team": "UP",
+        "id": "UP|Ju. Gomez de Liano"
       },
       {
         "full_name": "Alvin Pasaol",
-        "team": "UE"
+        "team": "UE",
+        "id": "UE|A. Pasaol"
       },
       {
         "full_name": "Justine Baltazar",
-        "team": "DLSU"
+        "team": "DLSU",
+        "id": "DLSU|J. Baltazar"
       },
       {
         "full_name": "Jerrick Ahanmisi",
-        "team": "ADU"
+        "team": "ADU",
+        "id": "ADU|J. Ahanmisi"
       }
     ]
   },
