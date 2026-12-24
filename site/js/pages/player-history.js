@@ -31,17 +31,27 @@ async function loadPlayerYearHistory(selected) {
   if (!partial || !playerYearHistory.has(key)) playerYearHistory.set(key, years);
 }
 
+// The UAAP held no Season 83 (2020-21), and rosters do not count it: a Season 82 rookie is "2nd year" in Season 84.
+const UAAP_SEASONS_NOT_HELD = [83];
+
 function timelineYears(rows, verifiedDebut, excludedSeasons = []) {
+  const excluded = new Set(excludedSeasons);
+  const yearsBetween = (debut, season) => season - debut + 1 - [...excluded].filter((n) => n >= debut && n <= season).length;
+  const debutFrom = (season, year) => {  // the season whose count to `season` is `year`
+    let debut = season;
+    for (let counted = 1; counted < year; ) if (!excluded.has(--debut)) counted++;
+    return debut;
+  };
   const appearances = rows.filter((row) => row.competed);
   const firstRecorded = appearances.at(-1)?.season;
   const listedDebut = appearances.slice().reverse().map((row) => {
     if (row.honors.some(({ key }) => key === "roy")) return row.season;
     const year = row.year?.match(/^(\d+)(?:st|nd|rd|th) (?:year|UAAP season)$/);
-    return year ? row.season - Number(year[1]) + 1 : undefined;
+    return year ? debutFrom(row.season, Number(year[1])) : undefined;
   }).find((debut) => debut && debut <= firstRecorded);
   const debut = verifiedDebut ?? listedDebut ?? firstRecorded;
   for (const row of rows) {
-    const year = debut ? row.season - debut + 1 - excludedSeasons.filter((n) => n >= debut && n <= row.season).length : 0;
+    const year = debut ? yearsBetween(debut, row.season) : 0;
     if (year < 1 || (!row.competed && !row.documentedSeason)) {
       row.year = undefined;
       continue;
@@ -210,7 +220,8 @@ function playerHistoryRows(id, profile, seasons) {
       finalFour: competed && seasonTeam ? finalFourResult(data?.playoffs, seasonTeam) : "",
     }];
   });
-  return timelineYears(rows, careerProfile?.timeline_debut, careerProfile?.timeline_excluded_seasons);
+  return timelineYears(rows, careerProfile?.timeline_debut,
+    [...UAAP_SEASONS_NOT_HELD, ...(careerProfile?.timeline_excluded_seasons || [])]);
 }
 
 function ncaaPlayerHistoryRows(id, profile, seasons) {

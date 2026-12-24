@@ -1,0 +1,19 @@
+{
+  "_note": "Sourced UAAP year levels for seasons whose profiles come from box-score sheets (Seasons 80-82), keyed by season and player id. Merged into the season's player profiles by build_site_data.py. Use \"year\": \"1st year\" (2nd, 3rd ...) with year_source, or \"year\": \"One-and-done\" with one_and_done_source.",
+  "81": {
+    "DLSU|B. Bates": {
+      "year": "1st year",
+      "year_source": "https://tiebreakertimes.com.ph/tbt/brandon-bates-leaves-la-salle-re-signs-with-nbl1s-sutherland/232165"
+    }
+  },
+  "82": {
+    "DLSU|J. Malonzo": {
+      "year": "One-and-done",
+      "one_and_done_source": "https://tiebreakertimes.com.ph/tbt/la-salle-gets-three-one-dones-uaap-season-82/155338"
+    },
+    "DLSU|K. Meeker": {
+      "year": "One-and-done",
+      "one_and_done_source": "https://tiebreakertimes.com.ph/tbt/la-salle-gets-three-one-dones-uaap-season-82/155338"
+    }
+  }
+}

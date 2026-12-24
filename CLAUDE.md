@@ -80,6 +80,18 @@ teams, stat, shooting split) and intent. Intents: `leaders`, `gameHighs`, `caree
 
 ## Change log
 
+### 2026-12-24: player years, Seasons 80–89
+- Fixed the year count across the missing Season 83: `timelineYears()` in `js/pages/player-history.js` now skips
+  `UAAP_SEASONS_NOT_HELD`, so a year listed in Season 84 or later fixes the year in Seasons 80–82 too (119
+  player-seasons changed; e.g. Kouame is a Sophomore in Season 82, not a Freshman again).
+- `reports/uaap-s80-s89-player-years.csv` gives every player-season's status (Freshman … Senior, One-and-done,
+  Two-and-through, or Unknown with a minimum year) and its basis; `reports/uaap-s80-s89-player-years.md` has the
+  counts, the 12 players whose sources disagree and the 267 players whose debut needs research.
+- Sourced years for the sheet-profile seasons (80–82) go in `data/uaap_documented_years.json` (season → player id →
+  `year` plus `year_source`, or `"One-and-done"` plus `one_and_done_source`); `build_site_data.py` merges them into
+  the profiles and fails on an unknown id. First entries: Jamie Malonzo and Keys Meeker (Season 82 one-and-dones)
+  and Brandon Bates (rookie in Season 81, so a Sophomore in Season 82).
+
 ### 2026-12-24: Seasons 80–89 audit
 - `reports/uaap-s80-s89-research-list.md` lists what the owner needs to research for Seasons 80–82 and 84–89
   (contradictory box-score cells, possible same-player ids, missing games, coaches, Player of the Week, profile
