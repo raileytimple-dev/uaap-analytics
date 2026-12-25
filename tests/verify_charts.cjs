@@ -26,10 +26,10 @@ function trend(season, id) {
 
 // Season 83 was not held: Season 82 to Season 84 is not a gap.
 assert.deepEqual(trend(85, 'ADMU|A. Kouame'), [
-  { season: 82, partial: false, gap: false }, { season: 84, partial: false, gap: false }, { season: 85, partial: false, gap: false }]);
-// Season 81 has only some box scores, so its point is hollow (Season 80 is complete).
+  { season: 81, partial: false, gap: false }, { season: 82, partial: false, gap: false }, { season: 84, partial: false, gap: false }, { season: 85, partial: false, gap: false }]);
+// Seasons 80-82 all have every box score now, so no point is hollow.
 assert.deepEqual(trend(82, 'DLSU|A. Melecio'), [
-  { season: 80, partial: false, gap: false }, { season: 81, partial: true, gap: false }, { season: 82, partial: false, gap: false }]);
+  { season: 80, partial: false, gap: false }, { season: 81, partial: false, gap: false }, { season: 82, partial: false, gap: false }]);
 // One season of games draws no chart.
 assert.equal(evaluate('playerTrendMarkup([{ row: { season: 89 } }])'), '');
 
@@ -52,11 +52,14 @@ assert.equal(lagat.bars.filter(([, missing]) => !missing).length, lagat.played);
 assert.equal(lagat.high, Math.max(...lagat.bars.filter(([, m]) => !m).map(([v]) => v)));
 assert.equal(lagat.bars[lagat.highIndex][0], lagat.high);
 assert.equal(Number((lagat.average).toFixed(1)), 20.7, 'Lagat averaged 20.7 PPG in Season 89');
-// Season 81 has only some box scores: the other games are dots, not zeros.
+// A game without a box score is a dot, not a zero: Season 81 is complete, so drop game 11 (UE) from a copy.
 context.fx = byKey('81');
-const partial = plain(`(() => { DATA = fx; const logs = playerSeasonGameLog({ id: 'UE|A. Pasaol', team: 'UE', shortName: 'A. Pasaol' }, DATA,
+const pasaolLog = (drop) => plain(`(() => { DATA = Object.assign({}, fx, { box_scores: Object.fromEntries(Object.entries(fx.box_scores)
+  .filter(([id]) => id !== '${drop}')) }); const logs = playerSeasonGameLog({ id: 'UE|A. Pasaol', team: 'UE', shortName: 'A. Pasaol' }, DATA,
   (stage) => gameInStage({ stage }, 'season')); return playerGameSummary(logs, 'pts'); })()`);
-assert.ok(partial.unavailable > 0 && partial.played > 0, 'Season 81 shows games without box scores');
+assert.equal(pasaolLog('none').unavailable, 0, 'Season 81 has every box score');
+const partial = pasaolLog('11');
+assert.ok(partial.unavailable === 1 && partial.played > 0, 'a game without a box score shows as a dot');
 
 // Team margins: wins above zero, losses below, in game order.
 context.fx = byKey('88');

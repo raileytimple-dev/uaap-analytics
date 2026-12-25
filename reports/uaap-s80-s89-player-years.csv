@@ -1,15 +1,18 @@
 season,team,name,id,status,year,basis
 80,ADMU,Aaron Black,ADMU|A. Black,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,ADMU,Antonio Asistio,ADMU|A. Asistio,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,ADMU,Bryan Jason Andrade,ADMU|B. Andrade,Freshman,1,counted from: listed 4th year in Season 84
 80,ADMU,Chiz Ikeh,ADMU|C. Ikeh,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,ADMU,Gian Robert Mamuyac,ADMU|G. Mamuyac,Freshman,1,counted from: listed 4th year in Season 84
 80,ADMU,Isaac Go,ADMU|I. Go,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,ADMU,Jawuan White,ADMU|J. White,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,ADMU,"Jose Lorenzo ""Jolo"" Mendoza",ADMU|J. Mendoza,Freshman,1,counted from: listed 4th year in Season 84
 80,ADMU,Kris Porter,ADMU|Kr. Porter,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,ADMU,Matthew Nieto,ADMU|J. Nieto,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,ADMU,Michael Nieto,ADMU|M. Nieto,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,ADMU,Rafael Lorenzo “Raffy” Verano,ADMU|R. Verano,Freshman,1,counted from: listed 4th year in Season 84
 80,ADMU,Thirdy Ravena,ADMU|T. Ravena,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,ADMU,Troy Mallillin,ADMU|T. Mallillin,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,ADMU,Tyler Tio,ADMU|T. Tio,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,ADMU,Vince Tolentino,ADMU|V. Tolentino,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,ADU,Dawn Ochea,ADU|D. Ochea,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
@@ -18,8 +21,9 @@ season,team,name,id,status,year,basis
 80,ADU,Jonathan Espeleta,ADU|J. Espeleta,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,ADU,Keith Zaldivar,ADU|K. Zaldivar,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,ADU,Kristian Bernardo,ADU|K. Bernardo,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
-80,ADU,Kurt Alfors Lojera,ADU|K. Lojera,Unknown (sources disagree),1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,ADU,Kurt Alfors Lojera,ADU|K. Lojera,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,ADU,Leo Frias,ADU|L. Frias,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,ADU,Nicholas Paranada,ADU|N. Paranada,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,ADU,Papi Sarr,ADU|P. Sarr,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,ADU,Ralph Chua,ADU|R. Chua,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,ADU,Robbie Manalang,ADU|R. Manalang,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
@@ -44,25 +48,49 @@ season,team,name,id,status,year,basis
 80,FEU,Alec Stockton,FEU|A. Stockton,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,FEU,Alejandrino Inigo,FEU|A. Inigo,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,FEU,Allen Trinidad,FEU|A. Trinidad,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,FEU,Arvin Tolentino,FEU|A. Tolentino,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,FEU,Barkley Ebona,FEU|B. Ebona,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,FEU,Brandrey Bienes,FEU|B. Bienes,Sophomore,2,counted from: listed 5th year in Season 84
 80,FEU,Hubert Cani,FEU|H. Cani,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,FEU,Jasper Parker,FEU|J. Parker,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,FEU,Joseph Nunag,FEU|J. Nunag,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,FEU,Ken Tuffin,FEU|K. Tuffin,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,FEU,Kimlee Bayquin,FEU|K. Bayquin,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,FEU,Prince Orizu,FEU|P. Orizu,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,FEU,Richard Escoto,FEU|R. Escoto,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,FEU,Ron Dennison,FEU|R. Dennison,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,FEU,Ronnel Ramirez,FEU|R. Ramirez,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,FEU,Wendell Comboy,FEU|W. Comboy,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,NU,"Antonio Lorenzo ""Enzo"" Joson",NU|E. Joson,Freshman,1,counted from: listed 4th year in Season 84
+80,NU,Chino Mosqueda,NU|C. Mosqueda,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,NU,Dave Wilson Yu,NU|D. Yu,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,NU,Issa Seny Diouf Gaye,NU|I. Gaye,Freshman,1,counted from: listed 4th year in Season 84
+80,NU,Jayjay Alejandro,NU|J. Alejandro,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,NU,Jess Diputado,NU|J. Diputado,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,NU,Jonas Raphael Tibayan,NU|J. Tibayan,Freshman,1,counted from: listed 4th year in Season 84
+80,NU,Jordan Bartlett,NU|J. Bartlett,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,NU,Jp Cauilan,NU|J. Cauilan,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,NU,Matt Salem,NU|M. Salem,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,NU,Matthew Aquino,NU|M. Aquino,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,NU,Nico Abatayo,NU|N. Abatayo,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,NU,Reggie Morido,NU|R. Morido,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,NU,Ronnel Lastimosa,NU|R. Lastimosa,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,NU,Theo Joshua Flores,NU|T. Flores,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,NU,Tzaddy Rangel,NU|T. Rangel,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,UE,Allen Toribio,UE|A. Toribio,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,UE,Alvin Pasaol,UE|A. Pasaol,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,UE,Andrey Armenion,UE|A. Armenion,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,UE,Chris Conner,UE|C. Conner,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,UE,Clark Derige,UE|C. Derige,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,UE,Jason Varilla,UE|J. Varilla,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,UE,Jeremy “Jem” Cruz,UE|Je. Cruz,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,UE,Jose Carlos Cullar,UE|J. Cullar,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,UE,Mark Maloles,UE|M. Maloles,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,UE,Mark Olayon,UE|M. Olayon,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,UE,Nick Abanto,UE|N. Abanto,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,UE,Phillip Manalang,UE|P. Manalang,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,UE,Rey Mark Acuno,UE|R. Acuno,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,UE,Shannon Gagate,UE|S. Gagate,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,UE,Wilson Bartolome,UE|W. Bartolome,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,UP,Andrew Harris,UP|A. Harris,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,UP,Christopher Vito,UP|C. Vito,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
@@ -72,9 +100,11 @@ season,team,name,id,status,year,basis
 80,UP,Jarrell Lim,UP|J. Lim,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,UP,Javi Gomez de Liano,UP|Ja. Gomez de Liano,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,UP,Jerson Prado,UP|J. Prado,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
-80,UP,Juan Gomez de Liano,UP|Ju. Gomez de Liano,Freshman,1,counted from: Season 80 Rookie of the Year
+80,UP,Juan Gomez de Liano,UP|Ju. Gomez de Liano,Freshman,1,listed
 80,UP,Jun Manzo,UP|J. Manzo,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,UP,Kyles Lao,UP|K. Lao,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,UP,Lorenzo Battad,UP|L. Battad,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,UP,Noah Gabriel Webb,UP|N. Webb,Sophomore,2,counted from: listed 5th year in Season 84
 80,UP,Paolo Romero,UP|P. Romero,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,UP,Paul Desiderio,UP|P. Desiderio,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,UP,Robert Ricafort,UP|R. Ricafort,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
@@ -87,7 +117,7 @@ season,team,name,id,status,year,basis
 80,UST,Jordan Sta Ana,UST|J. Sta Ana,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,UST,Jorem Soriano,UST|J. Soriano,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,UST,Justin Arana,UST|J. Arana,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
-80,UST,Leon Alfonzo Lorenzana,UST|L. Lorenzana,Unknown (sources disagree),1+,first recorded Season 80 (box scores incomplete before Season 82)
+80,UST,Leon Alfonzo Lorenzana,UST|L. Lorenzana,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,UST,Marvin Romero,UST|M. Romero,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,UST,Regie Basibas,UST|R. Basibas,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
 80,UST,Riq Caunan,UST|R. Caunan,Unknown,1+,first recorded Season 80 (box scores incomplete before Season 82)
@@ -101,91 +131,91 @@ season,team,name,id,status,year,basis
 81,ADMU,Gian Robert Mamuyac,ADMU|G. Mamuyac,Sophomore,2,counted from: listed 4th year in Season 84
 81,ADMU,Isaac Go,ADMU|I. Go,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,ADMU,"Jose Lorenzo ""Jolo"" Mendoza",ADMU|J. Mendoza,Sophomore,2,counted from: listed 4th year in Season 84
-81,ADMU,Kakou Ange Franck Williams Kouame,ADMU|A. Kouame,Freshman,1,counted from: Season 81 Rookie of the Year; listed 3rd year in Season 84
-81,ADMU,Matthew Daves,ADMU|M. Daves,Freshman,1,counted from: listed 3rd year in Season 84
+81,ADMU,Kakou Ange Franck Williams Kouame,ADMU|A. Kouame,Freshman,1,listed
+81,ADMU,Matthew Daves,ADMU|M. Daves,Freshman,1,listed
 81,ADMU,Matthew Nieto,ADMU|J. Nieto,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,ADMU,Michael Nieto,ADMU|M. Nieto,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,ADMU,Rafael Lorenzo “Raffy” Verano,ADMU|R. Verano,Sophomore,2,counted from: listed 4th year in Season 84
-81,ADMU,"Samjosef ""SJ"" Belangel",ADMU|S. Belangel,Freshman,1,counted from: listed 3rd year in Season 84
+81,ADMU,"Samjosef ""SJ"" Belangel",ADMU|S. Belangel,Freshman,1,listed
 81,ADMU,Thirdy Ravena,ADMU|T. Ravena,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,ADMU,Tyler Tio,ADMU|T. Tio,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,ADMU,Will Navarro,ADMU|W. Navarro,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
-81,ADU,Conrad Catapusan,ADU|C. Catapusan,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
-81,ADU,Egie Mojica,ADU|E. Mojica,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
-81,ADU,Ivan Jay Maata,ADU|I. Maata,Unknown (sources disagree),1+,first recorded Season 81 (box scores incomplete before Season 82)
-81,ADU,Jed Cedrick Colonia,ADU|J. Colonia,Unknown (sources disagree),1+,first recorded Season 81 (box scores incomplete before Season 82)
+81,ADU,Conrad Catapusan,ADU|C. Catapusan,Freshman,1,listed
+81,ADU,Egie Mojica,ADU|E. Mojica,Freshman,1,listed
+81,ADU,Ivan Jay Maata,ADU|I. Maata,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
+81,ADU,Jed Cedrick Colonia,ADU|J. Colonia,Freshman,1,listed
 81,ADU,Jerie Pingoy,ADU|J. Pingoy,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
-81,ADU,Jerom Lastimosa,ADU|J. Lastimosa,Freshman,1,counted from: listed 3rd year in Season 84
+81,ADU,Jerom Lastimosa,ADU|J. Lastimosa,Freshman,1,listed
 81,ADU,Jerrick Ahanmisi,ADU|J. Ahanmisi,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,ADU,Jonathan Espeleta,ADU|J. Espeleta,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,ADU,Keith Zaldivar,ADU|K. Zaldivar,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,ADU,Kristian Bernardo,ADU|K. Bernardo,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
-81,ADU,Michael Macion,ADU|M. Macion,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
+81,ADU,Michael Macion,ADU|M. Macion,Freshman,1,listed
 81,ADU,Papi Sarr,ADU|P. Sarr,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,ADU,Sean Manganti,ADU|S. Manganti,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,ADU,Simon Camacho,ADU|S. Camacho,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
-81,ADU,Vince Magbuhos,ADU|V. Magbuhos,Freshman,1,counted from: listed 3rd year in Season 84
-81,ADU,Wilfrey Magbuhos,ADU|W. Magbuhos,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
+81,ADU,Vince Magbuhos,ADU|V. Magbuhos,Freshman,1,listed
+81,ADU,Wilfrey Magbuhos,ADU|W. Magbuhos,Freshman,1,listed
 81,DLSU,Aljun Melecio,DLSU|A. Melecio,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,DLSU,Andrei Caracut,DLSU|A. Caracut,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
-81,DLSU,Brandon Bates,DLSU|B. Bates,Freshman,1,documented: rookie in Season 81 (Tiebreaker Times)
-81,DLSU,Florencio Serrano,DLSU|F. Serrano,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
+81,DLSU,Brandon Bates,DLSU|B. Bates,Freshman,1,listed
+81,DLSU,Florencio Serrano,DLSU|F. Serrano,Freshman,1,listed
 81,DLSU,Gabrielle Capacio,DLSU|G. Capacio,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
-81,DLSU,"Joaquin Enrico ""Joaqui"" Manuel",DLSU|J. Manuel,Freshman,1,counted from: listed 3rd year in Season 84
+81,DLSU,"Joaquin Enrico ""Joaqui"" Manuel",DLSU|J. Manuel,Freshman,1,listed
 81,DLSU,Jose Go,DLSU|J. Go,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,DLSU,Justine Baltazar,DLSU|J. Baltazar,Junior,3,counted from: listed 5th year in Season 84
 81,DLSU,Kirell Montalbo,DLSU|K. Montalbo,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,DLSU,Leonard Santillan,DLSU|L. Santillan,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,DLSU,Mark Dyke,DLSU|M. Dyke,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
-81,DLSU,Miguel Corteza,DLSU|M. Corteza,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
+81,DLSU,Miguel Corteza,DLSU|M. Corteza,Freshman,1,listed
 81,DLSU,Taane Te Kira Samuel,DLSU|K. Samuel,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
 81,FEU,Alec Stockton,FEU|A. Stockton,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,FEU,Alejandrino Inigo,FEU|A. Inigo,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
-81,FEU,Arvin Tolentino,FEU|A. Tolentino,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
+81,FEU,Arvin Tolentino,FEU|A. Tolentino,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,FEU,Barkley Ebona,FEU|B. Ebona,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,FEU,Brandrey Bienes,FEU|B. Bienes,Junior,3,counted from: listed 5th year in Season 84
-81,FEU,Clifford Jopia,FEU|C. Jopia,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
+81,FEU,Clifford Jopia,FEU|C. Jopia,Freshman,1,listed
 81,FEU,Hubert Cani,FEU|H. Cani,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,FEU,Jasper Parker,FEU|J. Parker,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
-81,FEU,Joseph Nunag,FEU|J. Nunag,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
+81,FEU,Joseph Nunag,FEU|J. Nunag,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,FEU,Ken Tuffin,FEU|K. Tuffin,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
-81,FEU,Kimlee Bayquin,FEU|K. Bayquin,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
-81,FEU,Louell Jay Gonzales,FEU|L. Gonzales,Freshman,1,counted from: listed 3rd year in Season 84
+81,FEU,Kimlee Bayquin,FEU|K. Bayquin,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
+81,FEU,Louell Jay Gonzales,FEU|L. Gonzales,Freshman,1,listed
 81,FEU,Prince Orizu,FEU|P. Orizu,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,FEU,Richard Escoto,FEU|R. Escoto,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,FEU,Ronnel Ramirez,FEU|R. Ramirez,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,FEU,Wendell Comboy,FEU|W. Comboy,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,NU,"Antonio Lorenzo ""Enzo"" Joson",NU|E. Joson,Sophomore,2,counted from: listed 4th year in Season 84
-81,NU,Dave Wilson Yu,NU|D. Yu,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
+81,NU,Dave Wilson Yu,NU|D. Yu,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,NU,Issa Seny Diouf Gaye,NU|I. Gaye,Sophomore,2,counted from: listed 4th year in Season 84
 81,NU,JV Gallego,NU|J. Gallego,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
-81,NU,Jess Diputado,NU|J. Diputado,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
-81,NU,John Lloyd Clemente,NU|J. Clemente,Freshman,1,counted from: listed 3rd year in Season 84
-81,NU,John Martin Galinato,NU|J. Galinato,Freshman,1,counted from: listed 3rd year in Season 84
+81,NU,Jess Diputado,NU|J. Diputado,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
+81,NU,John Lloyd Clemente,NU|J. Clemente,Freshman,1,listed
+81,NU,John Martin Galinato,NU|J. Galinato,Freshman,1,listed
 81,NU,Jonas Raphael Tibayan,NU|J. Tibayan,Sophomore,2,counted from: listed 4th year in Season 84
 81,NU,Joshua Sinclair,NU|J. Sinclair,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
-81,NU,Matthew Aquino,NU|M. Aquino,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
-81,NU,Michael John Malonzo,NU|M. Malonzo,Freshman,1,counted from: listed 3rd year in Season 84
+81,NU,Matthew Aquino,NU|M. Aquino,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
+81,NU,Michael John Malonzo,NU|M. Malonzo,Freshman,1,listed
 81,NU,Mohammad Al-Yousouf Salim,NU|M. Salim,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
-81,NU,Reggie Morido,NU|R. Morido,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
-81,NU,Sean Dave Geroy Ildefonso,NU|D. Ildefonso,Freshman,1,counted from: listed 3rd year in Season 84
+81,NU,Reggie Morido,NU|R. Morido,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
+81,NU,Sean Dave Geroy Ildefonso,NU|D. Ildefonso,Freshman,1,listed
 81,NU,Shaun Danielle Ildefonso,NU|S. Ildefonso,Sophomore,2,counted from: listed 4th year in Season 84
 81,NU,Troy Rike,NU|T. Rike,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
-81,UE,Allan Mari Beltran,UE|A. Beltran,Unknown (sources disagree),1+,first recorded Season 81 (box scores incomplete before Season 82)
+81,UE,Allan Mari Beltran,UE|A. Beltran,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
 81,UE,Alvin Pasaol,UE|A. Pasaol,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,UE,Carl Brian Lacap,UE|C. Lacap,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
 81,UE,Chris Conner,UE|C. Conner,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
-81,UE,Jan Gabriel Sobrevega,UE|J. Sobrevega,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
+81,UE,Jan Gabriel Sobrevega,UE|J. Sobrevega,Freshman,1,listed
 81,UE,Jason Strait,UE|J. Strait,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
 81,UE,Jason Varilla,UE|J. Varilla,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,UE,Jose Carlos Cullar,UE|J. Cullar,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
-81,UE,"Jose Frederick ""Jojo"" Antiporda",UE|J. Antiporda,Freshman,1,counted from: listed 3rd year in Season 84
+81,UE,"Jose Frederick ""Jojo"" Antiporda",UE|J. Antiporda,Freshman,1,listed
 81,UE,Leo Guion,UE|L. Guion,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
 81,UE,Mark Maloles,UE|M. Maloles,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,UE,Phillip Manalang,UE|P. Manalang,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,UE,Rey Mark Acuno,UE|R. Acuno,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,UE,Ric Gallardo,UE|R. Gallardo,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
-81,UE,Shannon Gagate,UE|S. Gagate,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
+81,UE,Shannon Gagate,UE|S. Gagate,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,UE,Wilson Bartolome,UE|W. Bartolome,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,UP,Bright Akhuetie,UP|B. Akhuetie,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
 81,UP,Christopher Vito,UP|C. Vito,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
@@ -194,50 +224,52 @@ season,team,name,id,status,year,basis
 81,UP,Dominic Longa,UP|D. Longa,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
 81,UP,Felix Jaboneta,UP|F. Jaboneta,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,UP,Frederick Tungcab,UP|F. Tungcab,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
-81,UP,James Daniel Spencer,UP|J. Spencer,Freshman,1,counted from: listed 3rd year in Season 84
+81,UP,James Daniel Spencer,UP|J. Spencer,Freshman,1,listed
 81,UP,Jarrell Lim,UP|J. Lim,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,UP,Javi Gomez de Liano,UP|Ja. Gomez de Liano,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,UP,Jerson Prado,UP|J. Prado,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,UP,John Espanola,UP|J. Espanola,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
-81,UP,Juan Gomez de Liano,UP|Ju. Gomez de Liano,Sophomore,2,counted from: Season 80 Rookie of the Year
+81,UP,Juan Gomez de Liano,UP|Ju. Gomez de Liano,Sophomore,2,counted from: Season 80 Rookie of the Year; listed 1st year in Season 80
 81,UP,Jun Manzo,UP|J. Manzo,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 81,UP,Paul Desiderio,UP|P. Desiderio,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
-81,UP,Will Gozum,UP|W. Gozum,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
-81,UST,Arnold Dave Ando,UST|D. Ando,Freshman,1,counted from: listed 3rd year in Season 84
-81,UST,CJ Cansino,UST|C. Cansino,Freshman,1,counted from: listed 3rd year in Season 84
+81,UP,Will Gozum,UP|W. Gozum,Freshman,1,listed
+81,UST,Arnold Dave Ando,UST|D. Ando,Freshman,1,listed
+81,UST,CJ Cansino,UST|C. Cansino,Freshman,1,listed
 81,UST,Dean Marvin Lee,UST|D. Lee,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
-81,UST,Garmy Mahinay,UST|G. Mahinay,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
-81,UST,Ira Bataller,UST|I. Bataller,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
+81,UST,Garmy Mahinay,UST|G. Mahinay,Freshman,1,listed
+81,UST,Ira Bataller,UST|I. Bataller,Freshman,1,listed
 81,UST,John Kenneth Zamora,UST|J. Zamora,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
-81,UST,Joshua Marcos,UST|J. Marcos,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
+81,UST,John Mark Lagumen,UST|J. Lagumen,Freshman,1,listed
+81,UST,Joshua Marcos,UST|J. Marcos,Freshman,1,listed
 81,UST,Mario Bonleon II,UST|M. Bonleon,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
-81,UST,Nath Consejo,UST|N. Consejo,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
+81,UST,Nath Consejo,UST|N. Consejo,Freshman,1,listed
 81,UST,Renzo Subido,UST|R. Subido,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
 81,UST,Riq Caunan,UST|R. Caunan,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
-81,UST,Tobi Bryan Agustin,UST|T. Agustin,Unknown,1+,first recorded Season 81 (box scores incomplete before Season 82)
+81,UST,Steve Akomo,UST|S. Akomo,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
+81,UST,Tobi Bryan Agustin,UST|T. Agustin,Freshman,1,listed
 81,UST,Zach Huang,UST|Z. Huang,Unknown,2+,first recorded Season 80 (box scores incomplete before Season 82)
 82,ADMU,Adrian Wong,ADMU|A. Wong,Unknown,2+,first recorded Season 81 (box scores incomplete before Season 82)
 82,ADMU,Bryan Jason Andrade,ADMU|B. Andrade,Junior,3,counted from: listed 4th year in Season 84
 82,ADMU,Gian Robert Mamuyac,ADMU|G. Mamuyac,Junior,3,counted from: listed 4th year in Season 84
 82,ADMU,Isaac Go,ADMU|I. Go,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
 82,ADMU,Jason Mari Lorenzo Credo,ADMU|J. Credo,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
-82,ADMU,Kakou Ange Franck Williams Kouame,ADMU|A. Kouame,Sophomore,2,counted from: Season 81 Rookie of the Year; listed 3rd year in Season 84
+82,ADMU,Kakou Ange Franck Williams Kouame,ADMU|A. Kouame,Sophomore,2,counted from: Season 81 Rookie of the Year; listed 1st year in Season 81; listed 3rd year in Season 84
 82,ADMU,Matt Nieto,ADMU|Ma. Nieto,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
-82,ADMU,Matthew Daves,ADMU|M. Daves,Sophomore,2,counted from: listed 3rd year in Season 84
+82,ADMU,Matthew Daves,ADMU|M. Daves,Sophomore,2,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
 82,ADMU,Mike Nieto,ADMU|Mi. Nieto,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
 82,ADMU,Pat Maagdenberg,ADMU|P. Maagdenberg,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
-82,ADMU,"Samjosef ""SJ"" Belangel",ADMU|S. Belangel,Sophomore,2,counted from: listed 3rd year in Season 84
+82,ADMU,"Samjosef ""SJ"" Belangel",ADMU|S. Belangel,Sophomore,2,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
 82,ADMU,"Shaun Geofrey ""Geo"" Chiu",ADMU|G. Chiu,Freshman,1,counted from: confirmed Season 82 rookie (high_school); listed 2nd year in Season 84
 82,ADMU,Thirdy Ravena,ADMU|T. Ravena,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
-82,ADMU,Troy Mallillin,ADMU|T. Mallillin,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
+82,ADMU,Troy Mallillin,ADMU|T. Mallillin,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
 82,ADMU,Tyler Tio,ADMU|T. Tio,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
 82,ADMU,Will Navarro,ADMU|W. Navarro,Unknown,2+,first recorded Season 81 (box scores incomplete before Season 82)
 82,ADU,Aaron Fermin,ADU|A. Fermin,Freshman,1,counted from: confirmed Season 82 rookie (high_school)
 82,ADU,Aaron Flowers,ADU|A. Flowers,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
 82,ADU,Adrian Paul Manlapaz,ADU|A. Manlapaz,Freshman,1,counted from: confirmed Season 82 rookie (high_school)
-82,ADU,Egie Mojica,ADU|E. Mojica,Unknown,2+,first recorded Season 81 (box scores incomplete before Season 82)
+82,ADU,Egie Mojica,ADU|E. Mojica,Sophomore,2,counted from: listed 1st year in Season 81
 82,ADU,JL Capulong,ADU|J. Capulong,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
-82,ADU,Jerom Lastimosa,ADU|J. Lastimosa,Sophomore,2,counted from: listed 3rd year in Season 84
+82,ADU,Jerom Lastimosa,ADU|J. Lastimosa,Sophomore,2,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
 82,ADU,Jerrick Ahanmisi,ADU|J. Ahanmisi,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
 82,ADU,Jose Manuel Sabandal,ADU|J. Sabandal,Freshman,1,counted from: confirmed Season 82 rookie (high_school); listed 2nd year in Season 84
 82,ADU,Joshua Yerro,ADU|J. Yerro,Freshman,1,counted from: confirmed Season 82 rookie (high_school); listed 2nd year in Season 84
@@ -246,22 +278,22 @@ season,team,name,id,status,year,basis
 82,ADU,Lenda Dimercai Douanga,ADU|L. Douanga,Freshman,1,counted from: listed 2nd year in Season 84
 82,ADU,Simon Camacho,ADU|S. Camacho,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
 82,ADU,Val Chauca,ADU|V. Chauca,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
-82,ADU,Vince Magbuhos,ADU|V. Magbuhos,Sophomore,2,counted from: listed 3rd year in Season 84
+82,ADU,Vince Magbuhos,ADU|V. Magbuhos,Sophomore,2,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
 82,ADU,Virlou Orquez,ADU|V. Orquez,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
 82,DLSU,Aljun Melecio,DLSU|A. Melecio,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
 82,DLSU,Andrei Caracut,DLSU|A. Caracut,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
-82,DLSU,Brandon Bates,DLSU|B. Bates,Sophomore,2,counted from: documented rookie in Season 81
+82,DLSU,Brandon Bates,DLSU|B. Bates,Sophomore,2,counted from: listed 1st year in Season 81
 82,DLSU,Donn Spencer Lim,DLSU|D. Lim,Freshman,1,counted from: listed 2nd year in Season 84; listed 4th year in Season 86; listed 5th year in Season 87
 82,DLSU,Enco Serrano,DLSU|E. Serrano,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
-82,DLSU,Francis Gabriel Escandor,DLSU|F. Escandor,Freshman (sources disagree),1,counted from: confirmed Season 82 rookie (high_school)
+82,DLSU,Francis Gabriel Escandor,DLSU|F. Escandor,Freshman,1,counted from: confirmed Season 82 rookie (high_school)
 82,DLSU,James Pado,DLSU|J. Pado,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
-82,DLSU,Jamie Malonzo,DLSU|J. Malonzo,One-and-done,1,documented one-and-done (Tiebreaker Times)
-82,DLSU,"Joaquin Enrico ""Joaqui"" Manuel",DLSU|J. Manuel,Sophomore,2,counted from: listed 3rd year in Season 84
+82,DLSU,Jamie Malonzo,DLSU|J. Malonzo,One-and-done,,documented
+82,DLSU,"Joaquin Enrico ""Joaqui"" Manuel",DLSU|J. Manuel,Sophomore,2,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
 82,DLSU,"Joel Diomar ""JD"" Cagulangan",DLSU|J. Cagulangan,Freshman,1,counted from: confirmed Season 82 rookie (high_school); listed 2nd year in Season 84
 82,DLSU,Jordan Bartlett,DLSU|J. Bartlett,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
 82,DLSU,Justine Baltazar,DLSU|J. Baltazar,Senior,4,counted from: listed 5th year in Season 84
-82,DLSU,Keys Meeker,DLSU|K. Meeker,One-and-done,1,documented one-and-done (Tiebreaker Times)
-82,DLSU,Kurt Alfors Lojera,DLSU|K. Lojera,Unknown (sources disagree),3+,first recorded Season 80 (box scores incomplete before Season 82)
+82,DLSU,Keys Meeker,DLSU|K. Meeker,One-and-done,,documented
+82,DLSU,Kurt Alfors Lojera,DLSU|K. Lojera,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
 82,DLSU,Louis Rafael Cu,DLSU|R. Cu,Freshman,1,counted from: listed 2nd year in Season 84
 82,DLSU,Tyrus Hill,DLSU|T. Hill,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
 82,FEU,Alec Stockton,FEU|A. Stockton,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
@@ -270,10 +302,10 @@ season,team,name,id,status,year,basis
 82,FEU,Hubert Cani,FEU|H. Cani,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
 82,FEU,JD Dulatre,FEU|J. Dulatre,Freshman,1,counted from: confirmed Season 82 rookie (high_school)
 82,FEU,James Daniel Tempra,FEU|J. Tempra,Freshman,1,counted from: confirmed Season 82 rookie (high_school); listed 2nd year in Season 84
-82,FEU,Joseph Nunag,FEU|J. Nunag,Unknown,2+,first recorded Season 81 (box scores incomplete before Season 82)
+82,FEU,Joseph Nunag,FEU|J. Nunag,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
 82,FEU,Ken Tuffin,FEU|K. Tuffin,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
-82,FEU,Kimlee Bayquin,FEU|K. Bayquin,Unknown,2+,first recorded Season 81 (box scores incomplete before Season 82)
-82,FEU,Louell Jay Gonzales,FEU|L. Gonzales,Sophomore,2,counted from: listed 3rd year in Season 84
+82,FEU,Kimlee Bayquin,FEU|K. Bayquin,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
+82,FEU,Louell Jay Gonzales,FEU|L. Gonzales,Sophomore,2,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
 82,FEU,Patrick Kamdem Tchuente,FEU|P. Tchuente,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
 82,FEU,Rey Bienes,FEU|R. Bienes,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
 82,FEU,Royce Alforque,FEU|R. Alforque,Freshman,1,counted from: confirmed Season 82 rookie (high_school); listed 2nd year in Season 84
@@ -282,32 +314,32 @@ season,team,name,id,status,year,basis
 82,FEU,Xyrus Dane Torres,FEU|X. Torres,Freshman,1,counted from: confirmed Season 82 rookie (high_school); listed 2nd year in Season 84
 82,NU,"Antonio Lorenzo ""Enzo"" Joson",NU|E. Joson,Junior,3,counted from: listed 4th year in Season 84
 82,NU,Chami Diputado,NU|C. Diputado,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
-82,NU,Chino Mosqueda,NU|C. Mosqueda,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
+82,NU,Chino Mosqueda,NU|C. Mosqueda,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
 82,NU,Issa Seny Diouf Gaye,NU|I. Gaye,Junior,3,counted from: listed 4th year in Season 84
 82,NU,JV Gallego,NU|J. Gallego,Unknown,2+,first recorded Season 81 (box scores incomplete before Season 82)
-82,NU,John Lloyd Clemente,NU|J. Clemente,Sophomore,2,counted from: listed 3rd year in Season 84
-82,NU,John Martin Galinato,NU|J. Galinato,Sophomore,2,counted from: listed 3rd year in Season 84
+82,NU,John Lloyd Clemente,NU|J. Clemente,Sophomore,2,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
+82,NU,John Martin Galinato,NU|J. Galinato,Sophomore,2,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
 82,NU,Jonas Raphael Tibayan,NU|J. Tibayan,Junior,3,counted from: listed 4th year in Season 84
 82,NU,Manny Mangayao,NU|M. Mangayao,Freshman,1,counted from: confirmed Season 82 rookie (overseas_high_school)
-82,NU,Michael John Malonzo,NU|M. Malonzo,Sophomore,2,counted from: listed 3rd year in Season 84
+82,NU,Michael John Malonzo,NU|M. Malonzo,Sophomore,2,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
 82,NU,Migs Oczon,NU|M. Oczon,Freshman,1,counted from: confirmed Season 82 rookie (high_school)
 82,NU,Patrick Wilson Yu,NU|P. Yu,Freshman,1,counted from: confirmed Season 82 rookie (high_school); listed 2nd year in Season 84
 82,NU,"Robert John ""RJ"" Minerva",NU|R. Minerva,Freshman,1,counted from: confirmed Season 82 rookie (high_school); listed 2nd year in Season 84
-82,NU,Sean Dave Geroy Ildefonso,NU|D. Ildefonso,Sophomore,2,counted from: listed 3rd year in Season 84
+82,NU,Sean Dave Geroy Ildefonso,NU|D. Ildefonso,Sophomore,2,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
 82,NU,Shaun Danielle Ildefonso,NU|S. Ildefonso,Junior,3,counted from: listed 4th year in Season 84
-82,NU,Tzaddy Rangel,NU|T. Rangel,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
+82,NU,Tzaddy Rangel,NU|T. Rangel,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
 82,UE,Abdul Wadud Sawat,UE|A. Sawat,Freshman,1,counted from: listed 2nd year in Season 84
 82,UE,Alex Diakhite,UE|A. Diakhite,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
-82,UE,Allan Mari Beltran,UE|A. Beltran,Unknown (sources disagree),2+,first recorded Season 81 (box scores incomplete before Season 82)
+82,UE,Allan Mari Beltran,UE|A. Beltran,Unknown,2+,first recorded Season 81 (box scores incomplete before Season 82)
 82,UE,Chris Conner,UE|C. Conner,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
 82,UE,Jan Natividad,UE|J. Natividad,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
 82,UE,Jed Mendoza,UE|J. Mendoza,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
-82,UE,Jeremy “Jem” Cruz,UE|J. Cruz,Sophomore,2,counted from: listed 3rd year in Season 84
+82,UE,Jeremy “Jem” Cruz,UE|J. Cruz,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
 82,UE,John Apacible,UE|J. Apacible,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
-82,UE,"Jose Frederick ""Jojo"" Antiporda",UE|J. Antiporda,Sophomore,2,counted from: listed 3rd year in Season 84
+82,UE,"Jose Frederick ""Jojo"" Antiporda",UE|J. Antiporda,Sophomore,2,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
 82,UE,Kobe Camacho,UE|K. Camacho,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
 82,UE,Kris Harvey Pagsanjan,UE|H. Pagsanjan,Freshman,1,counted from: confirmed Season 82 rookie (high_school); listed 2nd year in Season 84
-82,UE,Leon Alfonzo Lorenzana,UE|L. Lorenzana,Unknown (sources disagree),3+,first recorded Season 80 (box scores incomplete before Season 82)
+82,UE,Leon Alfonzo Lorenzana,UE|L. Lorenzana,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
 82,UE,Neil Tolentino,UE|N. Tolentino,Freshman,1,counted from: confirmed Season 82 rookie (high_school)
 82,UE,Nick Abanto,UE|N. Abanto,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
 82,UE,Phillip Manalang,UE|P. Manalang,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
@@ -315,34 +347,34 @@ season,team,name,id,status,year,basis
 82,UP,Bright Akhuetie,UP|B. Akhuetie,Unknown,2+,first recorded Season 81 (box scores incomplete before Season 82)
 82,UP,David Murrell,UP|D. Murrell,Unknown,2+,first recorded Season 81 (box scores incomplete before Season 82)
 82,UP,Felix Jaboneta,UP|F. Jaboneta,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
-82,UP,James Daniel Spencer,UP|J. Spencer,Sophomore,2,counted from: listed 3rd year in Season 84
+82,UP,James Daniel Spencer,UP|J. Spencer,Sophomore,2,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
 82,UP,Javi Gomez de Liano,UP|Ja. Gomez de Liano,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
 82,UP,Jaydee Tungcab,UP|J. Tungcab,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
 82,UP,Jayvie Mantilla,UP|J. Mantilla,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
 82,UP,Jerson Prado,UP|J. Prado,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
 82,UP,John Gob,UP|J. Gob,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
-82,UP,Juan Gomez de Liano,UP|Ju. Gomez de Liano,Junior,3,counted from: Season 80 Rookie of the Year
+82,UP,Juan Gomez de Liano,UP|Ju. Gomez de Liano,Junior,3,counted from: Season 80 Rookie of the Year; listed 1st year in Season 80
 82,UP,Jun Manzo,UP|J. Manzo,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
 82,UP,Kobe Paras,UP|K. Paras,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
 82,UP,Noah Gabriel Webb,UP|N. Webb,Senior,4,counted from: listed 5th year in Season 84
 82,UP,Pio Longa,UP|P. Longa,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
 82,UP,Ricci Paolo Rivero,UP|R. Rivero,Junior,3,counted from: listed 4th year in Season 84
-82,UP,Will Gozum,UP|W. Gozum,Unknown,2+,first recorded Season 81 (box scores incomplete before Season 82)
-82,UST,Arnold Dave Ando,UST|D. Ando,Sophomore,2,counted from: listed 3rd year in Season 84
+82,UP,Will Gozum,UP|W. Gozum,Sophomore,2,counted from: listed 1st year in Season 81
+82,UST,Arnold Dave Ando,UST|D. Ando,Sophomore,2,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
 82,UST,Bert Bordeos,UST|B. Bordeos,Freshman,1,counted from: confirmed Season 82 rookie (high_school)
 82,UST,Brent Paraiso,UST|B. Paraiso,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
-82,UST,CJ Cansino,UST|C. Cansino,Sophomore,2,counted from: listed 3rd year in Season 84
-82,UST,Ira Bataller,UST|I. Bataller,Unknown,2+,first recorded Season 81 (box scores incomplete before Season 82)
+82,UST,CJ Cansino,UST|C. Cansino,Sophomore,2,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
+82,UST,Ira Bataller,UST|I. Bataller,Sophomore,2,counted from: listed 1st year in Season 81
 82,UST,Jun Asuncion,UST|J. Asuncion,Freshman,1,counted from: confirmed Season 82 rookie (high_school)
 82,UST,Mark Nonoy,UST|M. Nonoy,Freshman,1,counted from: Season 82 Rookie of the Year; confirmed Season 82 rookie (high_school); listed 2nd year in Season 84
 82,UST,Miguel Pangilinan,UST|M. Pangilinan,Freshman,1,counted from: confirmed Season 82 rookie (high_school); listed 2nd year in Season 84
-82,UST,Nath Consejo,UST|N. Consejo,Unknown,2+,first recorded Season 81 (box scores incomplete before Season 82)
+82,UST,Nath Consejo,UST|N. Consejo,Sophomore,2,counted from: listed 1st year in Season 81
 82,UST,Renzo Subido,UST|R. Subido,Unknown,2+,first recorded Season 81 (box scores incomplete before Season 82)
 82,UST,Rhenz Abando,UST|R. Abando,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
 82,UST,Riq Caunan,UST|R. Caunan,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
 82,UST,Sherwin Concepcion,UST|S. Concepcion,Freshman,1,counted from: confirmed Season 82 rookie (high_school); listed 2nd year in Season 84
 82,UST,Soulémane Chabi Yo,UST|S. Chabi Yo,Unknown,1+,first recorded Season 82 (box scores incomplete before Season 82)
-82,UST,"Vince Peldeo ""Deo"" Cuajao",UST|D. Cuajao,Freshman (sources disagree),1,counted from: confirmed Season 82 rookie (high_school)
+82,UST,"Vince Peldeo ""Deo"" Cuajao",UST|D. Cuajao,Freshman,1,counted from: confirmed Season 82 rookie (high_school)
 82,UST,Zach Huang,UST|Z. Huang,Unknown,3+,first recorded Season 80 (box scores incomplete before Season 82)
 84,ADMU,Bryan Jason Andrade,ADMU|B. Andrade,Senior,4,listed
 84,ADMU,Christopher Koon,ADMU|C. Koon,Freshman,1,listed
@@ -362,8 +394,8 @@ season,team,name,id,status,year,basis
 84,ADMU,"Vince John Gabriel ""Gab"" Gomez",ADMU|G. Gomez,Freshman,1,listed
 84,ADU,Ahmad Didat Hanapi,ADU|D. Hanapi,Freshman,1,listed
 84,ADU,Cedrick Manzano,ADU|C. Manzano,Freshman,1,listed
-84,ADU,Ivan Jay Maata,ADU|I. Maata,Unknown (sources disagree),3+,first recorded Season 81 (box scores incomplete before Season 82)
-84,ADU,Jed Cedrick Colonia,ADU|J. Colonia,Unknown (sources disagree),3+,first recorded Season 81 (box scores incomplete before Season 82)
+84,ADU,Ivan Jay Maata,ADU|I. Maata,Unknown,3+,first recorded Season 81 (box scores incomplete before Season 82)
+84,ADU,Jed Cedrick Colonia,ADU|J. Colonia,Junior,3,listed
 84,ADU,Jerom Lastimosa,ADU|J. Lastimosa,Junior,3,listed
 84,ADU,Joaquin Roberto Jaymalin,ADU|J. Jaymalin,Freshman,1,listed
 84,ADU,"John Arthur ""Jhon"" Calisay",ADU|J. Calisay,Freshman,1,listed
@@ -382,16 +414,16 @@ season,team,name,id,status,year,basis
 84,DLSU,Donn Spencer Lim,DLSU|D. Lim,Sophomore,2,listed
 84,DLSU,Emmanuel Galman,DLSU|E. Galman,Freshman,1,listed
 84,DLSU,Evan Nelle,DLSU|E. Nelle,Freshman,1,listed
-84,DLSU,Francis Gabriel Escandor,DLSU|F. Escandor,Sophomore (sources disagree),2,listed
+84,DLSU,Francis Gabriel Escandor,DLSU|F. Escandor,Sophomore,2,listed
 84,DLSU,"Joaquin Enrico ""Joaqui"" Manuel",DLSU|J. Manuel,Junior,3,listed
 84,DLSU,Justine Baltazar,DLSU|J. Baltazar,Senior (5th year),5,listed
-84,DLSU,Kurt Alfors Lojera,DLSU|K. Lojera,Unknown (sources disagree),4+,first recorded Season 80 (box scores incomplete before Season 82)
+84,DLSU,Kurt Alfors Lojera,DLSU|K. Lojera,Unknown,4+,first recorded Season 80 (box scores incomplete before Season 82)
 84,DLSU,Louis Rafael Cu,DLSU|R. Cu,Sophomore,2,listed
 84,DLSU,Mark Nonoy,DLSU|M. Nonoy,Sophomore,2,listed
 84,DLSU,Michael Christian “Mike” Phillips,DLSU|M. Phillips,Freshman,1,listed
 84,DLSU,Paul Ashley Turco,DLSU|P. Turco,Freshman,1,listed
 84,DLSU,Schonny Winston,DLSU|S. Winston,Two-and-through,1,documented
-84,DLSU,"Vince Peldeo ""Deo"" Cuajao",DLSU|D. Cuajao,Sophomore (sources disagree),2,listed
+84,DLSU,"Vince Peldeo ""Deo"" Cuajao",DLSU|D. Cuajao,Sophomore,2,listed
 84,FEU,Aevin Van Coquia,FEU|A. Coquia,Freshman,1,listed
 84,FEU,Anaclito Dulatre,FEU|D. Dulatre,Sophomore,2,listed
 84,FEU,Brandrey Bienes,FEU|B. Bienes,Senior (5th year),5,listed
@@ -423,21 +455,21 @@ season,team,name,id,status,year,basis
 84,NU,"Robert John ""RJ"" Minerva",NU|R. Minerva,Sophomore,2,listed
 84,NU,Shaun Danielle Ildefonso,NU|S. Ildefonso,Senior,4,listed
 84,NU,Steve Nash Enriquez,NU|N. Enriquez,Freshman,1,listed
-84,NU,Theo Joshua Flores,NU|T. Flores,Unknown,1+,first recorded Season 84
+84,NU,Theo Joshua Flores,NU|T. Flores,Unknown,4+,first recorded Season 80 (box scores incomplete before Season 82)
 84,UE,Abdul Wadud Sawat,UE|A. Sawat,Sophomore,2,listed
-84,UE,Allan Mari Beltran,UE|A. Beltran,Unknown (sources disagree),3+,first recorded Season 81 (box scores incomplete before Season 82)
+84,UE,Allan Mari Beltran,UE|A. Beltran,Unknown,3+,first recorded Season 81 (box scores incomplete before Season 82)
 84,UE,"Aurin Stephen ""Orin"" Catacutan",UE|O. Catacutan,Freshman,1,listed
 84,UE,Clint Escamis,UE|C. Escamis,Unknown,1+,first recorded Season 84
 84,UE,Don Ivan Chan,UE|D. Chan,Unknown,1+,first recorded Season 84
 84,UE,Jann Piolo Cruz,UE|Jann Cruz,Unknown,1+,first recorded Season 84
-84,UE,Jeremy “Jem” Cruz,UE|Jem Cruz,Junior,3,listed
+84,UE,Jeremy “Jem” Cruz,UE|Jem Cruz,Unknown,4+,first recorded Season 80 (box scores incomplete before Season 82)
 84,UE,Jeric Villanueva,UE|J. Villanueva,Unknown,1+,first recorded Season 84
 84,UE,"Jose Frederick ""Jojo"" Antiporda",UE|J. Antiporda,Junior,3,listed
 84,UE,Juan Miguel Tulabut,UE|J. Tulabut,Unknown,1+,first recorded Season 84
 84,UE,Justine Guevarra,UE|J. Guevarra,Freshman,1,listed
 84,UE,Kris Harvey Pagsanjan,UE|K. Pagsanjan,Sophomore,2,listed
 84,UE,Kyle Brandon Paranada,UE|K. Paranada,Freshman,1,listed
-84,UE,Leon Alfonzo Lorenzana,UE|L. Lorenzana,Unknown (sources disagree),4+,first recorded Season 80 (box scores incomplete before Season 82)
+84,UE,Leon Alfonzo Lorenzana,UE|L. Lorenzana,Unknown,4+,first recorded Season 80 (box scores incomplete before Season 82)
 84,UE,Miguel Jose “Migs” Pascual,UE|M. Pascual,Unknown,1+,first recorded Season 84
 84,UE,Nicholas Paranada,UE|N. Paranada,Junior,3,listed
 84,UE,Ryzel Guillan Abatayo,UE|R. Abatayo,Unknown,1+,first recorded Season 84
@@ -482,20 +514,20 @@ season,team,name,id,status,year,basis
 85,ADMU,Joshua Rafael Lazaro,ADMU|J. Lazaro,Sophomore,2,listed
 85,ADMU,Juan Carlos Fetalvero,ADMU|J. Fetalvero,Unknown,1+,first recorded Season 85
 85,ADMU,Kainoa Bryson “Kai” Ballungay,ADMU|B. Ballungay,Unknown,1+,first recorded Season 85
-85,ADMU,Kakou Ange Franck Williams Kouame,ADMU|A. Kouame,Senior,4,counted from: Season 81 Rookie of the Year; listed 3rd year in Season 84
+85,ADMU,Kakou Ange Franck Williams Kouame,ADMU|A. Kouame,Senior,4,counted from: Season 81 Rookie of the Year; listed 1st year in Season 81; listed 3rd year in Season 84
 85,ADMU,Kyle Bradley Ong,ADMU|K. Ong,Unknown,1+,first recorded Season 85
-85,ADMU,Matthew Daves,ADMU|M. Daves,Senior,4,counted from: listed 3rd year in Season 84
+85,ADMU,Matthew Daves,ADMU|M. Daves,Senior,4,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
 85,ADMU,Paul Aaron Matthew Garcia,ADMU|M. Garcia,Unknown,1+,first recorded Season 85
 85,ADMU,"Rence Keith Sean ""Forthsky"" Padrigao",ADMU|R. Padrigao,Sophomore,2,listed
-85,ADMU,Sean Dave Geroy Ildefonso,ADMU|D. Ildefonso,Senior,4,counted from: listed 3rd year in Season 84
+85,ADMU,Sean Dave Geroy Ildefonso,ADMU|D. Ildefonso,Senior,4,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
 85,ADMU,"Shaun Geofrey ""Geo"" Chiu",ADMU|G. Chiu,Junior,3,counted from: confirmed Season 82 rookie (high_school); listed 2nd year in Season 84
 85,ADMU,"Vince John Gabriel ""Gab"" Gomez",ADMU|V. Gomez,Sophomore,2,counted from: listed 1st year in Season 84
 85,ADU,Aaron Flowers,ADU|A. Flowers,Unknown,3+,first recorded Season 82 (box scores incomplete before Season 82)
 85,ADU,Adrian Paul Manlapaz,ADU|A. Manlapaz,Junior,3,counted from: confirmed Season 82 rookie (high_school)
 85,ADU,Ahmad Didat Hanapi,ADU|D. Hanapi,Sophomore,2,listed
 85,ADU,Cedrick Manzano,ADU|C. Manzano,Sophomore,2,listed
-85,ADU,Jed Cedrick Colonia,ADU|J. Colonia,Unknown (sources disagree),4+,first recorded Season 81 (box scores incomplete before Season 82)
-85,ADU,Jerom Lastimosa,ADU|J. Lastimosa,Senior,4,counted from: listed 3rd year in Season 84
+85,ADU,Jed Cedrick Colonia,ADU|J. Colonia,Senior,4,counted from: listed 1st year in Season 81
+85,ADU,Jerom Lastimosa,ADU|J. Lastimosa,Senior,4,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
 85,ADU,Joaquin Roberto Jaymalin,ADU|J. Jaymalin,Sophomore,2,counted from: listed 1st year in Season 84
 85,ADU,Jose Manuel Sabandal,ADU|J. Sabandal,Junior,3,counted from: confirmed Season 82 rookie (high_school); listed 2nd year in Season 84
 85,ADU,Joseph Joshua Fuentabella,ADU|J. Fuentebella,Sophomore,2,counted from: listed 1st year in Season 84
@@ -504,8 +536,8 @@ season,team,name,id,status,year,basis
 85,ADU,Lenda Dimercai Douanga,ADU|L. Douanga,Junior,3,counted from: listed 2nd year in Season 84
 85,ADU,Mario Barasi Jr.,ADU|M. Barasi Jr.,Sophomore,2,counted from: listed 1st year in Season 84
 85,ADU,Ray Allen Torres,ADU|A. Torres,Freshman,1,listed
-85,ADU,Vince Magbuhos,ADU|V. Magbuhos,Senior,4,counted from: listed 3rd year in Season 84
-85,ADU,Wilfrey Magbuhos,ADU|W. Magbuhos,Unknown,4+,first recorded Season 81 (box scores incomplete before Season 82)
+85,ADU,Vince Magbuhos,ADU|V. Magbuhos,Senior,4,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
+85,ADU,Wilfrey Magbuhos,ADU|W. Magbuhos,Senior,4,counted from: listed 1st year in Season 81
 85,DLSU,Aaron James Buensalida,DLSU|A. Buensalida,Unknown,1+,first recorded Season 85
 85,DLSU,Anfernee Zachary “Penny” Estacio,DLSU|P. Estacio,Unknown,1+,first recorded Season 85
 85,DLSU,Benjamin Phillips III,DLSU|B. Phillips,Sophomore,2,counted from: listed 1st year in Season 84
@@ -513,9 +545,9 @@ season,team,name,id,status,year,basis
 85,DLSU,Cyrus John Austria,DLSU|C. Austria,Sophomore,2,counted from: listed 1st year in Season 84
 85,DLSU,Earl Jared Abadam,DLSU|E. Abadam,Freshman,1,listed
 85,DLSU,Evan Nelle,DLSU|E. Nelle,Sophomore,2,listed
-85,DLSU,Francis Gabriel Escandor,DLSU|F. Escandor,Junior (sources disagree),3,counted from: confirmed Season 82 rookie (high_school)
+85,DLSU,Francis Gabriel Escandor,DLSU|F. Escandor,Junior,3,counted from: confirmed Season 82 rookie (high_school)
 85,DLSU,Isaiah Miguel Blanco,DLSU|I. Blanco,Unknown,1+,first recorded Season 85
-85,DLSU,"Joaquin Enrico ""Joaqui"" Manuel",DLSU|J. Manuel,Senior,4,counted from: listed 3rd year in Season 84
+85,DLSU,"Joaquin Enrico ""Joaqui"" Manuel",DLSU|J. Manuel,Senior,4,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
 85,DLSU,"John Clement ""JCee"" Macalalag",DLSU|J. Macalalag,Freshman,1,listed
 85,DLSU,Kevin Quiambao,DLSU|K. Quiambao,Freshman,1,listed
 85,DLSU,Mark Nonoy,DLSU|M. Nonoy,Junior,3,counted from: Season 82 Rookie of the Year; confirmed Season 82 rookie (high_school); listed 2nd year in Season 84
@@ -529,7 +561,7 @@ season,team,name,id,status,year,basis
 85,FEU,John Bryan Sajonia,FEU|B. Sajonia,Sophomore,2,counted from: listed 1st year in Season 84
 85,FEU,Jorick Kyle A. Bautista,FEU|K. Bautista,Freshman,1,listed
 85,FEU,Kevin Kendrick C. Guibao,FEU|K. Guibao,Unknown,1+,first recorded Season 85
-85,FEU,Louell Jay Gonzales,FEU|L. Gonzales,Senior,4,counted from: listed 3rd year in Season 84
+85,FEU,Louell Jay Gonzales,FEU|L. Gonzales,Senior,4,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
 85,FEU,Menard Songcuya,FEU|M. Songcuya,Unknown,1+,first recorded Season 85
 85,FEU,Miguel Cedrickh Ona,FEU|M. Ona,Unknown,1+,first recorded Season 85
 85,FEU,Patrick Kamdem Tchuente,FEU|P. Tchuente,Unknown,3+,first recorded Season 82 (box scores incomplete before Season 82)
@@ -541,12 +573,12 @@ season,team,name,id,status,year,basis
 85,NU,Germy Mahinay,NU|G. Mahinay,Junior,3,counted from: listed 2nd year in Season 84
 85,NU,Ian Jolo Manansala,NU|J. Manansala,Sophomore,2,listed
 85,NU,"John Kimwell ""Jake"" Figueroa",NU|J. Figueroa,Sophomore,2,listed
-85,NU,John Lloyd Clemente,NU|J. Clemente,Senior,4,counted from: listed 3rd year in Season 84
-85,NU,John Martin Galinato,NU|J. Galinato,Senior,4,counted from: listed 3rd year in Season 84
+85,NU,John Lloyd Clemente,NU|J. Clemente,Senior,4,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
+85,NU,John Martin Galinato,NU|J. Galinato,Senior,4,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
 85,NU,Jonas Raphael Tibayan,NU|J. Tibayan,Senior (5th year),5,counted from: listed 4th year in Season 84
 85,NU,Kean Baclaan,NU|K. Baclaan,Freshman,1,listed
 85,NU,Mark Kenshin Padrones,NU|M. Padrones,Freshman,1,counted from: listed 3rd year in Season 87; listed 4th year in Season 88; listed 5th year in Season 89
-85,NU,Michael John Malonzo,NU|M. Malonzo,Senior,4,counted from: listed 3rd year in Season 84
+85,NU,Michael John Malonzo,NU|M. Malonzo,Senior,4,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
 85,NU,Nathaniel Tulabut,NU|N. Tulabut,Freshman,1,listed
 85,NU,Omar John,NU|O. John,Unknown,1+,first recorded Season 85
 85,NU,Patrick Wilson Yu,NU|P. Yu,Junior,3,counted from: confirmed Season 82 rookie (high_school); listed 2nd year in Season 84
@@ -554,10 +586,10 @@ season,team,name,id,status,year,basis
 85,NU,"Robert John ""RJ"" Minerva",NU|R. Minerva,Junior,3,counted from: confirmed Season 82 rookie (high_school); listed 2nd year in Season 84
 85,NU,Steve Nash Enriquez,NU|S. Enriquez,Sophomore,2,listed
 85,UE,Abdul Wadud Sawat,UE|A. Sawat,Junior,3,counted from: listed 2nd year in Season 84
-85,UE,Allan Mari Beltran,UE|A. Beltran,Unknown (sources disagree),4+,first recorded Season 81 (box scores incomplete before Season 82)
+85,UE,Allan Mari Beltran,UE|A. Beltran,Unknown,4+,first recorded Season 81 (box scores incomplete before Season 82)
 85,UE,Calvin Payawal,UE|C. Payawal,Unknown,1+,first recorded Season 85
 85,UE,"Jalen Isagani ""Gani"" Stevens",UE|J. Stevens,Freshman,1,listed
-85,UE,"Jose Frederick ""Jojo"" Antiporda",UE|F. Antiporda,Senior,4,counted from: listed 3rd year in Season 84
+85,UE,"Jose Frederick ""Jojo"" Antiporda",UE|F. Antiporda,Senior,4,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
 85,UE,"Josiah King ""Josh"" Alcantara",UE|J. Alcantara,Unknown,1+,first recorded Season 85
 85,UE,Juan Miguel Tulabut,UE|J. Tulabut,Unknown,2+,first recorded Season 84
 85,UE,Justine Guevarra,UE|J. Guevarra,Sophomore,2,counted from: listed 1st year in Season 84
@@ -575,7 +607,7 @@ season,team,name,id,status,year,basis
 85,UP,Gerry Austin Abadiano,UP|G. Abadiano,Sophomore,2,listed
 85,UP,Harold Alarcon,UP|H. Alarcon,Sophomore,2,listed
 85,UP,Henry Galinato Jr.,UP|H. Galinato,Unknown,1+,first recorded Season 85
-85,UP,James Daniel Spencer,UP|J. Spencer,Senior,4,counted from: listed 3rd year in Season 84
+85,UP,James Daniel Spencer,UP|J. Spencer,Senior,4,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
 85,UP,"Joel Diomar ""JD"" Cagulangan",UP|J. Cagulangan,Junior,3,counted from: confirmed Season 82 rookie (high_school); listed 2nd year in Season 84
 85,UP,John Bismarck Lina,UP|B. Lina,Sophomore,2,counted from: listed 1st year in Season 84
 85,UP,"Jose Antonio ""Anton"" Eusebio",UP|A. Eusebio,Sophomore,2,counted from: listed 1st year in Season 84
@@ -621,8 +653,8 @@ season,team,name,id,status,year,basis
 86,ADU,Cedrick Manzano,ADU|C. Manzano,Junior,3,listed
 86,ADU,Eli Ramos,ADU|E. Ramos,Unknown,1+,first recorded Season 86
 86,ADU,Emmanuel “Manu” Anabo,ADU|M. Anabo,Sophomore,2,listed
-86,ADU,Jed Cedrick Colonia,ADU|J. Colonia,Unknown (sources disagree),5+,first recorded Season 81 (box scores incomplete before Season 82)
-86,ADU,Jerom Lastimosa,ADU|J. Lastimosa,Senior (5th year),5,counted from: listed 3rd year in Season 84
+86,ADU,Jed Cedrick Colonia,ADU|J. Colonia,Senior (5th year),5,counted from: listed 1st year in Season 81
+86,ADU,Jerom Lastimosa,ADU|J. Lastimosa,Senior (5th year),5,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
 86,ADU,"John Arthur ""Jhon"" Calisay",ADU|J. Calisay,Junior,3,counted from: listed 1st year in Season 84
 86,ADU,John Mattroven N. Erolon,ADU|M. Erolon,Junior,3,listed
 86,ADU,Jose Manuel Sabandal,ADU|J. Sabandal,Senior,4,counted from: confirmed Season 82 rookie (high_school); listed 2nd year in Season 84
@@ -632,16 +664,16 @@ season,team,name,id,status,year,basis
 86,ADU,Mario Barasi Jr.,ADU|M. Barasi,Junior,3,counted from: listed 1st year in Season 84
 86,ADU,Mathew Montebon,ADU|M. Montebon,Freshman,1,listed
 86,ADU,Mudiaga Ojarikre,ADU|O. Ojarikre,Freshman,1,listed
-86,ADU,Vince Magbuhos,ADU|V. Magbuhos,Senior (5th year),5,counted from: listed 3rd year in Season 84
+86,ADU,Vince Magbuhos,ADU|V. Magbuhos,Senior (5th year),5,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
 86,DLSU,Benjamin Phillips III,DLSU|B. Phillips III,Junior,3,counted from: listed 1st year in Season 84
 86,DLSU,Bright Chinedum Nwankwo,DLSU|B. Nwankwo,Junior,3,counted from: listed 1st year in Season 84
 86,DLSU,Cyrus John Austria,DLSU|C. Austria,Junior,3,counted from: listed 1st year in Season 84
 86,DLSU,EJ Gollena,DLSU|E. Gollena,Unknown,1+,first recorded Season 86
 86,DLSU,Earl Jared Abadam,DLSU|E. Abadam,Sophomore,2,listed
 86,DLSU,Evan Nelle,DLSU|E. Nelle,Junior,3,listed
-86,DLSU,Francis Gabriel Escandor,DLSU|F. Escandor,Senior (sources disagree),4,counted from: confirmed Season 82 rookie (high_school)
+86,DLSU,Francis Gabriel Escandor,DLSU|F. Escandor,Senior,4,counted from: confirmed Season 82 rookie (high_school)
 86,DLSU,Isaiah Phillips,DLSU|I. Phillips,Unknown,1+,first recorded Season 86
-86,DLSU,"Joaquin Enrico ""Joaqui"" Manuel",DLSU|J. Manuel,Senior (5th year),5,counted from: listed 3rd year in Season 84
+86,DLSU,"Joaquin Enrico ""Joaqui"" Manuel",DLSU|J. Manuel,Senior (5th year),5,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
 86,DLSU,"John Clement ""JCee"" Macalalag",DLSU|J. Macalalag,Sophomore,2,listed
 86,DLSU,Jonnel Policarpio,DLSU|J. Policarpio,Unknown,1+,first recorded Season 86
 86,DLSU,Kevin Quiambao,DLSU|K. Quiambao,Sophomore,2,listed
@@ -654,7 +686,7 @@ season,team,name,id,status,year,basis
 86,FEU,James Daniel Tempra,FEU|J. Tempra,Senior,4,counted from: confirmed Season 82 rookie (high_school); listed 2nd year in Season 84
 86,FEU,Jorick Kyle A. Bautista,FEU|J. Bautista,Sophomore,2,listed
 86,FEU,Leyton Buenaventura,FEU|L. Buenaventura,Unknown,1+,first recorded Season 86
-86,FEU,Louell Jay Gonzales,FEU|L. Gonzales,Senior (5th year),5,counted from: listed 3rd year in Season 84
+86,FEU,Louell Jay Gonzales,FEU|L. Gonzales,Senior (5th year),5,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
 86,FEU,Luke Felipe,FEU|L. Felipe,Freshman,1,listed
 86,FEU,Miguel Cedrickh Ona,FEU|M. Ona,Unknown,2+,first recorded Season 85
 86,FEU,Mouhamed Faty,FEU|M. Faty,Unknown,1+,first recorded Season 86
@@ -670,12 +702,12 @@ season,team,name,id,status,year,basis
 86,NU,Ian Jolo Manansala,NU|J. Manansala,Junior,3,listed
 86,NU,Joemakio Gulapa,NU|J. Gulapa,Unknown,1+,first recorded Season 86
 86,NU,"John Kimwell ""Jake"" Figueroa",NU|J. Figueroa,Junior,3,listed
-86,NU,John Martin Galinato,NU|J. Galinato,Senior (5th year),5,counted from: listed 3rd year in Season 84
+86,NU,John Martin Galinato,NU|J. Galinato,Senior (5th year),5,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
 86,NU,Kean Baclaan,NU|K. Baclaan,Sophomore,2,listed
 86,NU,Kurt Edward Perciano,NU|K. Perciano,Freshman,1,listed
 86,NU,"Leobert Andrew ""LA"" Casinillo",NU|L. Casinillo,Unknown,1+,first recorded Season 86
 86,NU,Mark Kenshin Padrones,NU|M. Padrones,Sophomore,2,counted from: listed 3rd year in Season 87; listed 4th year in Season 88; listed 5th year in Season 89
-86,NU,Michael John Malonzo,NU|M. Malonzo,Senior (5th year),5,counted from: listed 3rd year in Season 84
+86,NU,Michael John Malonzo,NU|M. Malonzo,Senior (5th year),5,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
 86,NU,Omar John,NU|O. John,Unknown,2+,first recorded Season 85
 86,NU,Patrick Wilson Yu,NU|P. Yu,Senior,4,counted from: confirmed Season 82 rookie (high_school); listed 2nd year in Season 84
 86,NU,Poul Justine Palacielo,NU|P. Palacielo,Sophomore,2,listed
@@ -697,7 +729,7 @@ season,team,name,id,status,year,basis
 86,UE,Rey-Adrian Remogat,UE|R. Remogat,Sophomore,2,listed
 86,UE,Ryzel Guillan Abatayo,UE|R. Gilbuena,Unknown,3+,first recorded Season 84
 86,UE,Vlair Christopher Wello Lingolingo,UE|W. Lingolingo,Sophomore,2,listed
-86,UP,CJ Cansino,UP|C. Cansino,Senior (5th year),5,counted from: listed 3rd year in Season 84
+86,UP,CJ Cansino,UP|C. Cansino,Senior (5th year),5,counted from: listed 1st year in Season 81; listed 3rd year in Season 84
 86,UP,Cyril Rey Gonzales,UP|C. Gonzales,Unknown,2+,first recorded Season 85
 86,UP,"Ernest John ""Janjan"" Felicida",UP|J. Felicilda,Junior,3,listed
 86,UP,Francis Lopez,UP|F. Lopez,Freshman,1,listed
@@ -743,8 +775,8 @@ season,team,name,id,status,year,basis
 87,ADMU,Kristian Michael Porter,ADMU|K. Porter,Freshman,1,listed
 87,ADMU,Kyle Bradley Ong,ADMU|K. Ong,Unknown,3+,first recorded Season 85
 87,ADMU,Kyle Daven Gamber,ADMU|K. Gamber,Sophomore,2,listed
-87,ADMU,Mark Samuel Reyes,ADMU|M. Reyes,Unknown (sources disagree),1+,first recorded Season 87
-87,ADMU,Michael Asoro,ADMU|M. Asoro,Unknown (sources disagree),1+,first recorded Season 87
+87,ADMU,Mark Samuel Reyes,ADMU|M. Reyes,Unknown,1+,first recorded Season 87
+87,ADMU,Michael Asoro,ADMU|M. Asoro,Unknown,1+,first recorded Season 87
 87,ADMU,Shawn Tuano,ADMU|S. Tuano,Sophomore,2,listed
 87,ADU,AJ Fransman,ADU|A. Fransman,Freshman,1,listed
 87,ADU,Austin Ronzone,ADU|A. Ronzone,Unknown,1+,first recorded Season 87
@@ -800,7 +832,7 @@ season,team,name,id,status,year,basis
 87,NU,Justine Kyle Garcia,NU|T. Garcia,Freshman,1,listed
 87,NU,Kurt Edward Perciano,NU|K. Perciano,Sophomore,2,listed
 87,NU,Mark Kenshin Padrones,NU|K. Padrones,Junior,3,listed
-87,NU,Mo Diassana,NU|M. Diassana,Unknown (sources disagree),1+,first recorded Season 87
+87,NU,Mo Diassana,NU|M. Diassana,Unknown,1+,first recorded Season 87
 87,NU,Nathaniel Tulabut,NU|N. Tulabut,Junior,3,listed
 87,NU,Patrick Wilson Yu,NU|P. Yu,Senior (5th year),5,counted from: confirmed Season 82 rookie (high_school); listed 2nd year in Season 84
 87,NU,Paul John Francisco,NU|P. Francisco,Freshman,1,listed
@@ -831,7 +863,7 @@ season,team,name,id,status,year,basis
 87,UP,Jacob Bayla,UP|J. Bayla,Freshman,1,listed
 87,UP,"Jalen Isagani ""Gani"" Stevens",UP|G. Stevens,Junior,3,listed
 87,UP,"Joel Diomar ""JD"" Cagulangan",UP|J. Cagulangan,Senior (5th year),5,counted from: confirmed Season 82 rookie (high_school); listed 2nd year in Season 84
-87,UP,Kingsley Onyedikachi Ududo,UP|D. Ududo,Freshman (sources disagree),1,listed
+87,UP,Kingsley Onyedikachi Ududo,UP|D. Ududo,Freshman,1,listed
 87,UP,Lowell Francis Jr. Briones,UP|C. Briones,Sophomore,2,listed
 87,UP,Mark Gil Belmonte,UP|M. Belmonte,Unknown,2+,first recorded Season 86
 87,UP,Quentin Millora-Brown,UP|Q. Millora-Brown,One-and-done,,documented
@@ -957,7 +989,7 @@ season,team,name,id,status,year,basis
 88,UP,Jacob Bayla,UP|J. Bayla,Sophomore,2,listed
 88,UP,"Jalen Isagani ""Gani"" Stevens",UP|J. Stevens,Senior,4,listed
 88,UP,Joshua Coronel,UP|J. Coronel,Unknown,1+,first recorded Season 88
-88,UP,Juancho Miguel Palanca,UP|M. Palanca,Unknown (sources disagree),1+,first recorded Season 88
+88,UP,Juancho Miguel Palanca,UP|M. Palanca,Unknown,1+,first recorded Season 88
 88,UP,L.A. John Andres,UP|J. Andres,Senior,4,listed
 88,UP,Lowell Francis Jr. Briones,UP|C. Briones,Junior,3,listed
 88,UP,Mark Gil Belmonte,UP|M. Belmonte,Unknown,3+,first recorded Season 86
@@ -992,9 +1024,9 @@ season,team,name,id,status,year,basis
 89,ADMU,Jay-M Leal,ADMU|J. Leal,Freshman,1,listed
 89,ADMU,Joaquin “Waki” Espina,ADMU|W. Espina,Junior,3,listed
 89,ADMU,Kieffer Louie Alas,ADMU|K. Alas,Freshman,1,listed
-89,ADMU,Mark Samuel Reyes,ADMU|S. Reyes,Unknown (sources disagree),3+,first recorded Season 87
+89,ADMU,Mark Samuel Reyes,ADMU|S. Reyes,Unknown,3+,first recorded Season 87
 89,ADMU,Matthew De Luna,ADMU|M. De Luna,Junior,3,listed
-89,ADMU,Michael Asoro,ADMU|M. Asoro,Unknown (sources disagree),3+,first recorded Season 87
+89,ADMU,Michael Asoro,ADMU|M. Asoro,Unknown,3+,first recorded Season 87
 89,ADMU,Shawn Tuano,ADMU|S. Tuano,Senior,4,listed
 89,ADMU,Sultan Baruwa,ADMU|S. Baruwa,Freshman,1,listed
 89,ADMU,Travis Roberts,ADMU|T. Roberts,One-and-done,,documented
@@ -1056,7 +1088,7 @@ season,team,name,id,status,year,basis
 89,NU,Justine Kyle Garcia,NU|T. Garcia,Junior,3,listed
 89,NU,Kurt Edward Perciano,NU|K. Perciano,Senior,4,listed
 89,NU,Mark Kenshin Padrones,NU|K. Padrones,Senior (5th year),5,listed
-89,NU,Mo Diassana,NU|M. Diassana,Unknown (sources disagree),3+,first recorded Season 87
+89,NU,Mo Diassana,NU|M. Diassana,Unknown,3+,first recorded Season 87
 89,NU,Nathaniel Tulabut,NU|N. Tulabut,Senior (5th year),5,listed
 89,NU,Paul John Francisco,NU|P. Francisco,Junior,3,listed
 89,NU,Poul Justine Palacielo,NU|P. Palacielo,Senior (5th year),5,listed
@@ -1086,8 +1118,8 @@ season,team,name,id,status,year,basis
 89,UP,Jacob Bayla,UP|J. Bayla,Junior,3,listed
 89,UP,"Jalen Isagani ""Gani"" Stevens",UP|G. Stevens,Senior (5th year),5,listed
 89,UP,James Payosing,UP|J. Payosing,Two-and-through,4,documented
-89,UP,Juancho Miguel Palanca,UP|C. Palanca,Unknown (sources disagree),2+,first recorded Season 88
-89,UP,Kingsley Onyedikachi Ududo,UP|D. Ududo,Junior (sources disagree),3,listed
+89,UP,Juancho Miguel Palanca,UP|C. Palanca,Unknown,2+,first recorded Season 88
+89,UP,Kingsley Onyedikachi Ududo,UP|D. Ududo,Junior,3,listed
 89,UP,L.A. John Andres,UP|L. Andres,Senior (5th year),5,listed
 89,UP,Lowell Francis Jr. Briones,UP|C. Briones,Senior,4,listed
 89,UP,Miguel Alfredo Yniguez,UP|M. Yniguez,Sophomore,2,listed

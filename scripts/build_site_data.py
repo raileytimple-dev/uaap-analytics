@@ -1925,9 +1925,17 @@ def main():
     with open(os.path.join(SITE_DATA, "source-sheets.json"), "w", encoding="utf-8") as f:
         json.dump(source_sheets(), f, ensure_ascii=False, separators=(",", ":"))
 
+    # every Final Four-era UAAP season in one file, for the Team history page
+    import build_team_history
+    build_team_history.main()
+
     # the cross-season index behind the site's search box
     import build_search_index
     build_search_index.main()
+
+    # the GOAT ladder (Seasons 80-89); it links careers through the search index, so it runs last
+    import build_goat
+    build_goat.main()
 
 
 if __name__ == "__main__":

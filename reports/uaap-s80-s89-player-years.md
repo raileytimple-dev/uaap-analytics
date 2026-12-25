@@ -1,6 +1,6 @@
 # UAAP Seasons 80–89: every player's year (no Season 83)
 
-Generated December 24, 2026. The full list, one row per player-season, is
+Generated December 24, 2026; updated December 26, 2026 (Season 81 rookies). The full list, one row per player-season, is
 [`uaap-s80-s89-player-years.csv`](uaap-s80-s89-player-years.csv) (season, team, name, id, status, year, basis).
 
 ## How the year is worked out
@@ -16,22 +16,45 @@ Generated December 24, 2026. The full list, one row per player-season, is
 - **One-and-done** and **Two-and-through** cannot be worked out from appearances; only documented cases are
   shown (graduate transfers and players with a set eligibility limit).
 - **Unknown**: no listed year and no rookie evidence anywhere in the player's career. The CSV gives his
-  minimum year ("2+" = at least 2nd year), counted from his first recorded season. Seasons 80 and 81 have
-  partial box scores and nothing before Season 80 is on file, so a first recorded season is not a debut.
+  minimum year ("2+" = at least 2nd year), counted from his first recorded season. Nothing before Season 80
+  is on file, so a first recorded season is not a debut.
 
 ## Counts
 
 | Season | Freshman | Sophomore | Junior | Senior | One-and-done | Two-and-through | Unknown | Total |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| 80 | 5 | 1 | 0 | 0 | 0 | 0 | 89 | 95 |
-| 81 | 16 | 9 | 2 | 0 | 0 | 0 | 95 | 122 |
-| 82 | 29 | 17 | 9 | 2 | 2 | 0 | 69 | 128 |
+| 80 | 9 | 3 | 0 | 0 | 0 | 0 | 113 | 125 |
+| 81 | 32 | 9 | 2 | 0 | 0 | 0 | 81 | 124 |
+| 82 | 29 | 20 | 9 | 2 | 2 | 0 | 66 | 128 |
 | 84 | 55 | 24 | 18 | 15 | 0 | 2 | 16 | 130 |
-| 85 | 14 | 39 | 19 | 15 | 1 | 2 | 37 | 127 |
-| 86 | 19 | 15 | 28 | 20 | 0 | 0 | 47 | 129 |
+| 85 | 14 | 39 | 19 | 17 | 1 | 2 | 35 | 127 |
+| 86 | 19 | 15 | 28 | 21 | 0 | 0 | 46 | 129 |
 | 87 | 19 | 14 | 16 | 28 | 2 | 1 | 45 | 125 |
 | 88 | 21 | 14 | 17 | 36 | 4 | 2 | 33 | 127 |
 | 89 | 38 | 22 | 21 | 37 | 5 | 4 | 4 | 131 |
+
+## Season 81 rookies (December 26, 2026)
+
+Season 81 has every box score, so its newcomers were checked one by one: a Season 81 player who did not play in
+Season 80 is only a rookie if a source calls him one (straight from high school, no college or senior-league games
+before). 32 are documented in `data/uaap_documented_years.json` with the source for each; the Rookie of the Year race
+and the R badge use them.
+
+- **Rookies (32):** ADMU Kouame (official ROY), Belangel, Daves; ADU Lastimosa, Vince and Wilfrey Magbuhos, Colonia,
+  Mojica, Catapusan, Macion; DLSU Bates, Joaqui Manuel, Miggy Corteza, Encho Serrano; FEU L-Jay Gonzales, Jopia; NU
+  Clemente (redshirted Season 80), Dave Ildefonso, Galinato, Malonzo; UE Sobrevega, Antiporda; UP Gozum, Spencer; UST
+  Cansino, Ando, Bataller, Marcos, Lagumen, Agustin, Consejo, Mahinay.
+- **Not rookies:** Akhuetie (from Perpetual, NCAA), JD Tungcab (Adamson), Will Navarro (San Beda, rookie year in NCAA
+  Season 91), Troy Rike (Wake Forest), Ken Zamora (Arellano), Shaun Ildefonso (Ateneo, residency), Renzo Subido and
+  Embons Bonleon (back from Season 79), Adrian Wong (3rd year), JV Gallego, Meds Salim and Joshua Sinclair
+  (returnees), Mark Dyke (returning).
+- **Still to research:** Ivan Maata (ADU), Taane Samuel (DLSU), Carl Brian Lacap, Allan Beltran, Ric Gallardo, Jason
+  Strait, Leo Guion (UE), David Murrell, Dominic Longa, John Espanola (UP). Maata, Samuel, Lacap, Beltran and Murrell
+  are on Dugout's Season 81 "rookies to watch" lists, and Gallardo is a SPIN "newcomer", but that list also names the
+  transferee Zamora, so it is not enough on its own. Colonia, Maata and Beltran are listed 2nd year in Season 84
+  although they played in Season 81.
+- **Possible same players (not linked):** DLSU "Florencio Serrano" (Season 81, #18) and "Enco Serrano" (Season 82, #2);
+  UST "Garmy Mahinay" (Season 81, #26) and NU "Germy Mahinay" (Seasons 84-85, #26).
 
 ## Documented One-and-done and Two-and-through
 

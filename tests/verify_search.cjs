@@ -119,6 +119,66 @@ assert.ok(!parse('Season 79 20-20').split, 'Season 79 20-20 is not a 79/20/20 sp
 assert.match(text(answer('Season 79 20-20')), /has no box scores on file/);
 assert.deepEqual(parse('20-20 games this season').seasons, [parse('who led in scoring').seasons[0]]);
 for (const question of ['3 point percentage season 89', 'top 10 scorers', 'most points in a game']) assert.notEqual(parse(question).intent, 'statLine', question);
+// "NxK": N+ in at least K of points, rebounds, assists, steals and blocks ("4x4", "5x5"; a 10x3 is a triple-double).
+const atLeast = (v, n) => ['pts', 'reb', 'ast', 'stl', 'blk'].filter((k) => v(k) >= n).length;
+for (const [n, k] of [[4, 4], [3, 4], [3, 5], [5, 4], [2, 5]]) {
+  const games = lineGames((v) => atLeast(v, n) >= k).length;
+  assert.ok(games > 0, `${n}x${k} games exist`);
+  assert.match(text(answer(`players who recorded a ${n}x${k}`)), new RegExp(`a ${n}x${k} \\(${n}\\+ in ${k === 5 ? 'all five of' : `${k} of`} points.* in ${games} games?`));
+}
+assert.equal(text(answer('10x3')), text(answer('triple double')), 'a 10x3 is a triple-double');
+for (const question of ['4x5', '5x5']) {
+  const [n, k] = question.split('x').map(Number);
+  assert.equal(lineGames((v) => atLeast(v, n) >= k).length, 0, `nobody has a ${question}`);
+  assert.match(text(answer(question)), new RegExp(`No player has had a ${question} .* Closest: .*${n}\\+ in ${k - 1}.*Closest games`));
+}
+assert.match(text(answer('4 x 4 games')), /a 4x4 \(4\+ in 4 of/);
+assert.equal(parse('most consecutive 3x4').intent, 'streak');
+
+// Season averages: every qualified regular-season row meeting the line ("15 5 5", "20 and 10", "4 stocks"), counted
+// from the raw index; UAAP men's seasons with complete box scores by default, one season when named.
+{
+  const PF = (name) => context.raw.players.fields.indexOf(name);
+  const uaapMen = new Set(context.raw.seasons.filter((s) => s.league === 'UAAP' && s.division === "Men's").map((s) => s.key));
+  const seasonsRows = context.raw.players.rows.filter((r) => uaapMen.has(r[PF('season')]) && r[PF('qualified')] && r[PF('stage')] !== 'playoffs');
+  const count = (line, season = null) => seasonsRows.filter((r) => (!season || r[PF('season')] === season)
+    && Object.entries(line).every(([k, n]) => (k === 'stocks' ? r[PF('stl')] + r[PF('blk')] : r[PF(k)]) >= n)).length;
+  const lines = (question) => { context.question = question; return JSON.parse(run('JSON.stringify(parseQuestion(question).avgLines)')); };
+  const cases = [
+    ['players who average 15 ppg + 5 rpg + 5 apg in a season', [{ pts: 15, reb: 5, ast: 5 }]],
+    ['players who average 20 and 10', [{ pts: 20, reb: 10 }]],
+    ['players who average 20 5 and 5', [{ pts: 20, reb: 5, ast: 5 }]],
+    ['players who average atleast 4 stocks (steals + blocks)', [{ stocks: 4 }]],
+    ['players who average 15 + 5 + 5 + 2 + 2', [{ pts: 15, reb: 5, ast: 5, stl: 2, blk: 2 }]],
+    ['plyaer who averages 2 blocks and 2 steals', [{ blk: 2, stl: 2 }]],
+    ['players who average 10 + 3 + 3, 15 + 5 + 5', [{ pts: 10, reb: 3, ast: 3 }, { pts: 15, reb: 5, ast: 5 }]],
+    ['players who average 15 ppg, 5 rpg, 5 apg', [{ pts: 15, reb: 5, ast: 5 }]],
+    ['players who averaged 20/10/10', [{ pts: 20, reb: 10, ast: 10 }]],
+  ];
+  for (const [question, expected] of cases) {
+    assert.equal(parse(question).intent, 'seasonLine', question);
+    assert.deepEqual(lines(question), expected, question);
+  }
+  for (const question of ['20-20', '20 points 20 rebounds in a game', '50 40 90', 'most points per game season 89', 'ppg leaders']) {
+    assert.notEqual(parse(question).intent, 'seasonLine', question);
+  }
+  const n = count({ pts: 15, reb: 5, ast: 5 });
+  assert.match(text(answer('players who average 15 5 5')), new RegExp(`^\\s*${n} player-seasons averaged 15\\+ points, 5\\+ rebounds and 5\\+ assists in UAAP Seasons`));
+  assert.match(text(answer('players who average 2 steals')), new RegExp(`^\\s*${count({ stl: 2 })} player-seasons averaged 2\\+ steals`));
+  const s86 = count({ pts: 15, reb: 5, ast: 5 }, '86');
+  assert.match(text(answer('players who average 15 5 5 s86')), new RegExp(`${s86} player-seasons? averaged .* in UAAP Season 86`));
+  const multi = text(answer('players who average 10 + 3 + 3, 15 + 5 + 5'));
+  assert.ok(multi.includes(`${count({ pts: 10, reb: 3, ast: 3 })} player-seasons averaged 10+ points`) && multi.includes(`${n} player-seasons averaged 15+`), multi.slice(0, 200));
+  assert.match(text(answer('players who average 15 + 5 + 5 + 2 + 2')), count({ pts: 15, reb: 5, ast: 5, stl: 2, blk: 2 }) ? /player-season/ : /No qualified player has averaged .* Closest/);
+  // Season 81 is complete, so it is counted (Gomez de Liano, S81) and nothing is left out.
+  assert.match(text(answer('players who average 15 5 5')), /Seasons 80–82 and 84–89.*Gomez de Liano UP S81/s);
+  assert.doesNotMatch(text(answer('players who average 15 5 5')), /left out/);
+}
+
+// A shared surname follows the season named: Alvin Pasaol (UE, Seasons 80-81), Janrey Pasaol (FEU, Season 89).
+assert.match(text(answer('pasaol season 81')), /^\s*Alvin Pasaol averaged .* in UAAP Season 81/);
+assert.match(text(answer('pasaol 2018')), /^\s*Alvin Pasaol/);
+assert.match(text(answer('pasaol season 89')), /^\s*Janrey Pasaol/);
 
 // Games played: box-score appearances per linked player, regular season and playoffs, no DNPs.
 for (const question of ['most games played', 'most games played in history by a player', 'most career games', 'who has the most appearances',
@@ -253,4 +313,4 @@ for (const season of context.raw.seasons.filter((s) => s.has_players && s.stats_
   }
 }
 
-console.log('Verified search: leaders, stat synonyms, seasons and years, juniors and NCAA scope, fuzzy names, linked careers, comparisons, head-to-head, standings, champions, misses and typeahead, game highs, Finals, career totals, team records, shooting splits, stat lines, games played, career minutes, fouls, assist-to-turnover ratio, stage-stacked bars, made shots and streaks; ' + compared + ' season leader boards match the site.');
+console.log('Verified search: leaders, stat synonyms, seasons and years, juniors and NCAA scope, fuzzy names, linked careers, comparisons, head-to-head, standings, champions, misses and typeahead, game highs, Finals, career totals, team records, shooting splits, stat lines, games played, career minutes, fouls, assist-to-turnover ratio, stage-stacked bars, made shots, streaks and season-average lines; ' + compared + ' season leader boards match the site.');

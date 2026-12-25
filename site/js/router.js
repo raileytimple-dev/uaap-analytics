@@ -33,6 +33,8 @@ function routeLabel(parts) {
     case "players": return "Players";
     case "career-coverage": return "Career Stats Coverage";
     case "records": return "Records";
+    case "history": return "Team history";
+    case "goat": return "GOAT ladder";
     case "sources": case "archive": return "Sources";
     case "awards": return arg ? AWARD_HISTORY[awardHistoryKey(arg)] || "Award history" : "Awards";
     case "mvp": return "Awards";
@@ -205,6 +207,8 @@ async function route() {
       switchData ? loadSeason(season) : DATA, coachData,
     ]);
     if (page === "sources" || page === "archive") await loadSourceSheets();
+    if (page === "history") await loadTeamHistory();
+    if (page === "goat") await loadGoat();
     if (!page) await loadSearchIndex().catch(() => null);
     if (page === "ask") await prepareAnswer(current.params.get("q")).catch(() => null);
     if (page === "players" && !arg && requestedHash === location.hash) {
@@ -253,7 +257,7 @@ function render() {
   current = parseHash();
   trackTrail();
   const [page, arg, secondArg] = current.parts;
-  const showStages = Boolean(page) && !["ask", "predictor", "game", "coach", "career-coverage", "extra-games", "sources", "archive", "awards", "mvp"].includes(page) &&
+  const showStages = Boolean(page) && !["ask", "predictor", "game", "coach", "career-coverage", "extra-games", "sources", "archive", "awards", "mvp", "history", "goat"].includes(page) &&
     !(page === "player" && isLimited() && !DATA.meta.box_score_archive && DATA.published_roster) &&
     !(page === "players" && (arg === "roster" || arg === "birthdays"));
   document.getElementById("stage-bar").hidden = !showStages;
@@ -263,7 +267,7 @@ function render() {
   document.getElementById("toolbar").classList.toggle("toolbar-empty", !showStages && !back);
 
   const navKey = { leaders: "leaders", rankings: "leaders", players: "players", player: "players", "career-coverage": "players",
-    "extra-games": "extra-games", records: "records", sources: "sources", archive: "sources", awards: "awards", mvp: "awards", teams: "teams", team: "teams", coach: "teams", predictor: "predictor", "head-to-head": "head-to-head", standings: "standings", game: "standings" }[page] || (page ? "" : "home");
+    "extra-games": "extra-games", records: "records", history: "history", goat: "goat", sources: "sources", archive: "sources", awards: "awards", mvp: "awards", teams: "teams", team: "teams", coach: "teams", predictor: "predictor", "head-to-head": "head-to-head", standings: "standings", game: "standings" }[page] || (page ? "" : "home");
   document.querySelectorAll("[data-nav]").forEach((a) => {
     const active = a.dataset.nav === navKey;
     a.classList.toggle("active", active);
@@ -281,6 +285,8 @@ function render() {
     case "leaders": html = pageLeaders(); break;
     case "rankings": html = pageRanking(arg); break;
     case "records": html = pageRecords(); break;
+    case "history": html = pageHistory(); break;
+    case "goat": html = pageGoat(); break;
     case "sources": case "archive": html = pageSources(); break;  // "archive" was the old name
     case "awards": html = arg ? pageAwardHistory(arg) : pageAwards(); break;
     case "mvp": html = pageAwards(); break;

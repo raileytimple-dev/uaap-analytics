@@ -90,7 +90,8 @@ function boxScoreSeasonNotice() {
   return `<div class="card limited-note" role="note">${icon("info")}
     <div><strong>Box scores are available for ${all(available) ? `all ${available}` : `${available} of ${DATA.games.length}`} ${seasonName()} games${DATA.meta.complete ? "" : " played so far"}.</strong>
       <span class="muted">${appearances.toLocaleString("en-US")} player appearances.
-        Game pages include team totals and game analysis${all(quarters) ? ", plus quarter scores" : `; quarter scores are published for ${quarters} of ${DATA.games.length} games`}.
+        Game pages include team totals${details.some((sheet) => sheet.analysis) ? " and game analysis" : ""}${all(quarters) ? ", plus quarter scores"
+          : quarters ? `; quarter scores are published for ${quarters} of ${DATA.games.length} games` : ""}.
         ${esc(DATA.meta.note || "")}</span>
       <span class="limited-sources small">Sources: ${[esc(DATA.meta.source), ...sources].join(" · ")}</span></div>
   </div>`;

@@ -20,7 +20,8 @@
   dates: games 7–10, scheduled for Sep 15–16, were played on Oct 10 and 13 and kept low numbers (the sheets
   number them in the order they were finally played: 7 UST–UP and 8 ADMU–FEU on Oct 10, 9 NU–UE and 10 ADU–DLSU
   on Oct 13, while the preseason schedule had 7 ADMU–FEU, 8 ADU–DLSU, 9 UE–NU, 10 UST–UP). Numbers come from:
-  - the official sheets (45 elimination games, plus 57, 61 and 62);
+  - the official sheets (50 elimination games, plus 57, 61 and 62) and the LiveStats feeds (6 games, numbered by
+    the 2nd-round schedule);
   - the UAAP's 1st-round schedule (`source/images/uaap_schedule_1st_round.jpg`, published by GMA News on
     Sep 4, 2018: <https://www.gmanetwork.com/news/sports/basketball/666607/official-schedule-and-team-lineups-for-uaap-season-81-men-rsquo-s-basketball/story/>),
     which numbers every 1st-round game with its tip-off time ("revised as of August 24, 2018"). The earlier
@@ -50,6 +51,7 @@
   | 6 | Sep 12, 2018 | 1st round | ADMU 87, UP 79 | official sheet (user) |
   | 7 | Oct 10, 2018 | 1st round | UST 86, UP 72 | official sheet (user) |
   | 8 | Oct 10, 2018 | 1st round | FEU 63, ADMU 60 | official sheet (user) |
+  | 9 | Oct 13, 2018 | 1st round | NU 88, UE 61 | official sheet (user; the sheet header says "2nd Round", but game 9 is a 1st-round game) |
   | 10 | Oct 13, 2018 | 1st round (OT) | DLSU 79, ADU 78 | official sheet (user) |
   | 12 | Sep 19, 2018 | 1st round | DLSU 80, NU 76 | official sheet (@ompongski; also sent by the user) |
   | 13 | Sep 22, 2018 | 1st round | ADU 79, UST 71 | official sheet (user) |
@@ -78,6 +80,7 @@
   | 38 | Oct 24, 2018 | 2nd round | UP 95, FEU 82 | official sheet (user) |
   | 39 | Oct 27, 2018 | 2nd round | ADMU 79, NU 64 | official sheet (user) |
   | 40 | Oct 27, 2018 | 2nd round | DLSU 65, FEU 57 | official sheet (@ompongski) |
+  | 41 | Oct 28, 2018 | 2nd round | UST 79, UE 68 | official sheet (user) |
   | 42 | Oct 28, 2018 | 2nd round | ADU 80, UP 72 | official sheet (user) |
   | 43 | Nov 3, 2018 | 2nd round | DLSU 110, UST 69 | official sheet (user) |
   | 44 | Nov 3, 2018 | 2nd round | UP 82, NU 71 | official sheet (user) |
@@ -127,11 +130,24 @@
 
 - **Final Four: complete** (5 of 5 games), so Final Four player statistics, leaders, game logs, career highs and
   search answers include Season 81.
-- **Elimination round: 45 of 56 games** (1st round 24 of 28, 2nd round 21 of 28). Player pages and game logs show
-  these games, and the Leaders page ranks the uploaded games with a note, but Season 81 has no statistical titles,
-  search leader answers or league ranks on player profiles until every elimination game is in.
-- **Still missing** (11 elimination games): 1st round 9, 11, 24, 25; 2nd round 41, 45, 47, 49, 50, 51, 55.
-  Game 2 (NU 75–UST 70) came from the owner's sheet image (`source/images/game02_official.jpg`).
+- **Elimination round: complete** (56 of 56 games). Season 81 is built like Seasons 84–89: statistical titles,
+  search leaders, league ranks on player profiles, computed award races (official winners marked) and full team stats.
+- Games 2 (NU 75–UST 70), 9 (NU 88–UE 61), 41 (UST 79–UE 68), 11 (ADU 90–UE 76), 24 (FEU 73–NU 68) and
+  25 (UST 80–UE 66) came from the owner's sheet images (`source/images/game<no>_official.jpg`, each official sheet
+  beside its quarter box score). The last three closed the season on Dec 26, 2026.
+- **FIBA LiveStats** (`source/livestats_box_scores.csv`): games 45, 47, 49, 50, 51 and 55 have no official sheet on
+  file and come from the LiveStats game feeds (`https://fibalivestats.dcd.shared.geniussports.com/u/UAAP/<id>/`;
+  the data is at `/data/<id>/data.json`). Ids 1003641–1003664 are the 2nd round, games 33–56 in order: 45 = 1003653,
+  47 = 1003655, 49 = 1003657, 50 = 1003658, 51 = 1003659, 55 = 1003663 (`LIVESTATS_GAMES` in the import). Every
+  team box adds up to the final score. Ira Bataller is "Batalier" in the feed (UST #2, matched by jersey); players
+  with 0:00 and no stats are left out, as on the sheets. The 1st round was not found on LiveStats: ids
+  1002800–1003900 hold only these 24 men's games, 16 UAAP women's games (1003417–1003424, 1003564–1003571) and
+  other leagues.
+- The feed is the live entry, not the checked sheet. For game 41, which has both, points, made shots, free throws,
+  assists, blocks and fouls agree for every player, but the feed has 7 different attempt counts, 3 rebounds,
+  2 steals, 2 turnovers and most minutes and plus-minus values off by a little, and it lists UST's Consejo (0:35,
+  no stats) whom the sheet leaves out. The sheet is used for game 41; a sheet for any of the six feed games
+  should replace the feed (the import refuses a game in both).
 
 ## Corrections made on import
 

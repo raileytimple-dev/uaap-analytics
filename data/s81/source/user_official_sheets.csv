@@ -1265,3 +1265,147 @@ site_game_id,sheet_game_no,date,venue,round,team,opponent,team_score,opp_score,p
 2,2,2018-09-08,Mall of Asia Arena,1st Round,UST,NU,70,75,UST|M. Bonleon,"Bonleon II, Mario",14,No,4.50,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,4
 2,2,2018-09-08,Mall of Asia Arena,1st Round,UST,NU,70,75,TEAM,Team,,,,0,0,0,0,0,0,0,4,4,0,0,0,0,0,0,
 2,2,2018-09-08,Mall of Asia Arena,1st Round,UST,NU,70,75,TOTALS,Totals,,,200.00,70,26,90,5,34,13,13,59,29,14,3,12,2,9,16,-35
+9,9,2018-10-13,Mall of Asia Arena,1st Round,UE,NU,61,88,UE|A. Pasaol,"Pasaol, Alvin",23,Yes,35.83,20,7,18,2,8,4,9,9,4,0,2,2,0,0,2,-23
+9,9,2018-10-13,Mall of Asia Arena,1st Round,UE,NU,61,88,UE|C. Conner,"Conner, Christopher",1,Yes,23.33,15,6,10,2,3,1,2,3,1,1,1,2,0,0,3,-6
+9,9,2018-10-13,Mall of Asia Arena,1st Round,UE,NU,61,88,UE|P. Manalang,"Manalang, Philip",18,No,24.67,10,3,11,2,8,2,4,3,1,1,1,2,0,0,0,-28
+9,9,2018-10-13,Mall of Asia Arena,1st Round,UE,NU,61,88,UE|M. Maloles,"Maloles, Mark",2,Yes,10.17,5,2,7,1,4,0,0,2,0,5,0,0,0,0,0,-7
+9,9,2018-10-13,Mall of Asia Arena,1st Round,UE,NU,61,88,UE|R. Acuno,"Acuno, Rey Mark",17,Yes,13.00,4,2,4,0,0,0,0,1,0,0,0,0,0,0,2,-10
+9,9,2018-10-13,Mall of Asia Arena,1st Round,UE,NU,61,88,UE|J. Varilla,"Varilla, Jason",9,No,12.33,3,1,5,1,3,0,0,0,0,1,0,0,0,0,1,-23
+9,9,2018-10-13,Mall of Asia Arena,1st Round,UE,NU,61,88,UE|W. Bartolome,"Bartolome, Wilson",21,No,18.83,2,1,1,0,0,0,0,3,1,0,0,3,0,0,2,-18
+9,9,2018-10-13,Mall of Asia Arena,1st Round,UE,NU,61,88,UE|A. Beltran,"Beltran, Allan",7,No,13.00,2,1,2,0,0,0,0,2,0,0,0,1,0,0,1,-9
+9,9,2018-10-13,Mall of Asia Arena,1st Round,UE,NU,61,88,UE|J. Cullar,"Cullar, Jose Carlos",26,Yes,17.00,0,0,3,0,2,0,0,3,0,4,1,4,0,0,3,-7
+9,9,2018-10-13,Mall of Asia Arena,1st Round,UE,NU,61,88,UE|J. Strait,"Strait, Jason",13,No,9.00,0,0,0,0,0,0,0,0,0,1,0,0,0,0,1,-3
+9,9,2018-10-13,Mall of Asia Arena,1st Round,UE,NU,61,88,UE|J. Sobrevega,"Sobrevega, Jan Gabriel",22,No,7.33,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,9
+9,9,2018-10-13,Mall of Asia Arena,1st Round,UE,NU,61,88,UE|C. Lacap,"Lacap, Carl Brian",8,No,6.83,0,0,3,0,2,0,0,1,0,1,0,1,0,0,2,-5
+9,9,2018-10-13,Mall of Asia Arena,1st Round,UE,NU,61,88,UE|R. Gallardo,"Gallardo, Ric",84,No,4.83,0,0,0,0,0,0,0,2,2,0,0,1,1,0,2,-9
+9,9,2018-10-13,Mall of Asia Arena,1st Round,UE,NU,61,88,UE|L. Guion,"Guion, Leo",5,No,3.83,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,4
+9,9,2018-10-13,Mall of Asia Arena,1st Round,UE,NU,61,88,TEAM,Team,,,,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,
+9,9,2018-10-13,Mall of Asia Arena,1st Round,UE,NU,61,88,TOTALS,Totals,,,200.00,61,23,65,8,31,7,15,31,9,14,5,16,1,0,20,-135
+9,9,2018-10-13,Mall of Asia Arena,1st Round,NU,UE,88,61,NU|J. Clemente,"Clemente, John Lloyd",9,No,16.50,21,7,11,4,7,3,5,4,0,1,0,0,0,1,0,17
+9,9,2018-10-13,Mall of Asia Arena,1st Round,NU,UE,88,61,NU|D. Ildefonso,"Ildefonso, Sean",1,Yes,26.83,14,6,15,2,10,0,0,7,1,6,0,3,0,0,0,20
+9,9,2018-10-13,Mall of Asia Arena,1st Round,NU,UE,88,61,NU|I. Gaye,"Gaye, Issa Seny",10,Yes,18.00,12,6,7,0,0,0,0,10,6,1,1,1,0,0,1,8
+9,9,2018-10-13,Mall of Asia Arena,1st Round,NU,UE,88,61,NU|S. Ildefonso,"Ildefonso, Shaun",0,No,17.00,12,4,7,0,1,4,4,4,1,2,0,2,0,0,0,19
+9,9,2018-10-13,Mall of Asia Arena,1st Round,NU,UE,88,61,NU|T. Rike,"Rike, Troy",21,No,18.83,6,3,5,0,0,0,1,3,1,2,2,3,0,0,1,16
+9,9,2018-10-13,Mall of Asia Arena,1st Round,NU,UE,88,61,NU|D. Yu,"Yu, Dave Wilson",15,No,13.17,4,2,2,0,0,0,0,1,0,1,0,1,0,0,0,8
+9,9,2018-10-13,Mall of Asia Arena,1st Round,NU,UE,88,61,NU|J. Galinato,"Galinato, John Martin",14,No,10.33,4,2,3,0,0,0,0,1,1,1,0,1,0,0,1,10
+9,9,2018-10-13,Mall of Asia Arena,1st Round,NU,UE,88,61,NU|J. Diputado,"Diputado, Jess",5,No,9.50,4,1,2,0,0,2,2,1,1,2,1,1,0,0,2,4
+9,9,2018-10-13,Mall of Asia Arena,1st Round,NU,UE,88,61,NU|E. Joson,"Joson, Antonio",8,Yes,15.33,2,0,1,0,1,2,2,2,0,3,0,1,0,0,2,8
+9,9,2018-10-13,Mall of Asia Arena,1st Round,NU,UE,88,61,NU|J. Sinclair,"Sinclair, Joshua",6,Yes,11.00,2,1,3,0,0,0,0,5,2,0,0,0,0,0,1,14
+9,9,2018-10-13,Mall of Asia Arena,1st Round,NU,UE,88,61,NU|R. Morido,"Morido, Reggie",23,Yes,8.17,2,1,3,0,1,0,0,2,2,0,0,0,0,0,3,-2
+9,9,2018-10-13,Mall of Asia Arena,1st Round,NU,UE,88,61,NU|M. Aquino,"Aquino, Matthew",13,No,7.00,2,1,4,0,1,0,0,4,1,0,0,0,0,0,3,6
+9,9,2018-10-13,Mall of Asia Arena,1st Round,NU,UE,88,61,NU|M. Salim,"Salim, Mohammad Al-Yusouf",7,No,6.17,2,0,3,0,0,2,4,3,0,0,0,0,0,0,0,5
+9,9,2018-10-13,Mall of Asia Arena,1st Round,NU,UE,88,61,NU|J. Tibayan,"Tibayan, Jonas",27,No,5.17,1,0,0,0,0,1,2,2,0,0,0,0,0,0,0,2
+9,9,2018-10-13,Mall of Asia Arena,1st Round,NU,UE,88,61,NU|M. Malonzo,"Malonzo, Michael",29,No,10.83,0,0,3,0,0,0,0,4,1,1,0,2,0,0,0,-1
+9,9,2018-10-13,Mall of Asia Arena,1st Round,NU,UE,88,61,NU|J. Gallego,"Gallego, John Vincent",19,No,6.17,0,0,1,0,0,0,0,2,0,0,0,1,0,0,0,1
+9,9,2018-10-13,Mall of Asia Arena,1st Round,NU,UE,88,61,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,
+9,9,2018-10-13,Mall of Asia Arena,1st Round,NU,UE,88,61,TOTALS,Totals,,,200.00,88,34,70,6,21,14,20,55,17,20,4,18,0,1,14,135
+41,41,2018-10-28,San Juan Arena,2nd Round,UE,UST,68,79,UE|A. Pasaol,"Pasaol, Alvin",23,Yes,31.33,26,11,24,2,9,2,4,7,5,0,3,3,3,1,4,-10
+41,41,2018-10-28,San Juan Arena,2nd Round,UE,UST,68,79,UE|P. Manalang,"Manalang, Philip",18,Yes,32.50,15,5,16,1,6,4,4,4,0,8,1,2,0,1,3,-6
+41,41,2018-10-28,San Juan Arena,2nd Round,UE,UST,68,79,UE|C. Conner,"Conner, Christopher",1,No,18.00,12,4,8,1,1,3,4,7,2,0,2,1,0,1,1,-5
+41,41,2018-10-28,San Juan Arena,2nd Round,UE,UST,68,79,UE|W. Bartolome,"Bartolome, Wilson",21,Yes,23.33,6,3,6,0,0,0,0,5,0,0,0,1,1,0,4,-11
+41,41,2018-10-28,San Juan Arena,2nd Round,UE,UST,68,79,UE|J. Varilla,"Varilla, Jason",9,No,22.00,4,2,8,0,4,0,0,1,0,0,0,0,0,0,2,-12
+41,41,2018-10-28,San Juan Arena,2nd Round,UE,UST,68,79,UE|J. Strait,"Strait, Jason",13,Yes,30.50,3,1,2,1,1,0,0,1,0,0,0,0,3,0,4,-10
+41,41,2018-10-28,San Juan Arena,2nd Round,UE,UST,68,79,UE|C. Lacap,"Lacap, Carl Brian",8,No,7.50,2,1,3,0,1,0,0,3,0,1,0,1,0,0,1,-2
+41,41,2018-10-28,San Juan Arena,2nd Round,UE,UST,68,79,UE|L. Guion,"Guion, Leo",5,Yes,16.83,0,0,0,0,0,0,0,3,2,2,3,0,0,0,4,0
+41,41,2018-10-28,San Juan Arena,2nd Round,UE,UST,68,79,UE|A. Beltran,"Beltran, Allan",7,No,8.00,0,0,1,0,0,0,0,4,2,0,0,0,0,0,0,-6
+41,41,2018-10-28,San Juan Arena,2nd Round,UE,UST,68,79,UE|J. Cullar,"Cullar, Jose Carlos",26,No,7.67,0,0,2,0,1,0,0,0,0,0,0,1,0,0,1,-5
+41,41,2018-10-28,San Juan Arena,2nd Round,UE,UST,68,79,UE|R. Gallardo,"Gallardo, Ric",84,No,2.33,0,0,2,0,1,0,0,0,0,0,0,0,0,0,0,2
+41,41,2018-10-28,San Juan Arena,2nd Round,UE,UST,68,79,TEAM,Team,,,,0,0,0,0,0,0,0,1,1,0,0,0,0,0,1,
+41,41,2018-10-28,San Juan Arena,2nd Round,UE,UST,68,79,TOTALS,Totals,,,200.00,68,27,72,5,24,9,12,36,12,11,9,9,7,3,25,-65
+41,41,2018-10-28,San Juan Arena,2nd Round,UST,UE,79,68,UST|D. Lee,"Lee, Dean Marvin",6,Yes,34.50,30,8,18,8,18,6,6,2,0,2,0,5,0,1,2,10
+41,41,2018-10-28,San Juan Arena,2nd Round,UST,UE,79,68,UST|C. Cansino,"Cansino, Crispin John",27,Yes,29.00,20,5,8,2,4,8,9,14,2,10,2,2,0,0,1,13
+41,41,2018-10-28,San Juan Arena,2nd Round,UST,UE,79,68,UST|Z. Huang,"Huang, Zachary Lance",13,Yes,30.17,14,6,16,0,1,2,4,7,5,2,0,0,0,4,2,12
+41,41,2018-10-28,San Juan Arena,2nd Round,UST,UE,79,68,UST|I. Bataller,"Bataller, Ira",2,No,21.17,4,0,2,0,2,4,4,6,2,0,0,2,0,0,2,11
+41,41,2018-10-28,San Juan Arena,2nd Round,UST,UE,79,68,UST|M. Bonleon,"Bonleon II, Mario",4,No,11.50,4,1,5,1,4,1,2,4,1,1,0,2,0,0,0,4
+41,41,2018-10-28,San Juan Arena,2nd Round,UST,UE,79,68,UST|G. Mahinay,"Mahinay, Garmy",26,No,17.83,2,1,5,0,0,0,0,8,3,0,0,2,3,1,4,14
+41,41,2018-10-28,San Juan Arena,2nd Round,UST,UE,79,68,UST|R. Caunan,"Enrique Jr., Caunan",11,Yes,10.67,2,1,1,0,0,0,0,3,1,0,0,1,0,0,1,-11
+41,41,2018-10-28,San Juan Arena,2nd Round,UST,UE,79,68,UST|T. Agustin,"Agustin, Tobi Bryan",15,No,10.17,2,1,1,0,0,0,0,3,1,0,0,3,0,0,1,2
+41,41,2018-10-28,San Juan Arena,2nd Round,UST,UE,79,68,UST|J. Zamora,"Zamora, John Kenneth",8,Yes,30.83,1,0,6,0,5,1,2,2,1,1,1,0,0,1,1,8
+41,41,2018-10-28,San Juan Arena,2nd Round,UST,UE,79,68,UST|J. Marcos,"Marcos, Joshua",7,No,4.17,0,0,1,0,1,0,0,1,1,0,0,1,0,0,1,2
+41,41,2018-10-28,San Juan Arena,2nd Round,UST,UE,79,68,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,
+41,41,2018-10-28,San Juan Arena,2nd Round,UST,UE,79,68,TOTALS,Totals,,,200.00,79,23,63,11,35,22,27,50,17,16,3,21,3,7,15,65
+11,11,2018-09-19,Mall of Asia Arena,1st Round,UE,ADU,76,90,UE|A. Pasaol,"Pasaol, Alvin",23,Yes,31.50,36,14,33,1,9,7,12,11,5,2,0,6,1,2,3,-3
+11,11,2018-09-19,Mall of Asia Arena,1st Round,UE,ADU,76,90,UE|J. Strait,"Strait, Jason",13,No,26.83,10,4,4,2,2,0,0,7,0,1,0,1,1,0,3,0
+11,11,2018-09-19,Mall of Asia Arena,1st Round,UE,ADU,76,90,UE|A. Beltran,"Beltran, Allan",7,No,21.33,7,3,4,0,1,1,2,7,2,1,0,1,0,0,1,-9
+11,11,2018-09-19,Mall of Asia Arena,1st Round,UE,ADU,76,90,UE|J. Varilla,"Varilla, Jason",9,Yes,21.17,7,3,3,1,1,0,0,2,1,2,0,3,0,0,1,-12
+11,11,2018-09-19,Mall of Asia Arena,1st Round,UE,ADU,76,90,UE|W. Bartolome,"Bartolome, Wilson",21,Yes,13.83,7,3,6,0,1,1,2,4,4,0,0,1,3,0,5,-9
+11,11,2018-09-19,Mall of Asia Arena,1st Round,UE,ADU,76,90,UE|J. Cullar,"Cullar, Jose Carlos",26,No,15.00,6,1,2,1,1,3,4,4,1,0,0,0,0,0,1,-2
+11,11,2018-09-19,Mall of Asia Arena,1st Round,UE,ADU,76,90,UE|P. Manalang,"Manalang, Philip",18,Yes,25.00,3,0,5,0,1,3,9,5,1,4,0,2,0,1,1,-11
+11,11,2018-09-19,Mall of Asia Arena,1st Round,UE,ADU,76,90,UE|S. Gagate,"Gagate, Shannon",12,Yes,15.33,0,0,2,0,0,0,0,3,3,0,0,2,2,0,0,-13
+11,11,2018-09-19,Mall of Asia Arena,1st Round,UE,ADU,76,90,UE|J. Antiporda,"Antiporda, Jose",81,No,13.50,0,0,4,0,1,0,0,0,0,1,0,2,0,0,0,-13
+11,11,2018-09-19,Mall of Asia Arena,1st Round,UE,ADU,76,90,UE|J. Sobrevega,"Sobrevega, Jan Gabriel",22,No,7.00,0,0,2,0,1,0,0,0,0,1,0,0,0,0,0,4
+11,11,2018-09-19,Mall of Asia Arena,1st Round,UE,ADU,76,90,UE|C. Conner,"Conner, Christopher",1,No,5.00,0,0,1,0,0,0,0,1,0,0,1,0,0,0,5,-6
+11,11,2018-09-19,Mall of Asia Arena,1st Round,UE,ADU,76,90,UE|R. Acuno,"Acuno, Rey Mark",17,No,4.50,0,0,0,0,0,0,0,1,0,1,0,0,0,0,1,4
+11,11,2018-09-19,Mall of Asia Arena,1st Round,UE,ADU,76,90,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+11,11,2018-09-19,Mall of Asia Arena,1st Round,UE,ADU,76,90,TOTALS,Totals,,,200.00,76,28,66,5,18,15,29,45,17,13,1,19,7,3,21,-70
+11,11,2018-09-19,Mall of Asia Arena,1st Round,ADU,UE,90,76,ADU|S. Manganti,"Manganti, Sean",1,Yes,18.67,27,10,16,3,8,4,6,1,0,1,1,1,0,0,3,13
+11,11,2018-09-19,Mall of Asia Arena,1st Round,ADU,UE,90,76,ADU|J. Ahanmisi,"Ahanmisi, Jerrick",2,Yes,30.00,17,6,13,3,6,2,2,4,0,0,0,3,0,1,1,12
+11,11,2018-09-19,Mall of Asia Arena,1st Round,ADU,UE,90,76,ADU|P. Sarr,"Sarr, Papi",21,Yes,34.50,15,5,11,0,0,5,8,21,13,1,0,4,1,4,4,26
+11,11,2018-09-19,Mall of Asia Arena,1st Round,ADU,UE,90,76,ADU|S. Camacho,"Camacho, Simon",10,No,18.67,8,4,8,0,0,0,0,10,4,2,1,2,0,1,1,6
+11,11,2018-09-19,Mall of Asia Arena,1st Round,ADU,UE,90,76,ADU|J. Espeleta,"Espeleta, Jonathan",11,No,16.67,8,3,10,2,4,0,0,2,1,2,2,0,0,0,0,0
+11,11,2018-09-19,Mall of Asia Arena,1st Round,ADU,UE,90,76,ADU|J. Lastimosa,"Lastimosa, Jerom",7,No,21.17,5,1,3,0,2,3,4,3,0,6,1,0,0,0,2,3
+11,11,2018-09-19,Mall of Asia Arena,1st Round,ADU,UE,90,76,ADU|J. Colonia,"Colonia, Jed Cedrick",17,Yes,17.50,4,2,4,0,2,0,0,2,1,4,1,0,1,0,2,10
+11,11,2018-09-19,Mall of Asia Arena,1st Round,ADU,UE,90,76,ADU|C. Catapusan,"Catapusan, Conrad",4,No,15.00,2,1,5,0,1,0,0,1,0,0,0,0,0,0,3,-2
+11,11,2018-09-19,Mall of Asia Arena,1st Round,ADU,UE,90,76,ADU|E. Mojica,"Mojica, Egie Boy",19,No,10.50,2,0,4,0,3,2,2,0,0,0,1,0,0,0,1,8
+11,11,2018-09-19,Mall of Asia Arena,1st Round,ADU,UE,90,76,ADU|K. Bernardo,"Bernardo, Kristian",20,No,6.00,2,1,2,0,0,0,0,2,1,0,0,0,0,0,1,-2
+11,11,2018-09-19,Mall of Asia Arena,1st Round,ADU,UE,90,76,ADU|V. Magbuhos,"Magbuhos, Vince",29,Yes,9.83,0,0,2,0,0,0,0,2,1,2,1,0,1,1,2,1
+11,11,2018-09-19,Mall of Asia Arena,1st Round,ADU,UE,90,76,ADU|K. Zaldivar,"Zaldivar, Keith",25,No,1.50,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,-5
+11,11,2018-09-19,Mall of Asia Arena,1st Round,ADU,UE,90,76,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+11,11,2018-09-19,Mall of Asia Arena,1st Round,ADU,UE,90,76,TOTALS,Totals,,,200.00,90,33,78,8,26,16,22,48,21,18,8,11,3,7,21,70
+24,24,2018-10-03,Mall of Asia Arena,1st Round,NU,FEU,68,73,NU|J. Clemente,"Clemente, John Lloyd",9,No,24.83,15,6,13,3,9,0,0,5,1,4,0,1,0,0,1,-2
+24,24,2018-10-03,Mall of Asia Arena,1st Round,NU,FEU,68,73,NU|D. Ildefonso,"Ildefonso, Sean",1,Yes,27.83,11,4,11,2,5,1,2,7,1,2,0,1,0,0,2,-3
+24,24,2018-10-03,Mall of Asia Arena,1st Round,NU,FEU,68,73,NU|M. Aquino,"Aquino, Matthew",13,No,14.83,11,4,8,3,6,0,0,4,1,1,0,0,1,1,2,-3
+24,24,2018-10-03,Mall of Asia Arena,1st Round,NU,FEU,68,73,NU|E. Joson,"Joson, Antonio",8,Yes,27.00,7,3,6,1,3,0,0,2,1,1,1,2,1,0,3,-8
+24,24,2018-10-03,Mall of Asia Arena,1st Round,NU,FEU,68,73,NU|J. Diputado,"Diputado, Jess",5,No,13.00,6,3,4,0,0,0,0,3,2,0,0,1,0,0,1,0
+24,24,2018-10-03,Mall of Asia Arena,1st Round,NU,FEU,68,73,NU|D. Yu,"Yu, Dave Wilson",15,No,13.00,6,2,4,2,3,0,0,0,0,1,1,0,0,0,1,-2
+24,24,2018-10-03,Mall of Asia Arena,1st Round,NU,FEU,68,73,NU|S. Ildefonso,"Ildefonso, Shaun",0,No,22.00,5,1,5,1,2,2,2,3,1,3,1,0,0,0,2,3
+24,24,2018-10-03,Mall of Asia Arena,1st Round,NU,FEU,68,73,NU|J. Gallego,"Gallego, John Vincent",19,No,6.67,3,1,4,1,3,0,0,0,0,1,0,0,0,0,0,1
+24,24,2018-10-03,Mall of Asia Arena,1st Round,NU,FEU,68,73,NU|I. Gaye,"Gaye, Issa Seny",10,Yes,11.33,2,1,5,0,0,0,0,3,1,0,0,0,0,0,0,-7
+24,24,2018-10-03,Mall of Asia Arena,1st Round,NU,FEU,68,73,NU|R. Morido,"Morido, Reggie",23,Yes,10.83,2,1,4,0,1,0,0,1,1,1,0,3,0,0,2,-6
+24,24,2018-10-03,Mall of Asia Arena,1st Round,NU,FEU,68,73,NU|T. Rike,"Rike, Troy",21,No,19.33,0,0,3,0,2,0,0,2,0,3,1,1,0,0,4,1
+24,24,2018-10-03,Mall of Asia Arena,1st Round,NU,FEU,68,73,NU|J. Tibayan,"Tibayan, Jonas",27,Yes,9.00,0,0,0,0,0,0,0,4,0,0,0,0,0,0,2,-9
+24,24,2018-10-03,Mall of Asia Arena,1st Round,NU,FEU,68,73,NU|M. Malonzo,"Malonzo, Michael",29,No,0.33,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+24,24,2018-10-03,Mall of Asia Arena,1st Round,NU,FEU,68,73,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,
+24,24,2018-10-03,Mall of Asia Arena,1st Round,NU,FEU,68,73,TOTALS,Totals,,,200.00,68,26,67,13,34,3,4,34,9,17,4,11,2,1,20,-35
+24,24,2018-10-03,Mall of Asia Arena,1st Round,FEU,NU,73,68,FEU|W. Comboy,"Comboy, Wendell",10,Yes,30.67,18,7,12,3,4,1,4,1,0,3,0,0,0,0,1,5
+24,24,2018-10-03,Mall of Asia Arena,1st Round,FEU,NU,73,68,FEU|K. Tuffin,"Tuffin, Kenneth",20,Yes,24.00,9,3,5,3,4,0,0,6,1,1,0,1,1,0,1,14
+24,24,2018-10-03,Mall of Asia Arena,1st Round,FEU,NU,73,68,FEU|A. Tolentino,"Tolentino, Arvin",41,No,18.83,9,2,10,0,5,5,7,6,1,1,0,3,0,1,2,3
+24,24,2018-10-03,Mall of Asia Arena,1st Round,FEU,NU,73,68,FEU|L. Gonzales,"Gonzales, Louell",13,No,10.67,9,3,8,1,3,2,2,1,0,1,0,0,0,0,0,7
+24,24,2018-10-03,Mall of Asia Arena,1st Round,FEU,NU,73,68,FEU|P. Orizu,"Orizu, Prince",17,Yes,25.67,8,4,6,0,0,0,2,12,4,0,1,1,0,0,2,18
+24,24,2018-10-03,Mall of Asia Arena,1st Round,FEU,NU,73,68,FEU|R. Escoto,"Escoto, Richard",21,Yes,21.17,8,3,9,0,1,2,2,4,1,1,0,3,0,1,1,7
+24,24,2018-10-03,Mall of Asia Arena,1st Round,FEU,NU,73,68,FEU|B. Ebona,"Ebona, Kevin",8,No,13.83,6,2,3,0,0,2,2,9,5,2,0,0,0,0,2,-13
+24,24,2018-10-03,Mall of Asia Arena,1st Round,FEU,NU,73,68,FEU|J. Parker,"Parker, Jasper",3,Yes,24.50,4,2,7,0,1,0,0,3,1,3,0,2,0,0,0,12
+24,24,2018-10-03,Mall of Asia Arena,1st Round,FEU,NU,73,68,FEU|H. Cani,"Cani, Hubert",9,No,14.50,2,1,1,0,0,0,2,3,0,1,0,0,0,0,0,-8
+24,24,2018-10-03,Mall of Asia Arena,1st Round,FEU,NU,73,68,FEU|A. Stockton,"Stockton, Alec",2,No,11.50,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,-1
+24,24,2018-10-03,Mall of Asia Arena,1st Round,FEU,NU,73,68,FEU|A. Inigo,"Inigo, Alejandrino",5,No,4.67,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,-9
+24,24,2018-10-03,Mall of Asia Arena,1st Round,FEU,NU,73,68,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+24,24,2018-10-03,Mall of Asia Arena,1st Round,FEU,NU,73,68,TOTALS,Totals,,,200.00,73,27,62,7,18,12,21,45,13,13,1,12,1,2,9,35
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UST,UE,80,66,UST|R. Subido,"Subido, Henri",5,No,29.83,22,7,15,5,10,3,3,1,1,3,1,4,0,0,3,6
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UST,UE,80,66,UST|C. Cansino,"Cansino, Crispin John",27,Yes,27.17,17,5,10,3,4,4,7,17,4,4,0,1,1,1,3,20
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UST,UE,80,66,UST|D. Lee,"Lee, Dean Marvin",6,Yes,33.83,9,3,11,3,8,0,0,5,2,3,3,2,0,0,3,12
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UST,UE,80,66,UST|Z. Huang,"Huang, Zachary Lance",13,Yes,28.33,9,4,13,1,3,0,2,6,5,3,0,2,0,0,3,19
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UST,UE,80,66,UST|J. Marcos,"Marcos, Joshua",7,No,14.00,6,2,4,2,3,0,0,5,0,2,0,1,0,0,1,4
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UST,UE,80,66,UST|J. Zamora,"Zamora, John Kenneth",8,Yes,12.50,6,2,7,2,6,0,0,1,0,1,0,0,0,1,1,-1
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UST,UE,80,66,UST|G. Mahinay,"Mahinay, Garmy",26,No,10.00,5,2,4,0,0,1,2,6,2,1,0,2,0,0,2,15
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UST,UE,80,66,UST|R. Caunan,"Enrique Jr., Caunan",11,Yes,22.83,4,2,5,0,0,0,0,6,3,2,0,1,4,0,2,0
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UST,UE,80,66,UST|I. Bataller,"Bataller, Ira",2,No,10.83,2,0,0,0,0,2,4,2,1,0,0,1,0,0,4,-1
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UST,UE,80,66,UST|N. Consejo,"Consejo, Nat",16,No,5.83,0,0,2,0,0,0,0,0,0,0,0,1,0,1,1,-12
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UST,UE,80,66,UST|T. Agustin,"Agustin, Tobi Bryan",15,No,4.67,0,0,1,0,0,0,0,1,0,0,0,0,1,0,1,2
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UST,UE,80,66,UST|J. Lagumen,"Lagumen, John Mark",10,No,0.17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UST,UE,80,66,TEAM,Team,,,,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UST,UE,80,66,TOTALS,Totals,,,200.00,80,27,72,16,34,10,18,51,19,19,4,15,6,3,24,64
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UE,UST,66,80,UE|A. Pasaol,"Pasaol, Alvin",23,No,30.83,32,9,21,1,3,13,16,15,8,1,3,0,0,2,4,-2
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UE,UST,66,80,UE|J. Varilla,"Varilla, Jason",9,Yes,33.17,9,4,14,1,7,0,0,4,0,1,0,2,0,0,4,-8
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UE,UST,66,80,UE|P. Manalang,"Manalang, Philip",18,Yes,25.83,8,2,9,1,4,3,6,3,0,3,0,2,0,2,2,-13
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UE,UST,66,80,UE|W. Bartolome,"Bartolome, Wilson",21,Yes,16.67,4,1,4,0,0,2,2,2,1,0,0,0,0,0,3,-9
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UE,UST,66,80,UE|R. Acuno,"Acuno, Rey Mark",17,No,2.83,3,0,0,0,0,3,4,1,0,0,0,0,0,0,4,-1
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UE,UST,66,80,UE|C. Conner,"Conner, Christopher",1,Yes,22.17,2,0,4,0,2,2,2,1,0,0,1,2,1,0,1,-4
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UE,UST,66,80,UE|A. Beltran,"Beltran, Allan",7,No,19.33,2,0,1,0,0,2,2,7,1,2,0,0,0,0,1,-3
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UE,UST,66,80,UE|M. Maloles,"Maloles, Mark",2,No,11.83,2,1,5,0,2,0,0,4,2,0,0,1,1,1,1,-11
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UE,UST,66,80,UE|C. Lacap,"Lacap, Carl Brian",8,No,7.50,2,1,1,0,0,0,0,3,1,0,0,0,1,0,1,-1
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UE,UST,66,80,UE|R. Gallardo,"Gallardo, Ric",84,Yes,5.83,2,1,1,0,0,0,0,1,0,0,0,2,0,0,1,-9
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UE,UST,66,80,UE|J. Cullar,"Cullar, Jose Carlos",26,No,16.17,0,0,3,0,2,0,0,4,2,2,2,2,0,1,0,5
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UE,UST,66,80,UE|J. Antiporda,"Antiporda, Jose",81,No,4.50,0,0,2,0,1,0,0,0,0,0,0,0,0,0,2,2
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UE,UST,66,80,UE|S. Gagate,"Gagate, Shannon",12,No,3.33,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,-6
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UE,UST,66,80,TEAM,Team,,,,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,
+25,25,2018-10-06,Mall of Asia Arena,1st Round,UE,UST,66,80,TOTALS,Totals,,,200.00,66,19,65,3,21,25,32,47,15,9,6,12,3,6,25,-60

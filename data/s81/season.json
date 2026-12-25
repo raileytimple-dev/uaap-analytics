@@ -1,6 +1,5 @@
 {
   "complete": true,
-  "limited": true,
   "source": "Published historical UAAP results",
   "sources": [
     "https://en.wikipedia.org/wiki/UAAP_Season_81_basketball_tournaments"
@@ -51,7 +50,7 @@
       }
     ]
   },
-  "note": "All elimination and playoff scores are available. Box scores cover 45 of the 56 elimination games, the No. 4 seed playoff and all five Final Four games. Every game has a date and venue (schedule page, official sheets and news reports). Complete rosters and the other 11 elimination-round box scores still need source records.",
+  "note": "All elimination and playoff scores are available. Box scores cover 56 of the 56 elimination games, the No. 4 seed playoff and all five Final Four games, from official UAAP sheets and six FIBA LiveStats feeds. Every game has a date and venue (schedule page, official sheets and news reports). Complete season rosters still need source records.",
   "official_elimination_order": [
     {
       "rank": 1,
@@ -103,7 +102,7 @@
     }
   ],
   "official_elimination_order_source": "https://en.wikipedia.org/wiki/UAAP_Season_81_basketball_tournaments",
-  "box_score_source": "User-supplied UAAP Season 81 box scores for the No. 4 seed playoff and all five Final Four games (data/s81/source/UAAP_S81_mens_6games_boxscores.csv), five official UAAP game-statistics sheets for La Salle elimination games posted by @ompongski (data/s81/source/ompongski_official_sheets.csv) and more official sheets supplied by the user (data/s81/source/user_official_sheets.csv, images in data/s81/source/images/), which replace the user file for the No. 4 seed playoff and both Finals games",
+  "box_score_source": "User-supplied UAAP Season 81 box scores for the No. 4 seed playoff and all five Final Four games (data/s81/source/UAAP_S81_mens_6games_boxscores.csv), five official UAAP game-statistics sheets for La Salle elimination games posted by @ompongski (data/s81/source/ompongski_official_sheets.csv) and more official sheets supplied by the user (data/s81/source/user_official_sheets.csv, images in data/s81/source/images/), which replace the user file for the No. 4 seed playoff and both Finals games; elimination games 45, 47, 49, 50, 51 and 55 come from the FIBA LiveStats game feeds (data/s81/source/livestats_box_scores.csv)",
   "profile_overrides": {
     "ADMU|A. Asistio": {
       "full_name": "Antonio Asistio",

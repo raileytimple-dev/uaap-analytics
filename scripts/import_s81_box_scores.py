@@ -8,6 +8,10 @@ Sources (all kept in data/s81/source/):
     (data/s81/source/images/): elimination games 1, 4, 5, 6, 7, 8, 10, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 26,
     27, 28, 29, 30, 32, 33, 34, 35, 36, 37, 38, 39, 42, 43, 44, 46, 48, 52, 53, 54 and 56, plus the No. 4 seed
     playoff (57) and both Finals games (61, 62).
+  * livestats_box_scores.csv: converted from the FIBA LiveStats game feeds (LIVESTATS_GAMES) for elimination
+    games 45, 47, 49, 50, 51 and 55, which have no official sheet on file. The feed is the live entry: where a game
+    has both (game 41), points and made shots agree but minutes, plus-minus and a few attempts, rebounds, steals and
+    turnovers differ, so an official sheet should replace the feed when one turns up.
     Each team box keeps its printed Team and Totals lines, and every column is checked against them. The Team
     line's fouls are the bench or coach fouls the printed totals include.
     Where a game is in both the user file and an official sheet (57, 61 and 62), the sheet wins; the user file's
@@ -39,13 +43,18 @@ import csv
 import json
 from pathlib import Path
 
-from official_sheets import COLUMNS, box_row, read_records, score_of, sheet_rows
+from official_sheets import COLUMNS, box_row, read_records, score_of, sheet_rows, sheet_totals
 
 ROOT = Path(__file__).resolve().parents[1]
 FOLDER = ROOT / "data" / "s81"
 USER_SOURCE = FOLDER / "source" / "UAAP_S81_mens_6games_boxscores.csv"
 SHEET_SOURCE = FOLDER / "source" / "ompongski_official_sheets.csv"
 USER_SHEET_SOURCE = FOLDER / "source" / "user_official_sheets.csv"
+LIVESTATS_SOURCE = FOLDER / "source" / "livestats_box_scores.csv"
+# Official game number -> FIBA LiveStats game id (fibalivestats.dcd.shared.geniussports.com/u/UAAP/<id>/). Ids
+# 1003641-1003664 are games 33-56 in order; only games without an official sheet use the feed.
+LIVESTATS_GAMES = {"45": 1003653, "47": 1003655, "49": 1003657, "50": 1003658, "51": 1003659, "55": 1003663}
+LIVESTATS_URL = "https://fibalivestats.dcd.shared.geniussports.com/u/UAAP/{}/"
 SCHEDULE_SOURCE = FOLDER / "source" / "philippinebasketballteam_schedule.json"
 # The three elimination games missing from the schedule page, dated by news reports.
 NEWS_DATES = {
@@ -70,7 +79,9 @@ SOURCE_NOTE = ("User-supplied UAAP Season 81 box scores for the No. 4 seed playo
                "(data/s81/source/UAAP_S81_mens_6games_boxscores.csv), five official UAAP game-statistics sheets "
                "for La Salle elimination games posted by @ompongski (data/s81/source/ompongski_official_sheets.csv) "
                "and more official sheets supplied by the user (data/s81/source/user_official_sheets.csv, images in "
-               "data/s81/source/images/), which replace the user file for the No. 4 seed playoff and both Finals games")
+               "data/s81/source/images/), which replace the user file for the No. 4 seed playoff and both Finals games; "
+               "elimination games 45, 47, 49, 50, 51 and 55 come from the FIBA LiveStats game feeds "
+               "(data/s81/source/livestats_box_scores.csv)")
 SHEET_POSTS = {  # official game number -> the @ompongski post with the official sheet
     "3": "https://x.com/ompongski/status/1038668446051889158",
     "12": "https://x.com/ompongski/status/1042361931363889153",
@@ -83,11 +94,16 @@ USER_SHEET_NOTE = "Official UAAP game-statistics sheet, Season 81 game {} (user-
 
 def sheet_source(game_id):
     """Where a sheet's printed names come from: the @ompongski post, or the user-supplied image."""
+    if game_id in LIVESTATS_GAMES:
+        return f"FIBA LiveStats game feed, Season 81 game {game_id} ({LIVESTATS_URL.format(LIVESTATS_GAMES[game_id])})"
     return SHEET_POSTS.get(game_id) or USER_SHEET_NOTE.format(game_id)
 
 
 def sheet_records():
-    return read_records((SHEET_SOURCE, USER_SHEET_SOURCE))
+    records = read_records((SHEET_SOURCE, USER_SHEET_SOURCE, LIVESTATS_SOURCE))
+    sheet_games = {r["site_game_id"] for r in records if r.get("venue") and r["site_game_id"] not in LIVESTATS_GAMES}
+    assert not sheet_games & set(LIVESTATS_GAMES), "a game with an official sheet should not use the LiveStats feed"
+    return records
 
 
 TEAM_CODES = {"AdU": "ADU"}
@@ -160,6 +176,9 @@ def main():
             games_by_key[(f"20{year}-{month}-{day}", frozenset((g["team_a"], g["team_b"])))] = g
 
     sheet, sheet_names = sheet_rows(81, sheet_records(), games_by_id, sheet_source)
+    # the printed Totals and Team lines, for team totals on game pages and team records (Season 82 layout)
+    details = sheet_totals(sheet_records(), games_by_id)
+    (FOLDER / "box_score_details.json").write_text(json.dumps(details, indent=2) + "\n", encoding="utf-8")
     # An official sheet replaces the user file for the same game; the user file's DNP rows stay for players
     # the sheet does not list (sheets print only players who played).
     sheet_games = {r["game_id"] for r in sheet}
@@ -218,10 +237,13 @@ def main():
                                    for player_id, name in documented.items()}
     elimination = [g for g in games if int(g["game_id"]) <= 56]  # games 57-62 are the No. 4 seed playoff and the Final Four
     covered = len({r["game_id"] for r in rows if int(r["game_id"]) <= 56})
+    missing = len(elimination) - covered
     config["note"] = (f"All elimination and playoff scores are available. Box scores cover {covered} of the {len(elimination)} "
-                      "elimination games, the No. 4 seed playoff and all five Final Four games. Every game has a date and venue "
-                      "(schedule page, official sheets and news reports). Complete rosters and the other "
-                      f"{len(elimination) - covered} elimination-round box scores still need source records.")
+                      "elimination games, the No. 4 seed playoff and all five Final Four games, from official UAAP sheets "
+                      "and six FIBA LiveStats feeds. Every game has a date and venue (schedule page, official sheets and "
+                      "news reports). " + (f"Complete rosters and the other {missing} elimination-round box scores still "
+                                           "need source records." if missing else
+                                           "Complete season rosters still need source records."))
     # Once every game has a box score the season is built like Seasons 84-89 (computed awards and races);
     # until then "limited" keeps the official award winners.
     if covered == len(elimination) and len({r["game_id"] for r in rows}) == len(games):

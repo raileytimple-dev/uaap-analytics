@@ -86,6 +86,7 @@ const STOP_WORDS = new Set(("who what which whos who's the a an in of for on at 
   "postseason semis semifinal semifinals elims regular in-game career-high highs offense defense defensive offensive allowed " +
   "margin blowout blowouts biggest largest leagues every any everyone across " +
   "double doubles double-double double-doubles triple triples triple-double triple-doubles quadruple quadruple-double " +
+  "quintuple quintuple-double quintuple-doubles " +
   "performance performances night nights least plus more better ever").split(" "));
 
 const normalizeText = (s) => String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "")
@@ -187,7 +188,23 @@ const LINE_WORDS = {
   fg3m: ["threes", "three pointers", "three-pointers", "triples", "treys"],
 };
 const LINE_NOUN = { pts: "points", reb: "rebounds", ast: "assists", stl: "steals", blk: "blocks", fg3m: "threes" };
-const DOUBLE_NAMES = { 2: "double-double", 3: "triple-double", 4: "quadruple-double" };
+const DOUBLE_NAMES = { 2: "double-double", 3: "triple-double", 4: "quadruple-double", 5: "quintuple-double" };
+const DOUBLE_WORDS = { double: 2, triple: 3, quadruple: 4, quintuple: 5 };
+const DOUBLE_RE = /\b(double|triple|quadruple|quintuple)[- ]?doubles?\b/;
+// "4x4": 4+ in at least four of points, rebounds, assists, steals and blocks; "5x5": 5+ in all five
+const MULTI_RE = /(?:^|\s)(\d{1,2})\s*(?:x|by)\s*([2-5])(?=s?(?:[\s,.!?]|$))/;
+// A double-double count with its per-stat minimum: { doubles, each } (each 10 for a double-double), or null.
+function parseMulti(t) {
+  const dbl = DOUBLE_RE.exec(t);
+  if (dbl) return { doubles: DOUBLE_WORDS[dbl[1]], each: 10, match: dbl[0] };
+  const mx = MULTI_RE.exec(t);
+  if (mx && Number(mx[1]) >= 1 && Number(mx[1]) <= 30) return { doubles: Number(mx[2]), each: Number(mx[1]), match: mx[0] };
+  return null;
+}
+// "triple-double", "4x4" (a 10x3 is a triple-double)
+const multiName = (x) => (x.each ?? 10) === 10 ? DOUBLE_NAMES[x.doubles] : `${x.each}x${x.doubles}`;
+const multiDetail = (x) => (x.each ?? 10) === 10 ? "" : ` (${x.each}+ in ${x.doubles === 5 ? "all five of" : `${x.doubles} of`} points, rebounds, assists, steals and blocks)`;
+const multiCount = (row, x) => DOUBLE_KEYS.filter((k) => (row[k] ?? 0) >= (x.each ?? 10)).length;
 const DOUBLE_KEYS = ["pts", "reb", "ast", "stl", "blk"];
 
 // A stat line in the question: minimums per stat and/or a double-double count, or null. Season numbers, years,
@@ -199,6 +216,8 @@ function parseStatLine(text) {
     .replace(/\b(?:top|last|first|past|over)\s+\d+\b/g, " ")
     // "5 3-pointers" counts threes; "3 point percentage" is not a stat line
     .replace(/(^|\s)3[- ]?(?:pointers?|ptrs?|pm|s)(?=\s|$)/g, "$1threes").replace(/(^|\s)3[- ]?(?:point|pt)\b/g, "$1three-point");
+  const multi = parseMulti(t);
+  if (multi) t = t.replace(multi.match, " ");
   const minimums = {};
   for (const key of LINE_KEYS) {
     const words = LINE_WORDS[key].map((w) => w.replace(/[-]/g, "\\-")).join("|");
@@ -216,24 +235,71 @@ function parseStatLine(text) {
       minimums.pts = Number(pair[1]); minimums.reb = Number(pair[2]);
     }
   }
-  const dbl = /\b(double|triple|quadruple)[- ]?doubles?\b/.exec(t);
-  const doubles = dbl ? { double: 2, triple: 3, quadruple: 4 }[dbl[1]] : 0;
-  return Object.keys(minimums).length || doubles ? { minimums, doubles } : null;
+  const doubles = multi?.doubles || 0, each = multi?.each ?? 10;
+  return Object.keys(minimums).length || doubles ? { minimums, doubles, each } : null;
 }
 
 // The stats a row is judged on: the minimums asked for, plus its 10+ categories for a double-double question.
 const lineKeys = (line, row = null) => {
   const keys = LINE_KEYS.filter((k) => line.minimums[k] != null);
-  if (line.doubles) for (const k of DOUBLE_KEYS) if (!keys.includes(k) && (!row || row[k] >= 10)) keys.push(k);
+  if (line.doubles) for (const k of DOUBLE_KEYS) if (!keys.includes(k) && (!row || row[k] >= (line.each ?? 10))) keys.push(k);
   return keys;
 };
 const meetsLine = (row, line) => Object.entries(line.minimums).every(([k, n]) => (row[k] ?? -1) >= n)
-  && (!line.doubles || DOUBLE_KEYS.filter((k) => (row[k] ?? 0) >= 10).length >= line.doubles);
+  && (!line.doubles || multiCount(row, line) >= line.doubles);
 function lineText(line) {
   const parts = LINE_KEYS.filter((k) => line.minimums[k] != null).map((k) => `${line.minimums[k]}+ ${LINE_NOUN[k]}`);
   const list = parts.length > 1 ? `${parts.slice(0, -1).join(", ")} and ${parts.at(-1)}` : parts[0] || "";
-  if (line.doubles) return `a ${DOUBLE_NAMES[line.doubles]}${list ? ` with ${list}` : ""}`;
+  if (line.doubles) return `a ${multiName(line)}${multiDetail(line)}${list ? ` with ${list}` : ""}`;
   return `a game with ${list}`;
+}
+
+// ---------- season averages: "players who average 15 5 5", "20 and 10", "4+ stocks", "10+3+3, 15+5+5" ----------
+
+const AVG_KEYS = ["pts", "reb", "ast", "stl", "blk", "stocks", "fg3m", "min"];
+const AVG_ORDER = ["pts", "reb", "ast", "stl", "blk"];  // bare numbers: "20 5 and 5" is points, rebounds, assists
+const AVG_WORDS = { ...LINE_WORDS, stocks: ["stocks", "stock"], min: ["minutes", "minute", "mins", "min", "mpg"],
+  fg3m: [...LINE_WORDS.fg3m, "3pm", "3s"] };
+const AVG_NOUN = { ...LINE_NOUN, stocks: "stocks", min: "minutes" };
+const avgValue = (row, key) => (key === "stocks" ? (row.stl == null || row.blk == null ? null : row.stl + row.blk) : row[key]);
+
+// Each line a question asks for, as per-game minimums, or null. Commas separate lines only when a part repeats
+// a stat or is its own run of bare numbers ("10 + 3 + 3, 15 + 5 + 5"); "15 ppg, 5 rpg, 5 apg" is one line.
+function parseAverageLines(question) {
+  const t = ` ${String(question || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
+    .replace(/[^a-z0-9+/'.,&\- ]+/g, " ").replace(/\s+/g, " ")} `
+    .replace(/\b(?:season|szn|s)\s*\d{2,3}\b|\b\d{2,3}(?:st|nd|rd|th)\s+season\b|\b(?:uaap|ncaa)\s+\d{2,3}\b|\b(?:19[89]\d|20[0-3]\d)\b/g, " ")
+    .replace(/\b(?:top|last|first|past)\s+\d+\b/g, " ")
+    .replace(/(^|\s)3[- ]?(?:pointers?|ptrs?|s)(?=\s|$)/g, "$1threes");
+  const phrases = AVG_KEYS.flatMap((key) => AVG_WORDS[key].map((w) => [w, key])).sort((a, b) => b[0].length - a[0].length);
+  const wordRe = new RegExp(String.raw`(\d{1,2}(?:\.\d)?)\s*(?:\+|or more|plus|or better)?\s*-?\s*(${phrases.map(([w]) => w.replace(/[-]/g, "\\-")).join("|")})(?=[\s,.!)]|$)`, "g");
+  const keyOf = new Map(phrases);
+  const lines = [];
+  let current = null;
+  for (const part of t.split(/[,;]|\s(?:or|then|vs)\s/)) {
+    const worded = {};
+    for (const m of part.matchAll(wordRe)) worded[keyOf.get(m[2])] = Number(m[1]);
+    if (Object.keys(worded).length) {
+      if (current && !Object.keys(worded).some((k) => k in current)) Object.assign(current, worded);
+      else { if (current) lines.push(current); current = worded; }
+      continue;
+    }
+    const numbers = [...part.matchAll(/(?<![\w.])(\d{1,2}(?:\.\d)?)(?![\w.])/g)].map((m) => Number(m[1]));
+    if (numbers.length >= 2 && numbers.length <= 5) {
+      if (current) lines.push(current);
+      current = null;
+      lines.push(Object.fromEntries(numbers.map((n, i) => [AVG_ORDER[i], n])));
+    }
+  }
+  if (current) lines.push(current);
+  return lines.filter((line) => Object.values(line).every((n) => n > 0)).length ? lines.filter((line) => Object.values(line).every((n) => n > 0)) : null;
+}
+
+function avgLineText(line, { short = false } = {}) {
+  const keys = AVG_KEYS.filter((k) => line[k] != null);
+  if (short) return keys.map((k) => `${line[k]} ${statLabel(k === "stocks" ? "stocks" : k)}`).join(" · ");
+  const parts = keys.map((k) => `${line[k]}+ ${AVG_NOUN[k]}`);
+  return parts.length > 1 ? `${parts.slice(0, -1).join(", ")} and ${parts.at(-1)}` : parts[0];
 }
 
 // ---------- streaks: "most consecutive games with 10+ points", "...with no turnovers while playing 10+ min" ----------
@@ -279,9 +345,9 @@ function parseStreak(question) {
   if (!/\b(consecutive|straight|in a row|streaks?|row)\b/.test(text)) return null;
   const conds = [];
   let thresholds = null;
-  const dbl = /\b(double|triple|quadruple)[- ]?doubles?\b/.exec(text);
-  const doubles = dbl ? { double: 2, triple: 3, quadruple: 4 }[dbl[1]] : 0;
-  const scan = doubles ? text.replace(dbl[0], " ") : text;
+  const multiLine = parseMulti(text);
+  const doubles = multiLine?.doubles || 0, each = multiLine?.each ?? 10;
+  const scan = doubles ? text.replace(multiLine.match, " ") : text;
   for (const m of scan.matchAll(STREAK_RE)) {
     const [, bound, numbers, word, , phrase] = m;
     const key = STREAK_KEY.get(phrase);
@@ -306,7 +372,7 @@ function parseStreak(question) {
   for (const c of conds) delete c.values;
   const played = !conds.length && !doubles;
   if (played && !/\b(games?|appearances?)\b/.test(text)) return null;
-  return { conds, doubles, thresholds, played };
+  return { conds, doubles, each, thresholds, played };
 }
 
 const streakNoun = (key, n) => STREAK_NOUN[key][n === 1 ? 0 : 1];
@@ -314,11 +380,11 @@ function streakText(streak) {
   if (streak.played) return "games played";
   const parts = streak.conds.map((c) => (c.max != null ? `no ${streakNoun(c.key, 2)}` : `${c.min}+ ${streakNoun(c.key, c.min)}`));
   const list = parts.length > 1 ? `${parts.slice(0, -1).join(", ")} and ${parts.at(-1)}` : parts[0] || "";
-  if (streak.doubles) return `${DOUBLE_NAMES[streak.doubles]}s${list ? ` with ${list}` : ""}`;
+  if (streak.doubles) return `${multiName(streak)}s${multiDetail(streak)}${list ? ` with ${list}` : ""}`;
   return `games with ${list}`;
 }
 const meetsStreak = (row, streak) => streak.conds.every((c) => (c.max != null ? (row[c.key] ?? 0) <= c.max : (row[c.key] ?? -1) >= c.min))
-  && (!streak.doubles || DOUBLE_KEYS.filter((k) => (row[k] ?? 0) >= 10).length >= streak.doubles);
+  && (!streak.doubles || multiCount(row, streak) >= streak.doubles);
 
 function parseQuestion(question) {
   const text = ` ${normalizeText(question)} `;
@@ -403,6 +469,9 @@ function parseQuestion(question) {
   if (!q.division && q.people.length) q.division = q.people[0].latest.meta.division;
 
   q.scope = resolveScope(q);
+  // season averages: "players who average 15 5 5", "20 and 10 in a season", "4+ stocks" (a "20/10/10" is not a shooting split)
+  if (q.split && q.perGameWords && q.split[2] < 30) q.split = null;
+  q.avgLines = !q.split && !q.teamMode && !q.streak && q.mode !== "game" && (q.perGameWords || q.seasonWords) ? parseAverageLines(question) : null;
   q.line = q.split || q.teamMode ? null : parseStatLine(text);
   // "most games played", "Alarcon games played", "how many games did Alarcon play" (not games won)
   q.gamesPlayed = !q.line && !q.split && !q.teamMode && !/\b(won|wins?|winning|lost|loss|losses)\b/.test(text)
@@ -411,6 +480,7 @@ function parseQuestion(question) {
   if (q.streak && q.people.length <= 1 && !q.teamMode) q.intent = "streak";
   else if (/\b(won|winner|winners|champion|champions|championships?|titles?)\b/.test(text) && !q.people.length && !q.stat && !q.split && !q.line) q.intent = "champions";
   else if (q.split) q.intent = "splits";
+  else if (q.avgLines && q.people.length <= 1) q.intent = "seasonLine";
   else if (q.line && q.people.length <= 1) q.intent = "statLine";
   else if (q.gamesPlayed && q.people.length <= 1) q.intent = "gamesPlayed";
   else if (q.people.length >= 2) q.intent = "compare";
@@ -477,6 +547,9 @@ function rankPeople(tokens, q = {}) {
       // prefer the league, team and season the question mentions, then recent players
       if (q.league && person.latest.meta.league === q.league) score += 0.5;
       if (q.teams?.some((code) => person.rows.some((r) => r.team === code))) score += 1;
+      // "Pasaol season 81": Alvin (UE, Seasons 80-81), not Janrey (FEU, Season 89)
+      if (q.seasonNumber && person.rows.some((r) => r.meta?.number === q.seasonNumber)) score += 1;
+      else if (q.year && person.rows.some((r) => r.meta && [q.year - 1937, q.year - 1938, q.year - 1924, q.year - 1925].includes(r.meta.number))) score += 1;
       score += Math.min(person.rows.length, 4) * 0.05 + seasonOrder(person.latest.meta) / 10000;
     }
     return { person, score };
@@ -538,7 +611,7 @@ function rankIn(row, key, rows) {
   return better + 1;
 }
 
-// Regular-season rows only; Season 81's Final Four-only rows never enter leader boards or splits.
+// Regular-season rows only; Final Four-only rows (a season whose elimination box scores are missing) never enter leader boards or splits.
 const seasonRows = (key) => SEARCH.players.filter((p) => p.season === key && p.stage !== "playoffs");
 // Assist-to-turnover ratio needs this many assists (a season, one season's stage, or a career) and at least one turnover.
 const RATIO_MINIMUM = { season: 30, stage: 10, career: 100 };
@@ -647,6 +720,89 @@ function answerLeaders(q) {
   });
 }
 
+// "Players who average 15 5 5 in a season": every qualified player-season that meets each line, best first.
+function answerSeasonLine(q) {
+  const { scope } = q;
+  const person = q.people[0];
+  const seasons = (scope.explicit ? scope.seasons : scope.seasons).filter((s) => s.has_players);
+  if (!seasons.length) return answerNoStats(q, scope.seasons[0]);
+  const skipped = seasons.filter((s) => s.stats_complete === false);
+  if (scope.explicit && skipped.length === seasons.length) {
+    const [available, total] = seasons[0].coverage || [];
+    return answerUnknown(q, `${seasonTitle(seasons[0])} has box scores for only ${available} of ${total} regular-season games, so its averages do not qualify.`);
+  }
+  let pool = seasons.flatMap((s) => seasonRows(s.key)).filter((r) => qualifiedFor(r, "pts"));
+  if (q.teams.length) pool = pool.filter((r) => q.teams.includes(r.team));
+  if (person) pool = pool.filter((r) => r.person === person.id);
+  const meta = seasons[0];
+  const numbers = seasons.filter((s) => s.stats_complete !== false).map((s) => s.number);
+  const where = scope.explicit ? `in ${seasonTitle(meta)}` : `in ${leagueName(meta)} Seasons ${numberRanges(numbers)}`;
+  const forTeam = q.teams.length ? ` for ${searchTeamName(q.teams[0], meta.key)}` : "";
+  const meets = (r, line) => Object.entries(line).every(([k, n]) => (avgValue(r, k) ?? -1) >= n);
+  // best first: the line's first stat, then the rest in order
+  const order = (line) => (a, b) => {
+    for (const k of AVG_KEYS.filter((x) => line[x] != null)) if (avgValue(b, k) !== avgValue(a, k)) return avgValue(b, k) - avgValue(a, k);
+    return 0;
+  };
+  const closeness = (r, line) => Math.min(...Object.entries(line).map(([k, n]) => (avgValue(r, k) ?? 0) / n));
+  const cols = (line) => [
+    { key: "rank", label: "#", render: (r, i) => i + 1 },
+    ...(person ? [] : [{ key: "name", label: "Player", left: true, sticky: true, render: (r) => personLink(r) }]),
+    { key: "team", label: "Team", left: true, render: (r) => teamChip(r.team, r.season) },
+    { key: "season", label: "Season", left: true, render: (r) => `S${r.meta.number}` },
+    { key: "gp", label: "GP" },
+    ...["pts", "reb", "ast", "stl", "blk", ...(line.stocks != null ? ["stocks"] : []), ...(line.fg3m != null ? ["fg3m"] : []), ...(line.min != null ? ["min"] : [])]
+      .map((k) => ({ key: k, label: line[k] != null ? `<strong>${esc(statLabel(k))}</strong>` : esc(statLabel(k)),
+        render: (r) => (line[k] != null ? `<strong>${fmtStat(avgValue(r, k), k === "stocks" ? "pts" : k)}</strong>` : fmtStat(avgValue(r, k), k === "stocks" ? "pts" : k)) })),
+    { key: "rating", label: meta.rating || "SP", render: (r) => fmtStat(r.rating, "rating", { meta: r.meta }) },
+  ];
+  const results = q.avgLines.map((line) => {
+    const rows = pool.filter((r) => meets(r, line)).sort(order(line));
+    const counts = new Map();
+    for (const r of rows) counts.set(r.person, (counts.get(r.person) || 0) + 1);
+    const most = [...counts.entries()].sort((a, b) => b[1] - a[1])[0];
+    return { line, rows, most: most && most[1] > 1 ? { row: rows.find((r) => r.person === most[0]), n: most[1] } : null };
+  });
+  const sub = `Per-game averages over a full regular season · qualified players (the season's games rule)${q.stage && q.stage !== "regular" ? " · playoff averages are not included" : ""}`
+    + `${skipped.length && !scope.explicit ? ` · Season${skipped.length > 1 ? "s" : ""} ${skipped.map((s) => s.number).join(", ")} left out (box scores incomplete)` : ""}`
+    + `${!scope.explicit ? " · seasons before 80 have no box scores" : ""}`;
+  const who = (r) => (person ? `S${r.meta.number}` : seasons.length === 1 ? personLink(r) : `${personLink(r)} (S${r.meta.number})`);
+  const related = ["Players who average 20 and 10", "Players who average 15 5 5", "Players who average 2 steals and 2 blocks",
+    "Players who average 4 stocks", "Players who average 10 3 3, 15 5 5, 20 5 5"].filter((x) => normalizeText(x) !== normalizeText(q.raw)).slice(0, 4);
+  const team = results[0].rows[0]?.team || person?.latest.team || q.teams[0] || null;
+  const sentence = ({ line, rows, most }, place = "") => {
+    const what = esc(avgLineText(line)) + place;
+    if (!rows.length) return `no ${person ? "season" : "player"} averaged ${what}`;
+    if (person) return `<strong>${rows.length}</strong> season${rows.length === 1 ? "" : "s"} with ${what} (${rows.map((r) => `S${r.meta.number}`).join(", ")})`;
+    return `<strong>${rows.length}</strong> player-season${rows.length === 1 ? "" : "s"} averaged ${what}${rows.length === 1 ? `: ${who(rows[0])}` : `, led by ${who(rows[0])}`}`
+      + (most ? `; ${personLink(most.row)} did it ${most.n} times` : "");
+  };
+  const subject = person ? `<a href="${playerUrl(person.latest)}">${esc(person.name)}</a>` : "";
+  if (results.length > 1) {
+    const headline = `${subject ? `${subject}: ` : ""}${esc(capitalize(where))}${esc(forTeam)}: ${results.map((r) => sentence(r)).join("; ")}.`;
+    const summary = table("ask-avg-lines", [
+      { key: "what", label: "Averages", left: true, render: (r) => esc(capitalize(avgLineText(r.line))) },
+      { key: "n", label: `<strong>${person ? "Seasons" : "Player-seasons"}</strong>`, render: (r) => `<strong>${r.rows.length}</strong>` },
+      { key: "best", label: "Best", left: true, render: (r) => (r.rows[0] ? who(r.rows[0]) : "—") },
+    ], results, { sortable: false, scrollLabel: "Season averages" });
+    const sections = results.filter((r) => r.rows.length).map(({ line, rows }) => `<h2 class="ask-subhead">${esc(capitalize(avgLineText(line)))} per game</h2>`
+      + table("ask-avg-line", cols(line), rows.slice(0, 50), { sortable: false, scrollLabel: "Player-seasons" })).join("");
+    return answerCard({ headline, sub, team, body: summary + sections, related });
+  }
+  const { line, rows } = results[0];
+  if (!rows.length) {
+    const near = pool.slice().sort((a, b) => closeness(b, line) - closeness(a, line)).slice(0, 10);
+    return answerCard({
+      headline: `${subject ? `${subject} has` : "No qualified player has"} ${subject ? "no season" : "averaged"} ${subject ? "averaging " : ""}${esc(avgLineText(line))} per game${esc(forTeam)} ${esc(where)}.`,
+      sub, team: near[0]?.team || team,
+      body: near.length ? `<h2 class="ask-subhead">Closest</h2>` + table("ask-avg-line", cols(line), near, { sortable: false, scrollLabel: "Closest player-seasons" }) : "",
+      related,
+    });
+  }
+  const headline = `${subject ? `${subject}: ` : ""}${capitalize(sentence(results[0], esc(`${forTeam} ${where}`)))}.`;
+  return answerCard({ headline, sub, team, body: table("ask-avg-line", cols(line), rows.slice(0, 100), { sortable: false, scrollLabel: "Player-seasons" }), related });
+}
+
 // ---------- game-level answers (search-games.json) ----------
 
 const GAME_INTENTS = new Set(["streak", "statLine", "gamesPlayed", "gameHighs", "careerTotals", "stageStats", "teamStats", "playerGames", "playerStage", "splits"]);
@@ -716,7 +872,7 @@ function countText(value, key) {
   const shown = Number.isInteger(value) ? value.toLocaleString("en-US") : Number(value).toFixed(1);
   return `${shown} ${Number(value) === 1 ? unit.replace(/s$/, "") : unit}`;
 }
-const STAT_CODES = { fgm: "FGM", fga: "FGA", fg3a: "3PA", ftm: "FTM", fta: "FTA", pts: "PTS", reb: "REB", ast: "AST", stl: "STL", blk: "BLK", tov: "TOV", pf: "PF", min: "MIN", fg3m: "3PM", plus_minus: "+/-" };
+const STAT_CODES = { stocks: "STK", fgm: "FGM", fga: "FGA", fg3a: "3PA", ftm: "FTM", fta: "FTA", pts: "PTS", reb: "REB", ast: "AST", stl: "STL", blk: "BLK", tov: "TOV", pf: "PF", min: "MIN", fg3m: "3PM", plus_minus: "+/-" };
 const statLabel = (key) => STAT_CODES[key] || STAT_DEFS[key]?.short || key.toUpperCase();
 
 function gameColumns(key, { player = true } = {}) {
@@ -853,17 +1009,25 @@ function answerStatLine(q) {
   const span = person ? (q.scope.explicit ? `in ${seasonTitle(q.scope.seasons[0])}` : "in his career") : spanText(q, seasons);
   const statsOf = (r) => lineKeys(line, r).map((k) => `${r[k]} ${statLabel(k)}`).join(", ");
   const gameText = (r) => `${statsOf(r)} vs ${esc(searchTeamName(r.opp, r.season))} on ${esc(r.game?.date || "")} (${esc(seasonTag(r.meta))}, ${esc(roundName(r))})`;
-  const sub = `${line.doubles && !Object.keys(line.minimums).length ? capitalize(`${DOUBLE_NAMES[line.doubles]}s`) : capitalize(what.replace(/^a game with /, "games with "))} · ${q.stage ? esc(STAGE_TEXT[q.stage]) : "regular season and playoffs"} · ${q.scope.explicit ? "" : "every season with box scores · "}seeding games excluded`;
+  const sub = `${line.doubles && !Object.keys(line.minimums).length ? capitalize(`${multiName(line)}s${multiDetail(line)}`) : capitalize(what.replace(/^a game with /, "games with "))} · ${q.stage ? esc(STAGE_TEXT[q.stage]) : "regular season and playoffs"} · ${q.scope.explicit ? "" : "every season with box scores · "}seeding games excluded`;
   const related = [
-    !line.doubles && "Triple-doubles", line.doubles !== 2 && "Most double-doubles", "30 point games",
+    !line.doubles && "Triple-doubles", line.doubles !== 2 && "Most double-doubles", !(line.each === 4 && line.doubles === 4) && "Players who recorded a 4x4",
+    !(line.each === 5 && line.doubles === 5) && "5x5 games", "30 point games",
     !(line.minimums.pts === 20 && line.minimums.reb === 20) && "20 points 20 rebounds in a game", "Most points in a game",
   ].filter(Boolean).filter((r) => normalizeText(r) !== normalizeText(q.raw)).slice(0, 4);
 
   if (!rows.length) {
     const who = person ? `<a href="${playerUrl(person.latest)}">${esc(person.name)}</a> has no` : "No player has had";
+    // "5x5": nobody has one, so show the games that came closest (most categories at the mark, then the most toward it)
+    const near = line.doubles && !Object.keys(line.minimums).length ? pool.filter((r) => multiCount(r, line) > 0)
+      .sort((a, b) => multiCount(b, line) - multiCount(a, line)
+        || DOUBLE_KEYS.reduce((s, k) => s + Math.min(b[k] || 0, line.each), 0) - DOUBLE_KEYS.reduce((s, k) => s + Math.min(a[k] || 0, line.each), 0)
+        || seasonOrder(b.meta) - seasonOrder(a.meta) || b.game_id - a.game_id).slice(0, 10) : [];
+    const closest = near[0] ? ` Closest: <a href="${appearanceUrl(near[0])}">${esc(near[0].name)}</a>, ${line.each}+ in ${multiCount(near[0], line)} (${DOUBLE_KEYS.map((k) => `${near[0][k] ?? 0} ${statLabel(k)}`).join(", ")}) vs ${esc(searchTeamName(near[0].opp, near[0].season))} on ${esc(near[0].game?.date || "")} (${esc(seasonTag(near[0].meta))}).` : "";
     return answerCard({
-      headline: `${who} ${person ? esc(what.replace(/^a game with /, "games with ").replace(/^a /, "")) : esc(what)}${esc(where)}${esc(forTeam)} ${esc(span)}${person ? ` (${pool.length} games on file)` : ""}.`,
-      sub, team: person?.latest.team || q.teams[0] || null, related,
+      headline: `${who} ${person ? esc(what.replace(/^a game with /, "games with ").replace(/^a /, "")) : esc(what)}${esc(where)}${esc(forTeam)} ${esc(span)}${person ? ` (${pool.length} games on file)` : ""}.${closest}`,
+      sub, team: near[0]?.team || person?.latest.team || q.teams[0] || null, related,
+      body: near.length ? `<h3 class="ask-subhead">Closest games</h3>` + table("ask-lines", lineColumns(DOUBLE_KEYS, { player: !person }), near, { sortable: false, scrollLabel: "Games" }) : "",
     });
   }
   const byPlayer = aggregate(rows).sort((a, b) => b.gp - a.gp || seasonOrder(b.meta) - seasonOrder(a.meta));
@@ -875,7 +1039,7 @@ function answerStatLine(q) {
   let headline;
   if (person) {
     const count = line.doubles && !Object.keys(line.minimums).length
-      ? `${rows.length} ${DOUBLE_NAMES[line.doubles]}${rows.length === 1 ? "" : "s"}` : `${nGames} with ${what.replace(/^a game with /, "")}`;
+      ? `${rows.length} ${multiName(line)}${rows.length === 1 ? "" : "s"}` : `${nGames} with ${what.replace(/^a game with /, "")}`;
     headline = `<a href="${appearanceUrl(best)}">${esc(best.name)}</a> has <strong>${esc(count)}</strong>${esc(where)} ${esc(span)}. Best: ${gameText(best)}.`;
   } else if (byPlayer.length === 1) {
     headline = `Only <a href="${appearanceUrl(best)}">${esc(best.name)}</a> has had ${esc(what)}${esc(where)}${esc(forTeam)} ${esc(span)}${rows.length > 1 ? ` (<strong>${nGames}</strong>)` : ""}: ${gameText(best)}.`;
@@ -1246,7 +1410,7 @@ function answerSplits(q) {
   const any = a + b + c === 0;
   const career = q.mode === "career";
   const fromGames = career || (q.stage && q.stage !== "regular");
-  // season splits need regular-season rows (Season 81 has only Final Four box scores)
+  // season splits need regular-season rows (a season may have only Final Four box scores)
   const seasons = gameScopeSeasons(q).filter((s) => fromGames || s.has_players);
   const minimum = fromGames ? (career && !q.stage ? PCT_MINIMUM.career : PCT_MINIMUM.stage) : null;
   let rows;
@@ -1712,6 +1876,7 @@ function answerQuestion(question) {
   if (GAME_INTENTS.has(q.intent) && !GAMES) return `<p class="card">Loading game logs…</p>`;
   switch (q.intent) {
     case "streak": return answerStreak(q);
+    case "seasonLine": return answerSeasonLine(q);
     case "statLine": return answerStatLine(q);
     case "gamesPlayed": return answerGamesPlayed(q);
     case "gameHighs": return answerGameHighs(q);

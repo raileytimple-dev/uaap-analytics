@@ -84,3 +84,30 @@ def sheet_rows(season, records, games_by_id, source_for):
                                 float(r["min"]), n, r["sheet_name"], int(r["blk_rec"])))
             sheet_names.setdefault(r["player_id"], (printed_full_name(r["sheet_name"]), source_for(game_id)))
     return rows, sheet_names
+
+
+def sheet_totals(records, games_by_id):
+    """Each team box's printed Totals and Team lines, in the Season 82 box_score_details.json layout.
+
+    Returns {game_id: {"totals": {team: {...}}}}. The Team line (rebounds and turnovers not charged to a player)
+    is part of the printed totals, so team records use the official figures.
+    """
+    boxes = {}
+    for r in records:
+        boxes.setdefault((r["site_game_id"], r["team"]), []).append(r)
+    details = {}
+    for (game_id, team), box in sorted(boxes.items(), key=lambda item: (int(item[0][0]), item[0][1])):
+        game = games_by_id[game_id]
+        team_line = next(r for r in box if r["player_id"] == "TEAM")
+        t = {k: int(v or 0) for k, v in next(r for r in box if r["player_id"] == "TOTALS").items() if k in SHEET_TOTAL_COLUMNS}
+        opp = game["team_b"] if game["team_a"] == team else game["team_a"]
+        margin = score_of(game, team) - score_of(game, opp)
+        details.setdefault(game_id, {"totals": {}})["totals"][team] = {
+            "game_id": int(game_id), "team": team, "seconds": 12000 + 1500 * int(game.get("ot") or 0),
+            "pts": t["pts"], "fgm": t["fgm"], "fga": t["fga"], "fg3m": t["fg3m"], "fg3a": t["fg3a"], "ftm": t["ftm"],
+            "fta": t["fta"], "reb": t["reb"], "oreb": t["oreb"], "ast": t["ast"], "stl": t["stl"], "tov": t["tov"],
+            "blk": t["blk"], "pf": t["pf"], "margin": margin, "team_reb": int(team_line["reb"] or 0),
+            "team_oreb": int(team_line["oreb"] or 0), "team_tov": int(team_line["tov"] or 0),
+            "fg2m": t["fgm"] - t["fg3m"], "fg2a": t["fga"] - t["fg3a"], "dreb": t["reb"] - t["oreb"], "plus_minus": margin,
+        }
+    return details

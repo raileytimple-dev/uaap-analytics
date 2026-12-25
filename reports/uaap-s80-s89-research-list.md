@@ -61,9 +61,15 @@ Samuel Reyes (S87 `M.`, S89 `S.`).
 @UAAP_Season80 result posts), so Season 80 has 1st/2nd round splits and streaks. Box scores: all 62 games (the owner supplied the full
 sheets for games 1, 2, 5, 13 and 17), so Season 80 now has stat titles, league ranks and search leaders.
 
-**Season 81 (2018).** Missing box scores (11, official game numbers): 9 NU 88–UE 61 (Oct 13); 11 ADU 90–UE 76 (Sep 19); 24 FEU 73–NU 68 (Oct 3); 25 UST 80–UE 66 (Oct 6); 41 UST 79–UE 68 (Oct 28); 45 FEU 80–UE 61 (Nov 4); 47 ADU 96–UST 83 (Nov 7); 49 ADU 85–UE 72 (Nov 10); 50 UP 83–UST 69 (Nov 10); 51 FEU 79–NU 74 (Nov 11); 55 NU 79–UE 71 (Nov 18).
+**Season 81 (2018).** Box scores: all 62 games (the owner supplied the last three, games 11, 24 and 25, on Dec 26, 2026), so Season 81 now has stat titles, league ranks and search leaders. Games 45, 47, 49, 50, 51 and 55 come from FIBA LiveStats feeds, not official sheets: their official sheets would still be better (the feed's minutes, plus-minus and some attempts differ from the sheet for game 41).
 
-Seasons 82 and 84–89 have every box score.
+Seasons 80–82 and 84–89 have every box score.
+
+**Season 81 rookies.** 32 rookies are sourced (`data/uaap_documented_years.json`; list in
+`uaap-s80-s89-player-years.md`). Still to research, newcomers whose path into the UAAP is not confirmed: Ivan Maata
+(ADU), Taane Samuel (DLSU), Carl Brian Lacap, Allan Beltran, Ric Gallardo, Jason Strait, Leo Guion (UE), David Murrell,
+Dominic Longa, John Espanola (UP). Possible same players to confirm: DLSU Florencio Serrano (S81) / Enco Serrano (S82);
+UST Garmy Mahinay (S81) / NU Germy Mahinay (S84–85).
 
 ## 4. Season facts not on the site
 

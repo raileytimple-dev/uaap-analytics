@@ -22,7 +22,7 @@ site/                  deployed website
   js/core.js           shared helpers, names, links, sortable table()
   js/charts.js         small inline SVG charts (drawLineChart, keepChartSized); no chart library
   js/search.js         the Ask engine (question parsing + answers)
-  js/pages/*.js        one file per page (home, standings, leaders, player-history, player-profile, ...)
+  js/pages/*.js        one file per page (home, standings, leaders, player-history, player-profile, goat, ...)
   js/router.js         routing, season loading, league menu, theme toggle; must load last
   js/data/birthdays.js sourced birth dates (data, not logic)
   data/                generated JSON (never edit by hand)
@@ -57,7 +57,7 @@ archive/               git-ignored leftovers from earlier work; nothing reads it
   for the owner to decide, not silently "fixed".
 - **Numbers**: per-game stats one decimal, UAAP SP three decimals, NCAA PAV two decimals, percentages one decimal.
 - **Leader rules**: qualified by games played plus each season's attempt minimums (`meta.rules`); search uses
-  the same rule (`qualifiedFor`) and `tests/verify_search.cjs` checks all 256 boards match the site.
+  the same rule (`qualifiedFor`) and `tests/verify_search.cjs` checks all 272 boards match the site.
 - **Cache busting**: after changing site JS or CSS, bump the `?v=` tags in `site/index.html`, or visitors keep old files.
 - **Seeding/tiebreaker games** are "Extra Games": excluded from player stats, game logs and search.
 - **Design** (chosen by the owner, December 2026): warm "hardwood" look, burnt-orange brand (`--brand`),
@@ -76,18 +76,115 @@ Two indexes, both built by `scripts/build_search_index.py`:
 
 A question is parsed for scope (league, division, season, year, "all leagues"), stage (regular season,
 1st/2nd round, playoffs, semifinals, Finals), mode (single game, per game, career/history), subject (players,
-teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `streak`, `statLine`, `gamesPlayed`, `gameHighs`, `careerTotals`, `stageStats`,
+teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `streak`, `seasonLine`, `statLine`, `gamesPlayed`, `gameHighs`, `careerTotals`, `stageStats`,
 `splits`, `teamStats`, `player`, `playerGames`, `playerStage`, `compare`, `h2h`, `standings`, `team`,
 `champions`. Each answer is `answerCard()` (headline sentence + table + related questions).
 
 ## Change log
+
+### 2026-12-26: GOAT ladder
+- New **GOAT** page (`#/goat`, `js/pages/goat.js`, in the main menu): UAAP men's players of Seasons 80–89 ranked by points,
+  from `site/data/goat.json`, written by `scripts/build_goat.py` (called last in `build_site_data.py`; it links careers
+  through the search index's `person`). Criteria (the owner's, `POINTS`/`STACK` in the script, printed on the page):
+  MVP 10, Finals MVP 8, Mythical Five 4, Best FSA 3, ROY 2, stat title 1; title as a key player 6, as a role player 2,
+  Finals loss as a key player 2 (key: Finals MVP, Mythical Five, top 15 in SP, or a team's top three in Finals minutes or
+  points); MVP + Finals MVP + key title + Mythical Five in one season +2/+5/+10 for two/three/four ("grand slam");
+  SP rank 1st 3, top 5 2, top 10 1; each 30-point, 20-rebound, 10-assist, 20-20 or triple-double game 0.5 (1 in the
+  playoffs); 2 per qualified season. Listed: any award, a top-10 SP season or a key-player title (81 players).
+- Only Seasons 80–89 count; the page notes that careers starting before Season 80 are counted from Season 80. Top three:
+  Quiambao 74 (Season 86 grand slam), Kouame 72.5, Ravena 67. Checked by `tests/verify_goat.cjs`.
+
+### 2026-12-26: .500 season streaks on the History page
+- Two new season-streak cards: ".500 or better in a row" (Ateneo 24, S62–S86) and ".500 or worse in a row" (UP 20,
+  S61–S80). A .500 season is neither a winning nor a losing record, so "Winning record in a row" (Ateneo 14, S62–S75)
+  and "Losing record in a row" still end at one. La Salle's Season 69 suspension no longer ends its season streaks (it did not
+  play; the card says "not S69, suspended"): Final Four S57–S71 (14, tied with Ateneo) and .500 or better S57–S71 (14).
+  Checked by `tests/verify_team_history.cjs`.
+
+### 2026-12-26: Seasons 80-81 added to linked careers
+- 32 career entries in `data/uaap_careers.json` were written before Seasons 80 and 81 had box scores, so their `played`
+  lists started at Season 82 and the linked pages left those seasons out. A player seen from a later team (CJ Cansino's UP
+  page, Dave Ildefonso's Ateneo page) or a later season (Kouame from Season 85) lost his Season 80-81 games. Each entry now
+  lists every Season 80/81 season with an appearance under one of its ids (`ids` gets the season when the id differs).
+
+### 2026-12-26: Season 81 rookies
+- A Season 81 player missing from Season 80 is a rookie only when a source says so (straight from high school, no prior
+  college or senior-league play). 32 are in `data/uaap_documented_years.json` (`"year": "1st year"` with
+  `year_source`: the UAAP ROY story, Season 81 previews from Philstar, Rappler, GMA, Dugout, the 2018 UST Wikipedia page).
+  They get the R badge and make up the Rookie of the Year race (Kouame 76.571 SP, the official winner; Cansino 2nd).
+- Not rookies: Akhuetie (Perpetual), Tungcab (Adamson), Navarro (San Beda), Rike (Wake Forest), Zamora (Arellano), Shaun
+  Ildefonso (Ateneo transfer), Subido and Bonleon (back from Season 79) and the returnees. Ten newcomers are still
+  unconfirmed and two possible same-player pairs are not linked; both lists are in `reports/uaap-s80-s89-player-years.md`.
+  The year report CSV was regenerated (32 Season 81 freshmen, was 16).
+
+### 2026-12-26: Records page with Players and Teams views; "4x4" stat lines in search
+- `#/records` (`js/pages/records.js`) has a Players / Teams toggle for seasons with box scores, computed in the browser from
+  the season file (`recordPlayerRows()`, `recordTeamRows()`, `recordTop()`): the best five games (ranks with ties, "+N more
+  with X") in points, rebounds, offensive and defensive rebounds, assists, steals, blocks, turnovers, fouls, FGM/FGA, 2PM/2PA,
+  3PM/3PA, FTM/FTA (players also minutes and plus-minus); best and worst FG, 2P, 3P and FT percentage (players need 10/8/6/8
+  attempts, teams 10 threes or free throws); for teams, most points in each quarter and half (halves leave out overtime;
+  only games with published quarter scores: Seasons 82 and 85–89, six Season 84 games), biggest wins, highest-scoring games
+  and the closest games. Team totals are the printed or official ones (with team rebounds and turnovers) where the game has
+  them, otherwise the player rows added up, and the note says which. Checked by `tests/verify_records.cjs`.
+- Seasons 80 and 81 now keep each sheet's printed Totals and Team lines in `data/s8x/box_score_details.json`
+  (`sheet_totals()` in `official_sheets.py`, Season 82 layout), so their game pages show printed team totals too. Season
+  81's Final Four games 58–60 (from the owner's spreadsheet, no Totals line) add up the player rows.
+- Search: "NxK" stat lines (`parseMulti()` in `search.js`): "4x4" is 4+ in at least four of points, rebounds, assists,
+  steals and blocks, "5x5" 5+ in all five, "3x4", "2x5", "4 x 4", "quintuple-double"; a 10x3 is a triple-double. Works for
+  single games and streaks ("most consecutive 3x4"). With no match (4x5, 5x5) the answer shows the closest games. Ben
+  Mbala's 28-19-6-6 (S80) is the best 4x4.
+
+### 2026-12-26: Season 81 complete
+- The owner's sheets for the last three Season 81 games, 11 (ADU 90–UE 76), 24 (FEU 73–NU 68) and 25 (UST 80–UE 66),
+  are in `user_official_sheets.csv` (`images/game11_official.jpg`, `game24_official.jpg`, `game25_official.jpg`, each
+  official sheet beside its quarter box score). Season 81 has all 62 box scores, so the import drops `limited`: stat titles,
+  search leaders (Pasaol 24.4 PPG, Akhuetie 14.6 RPG, Gomez de Liano 5.5 APG), league ranks and computed award races, like
+  Seasons 84–89. Every UAAP men's season from 80 to 89 now has every box score; the board check covers 272 boards.
+- Search: a shared surname follows the season or year named (`rankPeople()`): "Pasaol season 81" is Alvin (UE), plain
+  "Pasaol" is still the latest (Janrey, FEU).
+
+### 2026-12-25: season-average lines in search
+- New `seasonLine` intent (`parseAverageLines()`/`answerSeasonLine()` in `search.js`): "players who average 15 ppg +
+  5 rpg + 5 apg", "20 and 10", "20 5 and 5", "15/5/5", "15 + 5 + 5 + 2 + 2", "2 blocks and 2 steals", "4 stocks"
+  (steals plus blocks), "30 minutes and 15 points", and several lines at once ("10 + 3 + 3, 15 + 5 + 5": a summary
+  and one table per line). Bare numbers are points, rebounds, assists, steals, blocks in that order. It needs an
+  average word ("average", "ppg", "per game") or "in a season"; without one, "20 and 10" stays a single-game stat line.
+- Lists every qualified regular-season player-season that meets the line, best first, and who did it most often; with
+  no match it shows the closest. A season ("s86") narrows it, as do a team or one player. Default: every UAAP men's
+  season with complete box scores (80–82, 84–89; a season with missing box scores is left out and the sub-line says so). A "20/10/10" with an
+  average word is a line, not a shooting split. `tests/verify_search.cjs` recounts the matches from the raw index.
+
+### 2026-12-25: Team history page
+- New **History** page (`#/history`, `js/pages/history.js`, in the main menu): UAAP men's Seasons 57–89 (the Final Four
+  era) from `site/data/team-history.json`, written by `scripts/build_team_history.py` (called at the end of
+  `build_site_data.py`; it reads the built season files). Records are the final elimination standings.
+- Sections: all-time table (W–L, Final Four, Finals, titles, "FF → Finals", twice-to-beat held/lost/faced/beaten),
+  champions by seed (No. 4: NU S77, La Salle S88), every Finals game by game with G1/G2/G3 records and "won G1, lost
+  G2 and G3" (UP S85, S86…), twice-to-beat upsets, unbeaten teams (UE S70 lost the Finals, Ateneo S82 won), seasons by
+  number of 8+…12+ win teams (S68 is the only one with four 10-win teams), .500 teams that missed the Final Four,
+  losing records that made it, the fewest wins in each season (only S87 had every team at 4+), winless seasons, and
+  season streaks (Final Four, missed, Finals, titles, winning/losing records, 8+/10+ wins, twice-to-beat).
+- Game-by-game winning and losing streaks use Seasons 80–89 only (the seasons whose every elimination game is dated;
+  Ateneo's 34 straight, S81–S84). Season 69 carries an asterisk (seven teams, La Salle suspended); Season 67's title
+  is FEU's with a dagger (La Salle won on the court, title forfeited). A season a team did not play ends its streaks;
+  Season 83 (not held) and La Salle's Season 69 suspension (`SUSPENDED` in `build_team_history.py`) do not. Checked by `tests/verify_team_history.cjs`.
+
+### 2026-12-25: Season 81 games 9 and 41, six games from FIBA LiveStats
+- The owner's sheets for games 9 (NU 88–UE 61) and 41 (UST 79–UE 68) are in `user_official_sheets.csv`
+  (`images/game09_official.jpg`, `game41_official.jpg`). Game 9's sheet header says 2nd Round; it is a 1st-round game.
+- Games 45, 47, 49, 50, 51 and 55 come from the FIBA LiveStats feeds (`/data/<id>/data.json`, ids 1003653–1003663;
+  `LIVESTATS_GAMES` in `import_s81_box_scores.py`) as `data/s81/source/livestats_box_scores.csv`, in the sheet layout
+  and checked the same way. The feed is live entry: against game 41's sheet, points and makes agree but minutes,
+  plus-minus and a few attempts, rebounds, steals and turnovers differ, so a sheet replaces a feed game when found.
+- Season 81 has 53 of 56 elimination box scores; 11, 24 and 25 (1st round) are missing and are not on LiveStats
+  (ids 1002800–1003900 searched). Still limited until they arrive.
 
 ### 2026-12-25: streaks and made-shot stats in search
 - New `streak` intent (`parseStreak()`, `streakRuns()`, `answerStreak()` in `search.js`): "most consecutive games with
   10+ points", "...10 pts, 15 pts, 20 pts, 25 pts" (one line and one table per threshold), "no turnovers while playing 10+ min",
   "at least 1pt, 1reb, 1ast", "an fgm, 3pt made and free throw made", "double figures", "double-doubles", "games played", and a
   player's own streaks with their rank. A streak is consecutive games played in date order across seasons (regular season and
-  playoffs, seeding games excluded): a DNP does not end it, a team game without a box score does (Season 81's 11 missing
+  playoffs, seeding games excluded): a DNP does not end it, a team game without a box score does (Season 81's missing
   games), and for "games played" any missed team game does. "Active" marks a run that reaches the player's latest game in the
   latest season. `tests/verify_search.cjs` recounts the longest runs from the raw index.
 - New stats `fgm`, `fga`, `fg3a`, `ftm`, `fta` (and season totals for `fgm`, `ftm`, `fg3m`) in the player rows: "most field goals

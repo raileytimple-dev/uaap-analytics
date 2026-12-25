@@ -29,7 +29,7 @@ import csv
 import json
 from pathlib import Path
 
-from official_sheets import COLUMNS, read_records, sheet_rows
+from official_sheets import COLUMNS, read_records, sheet_rows, sheet_totals
 
 ROOT = Path(__file__).resolve().parents[1]
 FOLDER = ROOT / "data" / "s80"
@@ -101,6 +101,9 @@ def main():
     posts = {site_id: SHEET_POSTS.get(site_id) or index_posts[no] or USER_SHEET_NOTE.format(no)
              for site_id, no in official_no.items()}
     rows, sheet_names = sheet_rows(80, records, games_by_id, posts.__getitem__)
+    # the printed Totals and Team lines, for team totals on game pages and team records (Season 82 layout)
+    details = sheet_totals(records, games_by_id)
+    (FOLDER / "box_score_details.json").write_text(json.dumps(details, indent=2) + "\n", encoding="utf-8")
     rows.sort(key=lambda r: (int(r["game_id"]), r["team"], not r["starter"], -r["pts"]))
     with open(FOLDER / "player_game_stats.csv", "w", encoding="utf-8", newline="") as f:
         writer = csv.DictWriter(f, fieldnames=COLUMNS)

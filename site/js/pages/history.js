@@ -1,0 +1,411 @@
+// Team history: UAAP men's records, streaks and oddities across the Final Four era (Season 57 on), from
+// data/team-history.json (scripts/build_team_history.py). Records are the final elimination standings.
+
+let teamHistory;
+let teamHistoryRequest;
+let historyWinsThreshold = 10;
+
+function loadTeamHistory() {
+  if (!teamHistoryRequest) {
+    teamHistoryRequest = fetch("data/team-history.json")
+      .then((response) => {
+        if (!response.ok) throw new Error(`team-history.json: HTTP ${response.status}`);
+        return response.json();
+      })
+      .then((data) => { teamHistory = data; })
+      .catch((error) => { teamHistoryRequest = undefined; throw error; });
+  }
+  return teamHistoryRequest;
+}
+
+// Season 69 (no La Salle) carries the asterisk the owner asked for; Season 67's awarded title a dagger.
+const HISTORY_MARKS = { 69: "*", 67: "†" };
+const historyYear = (s) => `${s.season + 1937}–${String(s.season + 1938).slice(2)}`;
+
+function historySeason(s, { mark = true } = {}) {
+  return `<a href="${href("standings", "season", s.key)}" title="${esc(`Season ${s.season} (${historyYear(s)}) standings`)}">S${s.season}</a>`
+    + (mark && HISTORY_MARKS[s.season] === "*" ? '<sup class="history-mark" title="Seven teams; La Salle was suspended">*</sup>' : "");
+}
+
+function historyTeam(code, s) {
+  const name = teamHistory.teams[code] || code;
+  const season = s?.key || teamHistory.seasons.at(-1).key;
+  return `<a class="team-label" data-team="${esc(code)}" href="${href("team/" + code, "season", season)}"
+    title="${esc(name)}" aria-label="${esc(code + " · " + name)}">${teamLogo(code)}<span>${esc(code)}</span></a>`;
+}
+
+const historyRecord = (row) => `${row.w}–${row.l}`;
+const historyRow = (s, team) => s.standings.find((r) => r.team === team);
+const historyTitleMark = (s) => (s.finals.played_winner !== s.champion
+  ? '<sup class="history-mark" title="Awarded: La Salle won the series on the court">†</sup>' : "");
+
+// Everything the page shows, computed once per load.
+function historyFacts(H) {
+  const seasons = H.seasons;
+  const teams = new Map();
+  const team = (code) => {
+    if (!teams.has(code)) {
+      teams.set(code, { team: code, seasons: 0, w: 0, l: 0, ff: 0, finals: 0, titles: 0, ttb: 0, ttbLost: 0, faced: 0,
+        facedWon: 0, bye: 0, g: [[0, 0], [0, 0], [0, 0]], afterG1Win: [0, 0], afterG1Loss: [0, 0], seeds: {} });
+    }
+    return teams.get(code);
+  };
+  for (const s of seasons) {
+    for (const row of s.standings) {
+      const t = team(row.team);
+      t.seasons++; t.w += row.w; t.l += row.l;
+      if (row.playoffs) t.ff++;
+    }
+    const f = s.finals;
+    for (const code of f.teams) {
+      const t = team(code);
+      t.finals++;
+      if (code === s.champion) t.titles++;
+      if (!s.semis.some((x) => x.teams.includes(code))) t.bye++;  // stepladder No. 1: straight to the Finals
+    }
+    for (const x of s.semis) {
+      if (x.rule !== "ttb") continue;
+      const [hi, lo] = x.teams;
+      team(hi).ttb++; team(lo).faced++;
+      if (x.winner !== hi) { team(hi).ttbLost++; team(lo).facedWon++; }
+    }
+    f.games.forEach((g, i) => {
+      for (const code of f.teams) team(code).g[i][g.winner === code ? 0 : 1]++;
+    });
+    const g1 = f.games[0]?.winner;
+    if (g1) {
+      for (const code of f.teams) {
+        const bucket = code === g1 ? team(code).afterG1Win : team(code).afterG1Loss;
+        bucket[f.played_winner === code ? 0 : 1]++;
+      }
+    }
+    const champ = historyRow(s, s.champion);
+    team(s.champion).seeds[champ.seed] = (team(s.champion).seeds[champ.seed] || 0) + 1;
+  }
+  return { seasons, teams: [...teams.values()] };
+}
+
+// Longest runs of consecutive seasons where test(season, row) holds. A season a team did not play ends a run,
+// except a suspension (La Salle, Season 69), which is skipped like the missing Season 83 and named in the card.
+function historySeasonRuns(seasons, test) {
+  const runs = [];
+  const codes = [...new Set(seasons.flatMap((s) => s.standings.map((r) => r.team)))];
+  for (const code of codes) {
+    let run = null;
+    seasons.forEach((s, i) => {
+      if (s.suspended?.includes(code)) {
+        if (run) run.skipped = [...(run.skipped || []), s];
+        return;
+      }
+      const row = historyRow(s, code);
+      if (row && test(s, row)) {
+        run ||= { team: code, from: s, count: 0 };
+        run.count++; run.to = s; run.active = i === seasons.length - 1;
+      } else if (run) {
+        runs.push(run); run = null;
+      }
+    });
+    if (run) runs.push(run);
+  }
+  return runs.sort((a, b) => b.count - a.count || b.to.season - a.to.season);
+}
+
+// Longest winning and losing streaks over the seasons whose every elimination game is dated.
+function historyGameRuns(H) {
+  const order = Object.keys(H.streak_games).map(Number).sort((a, b) => a - b);
+  const bySeason = new Map(H.seasons.map((s) => [s.season, s]));
+  const runs = { won: [], lost: [] };
+  const open = new Map();  // team -> {won, run}
+  const close = (code) => {
+    const o = open.get(code);
+    if (o) runs[o.won ? "won" : "lost"].push(o.run);
+    open.delete(code);
+  };
+  for (const season of order) {
+    for (const [a, b, winner, date] of H.streak_games[season]) {
+      for (const code of [a, b]) {
+        const won = winner === code;
+        const o = open.get(code);
+        if (!o || o.won !== won) {
+          close(code);
+          open.set(code, { won, run: { team: code, count: 0, from: { s: bySeason.get(season), date } } });
+        }
+        const run = open.get(code).run;
+        run.count++; run.to = { s: bySeason.get(season), date };
+      }
+    }
+  }
+  const lastSeason = order.at(-1);
+  for (const code of [...open.keys()]) {
+    open.get(code).run.active = open.get(code).run.to.s.season === lastSeason;
+    close(code);
+  }
+  const sort = (list) => list.sort((x, y) => y.count - x.count || y.to.date.localeCompare(x.to.date));
+  return { seasons: order, won: sort(runs.won), lost: sort(runs.lost) };
+}
+
+function historyTopRuns(runs, limit = 5) {
+  if (runs.length <= limit) return runs;
+  const cut = runs[limit - 1].count;
+  return runs.filter((r, i) => i < limit || r.count === cut).slice(0, limit + 3);
+}
+
+function historyRunCard(title, runs, unit, { dates = false } = {}) {
+  const span = (r) => {
+    if (dates) {
+      const day = (d) => new Date(d + "T00:00:00").toLocaleDateString("en-US", { month: "short", day: "numeric" });
+      return `${historySeason(r.from.s)} ${esc(day(r.from.date))} – ${historySeason(r.to.s)} ${esc(day(r.to.date))}`;
+    }
+    const skipped = (r.skipped || []).filter((s) => s.season < r.to.season);
+    return (r.count === 1 ? historySeason(r.from) : `${historySeason(r.from)}–${historySeason(r.to)}`)
+      + (skipped.length ? ` <span class="muted">(${skipped.map((s) => `not S${s.season}, suspended`).join("; ")})</span>` : "");
+  };
+  const rows = historyTopRuns(runs).map((r, i) => `<tr><td>${i + 1}</td><td class="left">${historyTeam(r.team, dates ? r.to.s : r.to)}</td>
+    <td><strong>${r.count}</strong></td><td class="left">${span(r)}${r.active ? ' <span class="status-tag">Active</span>' : ""}</td></tr>`).join("");
+  return `<section class="card leader-card"><h3>${esc(title)}</h3>
+    <div class="table-wrap table-compact"><table><thead><tr><th>#</th><th class="left">Team</th><th>${esc(unit)}</th>
+    <th class="left">${dates ? "From – to" : "Seasons"}</th></tr></thead><tbody>${rows}</tbody></table></div></section>`;
+}
+
+const historyPct = (w, l) => (w + l ? (w / (w + l)).toFixed(3).replace(/^0/, "") : "—");
+const historyWL = ([w, l]) => `${w}–${l}`;
+
+function historyAllTime(facts) {
+  const cols = [
+    { key: "team", label: "Team", left: true, sticky: true, render: (t) => historyTeam(t.team), sortValue: (t) => t.team },
+    { key: "seasons", label: "Seasons" },
+    { key: "w", label: "W" },
+    { key: "l", label: "L" },
+    { key: "pct", label: "Pct", value: (t) => t.w / (t.w + t.l), render: (t) => historyPct(t.w, t.l) },
+    { key: "ff", label: "Final Four", title: "Final Four (or stepladder) appearances" },
+    { key: "finals", label: "Finals" },
+    { key: "titles", label: "Titles", render: (t) => `<strong>${t.titles}</strong>` },
+    { key: "conv", label: "FF → Finals", title: "Final Four appearances that reached the Finals",
+      value: (t) => (t.ff ? t.finals / t.ff : -1), render: (t) => `${t.finals} of ${t.ff}` },
+    { key: "fin", label: "Finals W–L", title: "Finals series won and lost (official results)",
+      value: (t) => t.titles - (t.finals - t.titles), render: (t) => `${t.titles}–${t.finals - t.titles}` },
+    { key: "ttb", label: "Twice-to-beat", title: "Semifinals with the twice-to-beat advantage" },
+    { key: "ttbLost", label: "Lost it", title: "Twice-to-beat semifinals lost (two straight losses)" },
+    { key: "faced", label: "Faced it", title: "Semifinals against a twice-to-beat team" },
+    { key: "facedWon", label: "Beat it", title: "Semifinals won against a twice-to-beat team (two straight wins)" },
+  ];
+  return table("history-all-time", cols, facts.teams, { defaultKey: "titles", scrollLabel: "All-time team records" });
+}
+
+function historyChampionsBySeed(facts) {
+  const cards = [1, 2, 3, 4].map((seed) => {
+    const list = facts.seasons.filter((s) => historyRow(s, s.champion).seed === seed);
+    const items = list.map((s) => `<li>${historySeason(s)} ${historyTeam(s.champion, s)}${historyTitleMark(s)}
+      <span class="muted">${historyRecord(historyRow(s, s.champion))}</span></li>`).join("");
+    return `<section class="card history-seed-card"><h3>No. ${seed} seed <span class="muted">${list.length}</span></h3>
+      ${items ? `<ul class="history-list">${items}</ul>` : '<p class="muted small">None yet.</p>'}</section>`;
+  }).join("");
+  return `<div class="history-seed-grid">${cards}</div>`;
+}
+
+function historyFinals(facts) {
+  const { seasons, teams } = facts;
+  const g1Won = seasons.filter((s) => s.finals.games[0].winner === s.finals.played_winner).length;
+  const threes = seasons.filter((s) => s.finals.games.length === 3);
+  const comebacks = seasons.filter((s) => s.finals.games[0].winner !== s.finals.played_winner);
+  const series = seasons.slice().reverse().map((s) => {
+    const f = s.finals;
+    const loser = f.teams.find((t) => t !== s.champion);
+    const games = f.games.map((g, i) => {
+      const other = f.teams.find((t) => t !== g.winner);
+      return `<a class="history-game" href="${href("game/" + g.game_id, "playoffs", s.key)}" title="View box score">G${i + 1}
+        <strong>${esc(g.winner)}</strong> ${g.score[g.winner]}–${g.score[other]}</a>`;
+    }).join(" ");
+    const note = f.games[0].winner !== f.played_winner
+      ? `<span class="status-tag">Won G1, lost G2 and G3: ${esc(f.games[0].winner)}</span>`
+      : f.games.length === 2 ? '<span class="muted small">Sweep</span>' : '<span class="muted small">Game 3</span>';
+    return { s, loser, games, note };
+  });
+  const rows = series.map(({ s, loser, games, note }) => `<tr><td class="left">${historySeason(s)}</td>
+    <td class="left">${historyTeam(s.champion, s)}${historyTitleMark(s)} <span class="muted small">No. ${historyRow(s, s.champion).seed}</span></td>
+    <td class="left">${historyTeam(loser, s)} <span class="muted small">No. ${historyRow(s, loser).seed}</span></td>
+    <td class="left history-games">${games}</td><td class="left">${note}</td></tr>`).join("");
+  const teamCols = [
+    { key: "team", label: "Team", left: true, sticky: true, render: (t) => historyTeam(t.team), sortValue: (t) => t.team },
+    { key: "finals", label: "Finals" },
+    { key: "titles", label: "Won" },
+    { key: "lost", label: "Lost", value: (t) => t.finals - t.titles, render: (t) => t.finals - t.titles },
+    ...[0, 1, 2].map((i) => ({ key: "g" + (i + 1), label: `G${i + 1} W–L`, value: (t) => t.g[i][0] - t.g[i][1], render: (t) => historyWL(t.g[i]) })),
+    { key: "afterWin", label: "Won G1 → series", title: "Series won–lost after winning Game 1 (as played)",
+      value: (t) => t.afterG1Win[0], render: (t) => historyWL(t.afterG1Win) },
+    { key: "afterLoss", label: "Lost G1 → series", title: "Series won–lost after losing Game 1 (as played)",
+      value: (t) => t.afterG1Loss[0], render: (t) => historyWL(t.afterG1Loss) },
+  ];
+  const finalists = teams.filter((t) => t.finals);
+  return `<p>The Game 1 winner won the Finals <strong>${g1Won} of ${seasons.length}</strong> times. ${threes.length} Finals went to a
+    Game 3; teams that won Game 1 and then lost Games 2 and 3: ${comebacks.map((s) => `${esc(s.finals.games[0].winner)} (${historySeason(s)})`).join(", ")}.</p>
+    ${table("history-finals-teams", teamCols, finalists, { defaultKey: "finals", scrollLabel: "Finals records by team" })}
+    <h3 class="ask-subhead">Every Finals</h3>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Every Finals series"><table>
+      <thead><tr><th class="left">Season</th><th class="left">Champion</th><th class="left">Runner-up</th><th class="left">Games</th><th class="left">Note</th></tr></thead>
+      <tbody>${rows}</tbody></table></div>`;
+}
+
+function historyUpsets(facts) {
+  const rows = facts.seasons.slice().reverse().flatMap((s) => s.semis.filter((x) => x.rule === "ttb" && x.winner !== x.teams[0]).map((x) => {
+    const [hi, lo] = x.teams;
+    return `<tr><td class="left">${historySeason(s)}</td>
+      <td class="left">${historyTeam(hi, s)} <span class="muted small">No. ${x.seeds[0]} · ${historyRecord(historyRow(s, hi))}</span></td>
+      <td class="left">${historyTeam(lo, s)} <span class="muted small">No. ${x.seeds[1]} · ${historyRecord(historyRow(s, lo))}</span></td>
+      <td class="left">${lo === s.champion ? "Won the title" : lo === s.finals.teams.find((t) => t !== s.champion) ? "Lost the Finals" : "—"}</td></tr>`;
+  })).join("");
+  const unbeaten = facts.seasons.flatMap((s) => s.standings.filter((r) => r.l === 0).map((r) => {
+    const f = s.finals;
+    const finalsRecord = f.teams.includes(r.team)
+      ? `${f.games.filter((g) => g.winner === r.team).length}–${f.games.filter((g) => g.winner !== r.team).length}` : "";
+    const result = r.team === s.champion ? `Won the title, ${finalsRecord} in the Finals`
+      : f.teams.includes(r.team) ? `Lost the Finals ${finalsRecord} to ${esc(s.champion)}` : "Did not reach the Finals";
+    return `<tr><td class="left">${historySeason(s)}</td><td class="left">${historyTeam(r.team, s)}</td><td>${historyRecord(r)}</td>
+      <td class="left">${result}</td></tr>`;
+  })).join("");
+  return `<h3 class="ask-subhead">Twice-to-beat teams that lost both games</h3>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Twice-to-beat upsets"><table>
+      <thead><tr><th class="left">Season</th><th class="left">Had the advantage</th><th class="left">Won the series</th><th class="left">Then</th></tr></thead>
+      <tbody>${rows}</tbody></table></div>
+    <h3 class="ask-subhead">Unbeaten in the eliminations</h3>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Unbeaten elimination rounds"><table>
+      <thead><tr><th class="left">Season</th><th class="left">Team</th><th>Record</th><th class="left">Postseason</th></tr></thead>
+      <tbody>${unbeaten}</tbody></table></div>`;
+}
+
+// Seasons grouped by a count, largest first: "4 teams: S68 (FEU, DLSU, ADMU, UE)".
+function historyGroups(groups, label) {
+  return `<div class="table-wrap" tabindex="0" role="region" aria-label="${esc(label)}"><table>
+    <thead><tr><th>${esc(label)}</th><th>Seasons</th><th class="left">Which</th></tr></thead><tbody>
+    ${groups.map(([count, items]) => `<tr><td><strong>${esc(count)}</strong></td><td>${items.length}</td>
+      <td class="left history-chips">${items.join(" ")}</td></tr>`).join("")}</tbody></table></div>`;
+}
+
+function historyOddities(facts) {
+  const { seasons } = facts;
+  const threshold = historyWinsThreshold;
+  const byCount = new Map();
+  for (const s of seasons) {
+    const list = s.standings.filter((r) => r.w >= threshold);
+    if (!byCount.has(list.length)) byCount.set(list.length, []);
+    byCount.get(list.length).push(`<span class="history-chip">${historySeason(s)}${list.length
+      ? ` <span class="muted">${list.map((r) => `${esc(r.team)} ${historyRecord(r)}`).join(", ")}</span>` : ""}</span>`);
+  }
+  const winGroups = [...byCount.entries()].sort((a, b) => b[0] - a[0])
+    .map(([n, items]) => [`${n} team${n === 1 ? "" : "s"}`, items.reverse()]);
+  const pills = [8, 9, 10, 11, 12].map((n) => `<button type="button" class="cat-pill${n === threshold ? " active" : ""}"
+    data-history-wins="${n}" aria-pressed="${n === threshold}">${n}+ wins</button>`).join("");
+
+  const missed = seasons.slice().reverse().flatMap((s) => s.standings.filter((r) => r.w >= r.l && !r.playoffs).map((r) => {
+    const lost = s.seeding.find((x) => x.teams.includes(r.team) && x.winner !== r.team);
+    return `<tr><td class="left">${historySeason(s)}</td><td class="left">${historyTeam(r.team, s)}</td><td>${historyRecord(r)}</td>
+      <td>No. ${r.seed}</td><td class="left">${lost ? `Lost the playoff for No. 4 to ${esc(lost.winner)}` : "Finished outside the top four"}</td></tr>`;
+  })).join("");
+  const losing = seasons.slice().reverse().flatMap((s) => s.standings.filter((r) => r.w < r.l && r.playoffs).map((r) => {
+    const result = r.team === s.champion ? "Won the title" : s.finals.teams.includes(r.team) ? "Lost the Finals"
+      : "Lost in the semifinals";
+    return `<tr><td class="left">${historySeason(s)}</td><td class="left">${historyTeam(r.team, s)}</td><td>${historyRecord(r)}</td>
+      <td>No. ${r.seed}</td><td class="left">${result}</td></tr>`;
+  })).join("");
+  const winless = seasons.slice().reverse().flatMap((s) => s.standings.filter((r) => r.w === 0)
+    .map((r) => `<span class="history-chip">${historySeason(s)} ${historyTeam(r.team, s)} <span class="muted">${historyRecord(r)}</span></span>`));
+
+  const byMin = new Map();
+  for (const s of seasons) {
+    const fewest = Math.min(...s.standings.map((r) => r.w));
+    const last = s.standings.filter((r) => r.w === fewest).map((r) => `${esc(r.team)} ${historyRecord(r)}`).join(", ");
+    if (!byMin.has(fewest)) byMin.set(fewest, []);
+    byMin.get(fewest).push(`<span class="history-chip">${historySeason(s)} <span class="muted">${last}</span></span>`);
+  }
+  const minGroups = [...byMin.entries()].sort((a, b) => b[0] - a[0])
+    .map(([n, items]) => [n ? `${n}+` : "0 (a winless team)", items.reverse()]);
+
+  return `<h3 class="ask-subhead">Seasons by number of teams with ${threshold}+ wins</h3>
+    <div class="cat-pills" role="group" aria-label="Win threshold">${pills}</div>
+    ${historyGroups(winGroups, `Teams with ${threshold}+ wins`)}
+    <h3 class="ask-subhead">.500 or better, no Final Four</h3>
+    <div class="table-wrap" tabindex="0" role="region" aria-label=".500 or better teams that missed the Final Four"><table>
+      <thead><tr><th class="left">Season</th><th class="left">Team</th><th>Record</th><th>Finish</th><th class="left">How</th></tr></thead>
+      <tbody>${missed}</tbody></table></div>
+    <h3 class="ask-subhead">Losing record, in the Final Four</h3>
+    <div class="table-wrap" tabindex="0" role="region" aria-label="Final Four teams with a losing record"><table>
+      <thead><tr><th class="left">Season</th><th class="left">Team</th><th>Record</th><th>Seed</th><th class="left">Result</th></tr></thead>
+      <tbody>${losing || '<tr><td class="left muted" colspan="5">None.</td></tr>'}</tbody></table></div>
+    <h3 class="ask-subhead">Every team won at least…</h3>
+    <p class="note">The fewest wins by any team that season, and who had them.</p>
+    ${historyGroups(minGroups, "Every team won")}
+    <h3 class="ask-subhead">Winless seasons</h3>
+    <p class="history-chips">${winless.join(" ")}</p>`;
+}
+
+function historyStreaks(facts, H) {
+  const { seasons } = facts;
+  const inFinals = (s, r) => s.finals.teams.includes(r.team);
+  const top2 = (s, r) => s.semis.some((x) => x.rule === "ttb" && x.teams[0] === r.team)
+    || (inFinals(s, r) && !s.semis.some((x) => x.teams.includes(r.team)));
+  const cards = [
+    ["Final Four in a row", (s, r) => r.playoffs],
+    ["Missed the Final Four in a row", (s, r) => !r.playoffs],
+    ["Finals in a row", inFinals],
+    ["Titles in a row", (s, r) => s.champion === r.team],
+    ["Final Four but no Finals, in a row", (s, r) => r.playoffs && !inFinals(s, r)],
+    ["Twice-to-beat (or a Finals bye) in a row", top2],
+    ["Winning record in a row", (s, r) => r.w > r.l],
+    ["Losing record in a row", (s, r) => r.w < r.l],
+    [".500 or better in a row", (s, r) => r.w >= r.l],
+    [".500 or worse in a row", (s, r) => r.w <= r.l],
+    ["8+ wins in a row", (s, r) => r.w >= 8],
+    ["10+ wins in a row", (s, r) => r.w >= 10],
+  ].map(([title, test]) => historyRunCard(title, historySeasonRuns(seasons, test), "Seasons")).join("");
+  const games = historyGameRuns(H);
+  return `<div class="leader-grid">${cards}</div>
+    <h3 class="ask-subhead">Winning and losing streaks, game by game</h3>
+    <p class="note">Elimination games in date order across Seasons ${games.seasons[0]}–${games.seasons.at(-1)}, the seasons whose
+      every game is dated (Season 83 was not held). Playoff and seeding games are left out.</p>
+    <div class="leader-grid">${historyRunCard("Longest winning streaks", games.won, "Wins", { dates: true })}
+      ${historyRunCard("Longest losing streaks", games.lost, "Losses", { dates: true })}</div>`;
+}
+
+function pageHistory() {
+  if (!teamHistory) return '<h1>Team history</h1><p class="muted">The team history could not be loaded.</p>';
+  const facts = historyFacts(teamHistory);
+  const first = facts.seasons[0], last = facts.seasons.at(-1);
+  const notes = facts.seasons.filter((s) => s.note)
+    .map((s) => `<p class="limited-note">${HISTORY_MARKS[s.season] ? `<strong>${HISTORY_MARKS[s.season]}</strong> ` : ""}${historySeason(s, { mark: false })}: ${esc(s.note)}</p>`).join("");
+  return `<h1>Team history</h1>
+    <p class="muted">UAAP men's basketball in the Final Four era: Season ${first.season} (${historyYear(first)}) to Season ${last.season}
+      (${historyYear(last)}), ${facts.seasons.length} seasons. Records are the final elimination standings; the Final Four counts the four
+      playoff teams of the stepladder seasons (Seasons 70 and 82) too.</p>
+    <nav class="cat-pills" aria-label="On this page">
+      <a class="cat-pill" href="#history-all-time">All-time</a><a class="cat-pill" href="#history-seeds">Champions by seed</a>
+      <a class="cat-pill" href="#history-finals">Finals</a><a class="cat-pill" href="#history-upsets">Twice-to-beat</a>
+      <a class="cat-pill" href="#history-oddities">Lucky and unlucky</a><a class="cat-pill" href="#history-streaks">Streaks</a></nav>
+    <h2 id="history-all-time">All-time records</h2>
+    ${historyAllTime(facts)}
+    <h2 id="history-seeds">Champions by seed</h2>
+    ${historyChampionsBySeed(facts)}
+    <h2 id="history-finals">Finals</h2>
+    ${historyFinals(facts)}
+    <h2 id="history-upsets">Twice-to-beat upsets and unbeaten teams</h2>
+    ${historyUpsets(facts)}
+    <h2 id="history-oddities">Lucky and unlucky seasons</h2>
+    ${historyOddities(facts)}
+    <h2 id="history-streaks">Streaks</h2>
+    ${historyStreaks(facts, teamHistory)}
+    ${notes}`;
+}
+
+app.addEventListener("click", (e) => {
+  const pill = e.target.closest("[data-history-wins]");
+  if (pill) {
+    historyWinsThreshold = Number(pill.dataset.historyWins);
+    render();
+    app.querySelector(`[data-history-wins="${historyWinsThreshold}"]`)?.focus({ preventScroll: true });
+    return;
+  }
+  const jump = e.target.closest('a[href^="#history-"]');
+  if (jump) {  // in-page links: the router owns the hash, so scroll instead of navigating
+    e.preventDefault();
+    document.getElementById(jump.getAttribute("href").slice(1))?.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+});

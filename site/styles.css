@@ -1229,3 +1229,38 @@ tbody tr.row-total > th, tbody tr.row-subtotal > th { font-weight: 800; }
 .page-note strong { color: var(--text); font-weight: 650; }
 .page-note > div { display: inline; }
 .page-note .limited-sources { display: inline; margin-left: 4px; font-size: 13px; }
+
+/* ---------- team history ---------- */
+.history-mark { color: var(--brand); font-weight: 700; margin-left: 1px; }
+.history-seed-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: var(--s3); }
+.history-seed-card h3 { display: flex; justify-content: space-between; align-items: baseline; margin: 0 0 var(--s2); font-size: 15px; }
+.history-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.history-list li { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 13.5px; }
+.history-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+td.history-chips { padding-top: 8px; padding-bottom: 8px; }
+.history-chip { display: inline-flex; align-items: center; gap: 6px; padding: 3px 9px; border: 1px solid var(--line);
+  border-radius: 999px; background: var(--surface-2); font-size: 12.5px; white-space: nowrap; }
+.history-chip .team-label .team-logo { width: 16px; height: 16px; }
+.history-games { white-space: nowrap; }
+.history-game { display: inline-block; margin-right: 8px; color: var(--muted); font-size: 12.5px; }
+.history-game strong { color: var(--text); }
+
+/* Records: Players / Teams toggle, linked record values, "+N more" ties */
+.records-tabs { margin: var(--s3) 0 var(--s2); }
+.record-value { color: var(--text); text-decoration: none; white-space: nowrap; }
+.record-value:hover strong, .record-value:focus-visible strong { color: var(--brand); text-decoration: underline; }
+.record-more { margin: 0; padding: 8px 14px 12px; }
+
+/* GOAT ladder */
+.goat-lead { margin: var(--s3) 0 var(--s4); font-size: 15px; }
+.goat-rule { white-space: normal; min-width: 260px; line-height: 1.45; }
+.goat-players { display: grid; gap: var(--s2); }
+.goat-player { padding: 0; }
+.goat-player > summary { display: flex; align-items: baseline; gap: 8px; padding: 12px 16px; cursor: pointer; list-style: none; }
+.goat-player > summary::-webkit-details-marker { display: none; }
+.goat-player > summary:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.goat-player[open] > summary { border-bottom: 1px solid var(--line); }
+.goat-player > .table-wrap, .goat-player > .note { margin: var(--s2) 16px; }
+.goat-rank { min-width: 1.8em; color: var(--muted); font-weight: 700; font-variant-numeric: tabular-nums; }
+.goat-total { margin-left: auto; color: var(--brand); font-weight: 800; font-variant-numeric: tabular-nums; }
+.goat-honors { display: block; max-width: 230px; margin-top: 2px; color: var(--muted); font-size: 12px; white-space: normal; line-height: 1.35; }
