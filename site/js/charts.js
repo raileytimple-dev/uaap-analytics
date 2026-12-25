@@ -233,14 +233,87 @@ function drawRaceChart(box, { series, selected, format, tip, onSelect }) {
 
 // rows: [{ name (HTML), detail (text), value (number), display (text) }], best first. Empty when there are fewer
 // than three rows or any value is negative (bars start at zero).
+// Stacked bars split a total by stage, in season order. Colors are --chart-r1/-r2/-po (validated as a set
+// for color-blind separation in both themes; the 2px gaps, the legend and the tooltip carry identity too).
+const BAR_PARTS = [["r1", "1st round"], ["r2", "2nd round"], ["playoffs", "Playoffs"]];
+
+// rows: [{ name (HTML), detail, value, display, tipName?, tipUnit?, parts?: [{ key, value, display }] }]. With parts, each
+// bar is stacked and hovering or focusing a row shows its total and breakdown.
 function barListMarkup(rows, label) {
   if (rows.length < 3 || rows.some((r) => !(r.value >= 0))) return "";
   const max = Math.max(...rows.map((r) => r.value)) || 1;
-  return `<figure class="bar-list" aria-label="${esc(label)}"><ol>${rows.map((r, i) => `<li${i ? "" : ' class="is-first"'}>
+  const stacked = rows.some((r) => r.parts?.some((p) => p.value > 0));
+  const legend = stacked ? `<figcaption class="bar-legend">${BAR_PARTS.map(([key, name]) =>
+    `<span><i class="bar-key is-${key}" aria-hidden="true"></i>${esc(name)}</span>`).join("")}</figcaption>` : "";
+  const fill = (r) => {
+    const width = `${((r.value / max) * 100).toFixed(1)}%`;
+    const parts = (r.parts || []).filter((p) => p.value > 0);
+    if (!stacked || !parts.length) return `<span class="bar-fill" style="width:${width}"></span>`;
+    return `<span class="bar-fill is-stacked" style="width:${width}">${parts.map((p) =>
+      `<span class="bar-seg is-${p.key}" style="flex-grow:${p.value}"></span>`).join("")}</span>`;
+  };
+  const tipOf = (r) => {
+    const parts = BAR_PARTS.map(([key, name]) => [key, name, r.parts?.find((p) => p.key === key)]).filter(([, , p]) => p?.value > 0);
+    const text = parts.map(([, name, p]) => `${name} ${p.display}`).join(", ");
+    return ` tabindex="0" data-tip="${esc(JSON.stringify({ name: r.tipName || "", total: `${r.display}${r.tipUnit ? ` ${r.tipUnit}` : ""}`, parts: parts.map(([key, name, p]) => [key, name, p.display]) }))}"`
+      + ` aria-label="${esc(`${r.tipName || ""} ${r.display}${text ? `: ${text}` : ""}`.trim())}"`;
+  };
+  return `<figure class="bar-list${stacked ? " is-stacked" : ""}" aria-label="${esc(label)}">${legend}<ol>${rows.map((r, i) => `<li${i ? "" : ' class="is-first"'}${stacked ? tipOf(r) : ""}>
       <span class="bar-name">${r.name}${r.detail ? ` <span class="bar-detail">${esc(r.detail)}</span>` : ""}</span>
-      <span class="bar-track" aria-hidden="true"><span class="bar-fill" style="width:${((r.value / max) * 100).toFixed(1)}%"></span></span>
+      <span class="bar-track" aria-hidden="true">${fill(r)}</span>
       <span class="bar-value">${esc(r.display)}</span>
-    </li>`).join("")}</ol></figure>`;
+    </li>`).join("")}</ol>${stacked ? '<div class="chart-tip bar-tip" hidden></div>' : ""}</figure>`;
+}
+
+// One tooltip per stacked bar list, built with textContent: the total, then each stage with a line key.
+function showBarTip(li) {
+  const figure = li.closest(".bar-list");
+  const tip = figure?.querySelector(".bar-tip");
+  if (!tip) return;
+  let data;
+  try { data = JSON.parse(li.dataset.tip); } catch { return; }
+  tip.replaceChildren();
+  const head = document.createElement("strong");
+  head.textContent = data.total;
+  const who = document.createElement("span");
+  who.textContent = data.name;
+  tip.append(head, who);
+  for (const [key, name, display] of data.parts) {
+    const row = document.createElement("span");
+    row.className = "tip-row";
+    const mark = document.createElement("i");
+    mark.className = `tip-key is-${key}`;
+    const value = document.createElement("b");
+    value.textContent = display;
+    row.append(mark, value, document.createTextNode(` ${name}`));
+    tip.append(row);
+  }
+  figure.querySelectorAll("li.is-active").forEach((x) => x.classList.remove("is-active"));
+  li.classList.add("is-active");
+  figure.classList.add("is-hovering");
+  tip.hidden = false;
+  const box = figure.getBoundingClientRect();
+  const bar = li.querySelector(".bar-fill").getBoundingClientRect();
+  const half = tip.offsetWidth / 2;
+  tip.style.left = `${Math.min(box.width - half - 4, Math.max(half + 4, bar.right - box.left))}px`;
+  tip.style.top = `${bar.top - box.top}px`;
+}
+function hideBarTip(figure) {
+  figure.querySelector(".bar-tip")?.setAttribute("hidden", "");
+  figure.classList.remove("is-hovering");
+  figure.querySelectorAll("li.is-active").forEach((x) => x.classList.remove("is-active"));
+}
+if (typeof document !== "undefined" && typeof document.addEventListener === "function") {
+  const rowOf = (target) => target?.closest?.(".bar-list.is-stacked li");
+  for (const type of ["pointerover", "focusin"]) document.addEventListener(type, (e) => { const li = rowOf(e.target); if (li) showBarTip(li); });
+  document.addEventListener("pointerout", (e) => {
+    const figure = e.target?.closest?.(".bar-list.is-stacked");
+    if (figure && !figure.contains(e.relatedTarget)) hideBarTip(figure);
+  });
+  document.addEventListener("focusout", (e) => {
+    const figure = e.target?.closest?.(".bar-list.is-stacked");
+    if (figure && !figure.contains(e.relatedTarget)) hideBarTip(figure);
+  });
 }
 
 // ---------- page charts ----------

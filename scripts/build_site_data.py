@@ -685,6 +685,7 @@ def game_logs(pgs, tg, *, exact_time=False):
             "tov": int(r["tov"]), "fgm": int(r["fgm"]), "fga": int(r["fga"]),
             "fg3m": int(r["fg3m"]), "fg3a": int(r["fg3a"]), "ftm": int(r["ftm"]),
             "fta": int(r["fta"]), "pm": int(r["plus_minus"]) if pd.notna(r["plus_minus"]) else None,
+            "pf": int(r["pf"]) if pd.notna(r["pf"]) else None,
         })
     return logs
 

@@ -57,7 +57,7 @@ archive/               git-ignored leftovers from earlier work; nothing reads it
   for the owner to decide, not silently "fixed".
 - **Numbers**: per-game stats one decimal, UAAP SP three decimals, NCAA PAV two decimals, percentages one decimal.
 - **Leader rules**: qualified by games played plus each season's attempt minimums (`meta.rules`); search uses
-  the same rule (`qualifiedFor`) and `tests/verify_search.cjs` checks all 135 boards match the site.
+  the same rule (`qualifiedFor`) and `tests/verify_search.cjs` checks all 160 boards match the site.
 - **Cache busting**: after changing site JS or CSS, bump the `?v=` tags in `site/index.html`, or visitors keep old files.
 - **Seeding/tiebreaker games** are "Extra Games": excluded from player stats, game logs and search.
 - **Design** (chosen by the owner, December 2026): warm "hardwood" look, burnt-orange brand (`--brand`),
@@ -81,6 +81,30 @@ teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `statLin
 `champions`. Each answer is `answerCard()` (headline sentence + table + related questions).
 
 ## Change log
+
+### 2026-12-25: Ask bars stacked by stage
+- Career totals, games played and stat-line counts ("most career fouls", "most games played", "double double") split each
+  bar into 1st round, 2nd round and playoffs (`BAR_PARTS`/`showBarTip()` in `charts.js`, `stageParts()` and the per-stage
+  sums in `aggregate()` in `search.js`). A legend sits above; hover or keyboard focus shows the total and each stage. A
+  question that names a stage, a percentage or ratio, and season leader boards keep plain bars.
+- Colors are new tokens `--chart-r1/-r2/-po` (light `#1f8a70`/`#d2561b`/`#e0a10f`, dark `#26a07f`/`#cf4a2a`/`#bf962e`),
+  checked with the dataviz palette validator on `--surface` in both themes (color-blind ΔE >= 10.7 light, 10.2 dark). The
+  owner's green/red/yellow idea is kept as teal/orange-red/gold: a true green next to red fails for color-blind readers.
+  The light gold is under 3:1 on the surface, so the printed totals, legend and table carry the values too.
+
+### 2026-12-25: assist-to-turnover ratio in search
+- New stat `ast_to` ("best assists to turnover ratio", "ast/to", "a/to", "career assist turnover ratio", "best a/to in the
+  Finals"). Season values come from season totals (`ast_total / tov_total`; `tov_total` added to the player rows in
+  `build_search_index.py`), qualified by the games rule plus 30 assists; stage answers need 10 assists, careers 100
+  (`RATIO_MINIMUM`). Two decimals. Single-game and team ratio questions say they are not available. No ranking link
+  (the site has no ratio page). Season 89 leader: Mathew Montebon, 3.29; career: Jerie Pingoy, 2.63.
+
+### 2026-12-25: fouls in search
+- Personal fouls (`pf`) are now a search stat: "most fouls committed", "most fouls in a game", "most career fouls", "most fouls
+  in the Finals", "team with most fouls", "Alarcon career fouls". `pf` was added to the game logs (`game_logs()`), the
+  player-season rows and `LINE_STATS` in `build_search_index.py` (appearances and team games). Fouls and turnovers read
+  "highest"/"most and fewest" instead of "best". The board check now includes fouls (160 boards). The 6-foul games (Season 85
+  Finals Game 3 Alarcon, Season 84 game 9 Magbuhos) are as the sources print them and stay on the research list.
 
 ### 2026-12-25: career minutes and one player's career totals
 - Career totals now include minutes ("most total minutes played during their UAAP tenure", "most career minutes"; Nic Cabañero

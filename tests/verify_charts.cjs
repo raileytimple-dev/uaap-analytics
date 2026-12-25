@@ -100,10 +100,14 @@ const ask = (question) => { context.question = question; return evaluate('answer
 for (const question of ['Who led UAAP Season 89 in scoring?', 'most assists in a Finals game', 'most points in history',
   'highest scoring team in a game', 'biggest win in history']) {
   const html = ask(question);
-  assert.equal((html.match(/<li/g) || []).length >= 3 && html.includes('class="bar-list"'), true, `bars for "${question}"`);
-  assert.ok(html.indexOf('class="bar-list"') < html.indexOf('<table'), `bars sit above the table for "${question}"`);
+  assert.equal((html.match(/<li/g) || []).length >= 3 && /class="bar-list[" ]/.test(html), true, `bars for "${question}"`);
+  assert.ok(html.search(/class="bar-list[" ]/) < html.indexOf('<table'), `bars sit above the table for "${question}"`);
 }
 assert.match(ask('Who led UAAP Season 89 in scoring?'), /class="is-first"[\s\S]*Lagat[\s\S]*20\.7/);
 assert.ok(!ask('fewest turnovers uaap 89').includes('bar-list'), 'no bars for a "fewest" question');
+// career totals stack by stage: a legend, one segment per stage played, a tooltip; a season leader board does not
+const stackedHtml = ask('most points in history');
+assert.ok(stackedHtml.includes('bar-list is-stacked') && stackedHtml.includes('bar-legend') && stackedHtml.includes('bar-seg is-r1') && stackedHtml.includes('bar-tip'), 'stacked stage bars');
+assert.ok(!ask('Who led UAAP Season 89 in scoring?').includes('is-stacked'), 'season leaders keep plain bars');
 
-console.log('Verified chart axis maximums, player trend seasons, game-by-game columns, team margins, standings races and Ask bars.');
+console.log('Verified chart axis maximums, player trend seasons, game-by-game columns, team margins, standings races and Ask bars (plain and stacked by stage).');

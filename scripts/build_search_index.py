@@ -27,11 +27,11 @@ OUTPUT = SITE_DATA / "search-index.json"
 
 PLAYER_FIELDS = ["person", "id", "name", "short", "season", "team", "gp", "min", "pts", "reb", "ast",
                  "stl", "blk", "tov", "fg_pct", "fg3_pct", "ft_pct", "fg3m", "rating", "plus_minus",
-                 "qualified", "fsa", "pts_total", "reb_total", "ast_total", "fga_total", "fg3a_total", "fta_total", "rookie", "stage"]
+                 "qualified", "fsa", "pts_total", "reb_total", "ast_total", "fga_total", "fg3a_total", "fta_total", "rookie", "stage", "pf", "tov_total"]
 GAME_FIELDS = ["season", "game_id", "date", "stage", "team_a", "score_a", "team_b", "score_b", "round"]
 # search-games.json: one row per player appearance and per team game (box-score seasons only)
 GAME_OUTPUT = SITE_DATA / "search-games.json"
-LINE_STATS = ["min", "pts", "reb", "ast", "stl", "blk", "tov", "fgm", "fga", "fg3m", "fg3a", "ftm", "fta"]
+LINE_STATS = ["min", "pts", "reb", "ast", "stl", "blk", "tov", "fgm", "fga", "fg3m", "fg3a", "ftm", "fta", "pf"]
 APPEARANCE_FIELDS = ["pid", "season", "game_id", "team", "opp", "win", *LINE_STATS, "pm"]
 TEAM_GAME_FIELDS = ["season", "game_id", "team", "opp", "win", "pts", "opp_pts", *LINE_STATS[2:]]
 STANDING_FIELDS = ["season", "team", "rank", "w", "l", "pf", "pa"]
@@ -280,7 +280,7 @@ def main():
                 round_or_none(p.get("plus_minus"), 1), 1 if p.get("qualified") and stage_name == "season" and coverage_complete else 0, 1 if p.get("fsa") else 0,
                 totals.get("pts"), totals.get("reb"), totals.get("ast"),
                 totals.get("fga"), totals.get("fg3a"), totals.get("fta"),
-                1 if is_rookie(data, pid) else 0, stage_name,
+                1 if is_rookie(data, pid) else 0, stage_name, round_or_none(p.get("pf")), totals.get("tov"),
             ])
         for g in data.get("games") or []:
             if g.get("score_a") is None or g.get("score_b") is None:

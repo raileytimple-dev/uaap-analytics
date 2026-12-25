@@ -23,6 +23,11 @@ const STAT_DEFS = {
   stl: { phrase: "steals", label: "steals", short: "SPG", words: ["steals", "steal", "spg", "stl"] },
   blk: { phrase: "blocks", label: "blocks", short: "BPG", words: ["blocks", "block", "bpg", "blk", "swats", "blocked"] },
   tov: { phrase: "turnovers", label: "turnovers", short: "TOV", words: ["turnovers", "turnover", "tov"], lowerIsBetter: true },
+  ast_to: { phrase: "assist-to-turnover ratio", label: "assist-to-turnover ratio", short: "AST/TO", ratio: true,
+    words: ["assist to turnover ratio", "assists to turnover ratio", "assist-to-turnover ratio", "assists-to-turnover ratio",
+      "assist turnover ratio", "assists turnover ratio", "assist to turnover", "assists to turnover", "assists to turnovers",
+      "assist-to-turnover", "assist to turnovers", "ast/to", "ast/tov", "ast to", "ast-to", "a/to", "a/t", "ato", "assist ratio"] },
+  pf: { phrase: "fouls", label: "fouls", short: "PF", words: ["fouls", "foul", "personal fouls", "personal foul", "pf", "fouler", "foulers", "fouled"], lowerIsBetter: true },
   min: { phrase: "minutes", label: "minutes", short: "MPG", words: ["minutes", "mpg", "min"] },
   fg_pct: { phrase: "field goal percentage", label: "field goal percentage", short: "FG%", pct: true, words: ["fg%", "field goal percentage", "field goal %", "fg pct", "field goal"] },
   fg3_pct: { phrase: "three-point percentage", label: "three-point percentage", short: "3P%", pct: true, words: ["3p%", "3pt%", "3pt percentage", "three point percentage", "three-point percentage", "3 point percentage", "3pt pct", "three point %"] },
@@ -62,7 +67,7 @@ const STOP_WORDS = new Set(("who what which whos who's the a an in of for on at 
   "with by from about player players team teams season seasons szn year league ever all time alltime history historical " +
   "career careers so far currently current latest last now vs versus against and or compare compared comparison between " +
   "record records standing standings won win wins winner winners champion champions championship championships title titles " +
-  "least fewest lowest worst bottom gp appearances appeared appearance number men mens men's division leaderboard rank ranked ranking rankings uaap ncaa juniors junior " +
+  "least fewest lowest worst bottom committed commited commit commits gp appearances appeared appearance number men mens men's division leaderboard rank ranked ranking rankings uaap ncaa juniors junior " +
   "jrs boys high school hs total totals overall head h2h matchup matchups each other one two three playing played play i " +
   "rookie rookies roy freshman mythical five finals final four playoff playoffs round rounds elimination fsa foreign local locals " +
   "guard guards forward forwards center centers big bigs good great better who's whose many " +
@@ -121,7 +126,8 @@ function prepareSearchIndex(raw) {
   const rowsOf = ({ fields, rows }) => rows.map((row) => Object.fromEntries(fields.map((f, i) => [f, row[i]])));
   const seasons = raw.seasons;
   const seasonByKey = new Map(seasons.map((s) => [s.key, s]));
-  const players = rowsOf(raw.players).map((p) => ({ ...p, meta: seasonByKey.get(p.season) }));
+  const players = rowsOf(raw.players).map((p) => ({ ...p, meta: seasonByKey.get(p.season),
+    ast_to: p.tov_total > 0 && p.ast_total != null ? p.ast_total / p.tov_total : null }));
   const people = new Map();
   for (const p of players) {
     if (!people.has(p.person)) people.set(p.person, { id: p.person, rows: [], tokens: new Set(), names: new Set() });
@@ -404,6 +410,7 @@ const fmtStat = (value, key, { total = false, meta = null } = {}) => value == nu
   : total || key === "gp" ? String(Math.round(value))
   : key === "rating" ? Number(value).toFixed(meta?.rating === "PAV" ? 2 : 3)
   : STAT_DEFS[key]?.pct ? `${Number(value).toFixed(1)}%`
+  : STAT_DEFS[key]?.ratio ? Number(value).toFixed(2)
   : key === "plus_minus" ? (value > 0 ? "+" : "") + Number(value).toFixed(1)
   : Number(value).toFixed(1);
 const statShort = (key, meta) => key === "rating" ? (meta?.rating || "SP") : STAT_DEFS[key].short;
@@ -435,10 +442,13 @@ function rankIn(row, key, rows) {
 
 // Regular-season rows only; Season 81's Final Four-only rows never enter leader boards or splits.
 const seasonRows = (key) => SEARCH.players.filter((p) => p.season === key && p.stage !== "playoffs");
+// Assist-to-turnover ratio needs this many assists (a season, one season's stage, or a career) and at least one turnover.
+const RATIO_MINIMUM = { season: 30, stage: 10, career: 100 };
 const ATTEMPTS = { fg_pct: "fga_total", fg3_pct: "fg3a_total", ft_pct: "fta_total" };
 // Same rule as the site's leader boards: qualified by games, plus the season's attempt minimum for percentages.
 function qualifiedFor(row, key) {
   if (!row.qualified) return false;
+  if (key === "ast_to") return row.ast_to != null && (row.ast_total ?? 0) >= RATIO_MINIMUM.season;
   const minimum = row.meta?.min_attempts?.[key];
   return !ATTEMPTS[key] || minimum == null || (row[ATTEMPTS[key]] ?? 0) >= minimum;
 }
@@ -470,10 +480,16 @@ function answerCard({ headline, sub = "", team = null, seasonKey = null, body = 
 
 // The top ten as ranked bars above the answer table. None for "fewest"/"lowest" questions, where the
 // longest bar would not be the answer.
-function answerBars(rows, ascending, label, { name, detail, value, display }) {
+function answerBars(rows, ascending, label, { name, detail, value, display, parts = null, unit = "" }) {
   if (ascending) return "";
-  return barListMarkup(rows.slice(0, 10).map((r) => ({ name: name(r), detail: detail(r), value: value(r), display: display(r) })), label);
+  return barListMarkup(rows.slice(0, 10).map((r) => ({ name: name(r), detail: detail(r), value: value(r), display: display(r),
+    tipName: r.name, tipUnit: unit, parts: parts?.(r) || null })), label);
 }
+
+// A player total split by stage for stacked bars: [{ key, value, display }] from aggregate()'s stage sums.
+// None when the question names a stage (every bar would be one color).
+const stageParts = (q, key, format) => (q.stage ? null
+  : (r) => BAR_PARTS.map(([stage]) => { const v = r.stages?.[stage]?.[key] ?? 0; return { key: stage, value: v, display: format(v) }; }));
 
 function answerLeaders(q) {
   const { scope } = q;
@@ -502,23 +518,24 @@ function answerLeaders(q) {
   const shown = (row) => `${fmtStat(valueOf(row), key, { total: !perGame, meta: row.meta })}${def.pct ? "" : " " + (perGame ? statShort(key, row.meta) : def.label)}`;
   const teamNote = q.teams.length ? ` for ${esc(searchTeamName(leader.team, leader.season))}` : "";
   const headline = allTime
-    ? `${personLink(leader)} has the ${ascending ? "lowest" : "best"} single-season ${esc(phrase)} mark${teamNote} ${esc(where)}: <strong>${shown(leader)}</strong> in Season ${leader.meta.number}.`
+    ? `${personLink(leader)} has the ${ascending ? "lowest" : def.lowerIsBetter ? "highest" : "best"} single-season ${esc(phrase)} mark${teamNote} ${esc(where)}: <strong>${shown(leader)}</strong> in Season ${leader.meta.number}.`
     : ascending
-      ? `${personLink(leader)} had the ${def.pct || ["rating", "plus_minus", "min"].includes(key) ? "lowest" : "fewest"} ${esc(key === "rating" ? phrase : def.label)}${teamNote} in ${esc(seasonTitle(meta))}, ${def.pct ? "shooting" : perGame ? "averaging" : "with"} <strong>${shown(leader)}</strong>.`
-      : `${personLink(leader)} led ${esc(q.teams.length ? searchTeamName(leader.team, leader.season) : seasonTitle(meta))} in ${esc(phrase)}${q.teams.length ? ` in ${esc(seasonTitle(meta))}` : ""}, ${def.pct ? "shooting" : perGame && key !== "rating" ? "averaging" : "with"} <strong>${shown(leader)}</strong>.`;
+      ? `${personLink(leader)} had the ${def.pct || def.ratio || ["rating", "plus_minus", "min"].includes(key) ? "lowest" : "fewest"} ${esc(key === "rating" ? phrase : def.label)}${teamNote} in ${esc(seasonTitle(meta))}, ${def.pct ? "shooting" : perGame && !def.ratio ? "averaging" : "with"} <strong>${shown(leader)}</strong>.`
+      : `${personLink(leader)} led ${esc(q.teams.length ? searchTeamName(leader.team, leader.season) : seasonTitle(meta))} in ${esc(phrase)}${q.teams.length ? ` in ${esc(seasonTitle(meta))}` : ""}, ${def.pct ? "shooting" : perGame && key !== "rating" && !def.ratio ? "averaging" : "with"} <strong>${shown(leader)}</strong>.`;
   const cols = [
     { key: "rank", label: "#", sort: false, render: (r, i) => i + 1 },
     { key: "name", label: "Player", left: true, sticky: true, render: (r) => personLink(r) },
     { key: "team", label: "Team", left: true, render: (r) => teamChip(r.team, r.season) },
     ...(allTime ? [{ key: "season", label: "Season", left: true, render: (r) => `S${r.meta.number}` }] : []),
     { key: "value", label: `<strong>${esc(perGame ? statShort(key, meta) : "Total")}</strong>`, render: (r) => `<strong>${fmtStat(valueOf(r), key, { total: !perGame, meta: r.meta })}</strong>` },
-    ...SEASON_COLUMNS(meta).filter((c) => c.key !== key),
+    ...(def.ratio ? [{ key: "ast", label: "AST", render: (r) => fmtStat(r.ast, "ast") }, { key: "tov", label: "TOV", render: (r) => fmtStat(r.tov, "tov") }] : []),
+    ...SEASON_COLUMNS(meta).filter((c) => c.key !== key && !(def.ratio && c.key === "ast")),
   ];
   const others = ["pts", "reb", "ast", "rating"].filter((k) => k !== key).slice(0, 2);
   return answerCard({
     headline, team: leader.team, seasonKey: leader.season,
     sub: `${allTime ? "Best single seasons" : "Leaders"} among qualified players${q.teams.length ? ` on ${esc(q.teams.map((t) => searchTeamName(t, leader.season)).join(", "))}` : ""} · ${esc(leagueName(meta))}`,
-    links: allTime ? [] : [[`#/rankings/${key === "rating" ? "sp" : key}?season=${encodeURIComponent(meta.key)}&stage=season`, `Full ${def.label} ranking`],
+    links: allTime ? [] : [...(def.ratio ? [] : [[`#/rankings/${key === "rating" ? "sp" : key}?season=${encodeURIComponent(meta.key)}&stage=season`, `Full ${def.label} ranking`]]),
       [`#/leaders?season=${encodeURIComponent(meta.key)}&stage=season`, `${leagueName(meta)} S${meta.number} leaders`]],
     body: answerBars(top, ascending, "Leaders", { name: (r) => personLink(r),
       detail: (r) => (allTime ? `${r.team} · S${r.meta.number}` : r.team), value: valueOf,
@@ -538,11 +555,11 @@ const GAME_INTENTS = new Set(["statLine", "gamesPlayed", "gameHighs", "careerTot
 const STAGE_TEXT = { regular: "the regular season", r1: "the 1st round", r2: "the 2nd round", playoffs: "the playoffs",
   semifinals: "the semifinals", finals: "the Finals" };
 const STAGE_GAME = { regular: "regular-season", r1: "1st-round", r2: "2nd-round", playoffs: "playoff", semifinals: "semifinal", finals: "Finals" };
-const COUNTING = ["min", "pts", "reb", "ast", "stl", "blk", "tov", "fgm", "fga", "fg3m", "fg3a", "ftm", "fta"];
+const COUNTING = ["min", "pts", "reb", "ast", "stl", "blk", "tov", "fgm", "fga", "fg3m", "fg3a", "ftm", "fta", "pf"];
 const PCT_PARTS = { fg_pct: ["fgm", "fga"], fg3_pct: ["fg3m", "fg3a"], ft_pct: ["ftm", "fta"] };
 // Minimum attempts for a percentage in one game, one season's stage, or a career.
-const PCT_MINIMUM = { game: { fg_pct: 10, fg3_pct: 5, ft_pct: 6 }, stage: { fg_pct: 15, fg3_pct: 8, ft_pct: 8 },
-  career: { fg_pct: 100, fg3_pct: 50, ft_pct: 50 } };
+const PCT_MINIMUM = { game: { fg_pct: 10, fg3_pct: 5, ft_pct: 6 }, stage: { fg_pct: 15, fg3_pct: 8, ft_pct: 8, ast_to: RATIO_MINIMUM.stage },
+  career: { fg_pct: 100, fg3_pct: 50, ft_pct: 50, ast_to: RATIO_MINIMUM.career } };
 
 function inStage(row, stage) {
   if (!stage) return true;
@@ -574,6 +591,7 @@ function statOf(row, key, minimums = null) {
     const [made, att] = PCT_PARTS[key];
     return row[att] >= (minimums?.[key] ?? 1) ? pctOf(row[made], row[att]) : null;
   }
+  if (key === "ast_to") return row.tov > 0 && row.ast >= (minimums?.ast_to ?? 1) ? row.ast / row.tov : null;
   if (key === "plus_minus") return row.pm ?? null;
   if (key === "rating") return null;
   return row[key] ?? null;
@@ -600,7 +618,7 @@ function countText(value, key) {
   const shown = Number.isInteger(value) ? value.toLocaleString("en-US") : Number(value).toFixed(1);
   return `${shown} ${Number(value) === 1 ? unit.replace(/s$/, "") : unit}`;
 }
-const STAT_CODES = { pts: "PTS", reb: "REB", ast: "AST", stl: "STL", blk: "BLK", tov: "TOV", min: "MIN", fg3m: "3PM", plus_minus: "+/-" };
+const STAT_CODES = { pts: "PTS", reb: "REB", ast: "AST", stl: "STL", blk: "BLK", tov: "TOV", pf: "PF", min: "MIN", fg3m: "3PM", plus_minus: "+/-" };
 const statLabel = (key) => STAT_CODES[key] || STAT_DEFS[key]?.short || key.toUpperCase();
 
 function gameColumns(key, { player = true } = {}) {
@@ -626,10 +644,13 @@ function aggregate(rows, { bySeason = false } = {}) {
   for (const row of rows) {
     const id = bySeason ? `${row.person}|${row.season}` : row.person;
     if (!groups.has(id)) groups.set(id, { person: row.person, name: row.name, gp: 0, seasons: new Set(), teams: new Set(), latest: row,
-      pm: 0, ...Object.fromEntries(COUNTING.map((k) => [k, 0])) });
+      pm: 0, ...Object.fromEntries(COUNTING.map((k) => [k, 0])),
+      stages: Object.fromEntries(["r1", "r2", "playoffs"].map((s) => [s, { gp: 0, ...Object.fromEntries(COUNTING.map((k) => [k, 0])) }])) });
     const g = groups.get(id);
     g.gp++; g.seasons.add(row.season); g.teams.add(row.team);
     for (const k of COUNTING) g[k] += row[k] || 0;
+    const part = g.stages[row.stage]; // the stage split behind stacked bars
+    if (part) { part.gp++; for (const k of COUNTING) part[k] += row[k] || 0; }
     g.pm += row.pm || 0;
     if (seasonOrder(row.meta) > seasonOrder(g.latest.meta) || (row.season === g.latest.season && row.game_id > g.latest.game_id)) g.latest = row;
   }
@@ -650,8 +671,9 @@ function totalsColumns(key, { perGame = false, seasonCol = false } = {}) {
     { key: "team", label: "Team", left: true, render: (r) => [...r.teams].map((t) => teamChip(t, r.season)).join(" ") },
     { key: "season", label: seasonCol ? "Season" : "Seasons", left: true, render: (r) => esc(seasonCol ? seasonTag(r.meta) : seasonsText(r)) },
     { key: "gp", label: "GP" },
-    { key: "value", label: `<strong>${esc(def.pct || perGame ? def.short : capitalize(def.label))}</strong>`,
-      render: (r) => `<strong>${def.pct || perGame ? Number(r.value).toFixed(1) : Math.round(r.value).toLocaleString("en-US")}</strong>` },
+    { key: "value", label: `<strong>${esc(def.pct || def.ratio || perGame ? def.short : capitalize(def.label))}</strong>`,
+      render: (r) => `<strong>${def.ratio ? Number(r.value).toFixed(2) : def.pct || perGame ? Number(r.value).toFixed(1) : Math.round(r.value).toLocaleString("en-US")}</strong>` },
+    ...(def.ratio ? [{ key: "tov", label: perGame ? "TOV/G" : "TOV", render: (r) => (perGame ? avg(r, "tov") : r.tov.toLocaleString("en-US")) }] : []),
     ...(key === "min" && !perGame ? [{ key: "mpg", label: "MPG", render: (r) => (r.gp ? (r.min / r.gp).toFixed(1) : "—") }] : []),
     ...["pts", "reb", "ast", "stl", "blk"].filter((k) => k !== key).map((k) => ({ key: k, label: perGame ? `${k.toUpperCase()}/G` : k.toUpperCase(),
       render: (r) => (perGame ? avg(r, k) : r[k].toLocaleString("en-US")) })),
@@ -670,6 +692,7 @@ function scopedAppearances(q, seasons) {
 function answerGameHighs(q) {
   const key = q.stat;
   const def = STAT_DEFS[key];
+  if (def.ratio) return answerUnknown(q, "Assist-to-turnover ratio is a season or career stat (a game without a turnover has no ratio). Try \"best assist to turnover ratio\" or \"most assists in a game\".");
   const seasons = gameScopeSeasons(q);
   const rows = scopedAppearances(q, seasons).map((r) => ({ ...r, value: statOf(r, key, PCT_MINIMUM.game) }))
     .filter((r) => r.value != null)
@@ -766,7 +789,7 @@ function answerStatLine(q) {
   }
   const bars = person || byPlayer.length < 3 ? "" : answerBars(byPlayer, false, "Most games", {
     name: (r) => `<a href="${appearanceUrl(r.latest)}">${esc(r.name)}</a>`, detail: (r) => `${[...r.teams].join(", ")} · ${seasonsText(r)}`,
-    value: (r) => r.gp, display: (r) => String(r.gp) });
+    value: (r) => r.gp, display: (r) => String(r.gp), parts: stageParts(q, "gp", String), unit: "games" });
   const shown = rows.slice(0, STAT_LINE_LIMIT);
   return answerCard({
     headline, sub, team: best.team,
@@ -877,7 +900,8 @@ function answerGamesPlayed(q) {
     headline, sub, team: best.team,
     links: [[appearanceUrl(best.latest), `${best.name} profile`]],
     body: answerBars(rows, q.ascending, "Most games", { name: (r) => `<a href="${appearanceUrl(r.latest)}">${esc(r.name)}</a>`,
-      detail: (r) => `${[...r.teams].join("/")} · ${seasonsText(r)}`, value: (r) => r.gp, display: (r) => String(r.gp) })
+      detail: (r) => `${[...r.teams].join("/")} · ${seasonsText(r)}`, value: (r) => r.gp, display: (r) => String(r.gp),
+      parts: stageParts(q, "gp", String), unit: "games" })
       + table("ask-gp", cols, rows.slice(0, 25), { sortable: false, scrollLabel: "Games played" }),
     related: [`${best.name} games played`, ...related].slice(0, 4),
   });
@@ -889,16 +913,17 @@ function answerCareerTotals(q) {
   const seasons = gameScopeSeasons(q);
   const person = q.people[0];
   const minimum = q.stage && q.stage !== "regular" ? PCT_MINIMUM.stage : PCT_MINIMUM.career;
+  const rate = def.pct || def.ratio; // a percentage or ratio, not a count
   const rows = aggregate(scopedAppearances(q, seasons))
-    .map((r) => ({ ...r, value: def.pct ? statOf(r, key, minimum) : r[key] }))
+    .map((r) => ({ ...r, value: rate ? statOf(r, key, minimum) : r[key] }))
     .filter((r) => r.value != null)
     .sort((a, b) => (q.ascending ? a.value - b.value : b.value - a.value) || a.gp - b.gp);
   if (!rows.length) return answerUnknown(q);
-  const shown = (v) => (def.pct ? Number(v).toFixed(1) : Math.round(v).toLocaleString("en-US")); // minutes are summed decimals
-  const perGameText = (r) => (def.pct || !r.gp ? "" : `, ${(r.value / r.gp).toFixed(1)} per game`);
+  const shown = (v) => (def.ratio ? Number(v).toFixed(2) : def.pct ? Number(v).toFixed(1) : Math.round(v).toLocaleString("en-US")); // minutes are summed decimals
+  const perGameText = (r) => (rate || !r.gp ? "" : `, ${(r.value / r.gp).toFixed(1)} per game`);
   const kind = q.stage ? STAGE_GAME[q.stage] : "career";
   const where = esc(spanText(q, seasons));
-  const sub = `${q.stage ? esc(capitalize(STAGE_TEXT[q.stage].replace(/^the /, ""))) + " games only" : "Regular season and playoffs combined; seeding games excluded"}${def.pct ? ` · minimum ${minimum[key]} attempts` : ""} · ${esc(gamesCoverageText(seasons))}`;
+  const sub = `${q.stage ? esc(capitalize(STAGE_TEXT[q.stage].replace(/^the /, ""))) + " games only" : "Regular season and playoffs combined; seeding games excluded"}${rate ? ` · minimum ${minimum[key]} ${def.ratio ? "assists" : "attempts"}` : ""} · ${esc(gamesCoverageText(seasons))}`;
   const related = [`Most ${def.label} in a game`, `Most ${def.label} in the Finals`, "Most games played", "50 40 90"];
 
   if (person) {
@@ -906,12 +931,12 @@ function answerCareerTotals(q) {
     if (!mine) return answerUnknown(q, `${person.name} has no ${q.stage ? STAGE_GAME[q.stage] + " " : ""}games in the box scores on file.`);
     const rank = rows.filter((r) => (q.ascending ? r.value < mine.value : r.value > mine.value)).length + 1;
     const own = q.scope.explicit && seasons.length === 1 ? (q.stage ? STAGE_GAME[q.stage] : "") : kind; // "career" only across seasons
-    const value = def.pct ? `a ${shown(mine.value)}% ${own} ${def.label}`.replace(/\s+/g, " ") : `${shown(mine.value)} ${own} ${def.label}`.replace(/\s+/g, " ");
-    const detail = def.pct ? `(${mine[PCT_PARTS[key][0]]}-${mine[PCT_PARTS[key][1]]}) in ${mine.gp} games` : `in ${mine.gp} games${perGameText(mine).replace(/^, /, " (")}${def.pct ? "" : ")"}`;
-    const place = `${rank === 1 ? "the" : ordinal(rank)} ${q.ascending ? (def.pct ? "lowest" : "fewest") : def.pct ? "best" : "most"}${def.pct ? ` among players with ${minimum[key]}+ attempts` : ""}`;
+    const value = rate ? `a ${shown(mine.value)}${def.pct ? "%" : ""} ${own} ${def.label}`.replace(/\s+/g, " ") : `${shown(mine.value)} ${own} ${def.label}`.replace(/\s+/g, " ");
+    const detail = def.ratio ? `(${mine.ast} AST, ${mine.tov} TOV) in ${mine.gp} games` : def.pct ? `(${mine[PCT_PARTS[key][0]]}-${mine[PCT_PARTS[key][1]]}) in ${mine.gp} games` : `in ${mine.gp} games${perGameText(mine).replace(/^, /, " (")})`;
+    const place = `${rank === 1 ? "the" : ordinal(rank)} ${q.ascending ? (rate ? "lowest" : "fewest") : rate ? "best" : "most"}${rate ? ` among players with ${minimum[key]}+ ${def.ratio ? "assists" : "attempts"}` : ""}`;
     const headline = `<a href="${appearanceUrl(mine.latest)}">${esc(mine.name)}</a> has <strong>${esc(value)}</strong> ${esc(detail)}, ${esc(seasonsText(mine))}: <strong>${esc(place)}</strong> ${where}.`;
     const bySeason = aggregate(scopedAppearances(q, seasons).filter((r) => r.person === person.id), { bySeason: true })
-      .map((r) => ({ ...r, value: def.pct ? statOf(r, key, null) : r[key] }))
+      .map((r) => ({ ...r, value: rate ? statOf(r, key, null) : r[key] }))
       .sort((a, b) => seasonOrder(a.meta) - seasonOrder(b.meta));
     return answerCard({
       headline, sub, team: mine.team,
@@ -922,14 +947,16 @@ function answerCareerTotals(q) {
   }
 
   const best = rows[0];
-  const headline = def.pct
-    ? `<a href="${appearanceUrl(best.latest)}">${esc(best.name)}</a> has the best ${esc(kind)} ${esc(def.label)} ${where}: <strong>${countText(best.value, key)}</strong> (${best[PCT_PARTS[key][0]]}-${best[PCT_PARTS[key][1]]}).`
+  const parts = (r) => (def.ratio ? `${r.ast} AST, ${r.tov} TOV` : `${r[PCT_PARTS[key]?.[0]]}-${r[PCT_PARTS[key]?.[1]]}`);
+  const headline = rate
+    ? `<a href="${appearanceUrl(best.latest)}">${esc(best.name)}</a> has the ${q.ascending ? "lowest" : "best"} ${esc(kind)} ${esc(def.label)} ${where}: <strong>${def.ratio ? shown(best.value) : countText(best.value, key)}</strong> (${parts(best)}${def.ratio ? ` in ${best.gp} games` : ""}).`
     : `<a href="${appearanceUrl(best.latest)}">${esc(best.name)}</a> has the ${q.ascending ? "fewest" : "most"} ${esc(kind)} ${esc(def.label)} ${where}: <strong>${shown(best.value)}</strong> in ${best.gp} games${perGameText(best)} (${esc(seasonsText(best))}).`;
   return answerCard({
     headline, team: best.team, sub,
     links: [[appearanceUrl(best.latest), `${best.name} profile`]],
     body: answerBars(rows, q.ascending, "Career totals", { name: (r) => `<a href="${appearanceUrl(r.latest)}">${esc(r.name)}</a>`,
-      detail: (r) => `${[...r.teams].join("/")} · ${seasonsText(r)}`, value: (r) => r.value, display: (r) => shown(r.value) })
+      detail: (r) => `${[...r.teams].join("/")} · ${seasonsText(r)}`, value: (r) => r.value, display: (r) => shown(r.value),
+      parts: rate ? null : stageParts(q, key, shown), unit: def.label })
       + table("ask-totals", totalsColumns(key), rows.slice(0, 25), { sortable: false, scrollLabel: "Career totals" }),
     related: [`${best.name} career ${def.label}`, `Most ${def.label} in a game`, `Most ${def.label} in the Finals`, "Most games played"],
   });
@@ -941,10 +968,10 @@ function answerStageStats(q) {
   const key = q.stat;
   const def = STAT_DEFS[key];
   const minGames = { finals: 2, semifinals: 1, playoffs: 2, r1: 4, r2: 4 }[q.stage] || 1;
-  const perGame = q.perGameWords && !def.pct;
+  const perGame = q.perGameWords && !def.pct && !def.ratio;
   const rows = aggregate(scopedAppearances(q, seasons), { bySeason: true })
     .filter((r) => !perGame || r.gp >= minGames)
-    .map((r) => ({ ...r, value: def.pct ? statOf(r, key, PCT_MINIMUM.stage) : perGame ? r[key] / r.gp : r[key] }))
+    .map((r) => ({ ...r, value: def.pct || def.ratio ? statOf(r, key, PCT_MINIMUM.stage) : perGame ? r[key] / r.gp : r[key] }))
     .filter((r) => r.value != null)
     .sort((a, b) => (q.ascending ? a.value - b.value : b.value - a.value));
   if (!rows.length) return answerUnknown(q, `No ${STAGE_GAME[q.stage]} games match that question.`);
@@ -958,7 +985,7 @@ function answerStageStats(q) {
     links: [[appearanceUrl(best.latest), `${best.name} profile`]],
     body: answerBars(rows, q.ascending, "Players", { name: (r) => `<a href="${appearanceUrl(r.latest)}">${esc(r.name)}</a>`,
       detail: (r) => `${[...r.teams].join("/")} · ${seasonTag(r.meta)}`, value: (r) => r.value,
-      display: (r) => (def.pct || perGame ? Number(r.value).toFixed(1) : r.value.toLocaleString("en-US")) })
+      display: (r) => (def.ratio ? Number(r.value).toFixed(2) : def.pct || perGame ? Number(r.value).toFixed(1) : r.value.toLocaleString("en-US")) })
       + table("ask-stage", totalsColumns(key, { perGame, seasonCol: true }), rows.slice(0, 25), { sortable: false, scrollLabel: "Players" }),
     related: [`Most ${def.label} in a ${STAGE_GAME[q.stage]} game`, `Most ${def.label} in ${STAGE_TEXT[q.stage]} history`],
   });
@@ -1024,6 +1051,7 @@ function answerSplits(q) {
 }
 
 function answerTeamStats(q) {
+  if (STAT_DEFS[q.stat]?.ratio) return answerUnknown(q, "Team assist-to-turnover ratios are not available yet. Try \"best assist to turnover ratio\" for players.");
   const seasons = gameScopeSeasons(q);
   const keys = new Set(seasons.map((s) => s.key));
   const text = q.text;
@@ -1188,11 +1216,15 @@ function answerPlayer(q) {
     const perGame = q.perGame || !def.total;
     const value = statValue(latest, key, perGame);
     const rank = rankIn(latest, key, seasonRows(latest.season));
-    headline = `${personLink(latest)} ${perGame ? "averaged" : "had"} <strong>${fmtStat(value, key)}</strong>${key === "rating" || def.pct ? "" : ` ${esc(perGame ? statShort(key, meta) : def.label)}`}${key === "rating" ? ` ${esc(statShort(key, meta))}` : def.pct ? ` ${esc(def.label)}` : ""} for ${esc(searchTeamName(latest.team, latest.season))} in ${latest.stage === "playoffs" ? "the " : ""}${esc(where)}${rank ? `, ${ordinal(rank)} in the league` : ""}.`;
+    headline = `${personLink(latest)} ${perGame && !def.ratio ? "averaged" : "had"} <strong>${fmtStat(value, key)}</strong>${key === "rating" || def.pct ? "" : ` ${esc(perGame ? statShort(key, meta) : def.label)}`}${key === "rating" ? ` ${esc(statShort(key, meta))}` : def.pct ? ` ${esc(def.label)}` : ""} for ${esc(searchTeamName(latest.team, latest.season))} in ${latest.stage === "playoffs" ? "the " : ""}${esc(where)}${rank ? `, ${ordinal(rank)} in the league` : ""}.`;
   } else if (key && rows.length > 1) {
     const def = STAT_DEFS[key];
-    const best = [...rows].filter((r) => r[key] != null).sort((a, b) => (def.lowerIsBetter ? a[key] - b[key] : b[key] - a[key]))[0];
-    headline = `${personLink(latest)}'s best ${esc(def.label)} season was Season ${best.meta.number}, with <strong>${fmtStat(best[key], key)}</strong>${def.pct || key === "rating" ? "" : " " + esc(statShort(key, best.meta))}.`;
+    const sorted = [...rows].filter((r) => r[key] != null).sort((a, b) => (def.lowerIsBetter ? a[key] - b[key] : b[key] - a[key]));
+    const best = sorted[0];
+    const unit = (r) => `<strong>${fmtStat(r[key], key)}</strong>${def.pct || key === "rating" ? "" : " " + esc(statShort(key, r.meta))}`;
+    headline = def.lowerIsBetter && sorted.length > 1 // fouls, turnovers: "best" would mean fewest, so name both ends
+      ? `${personLink(latest)} averaged the most ${esc(def.label)} in Season ${sorted.at(-1).meta.number}, ${unit(sorted.at(-1))}, and the fewest in Season ${best.meta.number}, ${unit(best)}.`
+      : `${personLink(latest)}'s best ${esc(def.label)} season was Season ${best.meta.number}, with ${unit(best)}.`;
   } else {
     headline = `${personLink(latest)} averaged <strong>${fmtStat(latest.pts, "pts")}</strong> points, <strong>${fmtStat(latest.reb, "reb")}</strong> rebounds and <strong>${fmtStat(latest.ast, "ast")}</strong> assists for ${esc(searchTeamName(latest.team, latest.season))} in ${latest.stage === "playoffs" ? "the " : ""}${esc(where)}.`;
   }

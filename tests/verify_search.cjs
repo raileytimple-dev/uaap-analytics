@@ -145,6 +145,50 @@ for (const question of ['most total minutes player by a player during their uaap
 }
 assert.equal(parse('most total points season 89').intent, 'leaders', 'a season total stays a season leader board');
 assert.equal(parse('most minutes per game').intent, 'leaders');
+
+// Stacked bars: career totals, games played and stat-line counts split by stage; the parts add up to each bar's total.
+const unescape = (v) => v.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+const barTips = (html) => [...html.matchAll(/data-tip="([^"]*)"/g)].map((m) => JSON.parse(unescape(m[1])));
+for (const question of ['most career fouls', 'most games played', 'most points in history', 'double double']) {
+  const html = answer(question);
+  assert.ok(html.includes('bar-list is-stacked'), `${question}: stacked bars`);
+  const tips = barTips(html);
+  assert.ok(tips.length >= 3, question);
+  for (const tip of tips) {
+    const total = Number(tip.total.split(' ')[0].replace(/,/g, ''));
+    assert.equal(tip.parts.reduce((sum, [, , v]) => sum + Number(v.replace(/,/g, '')), 0), total, `${question}: ${tip.name} parts add up`);
+  }
+}
+for (const question of ['most fouls in the Finals', 'career assist turnover ratio', 'most fouls commited']) {
+  assert.ok(!answer(question).includes('is-stacked'), `${question}: one stage or a rate, plain bars`);
+}
+
+// Assist-to-turnover ratio: season totals (qualified, 30+ assists) and careers (100+ assists), from the raw index.
+for (const question of ['best assists to turnover ratio', 'assist to turnover ratio season 88', 'best ast/to', 'a/to leaders']) {
+  assert.deepEqual([parse(question).intent, parse(question).stat], ['leaders', 'ast_to'], question);
+}
+const PF = (n) => context.raw.players.fields.indexOf(n);
+const ratioRows = context.raw.players.rows.filter((r) => r[PF('season')] === s89 && r[PF('stage')] === 'season' && r[PF('qualified')]
+  && r[PF('ast_total')] >= 30 && r[PF('tov_total')] > 0);
+const ratioBest = ratioRows.reduce((m, r) => (r[PF('ast_total')] / r[PF('tov_total')] > m[PF('ast_total')] / m[PF('tov_total')] ? r : m));
+assert.match(text(answer('best assists to turnover ratio season 89')), new RegExp(`${ratioBest[PF('name')]} led UAAP Season 89 in assist-to-turnover ratio, with ${(ratioBest[PF('ast_total')] / ratioBest[PF('tov_total')]).toFixed(2)} AST/TO`));
+const careerAT = new Map();
+for (const r of ap) if (uaapSeniors.has(r[A('season')])) {
+  const p = G.ids.rows[r[A('pid')]][0], c = careerAT.get(p) || [0, 0];
+  c[0] += r[A('ast')]; c[1] += r[A('tov')]; careerAT.set(p, c);
+}
+const bestCareerAT = Math.max(...[...careerAT.values()].filter(([a, t]) => a >= 100 && t > 0).map(([a, t]) => a / t));
+assert.match(text(answer('career assist turnover ratio')), new RegExp(`best career assist-to-turnover ratio in UAAP since Season ${firstGames}: ${bestCareerAT.toFixed(2)} \\(`));
+assert.match(text(answer('best assist to turnover ratio in a game')), /season or career stat/);
+
+// Fouls: season leaders, single-game highs and career totals, from the raw index.
+q = parse('most fouls commited');
+assert.deepEqual([q.intent, q.stat, q.people.length], ['leaders', 'pf', 0], 'misspelled "commited" is not a player name');
+assert.deepEqual([parse('most fouls in a game').intent, parse('most fouls in a game').stat], ['gameHighs', 'pf']);
+const pfBy = new Map();
+for (const r of ap) if (uaapSeniors.has(r[A('season')])) { const p = G.ids.rows[r[A('pid')]][0]; pfBy.set(p, (pfBy.get(p) || 0) + (r[A('pf')] || 0)); }
+assert.match(text(answer('most career fouls')), new RegExp(`most career fouls in UAAP since Season ${firstGames}: ${Math.max(...pfBy.values())} in`));
+assert.match(text(answer('most fouls in a game')), new RegExp(`: ${Math.max(...ap.filter((r) => uaapSeniors.has(r[A('season')])).map((r) => r[A('pf')] || 0))} fouls vs`));
 const minBy = new Map();
 for (const r of ap) if (uaapSeniors.has(r[A('season')])) { const p = G.ids.rows[r[A('pid')]][0]; minBy.set(p, (minBy.get(p) || 0) + (r[A('min')] || 0)); }
 const minutes = [...minBy.values()].sort((a, b) => b - a);
@@ -164,7 +208,7 @@ assert.match(text(answer('most points per game in the finals season 88')), /aver
 assert.match(text(answer('most threes in a game ncaa')), /in a game in NCAA Men's since Season 100:/);
 
 // Search leaders must match the site's own leader-board #1 in every season and category.
-const leaderKeys = { pts: 'pts', reb: 'reb', ast: 'ast', stl: 'stl', blk: 'blk', fg_pct: 'fg_pct', fg3_pct: 'fg3_pct', ft_pct: 'ft_pct', rating: 'sp' };
+const leaderKeys = { pts: 'pts', reb: 'reb', ast: 'ast', stl: 'stl', blk: 'blk', pf: 'pf', fg_pct: 'fg_pct', fg3_pct: 'fg3_pct', ft_pct: 'ft_pct', rating: 'sp' };
 let compared = 0;
 for (const season of context.raw.seasons.filter((s) => s.has_players && s.stats_complete !== false)) { // partial seasons have no leader boards
   const data = JSON.parse(fs.readFileSync(path.join(root, 'site/data', context.list.find((x) => x.season === season.key).file), 'utf8'));
@@ -179,4 +223,4 @@ for (const season of context.raw.seasons.filter((s) => s.has_players && s.stats_
   }
 }
 
-console.log('Verified search: leaders, stat synonyms, seasons and years, juniors and NCAA scope, fuzzy names, linked careers, comparisons, head-to-head, standings, champions, misses and typeahead, game highs, Finals, career totals, team records, shooting splits, stat lines, games played and career minutes; ' + compared + ' season leader boards match the site.');
+console.log('Verified search: leaders, stat synonyms, seasons and years, juniors and NCAA scope, fuzzy names, linked careers, comparisons, head-to-head, standings, champions, misses and typeahead, game highs, Finals, career totals, team records, shooting splits, stat lines, games played, career minutes, fouls, assist-to-turnover ratio and stage-stacked bars; ' + compared + ' season leader boards match the site.');
