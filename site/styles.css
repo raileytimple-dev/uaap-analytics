@@ -34,6 +34,7 @@
   --brand-ink: #a3410f;
   --brand-soft: #fdecdf;
   --brand-line: #f2c4a2;
+  --chart-1: #d2561b; /* chart line; validated for contrast and lightness on --surface */
   --sun: #e2a114;
   --sun-ink: #84570a;
   --sun-soft: #fff3d6;
@@ -92,7 +93,7 @@
     --bg: #14110e; --surface: #1c1814; --surface-2: #221d18; --surface-3: #2c251f;
     --row-alt: #1f1a16; --row-hover: #2b2018; --line: #382f27; --line-strong: #4b3f34;
     --text: #f4ede4; --muted: #b8a998; --faint: #8b7d6d;
-    --brand: #f08a4b; --brand-ink: #ffac7c; --brand-soft: #3a2417; --brand-line: #6a3b1f;
+    --brand: #f08a4b; --brand-ink: #ffac7c; --brand-soft: #3a2417; --brand-line: #6a3b1f; --chart-1: #e47d3c;
     --sun: #f2bb3d; --sun-ink: #f5c867; --sun-soft: #3a2d10;
     --red: #ff8a7a; --red-soft: #3b1a15; --win: #74c47a; --win-soft: #18301a; --loss: #ff8a7a; --loss-soft: #3b1a15;
     --wood: #2a2119; --wood-2: #33271c; --court-line: rgb(255 214 170 / 14%); --grain: rgb(255 214 170 / 3%);
@@ -105,7 +106,7 @@
   --bg: #14110e; --surface: #1c1814; --surface-2: #221d18; --surface-3: #2c251f;
   --row-alt: #1f1a16; --row-hover: #2b2018; --line: #382f27; --line-strong: #4b3f34;
   --text: #f4ede4; --muted: #b8a998; --faint: #8b7d6d;
-  --brand: #f08a4b; --brand-ink: #ffac7c; --brand-soft: #3a2417; --brand-line: #6a3b1f;
+  --brand: #f08a4b; --brand-ink: #ffac7c; --brand-soft: #3a2417; --brand-line: #6a3b1f; --chart-1: #e47d3c;
   --sun: #f2bb3d; --sun-ink: #f5c867; --sun-soft: #3a2d10;
   --red: #ff8a7a; --red-soft: #3b1a15; --win: #74c47a; --win-soft: #18301a; --loss: #ff8a7a; --loss-soft: #3b1a15;
   --wood: #2a2119; --wood-2: #33271c; --court-line: rgb(255 214 170 / 14%); --grain: rgb(255 214 170 / 3%);
@@ -328,15 +329,16 @@ h3 { font-size: 15px; font-weight: 700; }
 }
 .stage-bar button:hover, .seg button:hover { color: var(--text); }
 .stage-bar button.active, .seg button.active { background: var(--surface); color: var(--text); box-shadow: var(--shadow-sm); }
-.archive-nav { margin: 0; }
-.archive-nav a { padding: 6px 14px; border-radius: 8px; color: var(--muted); font-size: 13px; font-weight: 650; }
-.archive-nav a:hover { color: var(--text); text-decoration: none; }
-.archive-nav a.active { background: var(--surface); color: var(--text); box-shadow: var(--shadow-sm); }
+.source-sheet-links { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; }
+.source-sheet-links .icon { width: 14px; height: 14px; margin-right: 2px; }
 
 .site-footer { margin-top: var(--s7); padding: var(--s6) 0 var(--s7); border-top: 1px solid var(--line); background: var(--surface); color: var(--muted); font-size: 13px; }
 .footer-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: var(--s5); }
 .footer-brand strong { color: var(--text); font-family: var(--font-display); font-size: 16px; }
 .footer-brand p, .footer-meta { margin: var(--s1) 0 0; }
+.footer-links { grid-column: 1 / -1; display: flex; gap: var(--s4); }
+.footer-links a { color: var(--muted); font-weight: 650; }
+.footer-links a:hover, .footer-links a.active { color: var(--text); }
 .to-top {
   position: fixed; right: 18px; bottom: 18px; z-index: 15;
   display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%;
@@ -739,6 +741,62 @@ details.sp-formula[open] > summary { margin-bottom: 4px; }
 .fsa-list li span:nth-of-type(1) { font-weight: 650; flex: 1; min-width: 0; }
 .notable-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; padding: 10px 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 10px; }
 
+/* Line charts (js/charts.js) */
+.trend-card { margin: 0 0 var(--s4); }
+.table-wrap + [data-page-chart] .trend-card { margin-top: var(--s4); }
+.trend-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 16px; margin-bottom: var(--s2); }
+.trend-head h3 { margin: 0; font-size: 15px; letter-spacing: -.01em; }
+.trend-summary { margin: var(--s2) 0 0; }
+.line-chart { position: relative; min-height: 176px; }
+.line-chart svg { display: block; max-width: 100%; overflow: visible; }
+.chart-grid { stroke: var(--line); stroke-width: 1; }
+.chart-tick { fill: var(--muted); font-size: 11px; font-variant-numeric: tabular-nums; }
+.chart-line { fill: none; stroke: var(--chart-1); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.chart-dot { fill: var(--chart-1); stroke: var(--surface); stroke-width: 2; }
+.chart-dot.is-hollow { fill: var(--surface); stroke: var(--chart-1); }
+.chart-value { fill: var(--text); font-size: 12px; font-weight: 700; }
+.chart-cross { stroke: var(--line-strong); stroke-width: 1; }
+.chart-hit { fill: transparent; outline: none; }
+.chart-hit:focus-visible { stroke: var(--brand); stroke-width: 2; }
+.chart-tip {
+  position: absolute; z-index: 2; pointer-events: none; transform: translate(-50%, calc(-100% - 12px));
+  padding: 6px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface);
+  box-shadow: var(--shadow-sm); font-size: 12px; white-space: nowrap;
+}
+.chart-tip strong { display: block; color: var(--text); font-size: 14px; }
+.chart-tip span { color: var(--muted); }
+.chart-value, .chart-ref-label, .chart-end { paint-order: stroke; stroke: var(--surface); stroke-width: 3px; stroke-linejoin: round; }
+.chart-grid.is-zero { stroke: var(--line-strong); }
+a:focus-visible > .chart-hit { stroke: var(--brand); stroke-width: 2; }
+/* columns: a player's games, a team's margins */
+.chart-column { fill: var(--chart-1); transition: opacity .15s; }
+.chart-column.is-muted { fill: var(--faint); }
+.is-hovering .chart-column:not(.is-active) { opacity: .45; }
+.chart-missing { fill: var(--surface); stroke: var(--faint); stroke-width: 1.5; }
+.chart-ref { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 4 3; }
+.chart-ref-label { fill: var(--muted); font-size: 11px; font-weight: 650; }
+/* standings race: every team in warm gray, the followed team in orange */
+.race-chart { min-height: 232px; }
+.race-teams button { padding: 5px 9px; }
+.chart-line.is-context { stroke: var(--faint); stroke-width: 1.5; opacity: .6; }
+.chart-line-hit { fill: none; stroke: transparent; stroke-width: 12; pointer-events: stroke; cursor: pointer; }
+.chart-end { fill: var(--muted); font-size: 11px; font-weight: 600; cursor: pointer; }
+.chart-end.is-selected { fill: var(--text); font-weight: 800; }
+/* ranked bars above Ask answer tables */
+.bar-list { margin: 0 0 var(--s4); padding: var(--s3) var(--s4); border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); }
+.bar-list ol { display: grid; gap: 7px; margin: 0; padding: 0; list-style: none; }
+.bar-list li { display: grid; grid-template-columns: minmax(0, 36%) minmax(0, 1fr) auto; align-items: center; gap: 10px; font-size: 13px; }
+.bar-name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bar-detail { color: var(--muted); font-size: 12px; }
+.bar-track { height: 10px; }
+.bar-fill { display: block; height: 100%; min-width: 2px; border-radius: 0 4px 4px 0; background: color-mix(in srgb, var(--chart-1) 42%, var(--surface)); }
+.bar-list .is-first .bar-fill { background: var(--chart-1); }
+.bar-value { min-width: 3.2em; text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; }
+@media (max-width: 560px) {
+  .bar-list li { grid-template-columns: minmax(0, 1fr) auto; row-gap: 3px; }
+  .bar-track { grid-column: 1 / -1; grid-row: 2; }
+}
+
 /* MVP race chart */
 .mvp-trend { margin: 0 0 var(--s4); padding: clamp(14px, 2.5vw, 24px); }
 .mvp-trend-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 20px; margin-bottom: var(--s4); }
@@ -1075,8 +1133,6 @@ a.bk-lost:hover { opacity: .85; }
   .toolbar { margin-top: var(--s4); }
   .stage-bar { margin-left: 0; width: 100%; display: flex; flex-wrap: nowrap; }
   .stage-bar button { flex: 1; padding-inline: 6px; }
-  .archive-nav { flex-wrap: wrap; }
-  .archive-nav a { flex: 1 0 auto; text-align: center; padding-inline: 8px; }
   .page-nav { width: 100%; }
   .filters .search-field, .filters .search-field input[type="search"] { width: 100%; }
   .to-top { right: 12px; bottom: 12px; }

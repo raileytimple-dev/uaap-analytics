@@ -1,0 +1,326 @@
+{
+  "_note": "Official game-statistics sheets posted on X, matched to site game ids. Images are in site/assets/sources/media/. box_score = the full sheet; quarter_scoring = the companion player-scoring-by-quarter graphic. build_site_data.py checks each entry against the game's teams and score and adds source_sheets to the game.",
+  "account": "https://x.com/ompongski",
+  "sheets": [
+    {
+      "season": 79,
+      "game_id": 25,
+      "date": "2016-10-05",
+      "matchup": "FEU 78-75 NU",
+      "images": [
+        {
+          "kind": "box_score",
+          "file": "media/Ct_1Cx9UsAAFQEw.jpg",
+          "post_url": "https://x.com/ompongski/status/783614310710816768",
+          "image_url": "https://pbs.twimg.com/media/Ct_1Cx9UsAAFQEw.jpg?name=orig"
+        },
+        {
+          "kind": "quarter_scoring",
+          "file": "media/Ct_1CwyUsAAAM_t.jpg",
+          "post_url": "https://x.com/ompongski/status/783614310710816768",
+          "image_url": "https://pbs.twimg.com/media/Ct_1CwyUsAAAM_t.jpg?name=orig"
+        }
+      ]
+    },
+    {
+      "season": 80,
+      "game_id": 2,
+      "date": "2017-09-20",
+      "matchup": "ADU 73-85 DLSU",
+      "images": [
+        {
+          "kind": "box_score",
+          "file": "media/DKKURs2V4AAntw2.jpg",
+          "post_url": "https://x.com/ompongski/status/910453184245538816",
+          "image_url": "https://pbs.twimg.com/media/DKKURs2V4AAntw2.jpg?name=orig"
+        },
+        {
+          "kind": "quarter_scoring",
+          "file": "media/DKKURs1U8AAWpnq.jpg",
+          "post_url": "https://x.com/ompongski/status/910453184245538816",
+          "image_url": "https://pbs.twimg.com/media/DKKURs1U8AAWpnq.jpg?name=orig"
+        }
+      ]
+    },
+    {
+      "season": 80,
+      "game_id": 20,
+      "date": "2017-09-23",
+      "matchup": "DLSU 87-98 UP",
+      "images": [
+        {
+          "kind": "box_score",
+          "file": "media/DKZv9VuVwAIDYH4.jpg",
+          "post_url": "https://x.com/ompongski/status/911539128973402112",
+          "image_url": "https://pbs.twimg.com/media/DKZv9VuVwAIDYH4.jpg?name=orig"
+        },
+        {
+          "kind": "quarter_scoring",
+          "file": "media/DKZv9VgUQAAfPAC.jpg",
+          "post_url": "https://x.com/ompongski/status/911539128973402112",
+          "image_url": "https://pbs.twimg.com/media/DKZv9VgUQAAfPAC.jpg?name=orig"
+        }
+      ]
+    },
+    {
+      "season": 80,
+      "game_id": 21,
+      "date": "2017-09-30",
+      "matchup": "DLSU 115-86 UST",
+      "images": [
+        {
+          "kind": "box_score",
+          "file": "media/DK9VWXhVAAE8jVE.jpg",
+          "post_url": "https://x.com/ompongski/status/914043580922060800",
+          "image_url": "https://pbs.twimg.com/media/DK9VWXhVAAE8jVE.jpg?name=orig"
+        },
+        {
+          "kind": "quarter_scoring",
+          "file": "media/DK9VVpMVYAAb3TW.jpg",
+          "post_url": "https://x.com/ompongski/status/914043580922060800",
+          "image_url": "https://pbs.twimg.com/media/DK9VVpMVYAAb3TW.jpg?name=orig"
+        }
+      ]
+    },
+    {
+      "season": 80,
+      "game_id": 19,
+      "date": "2017-10-04",
+      "matchup": "UE 100-106 DLSU",
+      "images": [
+        {
+          "kind": "box_score",
+          "file": "media/DLSbMUfVYAAJAfh.jpg",
+          "post_url": "https://x.com/ompongski/status/915527294986313728",
+          "image_url": "https://pbs.twimg.com/media/DLSbMUfVYAAJAfh.jpg?name=orig"
+        },
+        {
+          "kind": "quarter_scoring",
+          "file": "media/DLSbMURUMAAO9ai.jpg",
+          "post_url": "https://x.com/ompongski/status/915527294986313728",
+          "image_url": "https://pbs.twimg.com/media/DLSbMURUMAAO9ai.jpg?name=orig"
+        }
+      ]
+    },
+    {
+      "season": 80,
+      "game_id": 9,
+      "date": "2017-10-08",
+      "matchup": "ADMU 76-75 DLSU",
+      "images": [
+        {
+          "kind": "box_score",
+          "file": "media/DLm9z7lUIAAcY4n.jpg",
+          "post_url": "https://x.com/ompongski/status/916972857913106434",
+          "image_url": "https://pbs.twimg.com/media/DLm9z7lUIAAcY4n.jpg?name=orig"
+        },
+        {
+          "kind": "quarter_scoring",
+          "file": "media/DLm9z7OU8AAvixl.jpg",
+          "post_url": "https://x.com/ompongski/status/916972857913106434",
+          "image_url": "https://pbs.twimg.com/media/DLm9z7OU8AAvixl.jpg?name=orig"
+        }
+      ]
+    },
+    {
+      "season": 80,
+      "game_id": 24,
+      "date": "2017-10-11",
+      "matchup": "FEU 73-75 DLSU",
+      "images": [
+        {
+          "kind": "box_score",
+          "file": "media/DL2gMfVVwAAc4WI.jpg",
+          "post_url": "https://x.com/ompongski/status/918066063551578113",
+          "image_url": "https://pbs.twimg.com/media/DL2gMfVVwAAc4WI.jpg?name=orig"
+        },
+        {
+          "kind": "quarter_scoring",
+          "file": "media/DL2gMfXVQAAJpAA.jpg",
+          "post_url": "https://x.com/ompongski/status/918066063551578113",
+          "image_url": "https://pbs.twimg.com/media/DL2gMfXVQAAJpAA.jpg?name=orig"
+        }
+      ]
+    },
+    {
+      "season": 80,
+      "game_id": 15,
+      "date": "2017-10-21",
+      "matchup": "ADU 74-80 DLSU",
+      "images": [
+        {
+          "kind": "box_score",
+          "file": "media/DMpgl-oVQAACrUw.jpg",
+          "post_url": "https://x.com/ompongski/status/921656510052057089",
+          "image_url": "https://pbs.twimg.com/media/DMpgl-oVQAACrUw.jpg?name=orig"
+        },
+        {
+          "kind": "quarter_scoring",
+          "file": "media/DMpglH0U8AAPpHN.jpg",
+          "post_url": "https://x.com/ompongski/status/921656510052057089",
+          "image_url": "https://pbs.twimg.com/media/DMpglH0U8AAPpHN.jpg?name=orig"
+        }
+      ]
+    },
+    {
+      "season": 80,
+      "game_id": 52,
+      "date": "2017-10-29",
+      "matchup": "UST 59-94 DLSU",
+      "images": [
+        {
+          "kind": "box_score",
+          "file": "media/DNSn6O-VAAIb5SJ.jpg",
+          "post_url": "https://x.com/ompongski/status/924548607444860928",
+          "image_url": "https://pbs.twimg.com/media/DNSn6O-VAAIb5SJ.jpg?name=orig"
+        },
+        {
+          "kind": "quarter_scoring",
+          "file": "media/DNSn6PIVQAAXBG-.jpg",
+          "post_url": "https://x.com/ompongski/status/924548607444860928",
+          "image_url": "https://pbs.twimg.com/media/DNSn6PIVQAAXBG-.jpg?name=orig"
+        }
+      ]
+    },
+    {
+      "season": 80,
+      "game_id": 57,
+      "date": "2017-11-18",
+      "matchup": "DLSU 82-75 ADU",
+      "images": [
+        {
+          "kind": "box_score",
+          "file": "media/DO6hMbfVoAAueBS.jpg",
+          "post_url": "https://x.com/ompongski/status/931859455464976384",
+          "image_url": "https://pbs.twimg.com/media/DO6hMbfVoAAueBS.jpg?name=orig"
+        },
+        {
+          "kind": "quarter_scoring",
+          "file": "media/DO6hMboUIAApUlt.jpg",
+          "post_url": "https://x.com/ompongski/status/931859455464976384",
+          "image_url": "https://pbs.twimg.com/media/DO6hMboUIAApUlt.jpg?name=orig"
+        }
+      ]
+    },
+    {
+      "season": 80,
+      "game_id": 60,
+      "date": "2017-11-25",
+      "matchup": "ADMU 76-70 DLSU",
+      "images": [
+        {
+          "kind": "box_score",
+          "file": "media/DPeOrhxUIAAlvfz.jpg",
+          "post_url": "https://x.com/ompongski/status/934373040095297536",
+          "image_url": "https://pbs.twimg.com/media/DPeOrhxUIAAlvfz.jpg?name=orig"
+        },
+        {
+          "kind": "quarter_scoring",
+          "file": "media/DPeOriZUMAAhzon.jpg",
+          "post_url": "https://x.com/ompongski/status/934373040095297536",
+          "image_url": "https://pbs.twimg.com/media/DPeOriZUMAAhzon.jpg?name=orig"
+        }
+      ]
+    },
+    {
+      "season": 81,
+      "game_id": 3,
+      "date": "2018-09-09",
+      "matchup": "FEU 68-61 DLSU",
+      "images": [
+        {
+          "kind": "box_score",
+          "file": "media/DmoXSwQV4AAMpZs.jpg",
+          "post_url": "https://x.com/ompongski/status/1038668446051889158",
+          "image_url": "https://pbs.twimg.com/media/DmoXSwQV4AAMpZs.jpg?name=orig"
+        },
+        {
+          "kind": "quarter_scoring",
+          "file": "media/DmoXS1FU4AAzZ0F.jpg",
+          "post_url": "https://x.com/ompongski/status/1038668446051889158",
+          "image_url": "https://pbs.twimg.com/media/DmoXS1FU4AAzZ0F.jpg?name=orig"
+        }
+      ]
+    },
+    {
+      "season": 81,
+      "game_id": 12,
+      "date": "2018-09-19",
+      "matchup": "DLSU 80-76 NU",
+      "images": [
+        {
+          "kind": "box_score",
+          "file": "media/Dnc2oe5UcAAUQx8.jpg",
+          "post_url": "https://x.com/ompongski/status/1042361931363889153",
+          "image_url": "https://pbs.twimg.com/media/Dnc2oe5UcAAUQx8.jpg?name=orig"
+        },
+        {
+          "kind": "quarter_scoring",
+          "file": "media/Dnc2oe4U4AE7m-M.jpg",
+          "post_url": "https://x.com/ompongski/status/1042361931363889153",
+          "image_url": "https://pbs.twimg.com/media/Dnc2oe4U4AE7m-M.jpg?name=orig"
+        }
+      ]
+    },
+    {
+      "season": 81,
+      "game_id": 23,
+      "date": "2018-10-03",
+      "matchup": "DLSU 99-72 UST",
+      "images": [
+        {
+          "kind": "box_score",
+          "file": "media/DokboGmVAAEZiCP.jpg",
+          "post_url": "https://x.com/ompongski/status/1047398793417711616",
+          "image_url": "https://pbs.twimg.com/media/DokboGmVAAEZiCP.jpg?name=orig"
+        },
+        {
+          "kind": "quarter_scoring",
+          "file": "media/DokboGNUYAAZikq.jpg",
+          "post_url": "https://x.com/ompongski/status/1047398793417711616",
+          "image_url": "https://pbs.twimg.com/media/DokboGNUYAAZikq.jpg?name=orig"
+        }
+      ]
+    },
+    {
+      "season": 81,
+      "game_id": 31,
+      "date": "2018-10-17",
+      "matchup": "DLSU 79-59 UE",
+      "images": [
+        {
+          "kind": "box_score",
+          "file": "media/Dpsdxm2VsAEdQ0C.jpg",
+          "post_url": "https://x.com/ompongski/status/1052467686687440896",
+          "image_url": "https://pbs.twimg.com/media/Dpsdxm2VsAEdQ0C.jpg?name=orig"
+        },
+        {
+          "kind": "quarter_scoring",
+          "file": "media/Dpsdxm4UYAAh3X3.jpg",
+          "post_url": "https://x.com/ompongski/status/1052467686687440896",
+          "image_url": "https://pbs.twimg.com/media/Dpsdxm4UYAAh3X3.jpg?name=orig"
+        }
+      ]
+    },
+    {
+      "season": 81,
+      "game_id": 40,
+      "date": "2018-10-27",
+      "matchup": "FEU 57-65 DLSU",
+      "images": [
+        {
+          "kind": "box_score",
+          "file": "media/DqggZF3VsAEmc3V.jpg",
+          "post_url": "https://x.com/ompongski/status/1056129742125047808",
+          "image_url": "https://pbs.twimg.com/media/DqggZF3VsAEmc3V.jpg?name=orig"
+        },
+        {
+          "kind": "quarter_scoring",
+          "file": "media/DqggZF7UUAAE5Lp.jpg",
+          "post_url": "https://x.com/ompongski/status/1056129742125047808",
+          "image_url": "https://pbs.twimg.com/media/DqggZF7UUAAE5Lp.jpg?name=orig"
+        }
+      ]
+    }
+  ]
+}

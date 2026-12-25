@@ -9,6 +9,9 @@ from collections import defaultdict
 from pathlib import Path
 
 FOLDER = Path(__file__).resolve().parents[1] / 'data' / 's82'
+# Fifth starters the sheets leave unmarked (G8 UST and G11 UE print four starter marks each).
+STARTER_CORRECTIONS = {(8, 'UST'): ['S. Chabi Yo'], (11, 'UE'): ['J. Apacible']}
+STARTER_SOURCE = "starting lineups supplied by the site owner, December 25, 2026"
 FIELDS = ('season,game_id,date,team,opponent,player,jersey,pos,starter,dnp,min,pts,'
           'fgm,fga,fg2m,fg2a,fg3m,fg3a,ftm,fta,oreb,dreb,reb,ast,tov,stl,blk,pf,'
           'fouls_drawn,plus_minus,penalty_fouls,blocks_received,source_ofd,source_player').split(',')
@@ -154,6 +157,12 @@ def apply(folder=FOLDER):
         by_team[gid, team].append(row)
         profiles.setdefault(f'{team}|{player}', dict(full_name=full_name, full_name_source=metadata['source']))
     assert len(rows) == len({(row['game_id'], row['team'], row['player']) for row in rows})
+    for (gid, team), players in STARTER_CORRECTIONS.items():  # the sheet marks only four starters
+        for player in players:
+            row = next(row for row in by_team[gid, team] if row['player'] == player)
+            assert not row['starter'], (gid, team, player, 'already marked')
+            row['starter'] = True
+        assert sum(row['starter'] for row in by_team[gid, team]) == 5, (gid, team, 'starters')
 
     totals, differences = {}, []
     sum_fields = ('pts', 'fgm', 'fga', 'fg3m', 'fg3a', 'ftm', 'fta', 'reb', 'oreb', 'ast', 'stl', 'tov', 'blk', 'pf', 'blocks_received', 'source_ofd')
@@ -205,6 +214,10 @@ def apply(folder=FOLDER):
         detail['source_exceptions'] = [item for item in source_exceptions if item['game_id'] == gid]
         detail['source_discrepancies'] = [item for item in differences if item['game_id'] == gid]
         starter_counts = {team: sum(row['starter'] for row in by_team[gid, team]) for team in teams}
+        added = {team: STARTER_CORRECTIONS[gid, team] for team in teams if (gid, team) in STARTER_CORRECTIONS}
+        if added:
+            detail['starter_note'] = ' '.join(f'The sheet marks four {team} starters; {", ".join(players)} '
+                                              f'is the fifth ({STARTER_SOURCE}).' for team, players in added.items())
         if any(value != 5 for value in starter_counts.values()):
             detail['starter_note'] = 'Starter markers reproduce the sheet; the printed markers do not identify five starters for each team.'
             detail['printed_starter_counts'] = starter_counts
@@ -213,7 +226,12 @@ def apply(folder=FOLDER):
     config = read_json(folder / 'season.json')
     regular_complete = set(range(1, 57)).issubset(sheets)
     playoffs_complete = set(range(57, 62)).issubset(sheets)
-    config.update(limited=True, elimination_order_unknown=not regular_complete,
+    # A complete season is built like Seasons 84-89 (full team stats, computed awards); "limited" only while games are missing.
+    if regular_complete and playoffs_complete:
+        config.pop('limited', None)
+    else:
+        config['limited'] = True
+    config.update(elimination_order_unknown=not regular_complete,
                   rounds=[7, 7] if regular_complete else [14],
                   source='Published historical UAAP results and user-uploaded official box-score sheets',
                   box_score_source=metadata['source'],
@@ -224,7 +242,8 @@ def apply(folder=FOLDER):
                         f'Official player box scores are available for games {first_game}–{last_game} ({len(rows)} appearances). '
                         'Player statistics use available box scores; printed totals may differ from player rows.'),
                   rating_note='Season 82 uses single-weight assists and steals. Calculated SP uses the uploaded regular-season box scores; '
-                              'sourced individual penalty fouls are applied where known, but foul coverage is incomplete.')
+                              'sourced individual penalty fouls are applied where known, but foul coverage is incomplete. '
+                              'Some values differ slightly from the published season figures.')
     documented = {(entry['game_id'], entry['id']): entry for entry in config.get('documented_penalty_fouls', [])}
     for gid, sheet in sheets.items():
         for foul in sheet.get('documented_penalty_fouls', []):

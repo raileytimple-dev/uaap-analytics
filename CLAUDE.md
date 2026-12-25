@@ -5,7 +5,7 @@ Guidance for Claude (and any other contributor) working in this repository.
 ## What this is
 
 **RAInalytics** is a StatMuse-style stats site for Philippine college basketball: the UAAP (Seasons 57–89,
-with full box scores for 82 and 84–89), UAAP juniors (87–88) and the NCAA men's and juniors (100–102).
+with full box scores for 80, 82 and 84–89), UAAP juniors (87–88) and the NCAA men's and juniors (100–102).
 Visitors type questions ("Who led UAAP Season 89 in scoring?", "most assists in a Finals game", "50 40 90")
 and get a one-sentence answer with the table behind it, plus standings, leaders, player careers, team pages,
 brackets, awards and box scores.
@@ -20,6 +20,7 @@ site/                  deployed website
   index.html           page shell; the <script> order here is the load order
   styles.css           design tokens (light + dark) and every component
   js/core.js           shared helpers, names, links, sortable table()
+  js/charts.js         small inline SVG charts (drawLineChart, keepChartSized); no chart library
   js/search.js         the Ask engine (question parsing + answers)
   js/pages/*.js        one file per page (home, standings, leaders, player-history, player-profile, ...)
   js/router.js         routing, season loading, league menu, theme toggle; must load last
@@ -29,6 +30,7 @@ data/                  source data per tournament (s<N>/, ncaa<N>m|j/, uaap<N>j/
 scripts/               all Python (scrape, import, build, audit); project root = Path(__file__).parents[1]
 tests/                 verify_*.cjs / verify_*.py; tests/site-path.cjs loads the site scripts in index.html order
 research/              raw sources; research/twitter/posts.json is the normalized X/Twitter catalog
+site/assets/sources/   official stat-sheet images shown on the Sources page (index: data/source_sheets.json)
 reports/               generated audits (player-name-consistency.md, Wikipedia audit, workbooks)
 docs/DATA_NOTES.md     detailed source notes, eligibility rules, SP/PAV formulas
 archive/               git-ignored leftovers from earlier work; nothing reads it
@@ -79,6 +81,96 @@ teams, stat, shooting split) and intent. Intents: `leaders`, `gameHighs`, `caree
 `champions`. Each answer is `answerCard()` (headline sentence + table + related questions).
 
 ## Change log
+
+### 2026-12-25: Seasons 80-82 use the Season 84-89 layout
+- Seasons 84-89 are the standard UI. A season with every box score is no longer built in "limited" mode: the Season 80
+  and 82 imports drop `limited` from `season.json` once complete (Season 81's import does the same when its last
+  sheets arrive), so they get full team stats (REB…NET), computed award races with the official winner marked, stat
+  titles and the Season 84 player and team pages. `tests/verify_s82_box_scores.cjs` now expects that shape.
+- Season 81 (12 box scores missing) stays limited for awards (official winners), but its Teams and team pages show
+  the full stat columns from the games on file (`team_stats` for any box-score season; `teamCoverageNotice()` in
+  `teams.js` says how many games they cover).
+- Season 80 and 81 coaches added to `TEAM_COACHES` (core.js), with sources. Season 80 data fixes found on the way:
+  Issa Gaye is an FSA (`FSA` in `import_s80_box_scores.py`; the computed Mythical Team now matches the official one)
+  and Juan Gomez de Liano's sourced 1st year (`data/uaap_documented_years.json`) gives the Rookie race its winner.
+
+### 2026-12-25: Season 80 complete: sheets from @ompongski and the owner, 62 of 62 box scores
+- @ompongski is Pong Ducanes, the UAAP's statistician. All his Season 80 posts were downloaded (gallery-dl, outside
+  the repo): sheets for 59 of the 62 men's games (none for games 1, 2 and 5; halftime only for 13 and 17). Each game is one image in
+  `data/s80/source/images/game<official no>_official.jpg` (sheet beside its quarter box score), indexed with the
+  post links in `data/s80/source/ompongski_posts.json`. Season 80 site game ids are still not the official numbers
+  (`data/s80/README.md` maps them).
+- Every sheet is transcribed into `data/s80/source/ompongski_official_sheets.csv`: Season 80 has all 62 box
+  scores. The owner supplied the full sheets for games 1, 2, 5, 13 and 17 (no post; `USER_SHEET_NOTE`; the
+  halftime posts are kept as `game13_halftime.jpg`/`game17_halftime.jpg`). `stats_coverage` is now complete, so
+  Season 80 has stat titles, league ranks and search leaders (Mbala leads scoring at 26.0 PPG);
+  `tests/verify_charts.cjs` no longer draws Season 80 points hollow.
+- Every game is now dated, so the import drops `elimination_order_unknown`/`rounds` from `season.json`: Season 80
+  has 1st/2nd Round splits, streaks and the standings race chart (`tests/verify_charts.cjs` now expects it); each
+  game's computed round matches its sheet. Sheet venue "San Juan Arena" is mapped to Filoil Flying V Centre.
+- New ids: `NU|C. Mosqueda` ("Mosqueda, Manuel", Season 82's Chino), `UE|Je. Cruz` (Jeremy "Jem" Cruz, joined
+  to his Seasons 82 and 84 career; he changed jerseys) and players seen only in Season 80. Jjay Alejandro's Mythical Five award now links.
+
+### 2026-12-25: Season 81 venues
+- Season 81 uses "Filoil Flying V Centre" for the San Juan venue (the sheets print "San Juan Arena"), and Mall
+  of Asia Arena for games 23 and 29, whose sheets print San Juan against both UAAP schedules
+  (`SHEET_VENUE_CORRECTIONS` in `scripts/import_s81_box_scores.py`).
+
+### 2026-12-25: Season 82 fifth starters
+- G8 UST and G11 UE sheets mark four starters; the owner's lineups add Chabi Yo (UST) and John Apacible (UE)
+  via `STARTER_CORRECTIONS` in `scripts/import_s82_box_scores.py`; both lineups agree with the sheets' other marks.
+
+### 2026-12-25: two Season 89 LiveStats fixes
+- uaap.org's stats pages render with JavaScript (nothing to read without a browser), so the cached LiveStats
+  play-by-play settled two box-score cells: Season 89 game 7 Rogers 2P 1-4 (not 1-3) and game 26 UP starter Rainer Maga
+  (0:04, missing from the box). Both are in `LIVESTATS_CORRECTIONS` (`scripts/scrape_uaap.py`), applied on every scrape.
+
+### 2026-12-25: seventeen more Season 81 sheets and Finals Game 2
+- Transcribed the official sheets for elimination games 5, 13, 14, 17, 20, 21, 22, 27, 29, 35, 36, 37, 38, 39, 42, 44
+  and 46 and Finals Game 2 (62) into `data/s81/source/user_official_sheets.csv` (images `game<no>_official.jpg`, each sheet
+  beside its quarter box score). Season 81 has 44 of 56 elimination box scores (still partial: no stat titles or
+  search leaders); the 12 missing games are listed in `data/s81/README.md`. Game 62's sheet replaces the user CSV.
+- New ids: `UST|S. Akomo` (Season 80 id; added to the Season 81 FSAs) and `UST|J. Lagumen`. The sheets for games 23 and
+  29 print "San Juan Arena" where the UAAP schedules say Mall of Asia Arena; the sheet is used and the README flags it.
+- `tests/verify_charts.cjs` checks the partial game log with UE's Pasaol (DLSU's season is now complete).
+
+### 2026-12-24: game, team, standings and Ask charts
+- `js/charts.js` gained `drawColumnChart()` (columns from a zero line, rounded data ends, optional dashed reference
+  line named in a key), `drawRaceChart()` (every line warm gray except the followed one, end labels nudged apart),
+  `barListMarkup()` (HTML ranked bars) and `chartSlot()`/`drawPageCharts()`: a page returns the chart card in its
+  HTML and `render()` draws it once the HTML is on screen. Shared hover/focus tooltip: `bindChartHover()`.
+- **Player game log**: "Game by game" columns (PTS…BLK) above the table; the high is labeled, the dashed line is the
+  average, DNPs and games without box scores are dots on the baseline; each column links to its box score.
+- **Team page**: "Point margin, game by game" above Games; wins orange above zero, losses gray below, biggest win
+  and worst loss labeled.
+- **Standings**: "Games over .500, game by game" under the standings table, with team buttons to follow a team.
+  Drawn only when every decided elimination game is dated and the games match each team's W–L (`standingsRace()`):
+  UAAP 81, 82, 84–89, UAAP juniors and NCAA; not Seasons 57–80.
+- **Ask answers**: the top ten as ranked bars above the table for leaders, single-game highs, career and stage
+  totals and team questions; none for "fewest/lowest" questions or when a value is negative.
+- `tests/verify_charts.cjs` covers all of them (race finals equal W minus L, bars above tables, no bars for "fewest").
+
+### 2026-12-24: player trend chart
+- Player pages show **Per game, by season** above the Season history table: one orange line (PTS, REB, AST, STL,
+  BLK buttons), drawn by `drawLineChart()` in the new `js/charts.js` to the container's width. It labels only the
+  best and latest values; hover or keyboard focus shows each season's value, team and games. Hollow points are
+  seasons with only some box scores (Seasons 80–81), a break in the line is a season without games (Season 83 is
+  never a gap), and a player with one season gets no chart. Line color is the `--chart-1` token (`#d2561b` light,
+  `#e47d3c` dark, both checked for contrast and lightness). Checked by `tests/verify_charts.cjs`.
+- Chart rules for the next charts: a chart sits above its table and never replaces it; one highlight color, warm
+  grays from the tokens; direct labels instead of legends; a one-line text summary under each chart.
+
+### 2026-12-24: Archive replaced by Sources
+- The Archive page (`#/archive`) is now **Sources** (`#/sources`, `js/pages/sources.js`), linked from the footer
+  instead of the main menu; old `#/archive` links open it. It lists only the 32 official sheet images
+  (16 games, Seasons 79–81) in `site/assets/sources/media/`, indexed by `data/source_sheets.json`. The build checks
+  each entry against its game's teams and score, adds `source_sheets` to the game (the box score shows
+  "Source: Official sheet · Scoring by quarter · Post on X") and writes `site/data/source-sheets.json`.
+- Removed from the site, kept in `research/`: the duplicate results, standings, awards and "updates" tabs
+  (`research/twitter/uaap_season80/season-79-posts.json`), the 12 Season 79 award photos and the Season 80 opening
+  graphic (`research/twitter/uaap_season80/media/`, `media-index.json`). The Season 80 result posts used for dates
+  moved to `data/s80/source/uaap_season80_results.json`. `posts.json` keeps every post (346, now with the photos'
+  local files).
 
 ### 2026-12-24: player years, Seasons 80–89
 - Fixed the year count across the missing Season 83: `timelineYears()` in `js/pages/player-history.js` now skips

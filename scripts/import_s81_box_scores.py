@@ -3,13 +3,14 @@
 Sources (all kept in data/s81/source/):
   * UAAP_S81_mens_6games_boxscores.csv: user-supplied; the No. 4 seed playoff and all five Final Four games.
   * ompongski_official_sheets.csv: transcribed from five official UAAP "Official Game Statistics" sheets posted
-    by @ompongski (images in site/assets/uaap-archive/media): La Salle elimination games 3, 12, 23, 31 and 40.
+    by @ompongski (images in site/assets/sources/media): La Salle elimination games 3, 12, 23, 31 and 40.
   * user_official_sheets.csv: transcribed from official sheets supplied by the user as images
-    (data/s81/source/images/): elimination games 1, 4, 6, 7, 8, 10, 15, 16, 18, 19, 26, 28, 30, 32, 33, 34, 43,
-    48, 52, 53, 54 and 56, plus the No. 4 seed playoff (57) and Finals Game 1 (61).
+    (data/s81/source/images/): elimination games 1, 4, 5, 6, 7, 8, 10, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 26,
+    27, 28, 29, 30, 32, 33, 34, 35, 36, 37, 38, 39, 42, 43, 44, 46, 48, 52, 53, 54 and 56, plus the No. 4 seed
+    playoff (57) and both Finals games (61, 62).
     Each team box keeps its printed Team and Totals lines, and every column is checked against them. The Team
     line's fouls are the bench or coach fouls the printed totals include.
-    Where a game is in both the user file and an official sheet (57 and 61), the sheet wins; the user file's
+    Where a game is in both the user file and an official sheet (57, 61 and 62), the sheet wins; the user file's
     DNP rows for players the sheet does not list are kept.
 
 Game numbers are the official UAAP game numbers, as printed on the sheets and on the UAAP's 1st- and
@@ -55,8 +56,12 @@ NEWS_DATES = {
 # The UAAP's own schedules (data/s81/source/images/uaap_schedule_1st_round.jpg, uaap_schedule_2nd_round.jpg) win
 # over the schedule page where the page is wrong and no sheet covers the game.
 UAAP_SCHEDULE_DATES = {"47": ("2018-11-07", "Smart Araneta Coliseum")}  # the page prints Nov 6
+# The sheets for games 23 and 29 print the San Juan venue, but both UAAP schedules, and the sheets for the other game
+# played those days (24 and 30), put them at the Mall of Asia Arena; the schedules win.
+SHEET_VENUE_CORRECTIONS = {"23": "Mall of Asia Arena", "29": "Mall of Asia Arena"}
 VENUES = {"Mall of Asia": "Mall of Asia Arena", "MOA Arena": "Mall of Asia Arena", "Araneta": "Smart Araneta Coliseum",
-          "FilOil": "Filoil Flying V Centre", "Ynares": "Ynares Center"}
+          "FilOil": "Filoil Flying V Centre", "Ynares": "Ynares Center",
+          "San Juan Arena": "Filoil Flying V Centre"}  # the sheets' name for the same San Juan venue
 
 
 def venue_name(printed):
@@ -65,7 +70,7 @@ SOURCE_NOTE = ("User-supplied UAAP Season 81 box scores for the No. 4 seed playo
                "(data/s81/source/UAAP_S81_mens_6games_boxscores.csv), five official UAAP game-statistics sheets "
                "for La Salle elimination games posted by @ompongski (data/s81/source/ompongski_official_sheets.csv) "
                "and more official sheets supplied by the user (data/s81/source/user_official_sheets.csv, images in "
-               "data/s81/source/images/), which replace the user file for the No. 4 seed playoff and Finals Game 1")
+               "data/s81/source/images/), which replace the user file for the No. 4 seed playoff and both Finals games")
 SHEET_POSTS = {  # official game number -> the @ompongski post with the official sheet
     "3": "https://x.com/ompongski/status/1038668446051889158",
     "12": "https://x.com/ompongski/status/1042361931363889153",
@@ -88,7 +93,7 @@ def sheet_records():
 TEAM_CODES = {"AdU": "ADU"}
 USER_RENAMES = {("UP", "J. Gomez de Liaño", "1"): "Ju. Gomez de Liano", ("UP", "J. Gomez de Liaño", "6"): "Ja. Gomez de Liano",
                 ("DLSU", "L. Santillian", "25"): "L. Santillan"}
-FSA = ["ADMU|A. Kouame", "ADU|P. Sarr", "FEU|P. Orizu", "NU|I. Gaye", "UP|B. Akhuetie"]
+FSA = ["ADMU|A. Kouame", "ADU|P. Sarr", "FEU|P. Orizu", "NU|I. Gaye", "UP|B. Akhuetie", "UST|S. Akomo"]
 def read_games():
     with open(FOLDER / "games.csv", encoding="utf-8", newline="") as f:
         reader = csv.DictReader(f)
@@ -123,7 +128,9 @@ def main():
         game["date"], game["venue"] = f"{month}/{day}/{year[2:]}", venue
     records = sheet_records()
     for r in records:
-        set_date(games_by_id[r["site_game_id"]], r["date"], r["venue"])
+        set_date(games_by_id[r["site_game_id"]], r["date"], venue_name(r["venue"]))
+    for game_id, venue in SHEET_VENUE_CORRECTIONS.items():
+        games_by_id[game_id]["venue"] = venue
     sheet_ids = {r["site_game_id"] for r in records}
     schedule = json.loads(SCHEDULE_SOURCE.read_text(encoding="utf-8"))["games"]
     for game_id, game in games_by_id.items():
@@ -215,6 +222,12 @@ def main():
                       "elimination games, the No. 4 seed playoff and all five Final Four games. Every game has a date and venue "
                       "(schedule page, official sheets and news reports). Complete rosters and the other "
                       f"{len(elimination) - covered} elimination-round box scores still need source records.")
+    # Once every game has a box score the season is built like Seasons 84-89 (computed awards and races);
+    # until then "limited" keeps the official award winners.
+    if covered == len(elimination) and len({r["game_id"] for r in rows}) == len(games):
+        config.pop("limited", None)
+    else:
+        config["limited"] = True
     config_path.write_text(json.dumps(config, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\r\n")
 
     dnp = sum(r["dnp"] for r in rows)

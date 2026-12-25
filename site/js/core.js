@@ -35,6 +35,30 @@ const SEASON_87_COACHES = {
   FEU: { name: "Sean Chambers" },
 };
 const TEAM_COACHES = {
+  // Season 80 head coaches: the coaches at the season launch (BusinessWorld, bworldonline.com/?p=43088; Ateneo's
+  // deputy Sandy Arespacochaga stood in for Tab Baldwin) and Tempo (Adamson's Franz Pumaren).
+  80: {
+    ADMU: { name: "Tab Baldwin" },
+    ADU: { name: "Franz Pumaren" },
+    DLSU: { name: "Aldin Ayo" },
+    FEU: { name: "Olsen Racela" },
+    NU: { name: "Jamike Jarin" },
+    UE: { name: "Derrick Pumaren" },
+    UP: { name: "Bo Perasol" },
+    UST: { name: "Boy Sablan" },
+  },
+  // Season 81 head coaches: Philstar, "UAAP hoops set for Season 81" (Sept. 3, 2018), and Inquirer on Ayo (UST) and
+  // Louie Gonzalez (La Salle); Joe Silva was UE's new coach.
+  81: {
+    ADMU: { name: "Tab Baldwin" },
+    ADU: { name: "Franz Pumaren" },
+    DLSU: { name: "Louie Gonzalez" },
+    FEU: { name: "Olsen Racela" },
+    NU: { name: "Jamike Jarin" },
+    UE: { name: "Joe Silva" },
+    UP: { name: "Bo Perasol" },
+    UST: { name: "Aldin Ayo" },
+  },
   // Season 82 head coaches as listed by the UAAP (Wikipedia, UAAP Season 82 basketball tournaments, "Coaches").
   // La Salle's Jermaine Byrd and UE's Lawrence Chongson were recognized as active consultants.
   82: {

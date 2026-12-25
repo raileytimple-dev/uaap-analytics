@@ -80,7 +80,7 @@
   "academic_year": "2019–2020",
   "file": "s82.json",
   "complete": true,
-  "limited": true,
+  "limited": false,
   "champion": "ADMU"
  },
  {
@@ -104,7 +104,7 @@
   "academic_year": "2017–2018",
   "file": "s80.json",
   "complete": true,
-  "limited": true,
+  "limited": false,
   "champion": "ADMU"
  },
  {

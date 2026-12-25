@@ -1,11 +1,5 @@
 {
   "complete": true,
-  "limited": true,
-  "rounds": [
-    14
-  ],
-  "elim_label": "Regular Season",
-  "elimination_order_unknown": true,
   "source": "Published historical UAAP results",
   "sources": [
     "https://en.wikipedia.org/wiki/UAAP_Season_80_basketball_tournaments"
@@ -41,7 +35,8 @@
       },
       {
         "full_name": "Jjay Alejandro",
-        "team": "NU"
+        "team": "NU",
+        "id": "NU|J. Alejandro"
       },
       {
         "full_name": "Alvin Pasaol",
@@ -55,7 +50,7 @@
       }
     ]
   },
-  "note": "All elimination and playoff scores are available. Box scores cover 8 of the 56 elimination games (La Salle's), La Salle's Final Four game against Adamson and Finals Game 1. 29 of 62 games have dates (official sheets and @UAAP_Season80 result posts). Elimination dates for the other 33 games, round-by-round order, complete rosters and the other box scores still need source records.",
+  "note": "Official UAAP game-statistics sheets cover all 56 elimination games and all 6 Final Four and Finals games (1611 listed appearances), from @ompongski's posts and images supplied by the site owner. Every game is dated, so the season has first- and second-round splits and streaks. The sheets list only players who played; complete rosters still need source records.",
   "official_elimination_order": [
     {
       "rank": 1,
@@ -107,7 +102,7 @@
     }
   ],
   "official_elimination_order_source": "https://en.wikipedia.org/wiki/UAAP_Season_80_basketball_tournaments",
-  "box_score_source": "Ten official UAAP game-statistics sheets posted by @ompongski: La Salle's eight elimination games, its Final Four game and Finals Game 1 (data/s80/source/ompongski_official_sheets.csv)",
+  "box_score_source": "Official UAAP game-statistics sheets posted by @ompongski (data/s80/source/ompongski_official_sheets.csv)",
   "profile_overrides": {
     "ADMU|A. Asistio": {
       "full_name": "Antonio Asistio",
@@ -115,6 +110,10 @@
     },
     "ADMU|A. Black": {
       "full_name": "Aaron Black",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "ADMU|B. Andrade": {
+      "full_name": "Bryan Jason Andrade",
       "full_name_source": "Same player id and name in later UAAP seasons"
     },
     "ADMU|C. Ikeh": {
@@ -137,6 +136,10 @@
       "full_name": "Matthew Nieto",
       "full_name_source": "Same player id and name in later UAAP seasons"
     },
+    "ADMU|J. White": {
+      "full_name": "Jawuan White",
+      "full_name_source": "https://x.com/ompongski/status/907924215092854784"
+    },
     "ADMU|Kr. Porter": {
       "full_name": "Kris Porter",
       "full_name_source": "https://x.com/ompongski/status/934373040095297536"
@@ -147,6 +150,10 @@
     },
     "ADMU|R. Verano": {
       "full_name": "Rafael Lorenzo “Raffy” Verano",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "ADMU|T. Mallillin": {
+      "full_name": "Troy Mallillin",
       "full_name_source": "Same player id and name in later UAAP seasons"
     },
     "ADMU|T. Ravena": {
@@ -192,6 +199,10 @@
     "ADU|L. Frias": {
       "full_name": "Leo Frias",
       "full_name_source": "https://x.com/ompongski/status/921656510052057089"
+    },
+    "ADU|N. Paranada": {
+      "full_name": "Nicholas Paranada",
+      "full_name_source": "https://x.com/ompongski/status/911902027583709185"
     },
     "ADU|P. Sarr": {
       "full_name": "Papi Sarr",
@@ -285,9 +296,17 @@
       "full_name": "Alec Stockton",
       "full_name_source": "Same player id and name in later UAAP seasons"
     },
+    "FEU|A. Tolentino": {
+      "full_name": "Arvin Tolentino",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
     "FEU|A. Trinidad": {
       "full_name": "Allen Trinidad",
       "full_name_source": "https://x.com/ompongski/status/918066063551578113"
+    },
+    "FEU|B. Bienes": {
+      "full_name": "Brandrey Bienes",
+      "full_name_source": "Same player id and name in later UAAP seasons"
     },
     "FEU|B. Ebona": {
       "full_name": "Barkley Ebona",
@@ -297,8 +316,16 @@
       "full_name": "Hubert Cani",
       "full_name_source": "Same player id and name in later UAAP seasons"
     },
+    "FEU|J. Nunag": {
+      "full_name": "Joseph Nunag",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
     "FEU|J. Parker": {
       "full_name": "Jasper Parker",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "FEU|K. Bayquin": {
+      "full_name": "Kimlee Bayquin",
       "full_name_source": "Same player id and name in later UAAP seasons"
     },
     "FEU|K. Tuffin": {
@@ -325,9 +352,81 @@
       "full_name": "Wendell Comboy",
       "full_name_source": "Same player id and name in later UAAP seasons"
     },
+    "NU|C. Mosqueda": {
+      "full_name": "Chino Mosqueda",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "NU|D. Yu": {
+      "full_name": "Dave Wilson Yu",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "NU|E. Joson": {
+      "full_name": "Antonio Lorenzo \"Enzo\" Joson",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "NU|I. Gaye": {
+      "full_name": "Issa Seny Diouf Gaye",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "NU|J. Alejandro": {
+      "full_name": "Jayjay Alejandro",
+      "full_name_source": "https://x.com/ompongski/status/908973036904210432"
+    },
+    "NU|J. Bartlett": {
+      "full_name": "Jordan Bartlett",
+      "full_name_source": "https://x.com/ompongski/status/908973036904210432"
+    },
+    "NU|J. Cauilan": {
+      "full_name": "Jp Cauilan",
+      "full_name_source": "https://x.com/ompongski/status/908973036904210432"
+    },
+    "NU|J. Diputado": {
+      "full_name": "Jess Diputado",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "NU|J. Tibayan": {
+      "full_name": "Jonas Raphael Tibayan",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "NU|M. Aquino": {
+      "full_name": "Matthew Aquino",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "NU|M. Salem": {
+      "full_name": "Matt Salem",
+      "full_name_source": "https://x.com/ompongski/status/908973036904210432"
+    },
+    "NU|N. Abatayo": {
+      "full_name": "Nico Abatayo",
+      "full_name_source": "https://x.com/ompongski/status/908973036904210432"
+    },
+    "NU|R. Lastimosa": {
+      "full_name": "Ronnel Lastimosa",
+      "full_name_source": "https://x.com/ompongski/status/908973036904210432"
+    },
+    "NU|R. Morido": {
+      "full_name": "Reggie Morido",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "NU|T. Flores": {
+      "full_name": "Theo Flores",
+      "full_name_source": "https://x.com/ompongski/status/908973036904210432"
+    },
+    "NU|T. Rangel": {
+      "full_name": "Tzaddy Rangel",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UE|A. Armenion": {
+      "full_name": "Andrey Armenion",
+      "full_name_source": "https://x.com/ompongski/status/909330268443439105"
+    },
     "UE|A. Pasaol": {
       "full_name": "Alvin Pasaol",
       "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UE|A. Toribio": {
+      "full_name": "Allen Toribio",
+      "full_name_source": "https://x.com/ompongski/status/924187660192641024"
     },
     "UE|C. Conner": {
       "full_name": "Chris Conner",
@@ -344,6 +443,10 @@
     "UE|J. Varilla": {
       "full_name": "Jason Varilla",
       "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UE|Je. Cruz": {
+      "full_name": "Jeremy “Jem” Cruz",
+      "full_name_source": "Linked career in data/uaap_careers.json"
     },
     "UE|M. Maloles": {
       "full_name": "Mark Maloles",
@@ -363,6 +466,10 @@
     },
     "UE|R. Acuno": {
       "full_name": "Rey Mark Acuno",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UE|S. Gagate": {
+      "full_name": "Shannon Gagate",
       "full_name_source": "Same player id and name in later UAAP seasons"
     },
     "UE|W. Bartolome": {
@@ -412,6 +519,14 @@
     "UP|K. Lao": {
       "full_name": "Kyles Lao",
       "full_name_source": "https://x.com/ompongski/status/911539128973402112"
+    },
+    "UP|L. Battad": {
+      "full_name": "Lorenzo Battad",
+      "full_name_source": "https://x.com/ompongski/status/915490828566487041"
+    },
+    "UP|N. Webb": {
+      "full_name": "Noah Gabriel Webb",
+      "full_name_source": "Same player id and name in later UAAP seasons"
     },
     "UP|P. Desiderio": {
       "full_name": "Paul Desiderio",
@@ -479,7 +594,7 @@
     },
     "UST|S. Akomo": {
       "full_name": "Steve Akomo",
-      "full_name_source": "https://x.com/ompongski/status/914043580922060800"
+      "full_name_source": "Same player id and name in later UAAP seasons"
     },
     "UST|W. De Guzman": {
       "full_name": "Wendell De Guzman",

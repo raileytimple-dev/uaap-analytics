@@ -284,6 +284,31 @@ def parse_penalty_fouls(soup, box, game_id):
     return counts
 
 
+# Cells the LiveStats box score gets wrong, settled from the same page's play-by-play (cache/s<N>/game_<id>.html).
+# Applied to every scrape of the game; listed in docs/DATA_NOTES.md.
+LIVESTATS_CORRECTIONS = {
+    # Season 89 game 7: Rogers' missed dunk in Q3 is logged as "Dunk" with no point value, so the box counts it in
+    # FG (1-4) but not in 2P (1-3). All four of his attempts were 2-pointers.
+    ("89", 7): {"fix": {("ADMU", "G. Rogers"): {"fg2a": 4}}},
+    # Season 89 game 26: UP's fifth starter, Rainer Maga, played the first 0:04 (subbed out for Payosing at 9:56 of
+    # Q1, no stats, no score while he was on) but is missing from the box score.
+    ("89", 26): {"add": [("UP", {"player": "R. Maga", "jersey": "23", "pos": "", "starter": True, "dnp": False,
+                                 "min": round(4 / 60, 6), "pts": 0, "fgm": 0, "fga": 0, "fg2m": 0, "fg2a": 0,
+                                 "fg3m": 0, "fg3a": 0, "ftm": 0, "fta": 0, "oreb": 0, "dreb": 0, "reb": 0, "ast": 0,
+                                 "tov": 0, "stl": 0, "blk": 0, "pf": 0, "fouls_drawn": 0, "plus_minus": 0})]},
+}
+
+
+def apply_corrections(game_id, box):
+    correction = LIVESTATS_CORRECTIONS.get((SEASON, int(game_id)), {})
+    for (team, player), values in correction.get("fix", {}).items():
+        row = next(r for r in box[team] if r["player"] == player)
+        row.update(values)
+    for team, row in correction.get("add", []):
+        if not any(r["player"] == row["player"] for r in box[team]):
+            box[team].append(dict(row))
+
+
 def parse_game(game_id, html=None):
     soup = BeautifulSoup(fetch(game_id) if html is None else html, "html.parser")
     details = parse_game_details(soup)
@@ -291,6 +316,7 @@ def parse_game(game_id, html=None):
     if len(box) != 2:
         print(f"  ! game {game_id}: found {len(box)} box score tables, skipping")
         return None, []
+    apply_corrections(game_id, box)
     penalties = parse_penalty_fouls(soup, box, game_id)
     for team, rows in box.items():
         for r in rows:

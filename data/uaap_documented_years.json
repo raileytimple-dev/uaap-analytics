@@ -1,5 +1,11 @@
 {
   "_note": "Sourced UAAP year levels for seasons whose profiles come from box-score sheets (Seasons 80-82), keyed by season and player id. Merged into the season's player profiles by build_site_data.py. Use \"year\": \"1st year\" (2nd, 3rd ...) with year_source, or \"year\": \"One-and-done\" with one_and_done_source.",
+  "80": {
+    "UP|Ju. Gomez de Liano": {
+      "year": "1st year",
+      "year_source": "https://news.abs-cbn.com/sports/11/29/17/uaap-top-rookie-award-just-the-beginning-for-ups-juan-gomez-de-liao"
+    }
+  },
   "81": {
     "DLSU|B. Bates": {
       "year": "1st year",

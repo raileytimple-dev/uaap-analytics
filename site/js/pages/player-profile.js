@@ -141,7 +141,73 @@ function playerGameLogMarkup(id, team) {
     { key: "pm", label: "+/-", render: (g) => signed(g.pm).replace(".0", "") },
   ];
   return `<h2>Game log · ${stageLabel(current.stage)}</h2>
+    ${playerGameChartMarkup(logs)}
     ${table("log", cols, logs, { sortable: false, empty: "No completed team games in this stage." })}`;
+}
+
+// ---------- game-by-game chart (above the game log) ----------
+
+let playerGameStat = "pts";
+
+// One column per team game in the stage. DNPs and games without a box score are dots on the baseline.
+function playerGameBars(logs, key, label, noun) {
+  return logs.map((g) => {
+    const played = g.status === "Played" && Number.isFinite(g[key]);
+    const when = [g.date, g.round].filter(Boolean).join(" · ");
+    const status = g.status === "DNP" ? "Did not play" : "No box score";
+    return {
+      value: played ? g[key] : 0, missing: !played, label: g.opp,
+      tipValue: played ? `${g[key]} ${label}` : status,
+      tipDetail: `${g.result} vs ${g.opp}${when ? ` · ${when}` : ""}`,
+      ariaLabel: `${played ? `${g[key]} ${noun}` : status} vs ${g.opp}, ${g.result}${when ? `, ${when}` : ""}. Open the box score`,
+      url: href("game/" + encodeURIComponent(g.game_id)),
+    };
+  });
+}
+
+// The highest game (the first, if tied), the average and the counts the summary sentence needs.
+function playerGameSummary(logs, key) {
+  const played = logs.filter((g) => g.status === "Played" && Number.isFinite(g[key]));
+  const high = played.reduce((b, g) => (g[key] > b[key] ? g : b), played[0]);
+  return { high, highIndex: logs.indexOf(high), played: played.length,
+    average: played.reduce((sum, g) => sum + g[key], 0) / played.length,
+    dnp: logs.filter((g) => g.status === "DNP").length, unavailable: logs.filter((g) => g.status === "Unavailable").length };
+}
+
+function playerGameChartMarkup(logs) {
+  if (logs.filter((g) => g.status === "Played").length < 2) return "";
+  const buttons = TREND_STATS.map(([key, label, , noun]) => `<button type="button" data-game-stat="${key}"
+    class="${key === playerGameStat ? "active" : ""}" aria-pressed="${key === playerGameStat}" title="${noun}">${label}</button>`).join("");
+  return chartSlot(`<section class="card trend-card" aria-labelledby="player-games-chart-title">
+      <div class="trend-head">
+        <h3 id="player-games-chart-title">Game by game</h3>
+        <div class="seg" role="group" aria-label="Statistic">${buttons}</div>
+      </div>
+      <div class="line-chart" data-game-chart></div>
+      <p class="muted small trend-summary" data-game-summary></p>
+    </section>`, (slot) => bindPlayerGameChart(slot, logs));
+}
+
+function bindPlayerGameChart(slot, logs) {
+  const box = slot.querySelector("[data-game-chart]");
+  const draw = () => {
+    const [key, label, abbr, noun] = TREND_STATS.find(([k]) => k === playerGameStat);
+    const s = playerGameSummary(logs, key);
+    drawColumnChart(box, {
+      bars: playerGameBars(logs, key, label, noun),
+      format: (v, tick) => (tick ? String(Number(v.toFixed(1))) : String(v)),
+      labelled: [s.highIndex],
+      reference: { value: s.average, label: `Avg ${num(s.average)}` },
+    });
+    slot.querySelector("[data-game-summary]").textContent = [
+      `High: ${s.high[key]} ${label} vs ${s.high.opp}${s.high.date ? ` on ${s.high.date}` : ""}.`,
+      `Average: ${num(s.average)} ${abbr} in ${s.played} ${s.played === 1 ? "game" : "games"}.`,
+      s.dnp || s.unavailable ? `Dots on the baseline: ${[s.dnp ? `${s.dnp} DNP` : "", s.unavailable
+        ? `${s.unavailable} ${s.unavailable === 1 ? "game" : "games"} without a box score` : ""].filter(Boolean).join(", ")}.` : "",
+    ].filter(Boolean).join(" ");
+  };
+  bindChartButtons(slot, "data-game-stat", (key) => { playerGameStat = key; draw(); });
+  keepChartSized(box, draw);
 }
 
 // ---------- profile facts and summary (the same fields for every league) ----------

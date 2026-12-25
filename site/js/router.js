@@ -33,7 +33,7 @@ function routeLabel(parts) {
     case "players": return "Players";
     case "career-coverage": return "Career Stats Coverage";
     case "records": return "Records";
-    case "archive": return "Archive";
+    case "sources": case "archive": return "Sources";
     case "awards": return arg ? AWARD_HISTORY[awardHistoryKey(arg)] || "Award history" : "Awards";
     case "mvp": return "Awards";
     case "teams": return "Teams";
@@ -204,7 +204,7 @@ async function route() {
     const [seasonData, coachSeasons] = await Promise.all([
       switchData ? loadSeason(season) : DATA, coachData,
     ]);
-    if (page === "archive") await loadArchive(seasonData);
+    if (page === "sources" || page === "archive") await loadSourceSheets();
     if (!page) await loadSearchIndex().catch(() => null);
     if (page === "ask") await prepareAnswer(current.params.get("q")).catch(() => null);
     if (page === "players" && !arg && requestedHash === location.hash) {
@@ -233,8 +233,6 @@ async function switchSeason(season) {
   const keep = { player: "players", game: "", predictor: "predictor" };
   let path = page in keep ? keep[page] : current.parts.join("/");
   const destination = SEASONS.find((entry) => entry.season === season);
-  if (page === "archive" && destination && (destination.league !== DATA.meta.league
-    || destination.division !== DATA.meta.division)) path = "archive";
   if (page === "player" && SEASONS.some((entry) => entry.season === season && entry.league === DATA.meta.league
     && entry.division === DATA.meta.division)) {
     const currentUrl = location.hash;
@@ -255,7 +253,7 @@ function render() {
   current = parseHash();
   trackTrail();
   const [page, arg, secondArg] = current.parts;
-  const showStages = Boolean(page) && !["ask", "predictor", "game", "coach", "career-coverage", "extra-games", "archive", "awards", "mvp"].includes(page) &&
+  const showStages = Boolean(page) && !["ask", "predictor", "game", "coach", "career-coverage", "extra-games", "sources", "archive", "awards", "mvp"].includes(page) &&
     !(page === "player" && isLimited() && !DATA.meta.box_score_archive && DATA.published_roster) &&
     !(page === "players" && (arg === "roster" || arg === "birthdays"));
   document.getElementById("stage-bar").hidden = !showStages;
@@ -265,7 +263,7 @@ function render() {
   document.getElementById("toolbar").classList.toggle("toolbar-empty", !showStages && !back);
 
   const navKey = { leaders: "leaders", rankings: "leaders", players: "players", player: "players", "career-coverage": "players",
-    "extra-games": "extra-games", records: "records", archive: "archive", awards: "awards", mvp: "awards", teams: "teams", team: "teams", coach: "teams", predictor: "predictor", "head-to-head": "head-to-head", standings: "standings", game: "standings" }[page] || (page ? "" : "home");
+    "extra-games": "extra-games", records: "records", sources: "sources", archive: "sources", awards: "awards", mvp: "awards", teams: "teams", team: "teams", coach: "teams", predictor: "predictor", "head-to-head": "head-to-head", standings: "standings", game: "standings" }[page] || (page ? "" : "home");
   document.querySelectorAll("[data-nav]").forEach((a) => {
     const active = a.dataset.nav === navKey;
     a.classList.toggle("active", active);
@@ -283,7 +281,7 @@ function render() {
     case "leaders": html = pageLeaders(); break;
     case "rankings": html = pageRanking(arg); break;
     case "records": html = pageRecords(); break;
-    case "archive": html = pageArchive(arg, secondArg); break;
+    case "sources": case "archive": html = pageSources(); break;  // "archive" was the old name
     case "awards": html = arg ? pageAwardHistory(arg) : pageAwards(); break;
     case "mvp": html = pageAwards(); break;
     case "players": html = arg === "birthdays" && !isNcaa() ? pageMissingBirthdays()
@@ -306,10 +304,11 @@ function render() {
   }
   const missingPlayoffs = DATA.games.filter((game) => game.stage === "playoffs"
     && DATA.meta.missing_box_scores?.includes(game.game_id)).length;
-  const playoffCoverage = current.stage === "playoffs" && !["game", "coach", "archive"].includes(page) && missingPlayoffs
+  const playoffCoverage = current.stage === "playoffs" && !["game", "coach", "sources", "archive"].includes(page) && missingPlayoffs
     ? `<p class="card limited-note" role="note">Player stats exclude ${missingPlayoffs} playoff games without a complete box score. The bracket and game results cover every game.</p>` : "";
   app.innerHTML = playoffCoverage + html;
   movePageNotes(app);
+  drawPageCharts(app);
   bindAskForms(app);
   if (page === "player") bindPlayerHistory(playerId);
   if (page === "awards" && arg) bindAwardHistoryFilter();

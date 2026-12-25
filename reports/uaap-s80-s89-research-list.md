@@ -18,21 +18,18 @@ These are single numbers that cannot all be right. A photo of the official sheet
 | Season | Game | Problem |
 | --- | --- | --- |
 | 85 | 14 (Oct 12, 2022, UST) | Adama Faye: FG 4/8 but 2-pointers 4/7 and 3-pointers 0/0 (one shot attempt unaccounted for). |
-| 89 | 7 (ADMU) | Grayson Rogers: FG 1/4 but 2-pointers 1/3 and 3-pointers 0/0. |
 | 85 | 62 (Finals Game 3, UP) | Zavier Lucero: 1 free throw made but 0:00 minutes. |
 | 85 | 62 (Finals Game 3, UP) | Harold Alarcon: 6 personal fouls (a player fouls out at 5). |
 | 84 | 9 (ADU) | Vince Magbuhos: 6 personal fouls. |
 | 82 | 32 (FEU–UP, Oct 6, 2019) | Only 4 starters marked for each team (5th starter unknown). |
-| 82 | 8 (UST) and 11 (UE) | Only 4 starters marked (documented in `data/s82/BOX_SCORE_NOTES.md`). |
 | 82 | 36 (NU) | 6 starters marked. |
-| 89 | 26 (UP–UE, Oct 17, 2026) | Only 4 UP starters marked (Gani Stevens, Pre, Remogat, Bayla). |
 | 82 | 30 (ADMU) | Player minutes add up to 190:10, 9:50 short of 200. |
 | 82 | 54 (UE–NU) | UE minutes 162:32 (37:28 short), NU 193:08; NU plus-minus sums to −6 for a 2-point loss. |
 
 Plus-minus totals that do not equal five times the margin (a player's +/- is off somewhere; low priority, only
 matters for +/- leaders): Season 82 games 54 and 57 (FEU); Season 84 games 11 (both teams) and 28 (UE);
 Season 85 game 43 (UST); Season 86 games 16 (NU) and 21 (FEU); Season 88 game 9 (UE). The Season 80 and 81
-official sheets have the same problem in 3 and 15 games respectively, in the printed totals themselves, so
+official sheets have the same problem in 24 of 62 and 21 of 47 sheets respectively, in the printed totals themselves, so
 those can only be fixed from another source (play-by-play), not from the sheet.
 
 ## 2. Is this the same player? (career links)
@@ -60,15 +57,11 @@ Samuel Reyes (S87 `M.`, S89 `S.`).
 
 ## 3. Missing games and schedule data
 
-**Season 80 (2017), the biggest gap.** The most useful single find would be the UAAP's Season 80 1st- and
-2nd-round schedules (like the two Season 81 sheets you sent): they give the official game number, date,
-time and venue for every elimination game. Right now:
-- 33 elimination games have no date and 15 more have a date but no venue, so Season 80 has no 1st/2nd round split
-  or streaks, and its game numbers are site ids (the official sheets on file are numbered 12, 14, 19, 24, 28, 30, 37,
-  45, 57, 60).
-- Box scores: only 10 of 62 games. Missing (52; site ids, undated games have no date shown): ADMU 85–ADU 65 (Sep 9); ADU 95–FEU 79; ADU 83–NU 76; ADU 79–UE 60; ADU 73–UP 71 (Oct 4); ADU 88–UST 81 (Sep 16); ADMU 71–ADU 59; ADMU 94–FEU 82 (Sep 17); ADMU 96–NU 83; ADMU 83–UE 65; ADMU 92–UP 71 (Sep 13); ADMU 94–UST 84 (Sep 27); DLSU 79–ADMU 76; DLSU 95–FEU 90 (Sep 10); DLSU 115–NU 109 (Sep 16); FEU 71–ADU 54; ADMU 70–FEU 59; FEU 90–NU 83 (Sep 27); FEU 90–UE 83 (Sep 13); FEU 78–UP 59; FEU 78–UST 65 (Sep 23); ADU 90–NU 77; ADMU 85–NU 72; DLSU 101–NU 76; NU 87–FEU 84; NU 86–UE 69 (Sep 9); NU 77–UP 70; NU 94–UST 84 (Sep 20); ADU 66–UE 57; ADMU 97–UE 73; DLSU 99–UE 78; FEU 79–UE 63; UE 90–NU 77; UP 84–UE 71 (Sep 17); UE 96–UST 91; ADU 86–UP 70; ADMU 96–UP 82; DLSU 85–UP 62; UP 59–FEU 56; UP 106–NU 81; UE 73–UP 64; UP 74–UST 73 (Sep 10); ADU 75–UST 70; ADMU 102–UST 83; FEU 96–UST 70; NU 91–UST 83; UST 88–UE 85; UP 71–UST 69; FEU 80–ADMU 67 (Nov 19); ADMU 88–FEU 84 (Nov 22); DLSU 92–ADMU 83 (Nov 29); ADMU 88–DLSU 86 (Dec 3).
+**Season 80 (2017).** Every game now has a date and its official number (@ompongski's sheets and the
+@UAAP_Season80 result posts), so Season 80 has 1st/2nd round splits and streaks. Box scores: all 62 games (the owner supplied the full
+sheets for games 1, 2, 5, 13 and 17), so Season 80 now has stat titles, league ranks and search leaders.
 
-**Season 81 (2018).** Missing box scores (29, official game numbers): 2 NU 75–UST 70 (Sep 8); 5 UST 76–FEU 74 (Sep 12); 9 NU 88–UE 61 (Oct 13); 11 ADU 90–UE 76 (Sep 19); 13 ADU 79–UST 71 (Sep 22); 14 ADMU 72–NU 46 (Sep 22); 17 ADMU 89–UE 62 (Sep 26); 20 ADMU 85–UST 53 (Sep 29); 21 UP 67–DLSU 61 (Sep 30); 22 UE 90–FEU 65 (Sep 30); 24 FEU 73–NU 68 (Oct 3); 25 UST 80–UE 66 (Oct 6); 27 UP 89–NU 88 (Oct 7); 29 UST 78–FEU 70 (Oct 14); 35 NU 69–UST 61 (Oct 21); 36 UP 94–UE 81 (Oct 21); 37 ADMU 90–UE 70 (Oct 24); 38 UP 95–FEU 82 (Oct 24); 39 ADMU 79–NU 64 (Oct 27); 41 UST 79–UE 68 (Oct 28); 42 ADU 80–UP 72 (Oct 28); 44 UP 82–NU 71 (Nov 3); 45 FEU 80–UE 61 (Nov 4); 46 ADMU 62–ADU 48 (Nov 4); 47 ADU 96–UST 83 (Nov 7); 49 ADU 85–UE 72 (Nov 10); 50 UP 83–UST 69 (Nov 10); 51 FEU 79–NU 74 (Nov 11); 55 NU 79–UE 71 (Nov 18).
+**Season 81 (2018).** Missing box scores (12, official game numbers): 2 NU 75–UST 70 (Sep 8); 9 NU 88–UE 61 (Oct 13); 11 ADU 90–UE 76 (Sep 19); 24 FEU 73–NU 68 (Oct 3); 25 UST 80–UE 66 (Oct 6); 41 UST 79–UE 68 (Oct 28); 45 FEU 80–UE 61 (Nov 4); 47 ADU 96–UST 83 (Nov 7); 49 ADU 85–UE 72 (Nov 10); 50 UP 83–UST 69 (Nov 10); 51 FEU 79–NU 74 (Nov 11); 55 NU 79–UE 71 (Nov 18).
 
 Seasons 82 and 84–89 have every box score.
 
@@ -99,7 +92,7 @@ Aaron Black (ADMU; S80, S81); Aaron Fermin (ADU; S82); Aaron Flowers (ADU; S82, 
 
 ### No year level, by season
 
-- **Season 80**: all 95 players.
+- **Season 80**: all 125 players.
 - **Season 81**: all 122 players.
 - **Season 82**: all 128 players.
 - **Season 84** (26): Aaron James Buensalida (DLSU); Alain Jethro Madrigal (UP); Alonzo Tan (UP); Anfernee Zachary “Penny” Estacio (DLSU); Anthony Sistoza (NU); Clint Escamis (UE); Don Ivan Chan (UE); Henry Galinato Jr. (UP); Ivan Lazarte (UST); Jann Piolo Cruz (UE); Jason Li (FEU); Jeremiah Soriano (UE); Jeric Villanueva (UE); John Clement "JCee" Macalalag (DLSU); John Patrick Javier (UST); John Winfred "JBoy" Gob II (UP); Jose Antonio “Anton” Quitevis (ADMU); Joshua Ramirez (FEU); Juan Miguel Tulabut (UE); Miguel Jose “Migs” Pascual (UE); Rafael Joaquin Biag (UST); Rafael Pangilinan (UST); Raven Gonzales (DLSU); Ryzel Guillan Abatayo (UE); Theo Joshua Flores (NU); Tyler Tio (ADMU).
@@ -112,8 +105,10 @@ Aaron Black (ADMU; S80, S81); Aaron Fermin (ADU; S82); Aaron Flowers (ADU; S82, 
 ## 6. Fixed without research (December 24, 2026)
 
 - Seasons 80 and 81 awards (MVP, Rookie of the Year, Finals MVP, Mythical Five) now link to the winners' player
-  pages (ids in `data/s80/season.json` and `data/s81/season.json`). Not linked: Jjay Alejandro (NU, Season 80
-  Mythical Five), who has no player page because no NU box score from Season 80 is on file. Linked awards show the
+  pages (ids in `data/s80/season.json` and `data/s81/season.json`). Jjay Alejandro (NU, Season 80 Mythical Five)
+  is linked too now that NU's Season 80 box scores are on file.
+- UE's Jeremy Cruz (#7, Season 80) and Jeremy "Jem" Cruz (#21, Seasons 82 and 84) are one career (owner
+  confirmed; he changed jerseys). Linked awards show the
   player page's name, so Season 80's MVP now reads "Ben Mbala" (as Season 79 already did), not "Benoit Mbala".
 - The three id splits in section 2 are joined by history-only entries in `data/uaap_careers.json`: Fuentabella
   (S84–85), Edmund dela Cruz (S87–88), Mark Samuel Reyes (S87, S89).

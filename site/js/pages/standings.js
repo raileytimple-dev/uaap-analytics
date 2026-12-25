@@ -112,6 +112,7 @@ function pageStandings() {
       ${extraGamesLink()}
     </div>
     ${standingsTables}
+    ${standingsRaceMarkup()}
     <h2>Results</h2>
     <div class="table-wrap" tabindex="0" role="region" aria-label="Game results"><table>
       <thead><tr><th class="left">Date</th><th class="left">Team A</th><th class="left">Team B</th><th class="left">Venue</th><th class="left">Round</th></tr></thead>
@@ -254,7 +255,8 @@ function pageGame(id) {
       ${[["calendar", game.date], ["pin", game.venue], ["flag", (game.round || stageLabel(game.stage)) + (game.ot ? " · Overtime" : "")]].filter(([, v]) => v)
         .map(([i, v]) => `<li>${icon(i)}${esc(v)}</li>`).join("")}
     </ul>${game.source_note || game.source ? `<p class="muted small">${esc(game.source_note || "Published game result.")}
-      ${game.source ? `<a href="${esc(game.source)}" target="_blank" rel="noopener">Source</a>` : ""}</p>` : ""}`;
+      ${game.source ? `<a href="${esc(game.source)}" target="_blank" rel="noopener">Source</a>` : ""}</p>` : ""}
+    ${sourceSheetLinks(game)}`;
   if (!DATA.box_scores?.[id]) {
     const L = game.leaders;
     const leaderRows = L ? [["pts", "Points"], ["reb", "Rebounds"], ["ast", "Assists"]].map(([k, label]) =>
@@ -358,4 +360,90 @@ function finalFourScenario(top, qualified) {
     ["UE", "8", "Eliminated"],
   ].map(([team, place, status]) => ({ team, place, status, ...records[team] }));
   return { top, qualified, secondSeedOpponent, fourthSeedOpponent, rows };
+}
+
+// ---------- standings race (games over .500 after each game, above Results) ----------
+
+let standingsRaceTeam = { season: null, team: null };
+
+// Each team's games over .500 after each of its games. Only for a stage whose decided games are all dated
+// (otherwise their order is unknown) and match every team's W-L; null when the race cannot be drawn.
+function standingsRace(data, stage) {
+  const standings = data.stages[stage]?.standings || [];
+  const played = data.games.filter((g) => gameInStage(g, stage)
+    && Number.isFinite(g.score_a) && Number.isFinite(g.score_b) && g.score_a !== g.score_b);
+  if (played.length < 2 || !standings.length || played.some((g) => !g.date || Number.isNaN(Date.parse(g.date)))) return null;
+  const ordered = played.map((g, i) => ({ g, i }))
+    .sort((a, b) => Date.parse(a.g.date) - Date.parse(b.g.date) || a.i - b.i).map(({ g }) => g);
+  const lines = new Map(standings.map((r) => [r.team, { key: r.team, label: r.team, values: [0], games: [] }]));
+  for (const g of ordered) {
+    for (const [team, opp, us, them] of [[g.team_a, g.team_b, g.score_a, g.score_b], [g.team_b, g.team_a, g.score_b, g.score_a]]) {
+      const line = lines.get(team);
+      if (!line) return null;
+      line.values.push(line.values.at(-1) + (us > them ? 1 : -1));
+      line.games.push({ game: g, opp, us, them });
+    }
+  }
+  const matches = standings.every((r) => {
+    const line = lines.get(r.team);
+    return line.games.filter((x) => x.us > x.them).length === r.w && line.games.length === r.w + r.l;
+  });
+  return matches ? [...lines.values()] : null;
+}
+
+// "6–1" after game i of a race line.
+function raceRecord(line, i) {
+  const wins = line.games.slice(0, i).filter((x) => x.us > x.them).length;
+  return `${wins}–${i - wins}`;
+}
+
+function standingsRaceMarkup() {
+  if (current.stage !== "season") return "";
+  const race = standingsRace(DATA, "season");
+  if (!race) return "";
+  if (standingsRaceTeam.season !== DATA.meta.key || !race.some((l) => l.key === standingsRaceTeam.team)) {
+    standingsRaceTeam = { season: DATA.meta.key, team: race[0].key };
+  }
+  const buttons = race.map((l) => `<button type="button" data-race-team="${esc(l.key)}" class="${l.key === standingsRaceTeam.team ? "active" : ""}"
+    aria-pressed="${l.key === standingsRaceTeam.team}" title="${esc(teamName(l.key))}">${esc(l.label)}</button>`).join("");
+  return chartSlot(`<section class="card trend-card" aria-labelledby="standings-race-title">
+      <div class="trend-head">
+        <h3 id="standings-race-title">Games over .500, game by game</h3>
+        <div class="seg race-teams" role="group" aria-label="Team to follow">${buttons}</div>
+      </div>
+      <div class="line-chart race-chart" data-race-chart></div>
+      <p class="muted small trend-summary" data-race-summary></p>
+    </section>`, (slot) => bindStandingsRace(slot, race));
+}
+
+function bindStandingsRace(slot, race) {
+  const box = slot.querySelector("[data-race-chart]");
+  const draw = () => {
+    const line = race.find((l) => l.key === standingsRaceTeam.team);
+    const n = line.games.length;
+    drawRaceChart(box, {
+      series: race, selected: line.key, format: (v) => (v > 0 ? `+${v}` : String(v)),
+      tip: (i) => {
+        const x = line.games[i - 1];
+        if (!x) return { value: "", detail: "", aria: `Game ${i}` };
+        const result = `${x.us > x.them ? "W" : "L"} ${x.us}–${x.them}`;
+        return { value: `${raceRecord(line, i)} (${marginText(line.values[i])})`,
+          detail: `${line.key} game ${i}: ${result} vs ${x.opp}${x.game.date ? ` · ${x.game.date}` : ""}`,
+          aria: `${teamName(line.key)} after game ${i}: ${raceRecord(line, i)}, ${result} vs ${x.opp}` };
+      },
+      onSelect: (key) => {
+        standingsRaceTeam.team = key;
+        slot.querySelectorAll("[data-race-team]").forEach((b) => {
+          const on = b.dataset.raceTeam === key;
+          b.classList.toggle("active", on);
+          b.setAttribute("aria-pressed", String(on));
+        });
+        draw();
+      },
+    });
+    slot.querySelector("[data-race-summary]").textContent = `Wins minus losses after each game. ${teamName(line.key)} finished `
+      + `${raceRecord(line, n)} (${marginText(line.values[n])}). Pick a team or click a line to follow it.`;
+  };
+  bindChartButtons(slot, "data-race-team", (key) => { standingsRaceTeam.team = key; draw(); });
+  keepChartSized(box, draw);
 }

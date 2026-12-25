@@ -1335,6 +1335,32 @@ def build_published_standings(info, config):
     print(f"Season {info['season']}: wrote {len(rows)} published standings rows and official awards")
 
 
+SOURCE_SHEETS = os.path.join(DATA_ROOT, "source_sheets.json")
+SOURCE_ASSETS = "assets/sources/"  # where the sheet images are served, relative to site/
+
+
+def source_sheets():
+    """Official stat-sheet images posted on X, matched to game ids (data/source_sheets.json)."""
+    with open(SOURCE_SHEETS, encoding="utf-8") as f:
+        sheets = json.load(f)["sheets"]
+    return [{**sheet, "images": [{**image, "file": SOURCE_ASSETS + image["file"]} for image in sheet["images"]]}
+            for sheet in sheets]
+
+
+def attach_source_sheets(season, results):
+    """Add each game's sheet images; fail if an entry's matchup does not match the game."""
+    games = {g["game_id"]: g for g in results}
+    for sheet in source_sheets():
+        if str(sheet["season"]) != str(season):
+            continue
+        game = games.get(sheet["game_id"])
+        a, score_a, score_b, b = re.fullmatch(r"(\w+) (\d+)-(\d+) (\w+)", sheet["matchup"]).groups()
+        if not game or {(game["team_a"], game["score_a"]), (game["team_b"], game["score_b"])} != {(a, int(score_a)), (b, int(score_b))}:
+            raise ValueError(f"Season {season}: source sheet {sheet['matchup']} does not match game {sheet['game_id']}")
+        game["source_sheets"] = [{"kind": image["kind"], "file": image["file"], "post_url": image["post_url"]}
+                                 for image in sheet["images"]]
+
+
 def build_season(key):
     global DATA, RATING, SP_ASSIST_STEAL_WEIGHT
     info = tournament(key)
@@ -1528,7 +1554,7 @@ def build_season(key):
             for player in players:
                 if stage_incomplete:
                     player["ranks"] = {}
-            stages[sid] = {"standings": standings(tgs, ncaa), "teams": team_stats(ps, tgs) if box_score_archive and not stage_incomplete else score_team_stats(tgs), "players": players,
+            stages[sid] = {"standings": standings(tgs, ncaa), "teams": team_stats(ps, tgs) if box_score_archive and not ps.empty else score_team_stats(tgs), "players": players,
                            "closest_games": closest_games(results, sid)}
             if box_score_archive:
                 covered = tgs.merge(ps[["game_id", "team"]].drop_duplicates(), on=["game_id", "team"])
@@ -1810,6 +1836,8 @@ def build_season(key):
         "logs": game_logs(pgs[pgs["stage"] != "extra"], tg, exact_time=box_score_archive or uaap_seniors),
     }
 
+    if uaap_seniors:
+        attach_source_sheets(season, results)
     if box_score_details:
         out["box_score_details"] = box_score_details
 
@@ -1891,6 +1919,10 @@ def main():
                       "champion": (d.get("playoffs") or {}).get("champion") or d['meta'].get('champion')})
     with open(os.path.join(SITE_DATA, "seasons.json"), "w", encoding="utf-8") as f:
         json.dump(index, f, ensure_ascii=False, indent=1)
+
+    # every official sheet image, for the site's Sources page
+    with open(os.path.join(SITE_DATA, "source-sheets.json"), "w", encoding="utf-8") as f:
+        json.dump(source_sheets(), f, ensure_ascii=False, separators=(",", ":"))
 
     # the cross-season index behind the site's search box
     import build_search_index

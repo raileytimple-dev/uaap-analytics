@@ -13,15 +13,15 @@ game_id,date,venue,team_a,score_a,team_b,score_b,ot
 12,09/19/18,Mall of Asia Arena,DLSU,80,NU,76,0
 13,09/22/18,Smart Araneta Coliseum,ADU,79,UST,71,0
 14,09/22/18,Smart Araneta Coliseum,ADMU,72,NU,46,0
-15,09/23/18,San Juan Arena,FEU,89,UP,73,0
-16,09/23/18,San Juan Arena,DLSU,82,UE,72,0
+15,09/23/18,Filoil Flying V Centre,FEU,89,UP,73,0
+16,09/23/18,Filoil Flying V Centre,DLSU,82,UE,72,0
 17,09/26/18,Filoil Flying V Centre,ADMU,89,UE,62,0
-18,09/26/18,San Juan Arena,ADU,69,UP,68,0
-19,09/29/18,San Juan Arena,ADU,63,NU,58,0
+18,09/26/18,Filoil Flying V Centre,ADU,69,UP,68,0
+19,09/29/18,Filoil Flying V Centre,ADU,63,NU,58,0
 20,09/29/18,Filoil Flying V Centre,ADMU,85,UST,53,0
 21,09/30/18,Mall of Asia Arena,DLSU,61,UP,67,0
 22,09/30/18,Mall of Asia Arena,FEU,65,UE,90,0
-23,10/03/18,San Juan Arena,DLSU,99,UST,72,0
+23,10/03/18,Mall of Asia Arena,DLSU,99,UST,72,0
 24,10/03/18,Mall of Asia Arena,FEU,73,NU,68,0
 25,10/06/18,Mall of Asia Arena,UE,66,UST,80,0
 26,10/06/18,Mall of Asia Arena,ADMU,71,DLSU,55,0

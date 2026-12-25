@@ -51,7 +51,7 @@
       }
     ]
   },
-  "note": "All elimination and playoff scores are available. Box scores cover 27 of the 56 elimination games, the No. 4 seed playoff and all five Final Four games. Every game has a date and venue (schedule page, official sheets and news reports). Complete rosters and the other 29 elimination-round box scores still need source records.",
+  "note": "All elimination and playoff scores are available. Box scores cover 44 of the 56 elimination games, the No. 4 seed playoff and all five Final Four games. Every game has a date and venue (schedule page, official sheets and news reports). Complete rosters and the other 12 elimination-round box scores still need source records.",
   "official_elimination_order": [
     {
       "rank": 1,
@@ -103,7 +103,7 @@
     }
   ],
   "official_elimination_order_source": "https://en.wikipedia.org/wiki/UAAP_Season_81_basketball_tournaments",
-  "box_score_source": "User-supplied UAAP Season 81 box scores for the No. 4 seed playoff and all five Final Four games (data/s81/source/UAAP_S81_mens_6games_boxscores.csv), five official UAAP game-statistics sheets for La Salle elimination games posted by @ompongski (data/s81/source/ompongski_official_sheets.csv) and more official sheets supplied by the user (data/s81/source/user_official_sheets.csv, images in data/s81/source/images/), which replace the user file for the No. 4 seed playoff and Finals Game 1",
+  "box_score_source": "User-supplied UAAP Season 81 box scores for the No. 4 seed playoff and all five Final Four games (data/s81/source/UAAP_S81_mens_6games_boxscores.csv), five official UAAP game-statistics sheets for La Salle elimination games posted by @ompongski (data/s81/source/ompongski_official_sheets.csv) and more official sheets supplied by the user (data/s81/source/user_official_sheets.csv, images in data/s81/source/images/), which replace the user file for the No. 4 seed playoff and both Finals games",
   "profile_overrides": {
     "ADMU|A. Asistio": {
       "full_name": "Antonio Asistio",
@@ -307,7 +307,7 @@
     },
     "FEU|C. Jopia": {
       "full_name": "Clifford Jopia",
-      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 34 (user-supplied image)"
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 22 (user-supplied image)"
     },
     "FEU|H. Cani": {
       "full_name": "Hubert Cani",
@@ -399,11 +399,11 @@
     },
     "NU|M. Salim": {
       "full_name": "Mohammad Al-Yousouf Salim",
-      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 48 (user-supplied image)"
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 14 (user-supplied image)"
     },
     "NU|R. Morido": {
       "full_name": "Reggie Morido",
-      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 19 (user-supplied image)"
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 14 (user-supplied image)"
     },
     "NU|S. Ildefonso": {
       "full_name": "Shaun Danielle Ildefonso",
@@ -561,6 +561,10 @@
       "full_name": "Ira Bataller",
       "full_name_source": "Same player id and name in later UAAP seasons"
     },
+    "UST|J. Lagumen": {
+      "full_name": "John Mark Lagumen",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 13 (user-supplied image)"
+    },
     "UST|J. Marcos": {
       "full_name": "Joshua Marcos",
       "full_name_source": "https://x.com/ompongski/status/1047398793417711616"
@@ -571,7 +575,7 @@
     },
     "UST|M. Bonleon": {
       "full_name": "Mario Bonleon II",
-      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 7 (user-supplied image)"
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 5 (user-supplied image)"
     },
     "UST|N. Consejo": {
       "full_name": "Nath Consejo",
@@ -584,6 +588,10 @@
     "UST|R. Subido": {
       "full_name": "Renzo Subido",
       "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UST|S. Akomo": {
+      "full_name": "Steve Akomo",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 81 game 5 (user-supplied image)"
     },
     "UST|T. Agustin": {
       "full_name": "Tobi Bryan Agustin",

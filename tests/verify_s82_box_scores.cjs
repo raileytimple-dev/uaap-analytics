@@ -8,11 +8,12 @@ assert.equal(new Set(data.games.map(game => game.game_id)).size, 61);
 assert.equal(Object.keys(data.box_scores).length, 61);
 assert.equal((data.meta.missing_box_scores || []).length, 0);
 assert.equal(data.meta.rules.sp_assist_steal_weight, 1);
-assert(data.meta.limited && data.meta.box_score_archive);
+// Complete, so built like Seasons 84-89 (not "limited"): full team stats and computed awards.
+assert(!data.meta.limited && data.meta.box_score_archive);
 assert.equal(data.stages.season.players.length, 128);
 assert(data.stages.season.players.every(player => Object.keys(player.ranks).length > 0));
-assert(data.stages.season.players.some(player => player.available_ranks.pts === 1));
-assert.equal(data.stages.season.stats_coverage.available, 56);
+assert(data.stages.season.players.some(player => player.ranks.pts === 1));
+assert(data.stages.season.teams.every(team => team.reb > 0 && team.off_rtg > 0));
 assert.equal(data.stages.season.high_game_records.find(record => record.key === 'pts').leaders[0].value, 34);
 assert.equal(data.stages.season.top_game_scores.length, 10);
 assert(data.stages.season.player_records.find(record => record.key === 'pts').players.length > 0);
@@ -209,11 +210,7 @@ assert.equal(data.stages.season.high_game_records.find(r => r.key === 'pts').lea
 assert(run('pagePlayer("ADU|J. Capulong")').includes('JL Capulong'));
 
 
-assert.equal(data.stages.season.stats_coverage.complete, true);
-assert.equal(data.stages.r1.stats_coverage.available, 28);
-assert.equal(data.stages.r2.stats_coverage.available, 28);
-assert.equal(data.stages.playoffs.stats_coverage.available, 5);
-assert.equal(data.stages.playoffs.stats_coverage.complete, true);
+assert(['season', 'r1', 'r2', 'playoffs'].every(stage => !data.stages[stage].stats_coverage));  // no partial-coverage notice
 assert(data.stages.r1.standings.every(row => row.gp === 7));
 assert(data.stages.r2.standings.every(row => row.gp === 7));
 assert(data.stages.season.standings.every(row => row.streak));

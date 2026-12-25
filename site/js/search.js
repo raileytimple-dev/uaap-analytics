@@ -393,6 +393,13 @@ function answerCard({ headline, sub = "", team = null, seasonKey = null, body = 
       <div class="ask-suggestions">${related.map((r) => `<a class="ask-chip" href="${askUrl(r)}">${esc(r)}</a>`).join("")}</div></section>` : ""}`;
 }
 
+// The top ten as ranked bars above the answer table. None for "fewest"/"lowest" questions, where the
+// longest bar would not be the answer.
+function answerBars(rows, ascending, label, { name, detail, value, display }) {
+  if (ascending) return "";
+  return barListMarkup(rows.slice(0, 10).map((r) => ({ name: name(r), detail: detail(r), value: value(r), display: display(r) })), label);
+}
+
 function answerLeaders(q) {
   const { scope } = q;
   const key = q.stat;
@@ -438,7 +445,10 @@ function answerLeaders(q) {
     sub: `${allTime ? "Best single seasons" : "Leaders"} among qualified players${q.teams.length ? ` on ${esc(q.teams.map((t) => searchTeamName(t, leader.season)).join(", "))}` : ""} · ${esc(leagueName(meta))}`,
     links: allTime ? [] : [[`#/rankings/${key === "rating" ? "sp" : key}?season=${encodeURIComponent(meta.key)}&stage=season`, `Full ${def.label} ranking`],
       [`#/leaders?season=${encodeURIComponent(meta.key)}&stage=season`, `${leagueName(meta)} S${meta.number} leaders`]],
-    body: table(`ask-leaders`, cols, top, { sortable: false, scrollLabel: "Leaders" }),
+    body: answerBars(top, ascending, "Leaders", { name: (r) => personLink(r),
+      detail: (r) => (allTime ? `${r.team} · S${r.meta.number}` : r.team), value: valueOf,
+      display: (r) => fmtStat(valueOf(r), key, { total: !perGame, meta: r.meta }) })
+      + table(`ask-leaders`, cols, top, { sortable: false, scrollLabel: "Leaders" }),
     related: [
       ...others.map((k) => `Most ${STAT_DEFS[k].label === "rating" ? "SP" : STAT_DEFS[k].label} ${leagueName(meta)} Season ${meta.number}`),
       `${leader.name} career stats`,
@@ -597,7 +607,10 @@ function answerGameHighs(q) {
     headline, team: best.team,
     sub: `Single-game ${esc(def.label)}${def.pct ? ` (minimum ${PCT_MINIMUM.game[key]} attempts)` : ""} · ${q.stage ? esc(STAGE_TEXT[q.stage]) : "every regular-season and playoff game"} · seeding games excluded`,
     links: [[gameUrl(best), "Box score"], [appearanceUrl(best), `${best.name} profile`]],
-    body: table("ask-games", gameColumns(key), rows.slice(0, 25), { sortable: false, scrollLabel: "Games" }),
+    body: answerBars(rows, q.ascending, "Best games", { name: (r) => `<a href="${appearanceUrl(r)}">${esc(r.name)}</a>`,
+      detail: (r) => `${r.team} vs ${r.opp} · ${seasonTag(r.meta)}`, value: (r) => r.value,
+      display: (r) => (def.pct ? Number(r.value).toFixed(1) : String(r.value)) })
+      + table("ask-games", gameColumns(key), rows.slice(0, 25), { sortable: false, scrollLabel: "Games" }),
     related: [`Most ${def.label} in history`, `${best.name} career high ${def.label}`,
       q.stage === "finals" ? "Most points in a Finals game" : `Most ${def.label} in a Finals game`, "Highest scoring team in a game"]
       .filter((r) => normalizeText(r) !== normalizeText(q.raw)),
@@ -624,7 +637,10 @@ function answerCareerTotals(q) {
     headline, team: best.team,
     sub: `${q.stage ? esc(capitalize(STAGE_TEXT[q.stage].replace(/^the /, ""))) + " games only" : "Regular season and playoffs combined; seeding games excluded"}${def.pct ? ` · minimum ${minimum[key]} attempts` : ""} · seasons with box scores`,
     links: [[appearanceUrl(best.latest), `${best.name} profile`]],
-    body: table("ask-totals", totalsColumns(key), rows.slice(0, 25), { sortable: false, scrollLabel: "Career totals" }),
+    body: answerBars(rows, q.ascending, "Career totals", { name: (r) => `<a href="${appearanceUrl(r.latest)}">${esc(r.name)}</a>`,
+      detail: (r) => `${[...r.teams].join("/")} · ${seasonsText(r)}`, value: (r) => r.value,
+      display: (r) => (def.pct ? Number(r.value).toFixed(1) : r.value.toLocaleString("en-US")) })
+      + table("ask-totals", totalsColumns(key), rows.slice(0, 25), { sortable: false, scrollLabel: "Career totals" }),
     related: [`Most ${def.label} in a game`, `${best.name} career high`, `Most ${def.label} in the Finals`, "50 40 90"],
   });
 }
@@ -650,7 +666,10 @@ function answerStageStats(q) {
     headline, team: best.team,
     sub: `${perGame ? `Per game, minimum ${minGames} game${minGames === 1 ? "" : "s"}` : "Totals"} · ${esc(STAGE_TEXT[q.stage])}`,
     links: [[appearanceUrl(best.latest), `${best.name} profile`]],
-    body: table("ask-stage", totalsColumns(key, { perGame, seasonCol: true }), rows.slice(0, 25), { sortable: false, scrollLabel: "Players" }),
+    body: answerBars(rows, q.ascending, "Players", { name: (r) => `<a href="${appearanceUrl(r.latest)}">${esc(r.name)}</a>`,
+      detail: (r) => `${[...r.teams].join("/")} · ${seasonTag(r.meta)}`, value: (r) => r.value,
+      display: (r) => (def.pct || perGame ? Number(r.value).toFixed(1) : r.value.toLocaleString("en-US")) })
+      + table("ask-stage", totalsColumns(key, { perGame, seasonCol: true }), rows.slice(0, 25), { sortable: false, scrollLabel: "Players" }),
     related: [`Most ${def.label} in a ${STAGE_GAME[q.stage]} game`, `Most ${def.label} in ${STAGE_TEXT[q.stage]} history`],
   });
 }
@@ -752,7 +771,10 @@ function answerTeamStats(q) {
     return answerCard({
       headline, team: best.team, sub: `Team games · ${q.stage ? esc(STAGE_TEXT[q.stage]) : "regular season and playoffs"} · seeding games excluded`,
       links: [[gameUrl(best), "Box score"]],
-      body: table("ask-team-games", cols, rows.slice(0, 25), { sortable: false, scrollLabel: "Team games" }),
+      body: answerBars(rows, ascending, "Team games", { name: (r) => esc(searchTeamName(r.team, r.season)),
+        detail: (r) => `vs ${r.opp} · ${seasonTag(r.meta)}`, value: (r) => r.value,
+        display: (r) => (PCT_PARTS[key] ? r.value.toFixed(1) : `${key === "margin" ? "+" : ""}${r.value}`) })
+        + table("ask-team-games", cols, rows.slice(0, 25), { sortable: false, scrollLabel: "Team games" }),
       related: ["Biggest win in history", "Fewest points allowed in a game", "Highest scoring team in a season", "Most threes by a team in a game"]
         .filter((r) => normalizeText(r) !== normalizeText(q.raw)),
     });
@@ -791,7 +813,9 @@ function answerTeamStats(q) {
   ];
   return answerCard({
     headline, team: best.team, sub: `Team per-game averages · ${q.stage ? esc(STAGE_TEXT[q.stage]) : "regular season and playoffs"} · minimum 3 games`,
-    body: table("ask-team-seasons", cols, rows.slice(0, 25), { sortable: false, scrollLabel: "Team seasons" }),
+    body: answerBars(rows, ascending, "Team seasons", { name: (r) => esc(searchTeamName(r.team, r.season)),
+      detail: (r) => seasonTag(r.meta), value: (r) => r.value, display: (r) => r.value.toFixed(1) })
+      + table("ask-team-seasons", cols, rows.slice(0, 25), { sortable: false, scrollLabel: "Team seasons" }),
     related: ["Highest scoring team in a game", "Best defense all time", "Biggest win in history"]
       .filter((r) => normalizeText(r) !== normalizeText(q.raw)),
   });

@@ -7,9 +7,9 @@ See the main [README](../README.md) for the project layout and everyday commands
 
 Standings, box scores, league leaders, awards and Final Four brackets for UAAP men's basketball Seasons 84 to 89. Pick a season with the switcher in the site header.
 
-Historical UAAP Seasons 76, 79, 80, 81 and 82 also use the main season pages and are linked from Archive. They include all 56 elimination scores per season, playoff scores and official MVP, ROY, Mythical Five and Finals MVP winners. Season 82 additionally has the user-uploaded official box scores for G1–G61 (1,519 listed player appearances), with verified game dates, quarters, printed team totals and game analysis. See [Season 82 data notes](../data/s82/README.md) for sources, reconciliation differences and rebuild steps. Season 82 includes all 56 regular-season and five playoff box scores, verified round splits and streaks. Source discrepancies and incomplete foul records remain documented. The other historical seasons retain a single regular-season stage and omit unverified streaks. Season 76 has an explicit No. 2 seed playoff; Season 82 uses the stepladder bracket.
+Historical UAAP Seasons 76, 79, 80, 81 and 82 also use the main season pages. They include all 56 elimination scores per season, playoff scores and official MVP, ROY, Mythical Five and Finals MVP winners. Season 82 additionally has the user-uploaded official box scores for G1–G61 (1,519 listed player appearances), with verified game dates, quarters, printed team totals and game analysis. See [Season 82 data notes](../data/s82/README.md) for sources, reconciliation differences and rebuild steps. Season 82 includes all 56 regular-season and five playoff box scores, verified round splits and streaks. Source discrepancies and incomplete foul records remain documented. The other historical seasons retain a single regular-season stage and omit unverified streaks. Season 76 has an explicit No. 2 seed playoff; Season 82 uses the stepladder bracket.
 
-Run `python scripts/import_older_seasons.py` to regenerate those source datasets, followed by `python scripts/build_site_data.py --season 76` (and likewise for 79–82). Source URLs are recorded in each season configuration. Run `node tests/verify_awards_archive.cjs` to verify the archive pages, award menus and seeding labels.
+Run `python scripts/import_older_seasons.py` to regenerate those source datasets, followed by `python scripts/build_site_data.py --season 76` (and likewise for 79–82). Source URLs are recorded in each season configuration. Run `node tests/verify_awards_archive.cjs` to verify the historical season pages, the Sources page, award menus and seeding labels.
 
 Award options are league-specific: UAAP excludes the NCAA Freshman, DPOY and MIP categories. Award titles open historical winners with SP/PAV and available player averages. Extra Games has its own top navigation tab with seed classifications.
 
@@ -277,6 +277,9 @@ python scripts/build_site_data.py --season 89
 node tests/verify_game_details.cjs
 ```
 
+- **LiveStats corrections** (`LIVESTATS_CORRECTIONS` in `scripts/scrape_uaap.py`, settled from each page's play-by-play):
+  Season 89 game 7, Grayson Rogers' 2-pointers are 1-4, not 1-3 (a missed Q3 dunk is logged without a point value);
+  Season 89 game 26, UP's fifth starter Rainer Maga (0:04, no stats) is added, as the box score leaves him out.
 - **Seasons 87-89** use the LiveStats game pages and **Seasons 85-86** the archived ones. For Season 85 Finals Games 1 and 3, quarter scores come from Wikipedia and team totals are summed from the player rows.
 - **Season 84** has no surviving LiveStats pages. Team totals and starter/bench points are summed from the player rows; only the six playoff games have published quarter scores (Wikipedia).
 - Referees are only printed on the Season 82 sheets.

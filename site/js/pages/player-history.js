@@ -637,6 +637,70 @@ function bindPlayerHighs(root) {
   }));
 }
 
+// ---------- per-game trend chart (above Season history) ----------
+
+const TREND_STATS = [["pts", "PTS", "PPG", "points"], ["reb", "REB", "RPG", "rebounds"], ["ast", "AST", "APG", "assists"],
+  ["stl", "STL", "SPG", "steals"], ["blk", "BLK", "BPG", "blocks"]];
+let playerTrendStat = "pts";
+
+// Regular-season rows with games, oldest first. A season missing between two rows breaks the line
+// (Season 83 was not held, so it never counts as a gap).
+function playerTrendRows(rows, seasons) {
+  const played = rows.filter((row) => row.gp > 0 && Number.isFinite(row.pts)).sort((a, b) => a.season - b.season);
+  return played.map((row, i) => {
+    const data = seasons.find((d) => d.meta.key === row.seasonKey);
+    const previous = played[i - 1];
+    const skipped = previous ? row.season - previous.season - 1
+      - UAAP_SEASONS_NOT_HELD.filter((n) => data?.meta.league === "UAAP" && n > previous.season && n < row.season).length : 0;
+    return { row, partial: data?.stages?.season?.stats_coverage?.complete === false, gap: skipped > 0 };
+  });
+}
+
+function playerTrendMarkup(trend) {
+  if (trend.length < 2) return "";
+  const buttons = TREND_STATS.map(([key, label, , noun]) => `<button type="button" data-trend-stat="${key}"
+    class="${key === playerTrendStat ? "active" : ""}" aria-pressed="${key === playerTrendStat}" title="${noun} per game">${label}</button>`).join("");
+  return `<section class="card trend-card" aria-labelledby="player-trend-title">
+      <div class="trend-head">
+        <h3 id="player-trend-title">Per game, by season</h3>
+        <div class="seg" role="group" aria-label="Statistic">${buttons}</div>
+      </div>
+      <div class="line-chart" data-trend-chart></div>
+      <p class="muted small trend-summary" data-trend-summary></p>
+    </section>`;
+}
+
+function bindPlayerTrend(panel, trend) {
+  const card = panel.querySelector?.(".trend-card"); // undefined for a test stub
+  if (!card) return;
+  const box = card.querySelector("[data-trend-chart]");
+  const digits = isNcaa() ? 2 : 1;
+  const draw = () => {
+    const [key, , abbr, noun] = TREND_STATS.find(([k]) => k === playerTrendStat);
+    const points = trend.map(({ row, partial, gap }) => ({
+      label: `S${row.season}`,
+      value: row[key],
+      hollow: partial,
+      breakBefore: gap,
+      tipValue: `${num(row[key], digits)} ${abbr}`,
+      tipTitle: `Season ${row.season} · ${row.team}`,
+      tipDetail: `${row.gp} GP${partial ? " on file" : ""}`,
+      ariaLabel: `Season ${row.season}, ${row.team}: ${num(row[key], digits)} ${noun} per game in ${row.gp} games`,
+    }));
+    drawLineChart(box, { points, format: (v, tick) => tick ? String(Number(v.toFixed(1))) : num(v, digits) });
+    const best = trend.reduce((b, t) => (t.row[key] >= b.row[key] ? t : b));
+    const latest = trend[trend.length - 1];
+    card.querySelector("[data-trend-summary]").textContent = [
+      `Best: ${num(best.row[key], digits)} ${abbr} in Season ${best.row.season}.`,
+      latest !== best ? `Latest: ${num(latest.row[key], digits)} ${abbr} in Season ${latest.row.season}.` : "",
+      trend.some((t) => t.partial) ? "Hollow points: only some of that season's games have box scores." : "",
+      trend.some((t) => t.gap) ? "A break in the line is a season without games." : "",
+    ].filter(Boolean).join(" ");
+  };
+  bindChartButtons(card, "data-trend-stat", (key) => { playerTrendStat = key; draw(); });
+  keepChartSized(box, draw);
+}
+
 async function bindPlayerHistory(id) {
   const panel = document.getElementById("player-season-history");
   if (!panel) return;
@@ -676,12 +740,15 @@ async function bindPlayerHistory(id) {
     awards.innerHTML = markup;
     awards.hidden = !markup;
   }
-  panel.innerHTML = playerHistoryTable(rows, selected.meta.season)
+  const trend = playerTrendRows(rows, seasons);
+  panel.innerHTML = playerTrendMarkup(trend)
+    + playerHistoryTable(rows, selected.meta.season)
     + (partial
       ? '<p class="small muted">Some seasons could not load. Reload the page to try again.</p>' : "")
     + playerHighsMarkup(rows, seasons)
     + careerStatsTables(rows, seasons, partial);
   bindPlayerHighs(panel);
+  bindPlayerTrend(panel, trend);
   panel.removeAttribute("aria-busy");
   if (opponentPanel?.isConnected) bindPlayerOpponentStats(opponentPanel, rows, seasons, selected, partial);
 }

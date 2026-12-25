@@ -20,7 +20,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 TWITTER = ROOT / "research" / "twitter"
-SITE_ARCHIVE = ROOT / "site" / "assets" / "uaap-archive"
 OUTPUT = TWITTER / "posts.json"
 MANILA = timezone(timedelta(hours=8))
 STATUS_URL = re.compile(r"x\.com/([^/]+)/status/(\d+)|twitter\.com/([^/]+)/status/(\d+)")
@@ -135,6 +134,27 @@ def result_game(item):
     return None
 
 
+def add_media_index(catalog, folder):
+    """Images listed in a folder's media-index.json (type, title, local file)."""
+    source = folder / "media-index.json"
+    index = load(source)
+    for item in index["images"]:
+        row = catalog.post(item.get("post_url"), item.get("post_id"), source=rel(source))
+        if not row:
+            continue
+        kind = {"Full box score": "box_score", "Standings": "standings", "Schedule": "schedule",
+                "Awards photo": "award"}.get(item.get("type"), "stat_graphic")
+        game = {"livestats_game_id": item.get("livestats_game_id")} if item.get("livestats_game_id") else None
+        catalog.fill(row, date=item.get("date"), season=item.get("season"), kind=kind, text=item.get("title"),
+                     verified_from=item.get("source_article"), game=game)
+        catalog.add_media(row, item.get("image_url"), local_media(folder, item.get("image_file")))
+    for report in index.get("reports", []):
+        row = catalog.post(report.get("post_url"), source=rel(source))
+        catalog.fill(row, season=report.get("season"), kind="report", text=report.get("title"),
+                     verified_from=report.get("document_url"))
+        catalog.add_media(row, None, local_media(folder, report.get("document_file")))
+
+
 def build():
     catalog = Catalog()
     ompong = TWITTER / "ompongski"
@@ -158,22 +178,7 @@ def build():
         for url in item.get("media", []):
             catalog.add_media(row, url, local_media(ompong, f"media/{Path(url).name}"))
 
-    source = ompong / "media-index.json"
-    index = load(source)
-    for item in index["images"]:
-        row = catalog.post(item.get("post_url"), item.get("post_id"), source=rel(source))
-        if not row:
-            continue
-        kind = {"Full box score": "box_score", "Standings": "standings", "Schedule": "schedule"}.get(item.get("type"), "stat_graphic")
-        game = {"livestats_game_id": item.get("livestats_game_id")} if item.get("livestats_game_id") else None
-        catalog.fill(row, date=item.get("date"), season=item.get("season"), kind=kind, text=item.get("title"),
-                     verified_from=item.get("source_article"), game=game)
-        catalog.add_media(row, item.get("image_url"), local_media(ompong, item.get("image_file")))
-    for report in index.get("reports", []):
-        row = catalog.post(report.get("post_url"), source=rel(source))
-        catalog.fill(row, season=report.get("season"), kind="report", text=report.get("title"),
-                     verified_from=report.get("document_url"))
-        catalog.add_media(row, None, local_media(ompong, report.get("document_file")))
+    add_media_index(catalog, ompong)
 
     source = ompong / "verified-stat-extracts.json"
     extracts = load(source)
@@ -204,8 +209,11 @@ def build():
         for url in item.get("images", []):
             catalog.add_media(row, url)
 
-    # Structured copies published with the site's Archive page.
-    for path in (SITE_ARCHIVE / "season-79-posts.json", SITE_ARCHIVE / "season-80-results.json"):
+    # Photos that were on the site's Archive page (post text above takes precedence).
+    add_media_index(catalog, season80)
+
+    # Structured @UAAP_Season80 posts (results, standings, awards, updates).
+    for path in (season80 / "season-79-posts.json", ROOT / "data" / "s80" / "source" / "uaap_season80_results.json"):
         data = load(path)
         for item in data.get("results", []):
             row = catalog.post(item.get("post_url"), source=rel(path))

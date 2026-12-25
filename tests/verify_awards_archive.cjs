@@ -31,7 +31,7 @@ for(const key of ['s76','s79','s80','s81','s82']){
  assert(context.fixture.meta.complete);
  assert.equal(context.fixture.stages.season.standings.reduce((n,t)=>n+t.w,0),56);
  assert.equal(context.fixture.awards.mythical.length,5);
- // streaks need the real game order: only seasons with every elimination game dated (Seasons 81 and 82) show them
+ // streaks need the real game order: only seasons with every elimination game dated (Seasons 80-82) show them
  const dated = context.fixture.games.filter(g => g.stage === 'r1' || g.stage === 'r2' || g.round === 'Regular Season').every(g => g.date);
  if(dated) assert(context.fixture.stages.season.standings.every(row => row.streak), `${key}: dated season has streaks`);
  else assert(context.fixture.stages.season.standings.every(row => row.streak === null), `${key}: undated season has no streaks`);
@@ -43,19 +43,20 @@ for(const key of ['s76','s79','s80','s81','s82']){
 }
 load('s76'); assert(evaluate('pageExtraGames()').includes('Battle for 2nd seed'));
 load('s81'); assert(evaluate('pageExtraGames()').includes('Battle for 4th seed'));
-evaluate('archiveData={images:[],seasons:{}}');
-for (const season of [76,79,80,81,82]) assert(evaluate(`pageArchive(${season})`).includes(`season=${season}`));
-// A cached UAAP archive must never appear in another tournament.
-for (const key of ['ncaa102m', 'ncaa102j', 'uaap88j']) {
- load(key);
- assert.equal(evaluate('hasSourceArchive(DATA)'), false);
- const archive = evaluate('pageArchive(81)');
- assert(archive.includes('No archive content is available for this tournament yet.'));
- assert(!archive.includes('Open season'));
- assert(!archive.includes('Season 81'));
- // No fetch stub: this fails if unsupported tournaments attempt an archive request.
- evaluate('loadArchive(DATA)');
+// Sources page: every official sheet image exists, and each sheet's game links back to it.
+const sheets = JSON.parse(fs.readFileSync(require('./site-path.cjs').sitePath('source-sheets'), 'utf8'));
+context.sheets = sheets;
+evaluate('sourceSheets = sheets');
+const sourcesPage = evaluate('pageSources()');
+assert.equal(sheets.length, 16);
+for (const sheet of sheets) {
+ for (const image of sheet.images) {
+  assert(fs.existsSync(require('node:path').join(require('./site-path.cjs').site, image.file)), `missing image ${image.file}`);
+  assert(sourcesPage.includes(image.file));
+ }
+ load('s' + sheet.season);
+ const game = context.fixture.games.find((g) => g.game_id === sheet.game_id);
+ assert.equal(game.source_sheets.length, sheet.images.length, `${sheet.season} game ${sheet.game_id}`);
+ assert(evaluate(`pageGame("${sheet.game_id}")`).includes(sheet.images[0].file), `${sheet.season} game ${sheet.game_id}: box score links its sheet`);
 }
-load('s81');
-assert(evaluate('pageArchive(81)').includes('season=81'));
-console.log('Verified league award menus, award history statistics, playoff layout, seed classifications and all five historical season pages.');
+console.log('Verified league award menus, award history statistics, playoff layout, seed classifications, all five historical season pages and the Sources page.');

@@ -3,7 +3,7 @@
 function teamCols() {
   const cats = DATA.meta.team_cats;
   const c = (k, label, opts = {}) => ({ ...statCol(k, label, opts), title: cats[k] ? cats[k].label : "" });
-  if (isLimited()) {
+  if (isLimited() && !DATA.meta.box_score_archive) {  // score-only seasons; box-score seasons get every column
     return [
       { key: "team", label: "Team", left: true, sticky: true, render: (r) => teamLink(r.team, { full: true }), sortValue: (r) => teamName(r.team) },
       { key: "gp", label: "GP" }, c("pts", "PTS"), c("opp_pts", "OPP"), c("diff", "DIFF", { fmt: signed }),
@@ -184,6 +184,15 @@ function teamCoachLines(code) {
   return coachStints(coach).map(line).join("") + consultant + note;
 }
 
+// Box-score seasons still missing games (Season 81): team stats cover only the games on file.
+function teamCoverageNotice(stage = current.stage) {
+  const coverage = DATA.stages[stage]?.stats_coverage;
+  if (!coverage || coverage.complete) return "";
+  return `<p class="card limited-note" role="note">Team statistics on this page use the ${coverage.available} of
+    ${coverage.total} games with box scores, so GP counts each team's games on file. Records and standings use every
+    final score.</p>`;
+}
+
 function pageTeams() {
   if (DATA.meta.standings_snapshot && current.stage === "season" && DATA.stages.season.teams.length !== DATA.stages.season.standings.length) return `<h1>${seasonName()} Teams</h1>${limitedNotice("Team records on this page are the published win-loss records.")}${table("historical-teams", [
     {key:"team",label:"Team",left:true,render:(row)=>teamLink(row.team,{full:true})},
@@ -199,7 +208,7 @@ function pageTeams() {
     </li>`).join("");
   return `
     <h1>${stageLabel(current.stage)} Team Stats</h1>
-    ${limitedNotice("Team scoring averages come from the final scores.")}
+    ${DATA.meta.box_score_archive ? teamCoverageNotice() : limitedNotice("Team scoring averages come from the final scores.")}
     ${coachList ? `<section aria-labelledby="team-coaches-heading">
       <h2 id="team-coaches-heading">${seasonName()} Coaches</h2>
       ${coachAccoladeLegend()}
@@ -245,6 +254,7 @@ function pageTeam(code) {
       <div class="team-stage-grid">${records}</div>
     </div>
     <h2>${stageLabel(current.stage)} team averages</h2>
+    ${teamCoverageNotice()}
     ${ts ? table("team-one", teamCols().slice(1), [ts], { sortable: false, scrollLabel: "Team averages" }) : "<p class='muted'>Statistics unavailable.</p>"}
     ${!hasBoxScoreStats() ? (DATA.published_roster?.teams[code] ? publishedRosterTable(DATA.published_roster, code) : "")
       + teamOfficialPlayers(code) : `<h2>Roster · ${stageLabel(current.stage)}</h2>
@@ -257,6 +267,7 @@ function pageTeam(code) {
       ${publishedRosterTable(DATA.published_roster, code)}
     </details>` : ""}`}
     <h2>Games</h2>
+    ${teamMarginChartMarkup(code, games)}
     <div class="table-wrap" tabindex="0" role="region" aria-label="Team game results"><table><thead><tr><th class="left">Date</th><th class="left">Round</th><th class="left">Opponent</th><th class="left">Result</th></tr></thead>
     <tbody>${gameRows}</tbody></table></div>`;
 }
@@ -283,4 +294,52 @@ function teamOfficialPlayers(code) {
   return `<h2>Notable players · ${seasonName()}</h2>
     ${rows ? `<ul class="notable-list">${rows}</ul>` : '<p class="muted">No players from this team appear in the official award or leader lists.</p>'}
     <p class="small muted">Full rosters and player stats aren't available for this season.</p>`;
+}
+
+// ---------- point margin chart (above the Games table) ----------
+
+// The team's decided games in the stage, in game order, with the margin from its side.
+function teamMarginRows(code, games) {
+  return games.filter((g) => Number.isFinite(g.score_a) && Number.isFinite(g.score_b) && g.score_a !== g.score_b)
+    .map((g) => {
+      const home = g.team_a === code;
+      const us = home ? g.score_a : g.score_b, them = home ? g.score_b : g.score_a;
+      return { game: g, opp: home ? g.team_b : g.team_a, us, them, margin: us - them };
+    });
+}
+
+const marginText = (v) => chartMinus(v > 0 ? `+${v}` : String(v));
+
+function teamMarginChartMarkup(code, games) {
+  const rows = teamMarginRows(code, games);
+  if (rows.length < 2) return "";
+  return chartSlot(`<section class="card trend-card" aria-labelledby="team-margin-title">
+      <div class="trend-head"><h3 id="team-margin-title">Point margin, game by game</h3></div>
+      <div class="line-chart" data-margin-chart></div>
+      <p class="muted small trend-summary" data-margin-summary></p>
+    </section>`, (slot) => bindTeamMarginChart(slot, rows));
+}
+
+function bindTeamMarginChart(slot, rows) {
+  const box = slot.querySelector("[data-margin-chart]");
+  const best = rows.reduce((b, r, i) => (r.margin > rows[b].margin ? i : b), 0);
+  const worst = rows.reduce((b, r, i) => (r.margin < rows[b].margin ? i : b), 0);
+  const bars = rows.map((r) => {
+    const result = `${r.margin > 0 ? "W" : "L"} ${r.us}–${r.them}`;
+    const when = [r.game.date, r.game.round || stageLabel(r.game.stage)].filter(Boolean).join(" · ");
+    return { value: r.margin, muted: r.margin < 0, label: r.opp,
+      tipValue: `${result} (${marginText(r.margin)})`, tipDetail: `vs ${r.opp}${when ? ` · ${when}` : ""}`,
+      ariaLabel: `${result} vs ${r.opp}, margin ${marginText(r.margin)}${when ? `, ${when}` : ""}. Open the box score`,
+      url: href("game/" + encodeURIComponent(r.game.game_id)) };
+  });
+  const wins = rows.filter((r) => r.margin > 0).length;
+  const average = rows.reduce((sum, r) => sum + r.margin, 0) / rows.length;
+  slot.querySelector("[data-margin-summary]").textContent = [
+    `${wins}–${rows.length - wins}, average margin ${chartMinus(signed(average))}.`,
+    wins ? `Biggest win: ${marginText(rows[best].margin)} vs ${rows[best].opp}.` : "",
+    wins < rows.length ? `Worst loss: ${marginText(rows[worst].margin)} vs ${rows[worst].opp}.` : "",
+    "Wins rise above the line, losses fall below it.",
+  ].filter(Boolean).join(" ");
+  keepChartSized(box, () => drawColumnChart(box, { bars, format: (v, tick) => (tick ? String(v) : marginText(v)),
+    labelled: [wins ? best : -1, wins < rows.length ? worst : -1].filter((i) => i >= 0) }));
 }

@@ -1131,11 +1131,7 @@
         "printed_total": 3
       }
     ],
-    "starter_note": "Starter markers reproduce the sheet; the printed markers do not identify five starters for each team.",
-    "printed_starter_counts": {
-      "ADMU": 5,
-      "UST": 4
-    }
+    "starter_note": "The sheet marks four UST starters; S. Chabi Yo is the fifth (starting lineups supplied by the site owner, December 25, 2026)."
   },
   "9": {
     "source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)",
@@ -1559,11 +1555,7 @@
         "printed_total": 6
       }
     ],
-    "starter_note": "Starter markers reproduce the sheet; the printed markers do not identify five starters for each team.",
-    "printed_starter_counts": {
-      "UE": 4,
-      "DLSU": 5
-    }
+    "starter_note": "The sheet marks four UE starters; J. Apacible is the fifth (starting lineups supplied by the site owner, December 25, 2026)."
   },
   "12": {
     "source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)",

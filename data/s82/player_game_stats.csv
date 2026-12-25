@@ -187,7 +187,7 @@ season,game_id,date,team,opponent,player,jersey,pos,starter,dnp,min,pts,fgm,fga,
 82,8,09/11/19,ADMU,UST,B. Andrade,2,,False,False,15.733333,0,0,2,0,0,0,2,0,0,0,1,1,3,1,1,0,1,,-11,,0,,Bj Andrade
 82,8,09/11/19,ADMU,UST,M. Daves,21,,False,False,1.483333,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,,-1,,0,,Matthew Daves
 82,8,09/11/19,ADMU,UST,T. Tio,19,,False,False,5.700000,0,0,1,0,0,0,1,0,0,0,1,1,2,0,0,0,1,,1,,0,,Tyler Tio
-82,8,09/11/19,UST,ADMU,S. Chabi Yo,23,,False,False,33.883333,25,11,17,11,16,0,1,3,4,4,9,13,1,2,2,0,2,,12,,0,,Chabi Chabiyo
+82,8,09/11/19,UST,ADMU,S. Chabi Yo,23,,True,False,33.883333,25,11,17,11,16,0,1,3,4,4,9,13,1,2,2,0,2,,12,,0,,Chabi Chabiyo
 82,8,09/11/19,UST,ADMU,R. Abando,10,,False,False,20.700000,9,3,9,2,4,1,5,2,2,3,2,5,1,4,0,0,0,,-3,,0,,Rhenz Abando
 82,8,09/11/19,UST,ADMU,M. Nonoy,6,,False,False,15.900000,9,3,9,1,5,2,4,1,2,1,2,3,2,1,1,0,2,,-10,,0,,Mark Nonoy
 82,8,09/11/19,UST,ADMU,R. Subido,5,,True,False,28.066667,9,3,6,0,3,3,3,0,0,0,2,2,6,2,0,0,4,,6,,0,,Renzo Subido
@@ -253,7 +253,7 @@ season,game_id,date,team,opponent,player,jersey,pos,starter,dnp,min,pts,fgm,fga,
 82,11,09/14/19,UE,DLSU,N. Tolentino,6,,True,False,28.450000,19,8,11,7,10,1,1,2,2,1,2,3,0,0,1,0,1,,9,,0,,Neil Tolentino
 82,11,09/14/19,UE,DLSU,J. Cruz,21,,True,False,22.333333,13,5,12,2,4,3,8,0,0,0,8,8,1,0,0,0,3,,-3,,0,,Jem Cruz
 82,11,09/14/19,UE,DLSU,H. Pagsanjan,9,,False,False,17.666667,8,2,9,0,2,2,7,2,4,0,1,1,0,0,1,0,2,,-9,,0,,Harvey Pagsanjan
-82,11,09/14/19,UE,DLSU,J. Apacible,17,,False,False,26.266667,6,3,9,3,9,0,0,0,0,3,3,6,1,1,0,1,2,,-9,,0,,John Apacible
+82,11,09/14/19,UE,DLSU,J. Apacible,17,,True,False,26.266667,6,3,9,3,9,0,0,0,0,3,3,6,1,1,0,1,2,,-9,,0,,John Apacible
 82,11,09/14/19,UE,DLSU,C. Conner,8,,False,False,4.683333,4,1,4,1,3,0,1,2,2,1,0,1,0,0,0,0,0,,-2,,0,,Chris Conner
 82,11,09/14/19,UE,DLSU,J. Mendoza,22,,True,False,29.133333,4,1,4,1,2,0,2,2,4,2,0,2,5,1,1,0,3,,-2,,0,,Jed Mendoza
 82,11,09/14/19,UE,DLSU,J. Natividad,11,,False,False,10.916667,4,2,5,2,3,0,2,0,0,2,1,3,1,1,0,0,2,,9,,0,,Jan Natividad
