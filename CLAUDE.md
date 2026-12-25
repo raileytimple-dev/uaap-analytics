@@ -57,7 +57,7 @@ archive/               git-ignored leftovers from earlier work; nothing reads it
   for the owner to decide, not silently "fixed".
 - **Numbers**: per-game stats one decimal, UAAP SP three decimals, NCAA PAV two decimals, percentages one decimal.
 - **Leader rules**: qualified by games played plus each season's attempt minimums (`meta.rules`); search uses
-  the same rule (`qualifiedFor`) and `tests/verify_search.cjs` checks all 160 boards match the site.
+  the same rule (`qualifiedFor`) and `tests/verify_search.cjs` checks all 256 boards match the site.
 - **Cache busting**: after changing site JS or CSS, bump the `?v=` tags in `site/index.html`, or visitors keep old files.
 - **Seeding/tiebreaker games** are "Extra Games": excluded from player stats, game logs and search.
 - **Design** (chosen by the owner, December 2026): warm "hardwood" look, burnt-orange brand (`--brand`),
@@ -76,11 +76,22 @@ Two indexes, both built by `scripts/build_search_index.py`:
 
 A question is parsed for scope (league, division, season, year, "all leagues"), stage (regular season,
 1st/2nd round, playoffs, semifinals, Finals), mode (single game, per game, career/history), subject (players,
-teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `statLine`, `gamesPlayed`, `gameHighs`, `careerTotals`, `stageStats`,
+teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `streak`, `statLine`, `gamesPlayed`, `gameHighs`, `careerTotals`, `stageStats`,
 `splits`, `teamStats`, `player`, `playerGames`, `playerStage`, `compare`, `h2h`, `standings`, `team`,
 `champions`. Each answer is `answerCard()` (headline sentence + table + related questions).
 
 ## Change log
+
+### 2026-12-25: streaks and made-shot stats in search
+- New `streak` intent (`parseStreak()`, `streakRuns()`, `answerStreak()` in `search.js`): "most consecutive games with
+  10+ points", "...10 pts, 15 pts, 20 pts, 25 pts" (one line and one table per threshold), "no turnovers while playing 10+ min",
+  "at least 1pt, 1reb, 1ast", "an fgm, 3pt made and free throw made", "double figures", "double-doubles", "games played", and a
+  player's own streaks with their rank. A streak is consecutive games played in date order across seasons (regular season and
+  playoffs, seeding games excluded): a DNP does not end it, a team game without a box score does (Season 81's 11 missing
+  games), and for "games played" any missed team game does. "Active" marks a run that reaches the player's latest game in the
+  latest season. `tests/verify_search.cjs` recounts the longest runs from the raw index.
+- New stats `fgm`, `fga`, `fg3a`, `ftm`, `fta` (and season totals for `fgm`, `ftm`, `fg3m`) in the player rows: "most field goals
+  made in history" (Nic Cabañero, 423), "most free throws made", "most 3pt attempts". The board check covers them (256 boards).
 
 ### 2026-12-25: Ask bars stacked by stage
 - Career totals, games played and stat-line counts ("most career fouls", "most games played", "double double") split each

@@ -146,6 +146,36 @@ for (const question of ['most total minutes player by a player during their uaap
 assert.equal(parse('most total points season 89').intent, 'leaders', 'a season total stays a season leader board');
 assert.equal(parse('most minutes per game').intent, 'leaders');
 
+// Streaks: consecutive games played that meet a line, counted here from the raw index (chronological per linked player).
+for (const question of ['most consecutive games with at least 10 pts, 15 pts, 20 pts, 25 pts', 'most consecutive games with no turnovers while playing 10+ min',
+  'most consecutive games with at least a 1pt, 1reb, 1ast', 'most consecutive games with atleast 5,10,15, 20 rebs', 'most games with atleast 1 turnover consecutive',
+  'most games with atleast an fgm, 3pt made and free throw made consecutive', 'most consecutive double doubles', 'most consecutive games played',
+  'most consecutive games scoring in double figures', 'lagat consecutive games with 10 points']) {
+  assert.equal(parse(question).intent, 'streak', question);
+}
+assert.ok(!parse('most consecutive games with atleast 5,10,15, 20 rebs').split, 'streak thresholds are not a shooting split');
+assert.equal(parse('most field goals made during entire history').intent, 'careerTotals');
+assert.equal(parse('most field goals made during entire history').stat, 'fgm');
+assert.equal(parse('most free throws made in history').stat, 'ftm');
+const gameDate = new Map(context.raw.games.rows.map((r) => [`${r[0]}|${r[1]}`, Date.parse(r[context.raw.games.fields.indexOf('date')]) || 0]));
+const seasonNo = new Map(context.raw.seasons.map((s) => [s.key, s.number]));
+const longestRun = (test) => {
+  const by = new Map();
+  for (const r of ap) if (uaapSeniors.has(r[A('season')])) { const p = G.ids.rows[r[A('pid')]][0]; if (!by.has(p)) by.set(p, []); by.get(p).push(r); }
+  let best = 0;
+  for (const rs of by.values()) {
+    rs.sort((a, b) => seasonNo.get(a[A('season')]) - seasonNo.get(b[A('season')]) || gameDate.get(`${a[A('season')]}|${a[A('game_id')]}`) - gameDate.get(`${b[A('season')]}|${b[A('game_id')]}`) || a[A('game_id')] - b[A('game_id')]);
+    let run = 0;
+    for (const r of rs) { run = test((k) => r[A(k)] ?? 0) ? run + 1 : 0; best = Math.max(best, run); }
+  }
+  return best;
+};
+assert.match(text(answer('most consecutive games scoring in double figures')), new RegExp(`: ${longestRun((v) => v('pts') >= 10)} straight games`));
+assert.match(text(answer('most games with atleast 1 turnover consecutive')), new RegExp(`: ${longestRun((v) => v('tov') >= 1)} straight games`));
+assert.match(text(answer('most consecutive games with no turnovers while playing 10+ min')), new RegExp(`no turnovers and 10\\+ minutes .*: ${longestRun((v) => v('tov') === 0 && v('min') >= 10)} straight games`));
+const multi = text(answer('most consecutive games with atleast 5,10,15, 20 rebs'));
+for (const n of [5, 10, 15, 20]) assert.match(multi, new RegExp(`${n}\\+ rebounds, [^;]+ ${longestRun((v) => v('reb') >= n)}[;.]`), `${n}+ rebounds`);
+
 // Stacked bars: career totals, games played and stat-line counts split by stage; the parts add up to each bar's total.
 const unescape = (v) => v.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
 const barTips = (html) => [...html.matchAll(/data-tip="([^"]*)"/g)].map((m) => JSON.parse(unescape(m[1])));
@@ -208,7 +238,7 @@ assert.match(text(answer('most points per game in the finals season 88')), /aver
 assert.match(text(answer('most threes in a game ncaa')), /in a game in NCAA Men's since Season 100:/);
 
 // Search leaders must match the site's own leader-board #1 in every season and category.
-const leaderKeys = { pts: 'pts', reb: 'reb', ast: 'ast', stl: 'stl', blk: 'blk', pf: 'pf', fg_pct: 'fg_pct', fg3_pct: 'fg3_pct', ft_pct: 'ft_pct', rating: 'sp' };
+const leaderKeys = { pts: 'pts', reb: 'reb', ast: 'ast', stl: 'stl', blk: 'blk', pf: 'pf', fgm: 'fgm', fga: 'fga', fg3m: 'fg3m', fg3a: 'fg3a', ftm: 'ftm', fta: 'fta', fg_pct: 'fg_pct', fg3_pct: 'fg3_pct', ft_pct: 'ft_pct', rating: 'sp' };
 let compared = 0;
 for (const season of context.raw.seasons.filter((s) => s.has_players && s.stats_complete !== false)) { // partial seasons have no leader boards
   const data = JSON.parse(fs.readFileSync(path.join(root, 'site/data', context.list.find((x) => x.season === season.key).file), 'utf8'));
@@ -223,4 +253,4 @@ for (const season of context.raw.seasons.filter((s) => s.has_players && s.stats_
   }
 }
 
-console.log('Verified search: leaders, stat synonyms, seasons and years, juniors and NCAA scope, fuzzy names, linked careers, comparisons, head-to-head, standings, champions, misses and typeahead, game highs, Finals, career totals, team records, shooting splits, stat lines, games played, career minutes, fouls, assist-to-turnover ratio and stage-stacked bars; ' + compared + ' season leader boards match the site.');
+console.log('Verified search: leaders, stat synonyms, seasons and years, juniors and NCAA scope, fuzzy names, linked careers, comparisons, head-to-head, standings, champions, misses and typeahead, game highs, Finals, career totals, team records, shooting splits, stat lines, games played, career minutes, fouls, assist-to-turnover ratio, stage-stacked bars, made shots and streaks; ' + compared + ' season leader boards match the site.');

@@ -31,7 +31,18 @@ const STAT_DEFS = {
   min: { phrase: "minutes", label: "minutes", short: "MPG", words: ["minutes", "mpg", "min"] },
   fg_pct: { phrase: "field goal percentage", label: "field goal percentage", short: "FG%", pct: true, words: ["fg%", "field goal percentage", "field goal %", "fg pct", "field goal"] },
   fg3_pct: { phrase: "three-point percentage", label: "three-point percentage", short: "3P%", pct: true, words: ["3p%", "3pt%", "3pt percentage", "three point percentage", "three-point percentage", "3 point percentage", "3pt pct", "three point %"] },
-  fg3m: { phrase: "threes made", label: "threes made", short: "3PM", words: ["threes", "three pointers", "three-pointers", "3s", "3pm", "triples", "3 pointers", "treys"] },
+  fg3m: { phrase: "threes made", label: "threes made", short: "3PM", total: "fg3m_total", words: ["threes", "three pointers", "three-pointers", "3s", "3pm", "triples", "3 pointers", "treys",
+    "threes made", "three pointers made", "three-pointers made", "3 pointers made", "3pt made", "3pts made", "3pt fgm", "made threes"] },
+  fgm: { phrase: "field goals made", label: "field goals made", short: "FGM", total: "fgm_total", words: ["field goals made", "field goal made",
+    "field goals", "made field goals", "fg made", "fgm", "buckets", "made shots"] },
+  fga: { phrase: "field goal attempts", label: "field goal attempts", short: "FGA", total: "fga_total", words: ["field goal attempts",
+    "field goals attempted", "fg attempts", "fga", "shot attempts", "shots attempted"] },
+  fg3a: { phrase: "three-point attempts", label: "three-point attempts", short: "3PA", total: "fg3a_total", words: ["three point attempts",
+    "three-point attempts", "3 point attempts", "3pt attempts", "threes attempted", "3pa", "three pointers attempted"] },
+  ftm: { phrase: "free throws made", label: "free throws made", short: "FTM", total: "ftm_total", words: ["free throws made", "free throw made",
+    "made free throws", "ft made", "ftm"] },
+  fta: { phrase: "free throw attempts", label: "free throw attempts", short: "FTA", total: "fta_total", words: ["free throw attempts",
+    "free throws attempted", "ft attempts", "fta", "trips to the line"] },
   ft_pct: { phrase: "free throw percentage", label: "free throw percentage", short: "FT%", pct: true, words: ["ft%", "free throw percentage", "free throw %", "ft pct", "free throws", "free throw"] },
   plus_minus: { phrase: "plus-minus", label: "plus-minus", short: "+/-", words: ["plus minus", "plus-minus", "+/-"] },
   rating: { phrase: "Statistical Points", label: "rating", short: "SP", words: ["sp", "statistical points", "pav", "player average value", "mvp race", "rating", "efficiency", "mvp ladder"] },
@@ -67,7 +78,7 @@ const STOP_WORDS = new Set(("who what which whos who's the a an in of for on at 
   "with by from about player players team teams season seasons szn year league ever all time alltime history historical " +
   "career careers so far currently current latest last now vs versus against and or compare compared comparison between " +
   "record records standing standings won win wins winner winners champion champions championship championships title titles " +
-  "least fewest lowest worst bottom committed commited commit commits gp appearances appeared appearance number men mens men's division leaderboard rank ranked ranking rankings uaap ncaa juniors junior " +
+  "least fewest lowest worst bottom consecutive straight streak streaks row atleast without zero while playing made pt pts rebs asts fgm ftm fga fta 3pt 3pts threept treys trey fg ft min mins minute minutes figures digit digits double longest committed commited commit commits gp appearances appeared appearance number men mens men's division leaderboard rank ranked ranking rankings uaap ncaa juniors junior " +
   "jrs boys high school hs total totals overall head h2h matchup matchups each other one two three playing played play i " +
   "rookie rookies roy freshman mythical five finals final four playoff playoffs round rounds elimination fsa foreign local locals " +
   "guard guards forward forwards center centers big bigs good great better who's whose many " +
@@ -225,6 +236,90 @@ function lineText(line) {
   return `a game with ${list}`;
 }
 
+// ---------- streaks: "most consecutive games with 10+ points", "...with no turnovers while playing 10+ min" ----------
+
+// Words for each stat a streak can test, longest first when matched.
+const STREAK_WORDS = {
+  fgm: ["field goals made", "field goal made", "made field goals", "made field goal", "fg made", "fgm", "field goals", "field goal",
+    "made shots", "made shot", "buckets", "bucket", "fg"],
+  // "3pt", "3 pointers", "3s", "3pm" are rewritten to "threept" first, so their 3 is never read as a count
+  fg3m: ["threept made", "threept", "three pointers made", "three-pointers made", "three pointer made", "threes made", "three made",
+    "three pointers", "three-pointers", "three pointer", "three-pointer", "threes", "three", "triples", "treys", "trey"],
+  ftm: ["free throws made", "free throw made", "made free throws", "made free throw", "ft made", "ftm", "free throws", "free throw", "ft"],
+  fga: ["field goal attempts", "field goals attempted", "fga", "shot attempts"],
+  fta: ["free throw attempts", "free throws attempted", "fta"],
+  pts: ["points", "point", "pts", "pt"],
+  reb: ["rebounds", "rebound", "rebs", "reb", "boards", "board"],
+  ast: ["assists", "assist", "asts", "ast", "dimes", "dime"],
+  stl: ["steals", "steal", "stls", "stl"],
+  blk: ["blocks", "block", "blks", "blk"],
+  tov: ["turnovers", "turnover", "tovs", "tov", "tos"],
+  pf: ["personal fouls", "fouls", "foul", "pf"],
+  min: ["minutes", "minute", "mins", "min"],
+};
+const STREAK_NOUN = { fgm: ["field goal made", "field goals made"], fg3m: ["three made", "threes made"], ftm: ["free throw made", "free throws made"],
+  fga: ["field goal attempt", "field goal attempts"], fta: ["free throw attempt", "free throw attempts"], pts: ["point", "points"],
+  reb: ["rebound", "rebounds"], ast: ["assist", "assists"], stl: ["steal", "steals"], blk: ["block", "blocks"], tov: ["turnover", "turnovers"],
+  pf: ["foul", "fouls"], min: ["minutes", "minutes"] };
+const STREAK_PHRASES = Object.entries(STREAK_WORDS).flatMap(([key, words]) => words.map((w) => [w, key])).sort((a, b) => b[0].length - a[0].length);
+const STREAK_RE = new RegExp(String.raw`(?:\b(at ?least|minimum of|min of|more than|over)\s+)?(?:(\d+(?:\s*(?:,|and|or|&)\s*\d+)*)|\b(a|an|one|no|zero|any|without(?:\s+(?:a|an|any))?)\b)?\s*(\+|or more|plus)?\s*(?:of\s+)?(?<![a-z])(${STREAK_PHRASES.map(([w]) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|")})(?![a-z0-9])`, "g");
+const STREAK_KEY = new Map(STREAK_PHRASES);
+
+// The streak a question asks for: { conds: [{ key, min } | { key, max }], doubles, thresholds: { key, values } | null,
+// played } or null. `played` (no stat named) is a run of games played without missing one.
+function parseStreak(question) {
+  const text = ` ${String(question || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase()
+    .replace(/[^a-z0-9%+/'.,&\- ]+/g, " ").replace(/\s+/g, " ")} `
+    .replace(/\b(?:season|szn|s)\s*\d{2,3}\b/g, " ").replace(/\b(19[89]\d|20[0-3]\d)\b/g, " ")
+    .replace(/\b(top|last|first|past)\s+\d+\b/g, " ")
+    .replace(/\b3\s*-?\s*(?:pts?|points?|pointers?|pm|s)\b(?:\s*(?:fg|fgs|shots?|field goals?))?/g, " threept ")
+    .replace(/\bthreept\s+(?:fg\s+)?made\b/g, " threept made ")
+    // "scoring in double figures", "double-digit rebounds": 10+
+    .replace(/\bdouble[- ]?(?:figures?|digits?)(?:\s+(?:in\s+)?(rebounds?|rebs|assists?|asts|points?|pts|steals?|blocks?))?/g, (m, w) => ` 10 ${w || "points"} `);
+  if (!/\b(consecutive|straight|in a row|streaks?|row)\b/.test(text)) return null;
+  const conds = [];
+  let thresholds = null;
+  const dbl = /\b(double|triple|quadruple)[- ]?doubles?\b/.exec(text);
+  const doubles = dbl ? { double: 2, triple: 3, quadruple: 4 }[dbl[1]] : 0;
+  const scan = doubles ? text.replace(dbl[0], " ") : text;
+  for (const m of scan.matchAll(STREAK_RE)) {
+    const [, bound, numbers, word, , phrase] = m;
+    const key = STREAK_KEY.get(phrase);
+    if (key === "fg3m" && phrase === "three" && /^\s*(?:straight|consecutive|games?)\b/.test(scan.slice(m.index + m[0].length))) continue; // "three straight games"
+    const values = numbers ? numbers.split(/\s*(?:,|and|or|&)\s*/).map(Number) : [];
+    const more = /more than|over/.test(bound || "") ? 1 : 0;
+    let cond;
+    if (/^(no|zero|without)/.test(word || "") || (values.length === 1 && values[0] === 0)) cond = { key, max: 0 };
+    else if (values.length) cond = { key, min: values[0] + more };
+    else if (word) cond = { key, min: 1 };
+    else {
+      const last = conds.at(-1); // "at least an FGM, 3PT made and free throw made": the quantity carries over
+      cond = last ? { key, ...(last.max != null ? { max: last.max } : { min: last.min }) } : { key, min: 1 };
+    }
+    const seen = conds.find((c) => c.key === key);
+    if (seen) { // "10 pts, 15 pts, 20 pts": the same stat again is another threshold
+      if (cond.min != null && seen.min != null) (seen.values ||= [seen.min]).push(cond.min);
+    } else conds.push({ ...cond, values: values.length > 1 ? values.map((v) => v + more) : undefined });
+  }
+  const multi = conds.find((c) => c.values?.length > 1);
+  if (multi) thresholds = { key: multi.key, values: [...new Set(multi.values)].sort((a, b) => a - b) };
+  for (const c of conds) delete c.values;
+  const played = !conds.length && !doubles;
+  if (played && !/\b(games?|appearances?)\b/.test(text)) return null;
+  return { conds, doubles, thresholds, played };
+}
+
+const streakNoun = (key, n) => STREAK_NOUN[key][n === 1 ? 0 : 1];
+function streakText(streak) {
+  if (streak.played) return "games played";
+  const parts = streak.conds.map((c) => (c.max != null ? `no ${streakNoun(c.key, 2)}` : `${c.min}+ ${streakNoun(c.key, c.min)}`));
+  const list = parts.length > 1 ? `${parts.slice(0, -1).join(", ")} and ${parts.at(-1)}` : parts[0] || "";
+  if (streak.doubles) return `${DOUBLE_NAMES[streak.doubles]}s${list ? ` with ${list}` : ""}`;
+  return `games with ${list}`;
+}
+const meetsStreak = (row, streak) => streak.conds.every((c) => (c.max != null ? (row[c.key] ?? 0) <= c.max : (row[c.key] ?? -1) >= c.min))
+  && (!streak.doubles || DOUBLE_KEYS.filter((k) => (row[k] ?? 0) >= 10).length >= streak.doubles);
+
 function parseQuestion(question) {
   const text = ` ${normalizeText(question)} `;
   const q = { text, raw: question, stat: null, perGame: true, ascending: false, teams: [], people: [],
@@ -254,10 +349,12 @@ function parseQuestion(question) {
   q.allLeagues = /\b(all leagues|every league|any league|across leagues|everyone|whole tournament|all tournaments)\b/.test(text);
   q.teamMode = /\b(team|teams|squad|squads|offense|defense|defensive|offensive|allowed|margin|blowouts?|biggest win|largest win)\b/.test(text);
 
+  q.streak = parseStreak(question); // "most consecutive games with 10+ points"
   // shooting splits: "50 40 90", "40-40-80", "50/40/90 club", "best shooting split"
   // ("Season 79 20-20" is a season and a points-rebounds pair, not 79/20/20)
   const split = /\b(\d{2})\s*[-/ ]\s*(\d{2})\s*[-/ ]\s*(\d{2,3})\b/.exec(text.replace(/\b(?:season|szn|s)\s*\d{2,3}\b/g, " "));
-  if (split && Number(split[1]) <= 100 && Number(split[2]) <= 100 && Number(split[3]) <= 100 && !/\bseason\s*\d/.test(split[0])) {
+  if (q.streak) { /* "5, 10, 15, 20 rebounds in a row" are thresholds */ }
+  else if (split && Number(split[1]) <= 100 && Number(split[2]) <= 100 && Number(split[3]) <= 100 && !/\bseason\s*\d/.test(split[0])) {
     q.split = [Number(split[1]), Number(split[2]), Number(split[3])];
   } else if (/\b(shooting splits?|best shooters?|best shooting|shooting efficiency|most efficient shooters?)\b/.test(text)) {
     q.split = [0, 0, 0];
@@ -311,7 +408,8 @@ function parseQuestion(question) {
   q.gamesPlayed = !q.line && !q.split && !q.teamMode && !/\b(won|wins?|winning|lost|loss|losses)\b/.test(text)
     && /\b(games? played|played (?:in )?(?:the )?(?:most|fewest) games|games? appeared|appearances|gp|(?:most|fewest|career|total) games|how many games|number of games)\b/.test(text);
   const gameStage = q.stage && q.stage !== "regular";
-  if (/\b(won|winner|winners|champion|champions|championships?|titles?)\b/.test(text) && !q.people.length && !q.stat && !q.split && !q.line) q.intent = "champions";
+  if (q.streak && q.people.length <= 1 && !q.teamMode) q.intent = "streak";
+  else if (/\b(won|winner|winners|champion|champions|championships?|titles?)\b/.test(text) && !q.people.length && !q.stat && !q.split && !q.line) q.intent = "champions";
   else if (q.split) q.intent = "splits";
   else if (q.line && q.people.length <= 1) q.intent = "statLine";
   else if (q.gamesPlayed && q.people.length <= 1) q.intent = "gamesPlayed";
@@ -551,7 +649,7 @@ function answerLeaders(q) {
 
 // ---------- game-level answers (search-games.json) ----------
 
-const GAME_INTENTS = new Set(["statLine", "gamesPlayed", "gameHighs", "careerTotals", "stageStats", "teamStats", "playerGames", "playerStage", "splits"]);
+const GAME_INTENTS = new Set(["streak", "statLine", "gamesPlayed", "gameHighs", "careerTotals", "stageStats", "teamStats", "playerGames", "playerStage", "splits"]);
 const STAGE_TEXT = { regular: "the regular season", r1: "the 1st round", r2: "the 2nd round", playoffs: "the playoffs",
   semifinals: "the semifinals", finals: "the Finals" };
 const STAGE_GAME = { regular: "regular-season", r1: "1st-round", r2: "2nd-round", playoffs: "playoff", semifinals: "semifinal", finals: "Finals" };
@@ -618,7 +716,7 @@ function countText(value, key) {
   const shown = Number.isInteger(value) ? value.toLocaleString("en-US") : Number(value).toFixed(1);
   return `${shown} ${Number(value) === 1 ? unit.replace(/s$/, "") : unit}`;
 }
-const STAT_CODES = { pts: "PTS", reb: "REB", ast: "AST", stl: "STL", blk: "BLK", tov: "TOV", pf: "PF", min: "MIN", fg3m: "3PM", plus_minus: "+/-" };
+const STAT_CODES = { fgm: "FGM", fga: "FGA", fg3a: "3PA", ftm: "FTM", fta: "FTA", pts: "PTS", reb: "REB", ast: "AST", stl: "STL", blk: "BLK", tov: "TOV", pf: "PF", min: "MIN", fg3m: "3PM", plus_minus: "+/-" };
 const statLabel = (key) => STAT_CODES[key] || STAT_DEFS[key]?.short || key.toUpperCase();
 
 function gameColumns(key, { player = true } = {}) {
@@ -796,6 +894,158 @@ function answerStatLine(q) {
     links: [[gameUrl(best), "Box score"], [appearanceUrl(best), `${best.name} profile`]],
     body: bars + (rows.length > shown.length ? `<p class="muted small">The ${shown.length} best of ${rows.length} games.</p>` : "")
       + table("ask-lines", lineColumns(keys, { player: !person }), shown, { sortable: false, scrollLabel: "Games" }),
+    related,
+  });
+}
+
+// Each team's games in date order, flagged with whether its box score is on file. Built once.
+let TEAM_SCHEDULES = null;
+function teamSchedules() {
+  if (TEAM_SCHEDULES) return TEAM_SCHEDULES;
+  const boxed = new Set(GAMES.teamGames.map((g) => `${g.season}|${g.game_id}|${g.team}`));
+  const map = new Map();
+  for (const g of SEARCH.games) {
+    if (!["r1", "r2", "playoffs"].includes(g.stage) || !Number.isFinite(g.score_a) || !Number.isFinite(g.score_b)) continue;
+    for (const team of [g.team_a, g.team_b]) {
+      const key = `${g.season}|${team}`;
+      if (!map.has(key)) map.set(key, []);
+      map.get(key).push({ game_id: g.game_id, stage: g.stage, round: g.round || "", when: Date.parse(g.date) || 0, boxed: boxed.has(`${g.season}|${g.game_id}|${team}`) });
+    }
+  }
+  for (const list of map.values()) {
+    list.sort((a, b) => a.when - b.when || a.game_id - b.game_id);
+    list.index = new Map(list.map((g, i) => [g.game_id, i]));
+  }
+  return (TEAM_SCHEDULES = map);
+}
+
+// The team's games (in the asked stage) between two appearances of a player, across a season break too.
+function gamesBetween(a, b, stage) {
+  const schedules = teamSchedules();
+  const first = schedules.get(`${a.season}|${a.team}`), second = schedules.get(`${b.season}|${b.team}`);
+  if (!first || !second) return [];
+  const i = first.index.get(a.game_id), j = second.index.get(b.game_id);
+  const gap = first === second ? first.slice(i + 1, j) : [...first.slice(i + 1), ...second.slice(0, j)];
+  return gap.filter((g) => inStage(g, stage));
+}
+
+const playedOrder = (r) => [seasonOrder(r.meta), Date.parse(r.game?.date || "") || 0, r.game_id];
+const byPlayedOrder = (a, b) => { const x = playedOrder(a), y = playedOrder(b); return x[0] - y[0] || x[1] - y[1] || x[2] - y[2]; };
+
+// Every run of consecutive games played that meet the streak. A DNP does not end a run (games played, as the NBA
+// counts them); a team game without a box score does, and for "games played" any team game the player missed does.
+function streakRuns(pool, streak, stage) {
+  const byPerson = new Map();
+  for (const r of pool) {
+    if (!byPerson.has(r.person)) byPerson.set(r.person, []);
+    byPerson.get(r.person).push(r);
+  }
+  const runs = [];
+  for (const rows of byPerson.values()) {
+    rows.sort(byPlayedOrder);
+    let run = null;
+    const close = () => { if (run) runs.push(run); run = null; };
+    rows.forEach((r, i) => {
+      if (run && i && gamesBetween(rows[i - 1], r, stage).some((g) => streak.played || !g.boxed)) close();
+      if (streak.played || meetsStreak(r, streak)) (run ||= { person: r.person, name: r.name, rows: [], last: rows.at(-1) }).rows.push(r);
+      else close();
+    });
+    close();
+  }
+  return runs.map((run) => ({ ...run, len: run.rows.length, start: run.rows[0], end: run.rows.at(-1),
+    teams: [...new Set(run.rows.map((r) => r.team))], reachesLast: run.rows.at(-1) === run.last }))
+    .sort((a, b) => b.len - a.len || byPlayedOrder(b.end, a.end));
+}
+
+function answerStreak(q) {
+  const base = q.streak;
+  const seasons = gameScopeSeasons(q);
+  const person = q.people[0];
+  if (!seasons.length) return answerUnknown(q, `${q.scope.seasons[0] ? seasonTitle(q.scope.seasons[0]) : "That season"} has no box scores on file, so streaks are not available.`);
+  const keys = new Set(seasons.map((s) => s.key));
+  const pool = (person ? personAppearances(q).filter((r) => keys.has(r.season)) : scopedAppearances(q, seasons))
+    .filter((r) => !q.teams.length || q.teams.includes(r.team));
+  const latestKey = [...seasons].sort((a, b) => seasonOrder(b) - seasonOrder(a))[0].key;
+  const variants = base.thresholds
+    ? base.thresholds.values.map((v) => ({ ...base, thresholds: null, conds: base.conds.map((c) => (c.key === base.thresholds.key ? { key: c.key, min: v } : c)) }))
+    : [base];
+  const where = person ? (q.scope.explicit ? `in ${seasonTitle(q.scope.seasons[0])}` : "in the box scores on file") : spanText(q, seasons);
+  const stageNote = q.stage ? ` in ${STAGE_TEXT[q.stage]}` : "";
+  const forTeam = q.teams.length ? ` for ${searchTeamName(q.teams[0], seasons[0].key)}` : "";
+  const dateCell = (r) => `<a href="${gameUrl(r)}">${esc(r.game?.date || "Game " + r.game_id)}</a> <span class="muted small">${esc(seasonTag(r.meta))}</span>`;
+  const span = (run) => (run.len === 1 ? `on ${esc(run.start.game?.date || "")} (${esc(seasonTag(run.start.meta))})`
+    : `from ${esc(run.start.game?.date || "")} (${esc(seasonTag(run.start.meta))}) to ${esc(run.end.game?.date || "")} (${esc(seasonTag(run.end.meta))})`);
+  const active = (run) => run.reachesLast && run.end.season === latestKey;
+  const link = (run) => `<a href="${appearanceUrl(run.end)}">${esc(run.name)}</a>`;
+  const sub = `${esc(capitalize(streakText(base).replace(/^games with /, "")))} in a row · consecutive games played${esc(stageNote)} · `
+    + `${base.played ? "a missed game ends a streak" : "a DNP does not end a streak"}; a team game without a box score does · seeding games excluded · ${esc(gamesCoverageText(seasons))}`;
+  const avgKey = (v) => v.conds.find((c) => c.min != null && c.key !== "min")?.key || "pts";
+  const cols = (v, withPlayer) => [
+    { key: "rank", label: "#", render: (r, i) => i + 1 },
+    ...(withPlayer ? [{ key: "name", label: "Player", left: true, sticky: true, render: (r) => link(r) }] : []),
+    { key: "len", label: "<strong>Games</strong>", render: (r) => `<strong>${r.len}</strong>` },
+    { key: "from", label: "From", left: true, render: (r) => dateCell(r.start) },
+    { key: "to", label: "To", left: true, render: (r) => dateCell(r.end) },
+    { key: "team", label: "Team", left: true, render: (r) => r.teams.map((t) => teamChip(t, r.end.season)).join(" ") },
+    { key: "avg", label: `${esc(statLabel(avgKey(v)))}/G`, render: (r) => (r.rows.reduce((s, x) => s + (x[avgKey(v)] || 0), 0) / r.len).toFixed(1) },
+    { key: "status", label: "Status", left: true, render: (r) => (active(r) ? '<span class="status-tag">Active</span>' : "") },
+  ];
+  const related = ["Most consecutive games with 20+ points", "Most consecutive double-doubles", "Most consecutive games with a three",
+    "Most consecutive games with no turnovers while playing 10+ minutes", "Most consecutive games played"]
+    .filter((r) => normalizeText(r) !== normalizeText(q.raw)).slice(0, 4);
+  const results = variants.map((v) => {
+    const runs = streakRuns(pool, v, q.stage);
+    const best = [];
+    const seen = new Set();
+    for (const run of runs) if (!seen.has(run.person)) { seen.add(run.person); best.push(run); }
+    return { v, runs, best };
+  });
+  const team = (results[0].best[0] || {}).end?.team || person?.latest.team || q.teams[0] || null;
+
+  if (results.length > 1) { // "10, 15, 20 and 25 points": one line and one table per threshold
+    const headline = `Longest streaks${esc(forTeam)}${esc(stageNote)} ${esc(where)}: ${results.map(({ v, best }) => {
+      const what = esc(streakText(v).replace(/^games with /, ""));
+      return best[0] ? `${what}, ${link(best[0])} <strong>${best[0].len}</strong>` : `${what}, none`;
+    }).join("; ")}.`;
+    const summary = table("ask-streaks", [
+      { key: "what", label: "Streak", left: true, render: (r) => esc(capitalize(streakText(r.v).replace(/^games with /, ""))) },
+      { key: "name", label: "Player", left: true, render: (r) => (r.best[0] ? link(r.best[0]) : "—") },
+      { key: "len", label: "<strong>Games</strong>", render: (r) => `<strong>${r.best[0]?.len ?? 0}</strong>` },
+      { key: "from", label: "From", left: true, render: (r) => (r.best[0] ? dateCell(r.best[0].start) : "—") },
+      { key: "to", label: "To", left: true, render: (r) => (r.best[0] ? dateCell(r.best[0].end) : "—") },
+    ], results, { sortable: false, scrollLabel: "Longest streaks" });
+    const sections = results.filter((r) => r.best.length).map(({ v, best, runs }) => `<h2 class="ask-subhead">${esc(capitalize(streakText(v)))} in a row</h2>`
+      + table("ask-streak-list", cols(v, !person), person ? runs.slice(0, 10) : best.slice(0, 10), { sortable: false, scrollLabel: "Streaks" })).join("");
+    return answerCard({ headline, sub, team, body: summary + sections, related });
+  }
+
+  const { v, runs, best } = results[0];
+  const what = esc(streakText(v));
+  if (!best.length) {
+    return answerCard({ headline: `${person ? `<a href="${playerUrl(person.latest)}">${esc(person.name)}</a> has` : "No player has had"} no ${what}${esc(forTeam)}${esc(stageNote)} ${esc(where)}.`, sub, team, related });
+  }
+  let headline;
+  if (person) {
+    const mine = best[0];
+    const others = streakRuns(scopedAppearances(q, seasons).filter((r) => !q.teams.length || q.teams.includes(r.team)), v, q.stage);
+    const leaders = [];
+    const seen = new Set();
+    for (const run of others) if (!seen.has(run.person)) { seen.add(run.person); leaders.push(run); }
+    const rank = leaders.filter((r) => r.len > mine.len).length + 1;
+    headline = `${link(mine)}'s longest streak of ${what}${esc(stageNote)} is <strong>${mine.len} straight game${mine.len === 1 ? "" : "s"}</strong>, ${span(mine)}${active(mine) ? ", still active" : ""}: <strong>${rank === 1 ? "the longest" : `${ordinal(rank)} longest`}</strong> ${esc(spanText(q, seasons))}.`;
+  } else {
+    const top = best[0];
+    const tied = best.filter((r) => r.len === top.len).length - 1;
+    const next = best.find((r) => r.len < top.len);
+    headline = `${link(top)} has the longest streak of ${what}${esc(forTeam)}${esc(stageNote)} ${esc(where)}: <strong>${top.len} straight game${top.len === 1 ? "" : "s"}</strong>, ${span(top)}${active(top) ? ", still active" : ""}${tied ? `, tied with ${tied} other${tied === 1 ? "" : "s"}` : ""}.${next && !tied ? ` Next: ${link(next)}, ${next.len}.` : ""}`;
+  }
+  const shown = person ? runs.slice(0, 15) : best.slice(0, 25);
+  return answerCard({
+    headline, sub, team,
+    links: [[gameUrl(best[0].start), "Streak start"], [gameUrl(best[0].end), "Streak end"]],
+    body: (person ? "" : answerBars(best, false, "Longest streaks", { name: (r) => link(r), detail: (r) => `${r.teams.join("/")} · ${seasonsText({ seasons: new Set(r.rows.map((x) => x.season)) })}`,
+      value: (r) => r.len, display: (r) => String(r.len), unit: "games" }))
+      + table("ask-streak-list", cols(v, !person), shown, { sortable: false, scrollLabel: "Streaks" }),
     related,
   });
 }
@@ -1461,6 +1711,7 @@ function answerQuestion(question) {
   const q = parseQuestion(question);
   if (GAME_INTENTS.has(q.intent) && !GAMES) return `<p class="card">Loading game logs…</p>`;
   switch (q.intent) {
+    case "streak": return answerStreak(q);
     case "statLine": return answerStatLine(q);
     case "gamesPlayed": return answerGamesPlayed(q);
     case "gameHighs": return answerGameHighs(q);

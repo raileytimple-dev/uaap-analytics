@@ -27,7 +27,8 @@ OUTPUT = SITE_DATA / "search-index.json"
 
 PLAYER_FIELDS = ["person", "id", "name", "short", "season", "team", "gp", "min", "pts", "reb", "ast",
                  "stl", "blk", "tov", "fg_pct", "fg3_pct", "ft_pct", "fg3m", "rating", "plus_minus",
-                 "qualified", "fsa", "pts_total", "reb_total", "ast_total", "fga_total", "fg3a_total", "fta_total", "rookie", "stage", "pf", "tov_total"]
+                 "qualified", "fsa", "pts_total", "reb_total", "ast_total", "fga_total", "fg3a_total", "fta_total", "rookie", "stage", "pf", "tov_total",
+                 "fgm", "fga", "fg3a", "ftm", "fta", "fgm_total", "ftm_total", "fg3m_total"]
 GAME_FIELDS = ["season", "game_id", "date", "stage", "team_a", "score_a", "team_b", "score_b", "round"]
 # search-games.json: one row per player appearance and per team game (box-score seasons only)
 GAME_OUTPUT = SITE_DATA / "search-games.json"
@@ -281,6 +282,8 @@ def main():
                 totals.get("pts"), totals.get("reb"), totals.get("ast"),
                 totals.get("fga"), totals.get("fg3a"), totals.get("fta"),
                 1 if is_rookie(data, pid) else 0, stage_name, round_or_none(p.get("pf")), totals.get("tov"),
+                *[round_or_none(p.get(k)) for k in ("fgm", "fga", "fg3a", "ftm", "fta")],
+                totals.get("fgm"), totals.get("ftm"), totals.get("fg3m"),
             ])
         for g in data.get("games") or []:
             if g.get("score_a") is None or g.get("score_b") is None:
