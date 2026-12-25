@@ -101,6 +101,57 @@ assert.match(text(answer('highest scoring team in a game')), new RegExp(`most po
 assert.match(text(answer('biggest win in history')), new RegExp(`had the biggest win in a game in UAAP since Season ${firstGames}: \\d+–\\d+ vs`));
 assert.deepEqual(parse('50 40 90').split, [50, 40, 90]);
 assert.equal(parse('uaap 50-40-90').explicit, false, 'a split is not a season number');
+
+// Stat lines: every single game (regular season and playoffs) that meets the minimums, counted from the raw index.
+const lineGames = (test, keys = uaapSeniors) => ap.filter((r) => keys.has(r[A('season')]) && test((k) => r[A(k)] ?? 0));
+const twenty = lineGames((v) => v('pts') >= 20 && v('reb') >= 20);
+for (const question of ['20 points 20 rebounds in a game', '20-20 games', '20/20 game', 'who had 20 and 20', '20pts 20rebs',
+  '20 point 20 rebound games', 'triple double', 'most double-doubles', '30 point games', '5 threes in a game']) {
+  assert.equal(parse(question).intent, 'statLine', question);
+}
+assert.match(text(answer('20 points 20 rebounds in a game')), new RegExp(`have had a game with 20\\+ points and 20\\+ rebounds in UAAP since Season ${firstGames}, in ${twenty.length} games`));
+const tens = (v) => ['pts', 'reb', 'ast', 'stl', 'blk'].filter((k) => v(k) >= 10).length;
+assert.match(text(answer('double double')), new RegExp(`in ${lineGames((v) => tens(v) >= 2).length} games`));
+assert.match(text(answer('30 point games')), new RegExp(`in ${lineGames((v) => v('pts') >= 30).length} games`));
+const s89 = context.raw.seasons.find((s) => s.league === 'UAAP' && s.division === "Men's" && s.number === 89).key;
+assert.deepEqual(parse('season 89 20-20').seasons, [s89], 'the season next to a 20-20 is a season');
+assert.ok(!parse('Season 79 20-20').split, 'Season 79 20-20 is not a 79/20/20 split');
+assert.match(text(answer('Season 79 20-20')), /has no box scores on file/);
+assert.deepEqual(parse('20-20 games this season').seasons, [parse('who led in scoring').seasons[0]]);
+for (const question of ['3 point percentage season 89', 'top 10 scorers', 'most points in a game']) assert.notEqual(parse(question).intent, 'statLine', question);
+
+// Games played: box-score appearances per linked player, regular season and playoffs, no DNPs.
+for (const question of ['most games played', 'most games played in history by a player', 'most career games', 'who has the most appearances',
+  'alarcon games played', 'how many games did alarcon play', 'most Finals games played']) {
+  assert.equal(parse(question).intent, 'gamesPlayed', question);
+}
+for (const question of ['how many games did UP win', 'most games with 20 points', 'most points in history']) assert.notEqual(parse(question).intent, 'gamesPlayed', question);
+const gpBy = new Map();
+for (const r of ap) if (uaapSeniors.has(r[A('season')])) { const p = G.ids.rows[r[A('pid')]][0]; gpBy.set(p, (gpBy.get(p) || 0) + 1); }
+const mostGames = Math.max(...gpBy.values());
+assert.match(text(answer('most games played')), new RegExp(`has played the most games in UAAP since Season ${firstGames}: ${mostGames} \\(`));
+assert.match(text(answer('alarcon games played')), /Harold Alarcon has played 90 games: \d+ regular season and \d+ playoffs/);
+const s81data = JSON.parse(fs.readFileSync(path.join(root, 'site/data/s81.json'), 'utf8'));
+const dnps = Object.entries(s81data.box_scores).flatMap(([gid, sides]) => Object.entries(sides)
+  .flatMap(([team, rows]) => rows.filter((r) => r.dnp).map((r) => `${gid}|${team}|${r.player}`)));
+const s81played = new Set(ap.filter((r) => r[A('season')] === '81').map((r) => `${r[A('game_id')]}|${G.ids.rows[r[A('pid')]][2]}`));
+assert.ok(dnps.length && dnps.every((d) => !s81played.has(d)), 'a DNP is not a game played');
+assert.match(text(answer('most games played season 79')), /has no box scores on file/);
+
+// Career minutes (summed from every appearance, shown as whole minutes) and one player's career total with its rank.
+for (const question of ['most total minutes player by a player during their uaap tenure in history', 'most career minutes',
+  'most minutes in history', 'most total minutes played', 'alarcon total minutes', 'cabanero career points']) {
+  assert.equal(parse(question).intent, 'careerTotals', question);
+}
+assert.equal(parse('most total points season 89').intent, 'leaders', 'a season total stays a season leader board');
+assert.equal(parse('most minutes per game').intent, 'leaders');
+const minBy = new Map();
+for (const r of ap) if (uaapSeniors.has(r[A('season')])) { const p = G.ids.rows[r[A('pid')]][0]; minBy.set(p, (minBy.get(p) || 0) + (r[A('min')] || 0)); }
+const minutes = [...minBy.values()].sort((a, b) => b - a);
+assert.match(text(answer('most career minutes')), new RegExp(`most career minutes in UAAP since Season ${firstGames}: ${Math.round(minutes[0]).toLocaleString('en-US')} in \\d+ games`));
+const alarconPerson = G.ids.rows.find((r) => r[3] === 'Harold Alarcon')[0];
+const alarconRank = minutes.filter((m) => m > minBy.get(alarconPerson)).length + 1;
+assert.match(text(answer('alarcon total minutes')), new RegExp(`Harold Alarcon has ${Math.round(minBy.get(alarconPerson)).toLocaleString('en-US')} career minutes in 90 games .*: ${alarconRank === 1 ? 'the' : '\\d+(st|nd|rd|th)'} most`));
 assert.match(text(answer('50 40 90')), new RegExp(`(shot 50/40/90 or better|No player shot 50/40/90) for a season in UAAP since Season ${firstRows}`));
 assert.match(text(answer('best shooting split')), new RegExp(`has the best shooting split for a season in UAAP since Season ${firstRows}: [\\d.]+ / [\\d.]+ / [\\d.]+`));
 assert.equal(parse('50 40 90 career').mode, 'career');
@@ -128,4 +179,4 @@ for (const season of context.raw.seasons.filter((s) => s.has_players && s.stats_
   }
 }
 
-console.log('Verified search: leaders, stat synonyms, seasons and years, juniors and NCAA scope, fuzzy names, linked careers, comparisons, head-to-head, standings, champions, misses and typeahead, game highs, Finals, career totals, team records and shooting splits; ' + compared + ' season leader boards match the site.');
+console.log('Verified search: leaders, stat synonyms, seasons and years, juniors and NCAA scope, fuzzy names, linked careers, comparisons, head-to-head, standings, champions, misses and typeahead, game highs, Finals, career totals, team records, shooting splits, stat lines, games played and career minutes; ' + compared + ' season leader boards match the site.');

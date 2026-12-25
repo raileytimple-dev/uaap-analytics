@@ -1833,7 +1833,7 @@ def build_season(key):
         "player_of_the_week": weekly,
         "player_of_the_week_source": config.get("player_of_the_week_source"),
         "box_scores": box_scores(pgs),
-        "logs": game_logs(pgs[pgs["stage"] != "extra"], tg, exact_time=box_score_archive or uaap_seniors),
+        "logs": game_logs(pgs[(pgs["stage"] != "extra") & ~pgs["dnp"]], tg, exact_time=box_score_archive or uaap_seniors),
     }
 
     if uaap_seniors:

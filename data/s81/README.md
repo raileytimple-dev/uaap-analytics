@@ -20,7 +20,7 @@
   dates: games 7–10, scheduled for Sep 15–16, were played on Oct 10 and 13 and kept low numbers (the sheets
   number them in the order they were finally played: 7 UST–UP and 8 ADMU–FEU on Oct 10, 9 NU–UE and 10 ADU–DLSU
   on Oct 13, while the preseason schedule had 7 ADMU–FEU, 8 ADU–DLSU, 9 UE–NU, 10 UST–UP). Numbers come from:
-  - the official sheets (44 elimination games, plus 57, 61 and 62);
+  - the official sheets (45 elimination games, plus 57, 61 and 62);
   - the UAAP's 1st-round schedule (`source/images/uaap_schedule_1st_round.jpg`, published by GMA News on
     Sep 4, 2018: <https://www.gmanetwork.com/news/sports/basketball/666607/official-schedule-and-team-lineups-for-uaap-season-81-men-rsquo-s-basketball/story/>),
     which numbers every 1st-round game with its tip-off time ("revised as of August 24, 2018"). The earlier
@@ -127,10 +127,11 @@
 
 - **Final Four: complete** (5 of 5 games), so Final Four player statistics, leaders, game logs, career highs and
   search answers include Season 81.
-- **Elimination round: 44 of 56 games** (1st round 23 of 28, 2nd round 21 of 28). Player pages and game logs show
+- **Elimination round: 45 of 56 games** (1st round 24 of 28, 2nd round 21 of 28). Player pages and game logs show
   these games, and the Leaders page ranks the uploaded games with a note, but Season 81 has no statistical titles,
   search leader answers or league ranks on player profiles until every elimination game is in.
-- **Still missing** (12 elimination games): 1st round 2, 9, 11, 24, 25; 2nd round 41, 45, 47, 49, 50, 51, 55.
+- **Still missing** (11 elimination games): 1st round 9, 11, 24, 25; 2nd round 41, 45, 47, 49, 50, 51, 55.
+  Game 2 (NU 75–UST 70) came from the owner's sheet image (`source/images/game02_official.jpg`).
 
 ## Corrections made on import
 

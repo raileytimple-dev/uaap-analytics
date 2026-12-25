@@ -61,7 +61,7 @@ Samuel Reyes (S87 `M.`, S89 `S.`).
 @UAAP_Season80 result posts), so Season 80 has 1st/2nd round splits and streaks. Box scores: all 62 games (the owner supplied the full
 sheets for games 1, 2, 5, 13 and 17), so Season 80 now has stat titles, league ranks and search leaders.
 
-**Season 81 (2018).** Missing box scores (12, official game numbers): 2 NU 75–UST 70 (Sep 8); 9 NU 88–UE 61 (Oct 13); 11 ADU 90–UE 76 (Sep 19); 24 FEU 73–NU 68 (Oct 3); 25 UST 80–UE 66 (Oct 6); 41 UST 79–UE 68 (Oct 28); 45 FEU 80–UE 61 (Nov 4); 47 ADU 96–UST 83 (Nov 7); 49 ADU 85–UE 72 (Nov 10); 50 UP 83–UST 69 (Nov 10); 51 FEU 79–NU 74 (Nov 11); 55 NU 79–UE 71 (Nov 18).
+**Season 81 (2018).** Missing box scores (11, official game numbers): 9 NU 88–UE 61 (Oct 13); 11 ADU 90–UE 76 (Sep 19); 24 FEU 73–NU 68 (Oct 3); 25 UST 80–UE 66 (Oct 6); 41 UST 79–UE 68 (Oct 28); 45 FEU 80–UE 61 (Nov 4); 47 ADU 96–UST 83 (Nov 7); 49 ADU 85–UE 72 (Nov 10); 50 UP 83–UST 69 (Nov 10); 51 FEU 79–NU 74 (Nov 11); 55 NU 79–UE 71 (Nov 18).
 
 Seasons 82 and 84–89 have every box score.
 

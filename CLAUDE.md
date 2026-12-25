@@ -76,11 +76,40 @@ Two indexes, both built by `scripts/build_search_index.py`:
 
 A question is parsed for scope (league, division, season, year, "all leagues"), stage (regular season,
 1st/2nd round, playoffs, semifinals, Finals), mode (single game, per game, career/history), subject (players,
-teams, stat, shooting split) and intent. Intents: `leaders`, `gameHighs`, `careerTotals`, `stageStats`,
+teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `statLine`, `gamesPlayed`, `gameHighs`, `careerTotals`, `stageStats`,
 `splits`, `teamStats`, `player`, `playerGames`, `playerStage`, `compare`, `h2h`, `standings`, `team`,
 `champions`. Each answer is `answerCard()` (headline sentence + table + related questions).
 
 ## Change log
+
+### 2026-12-25: career minutes and one player's career totals
+- Career totals now include minutes ("most total minutes played during their UAAP tenure", "most career minutes"; Nic Cabañero
+  leads with 2,120), shown as whole minutes with MPG. "Total" with a stat that has no season total (minutes, steals, blocks) and
+  no season means career; "most total points season 89" stays a season board. "Tenure" counts as a career word.
+- One player plus a stat and career/total words ("Alarcon total minutes", "Cabanero career points") gives that player's career
+  total, games, per-game average and league rank, with a season-by-season table. The sub-line names the seasons counted.
+
+### 2026-12-25: games played search; DNPs out of game logs
+- New `gamesPlayed` intent (`answerGamesPlayed()` in `search.js`): "most games played", "most career games", "who has the most
+  appearances", "Alarcon games played", "how many games did Alarcon play", "most Finals games played", with season, stage, team
+  and league filters. It counts box-score appearances (regular season and playoffs; seeding games and DNPs excluded) across the
+  linked career, split into regular season and playoffs, and the sub-line names the seasons counted and any with missing games.
+  Harold Alarcon leads the UAAP with 90 (Seasons 84–88). Careers before Season 80 are not counted (no box scores).
+- `game_logs()` in `build_site_data.py` now leaves out DNP rows (only Season 81's sheets mark DNPs: 28 rows). The player pages
+  already took DNP status from the box scores, but search counted those rows as 0-minute games in GP and career totals.
+
+### 2026-12-25: stat-line search
+- New `statLine` intent (`parseStatLine()`/`answerStatLine()` in `search.js`): "20 points 20 rebounds in a game",
+  "20-20", "20 and 20", "20pts 20rebs", "30 point games", "5 threes", "triple-double", "most double-doubles". It lists
+  every single game that meets the line (regular season and playoffs of every season with box scores, seeding games
+  excluded), best first, with who has the most; season, "this season", stage, team, league, "all leagues" and a
+  player name narrow it. Before, the second stat was ignored ("most rebounds in a game"). Season numbers and years
+  are removed before numbers are read ("Season 79 20-20" is not a 79/20/20 split); "this season" now means the latest
+  season for every intent (`resolveScope`). `tests/verify_search.cjs` counts the games from the raw index.
+
+### 2026-12-25: Season 81 game 2
+- The owner's sheet for game 2 (NU 75–UST 70) is in `data/s81/source/user_official_sheets.csv` and
+  `images/game02_official.jpg`: Season 81 has 45 of 56 elimination box scores (11 missing, listed in `data/s81/README.md`).
 
 ### 2026-12-25: Seasons 80-82 use the Season 84-89 layout
 - Seasons 84-89 are the standard UI. A season with every box score is no longer built in "limited" mode: the Season 80
