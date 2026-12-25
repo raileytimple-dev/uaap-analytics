@@ -25,6 +25,7 @@ site/                  deployed website
   js/pages/*.js        one file per page (home, standings, leaders, player-history, player-profile, goat, ...)
   js/router.js         routing, season loading, league menu, theme toggle; must load last
   js/data/birthdays.js sourced birth dates (data, not logic)
+  js/vendor/           third-party files loaded on demand (three.module.min.js, Three.js r170, MIT; GOAT trophy only)
   data/                generated JSON (never edit by hand)
 data/                  source data per tournament (s<N>/, ncaa<N>m|j/, uaap<N>j/) and shared name/career files
 scripts/               all Python (scrape, import, build, audit); project root = Path(__file__).parents[1]
@@ -81,6 +82,38 @@ teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `streak`
 `champions`. Each answer is `answerCard()` (headline sentence + table + related questions).
 
 ## Change log
+
+### 2026-12-26: Win loops on the History page
+- New "Win loops" section on `#/history`: for every season, a loop through every team where each beat the next and the
+  last beat the first (eliminations, Final Four and Finals; seeding games left out), from `win_loop()` in
+  `build_team_history.py` (`win_loop` per season in `team-history.json`). It starts with the champion, follows the
+  standings order, shows each win's score and counts every possible loop (Season 87: 248). 17 of 32 seasons have one.
+- With no loop the season gives the reason: missing games (Seasons 57–64), a team that beat no one (UP S70, S73, S76;
+  UE S84, S88), a team no one beat (Ateneo S82), or a group that beat only each other (UP and Adamson, S77), plus the
+  longest loop that does exist. `tests/verify_team_history.cjs` rechecks every loop and count by brute force.
+
+### 2026-12-26: Roster continuity on the History page; Rivero and Webb in Season 81
+- New "Roster continuity" section on `#/history` from `site/data/continuity.json`, written by `scripts/build_continuity.py`
+  (called after the GOAT ladder in `build_site_data.py`; careers linked by the search index's `person`). For each season
+  pair (80→81 … 88→89; 82→84 skips Season 83) and team: players who stayed, departed (marked with the UAAP team they
+  later played for) and were added (rookie, transfer from a UAAP team, returning to the team, or new to the box scores),
+  as counts and percentages, plus "minutes back": the share of last season's regular-season minutes played by players
+  who stayed. A roster is every player with minutes (regular season and playoffs). Summary tables: wins, Final Fours and
+  titles by minutes back (70%+ 7.9 wins next season, under 50% 5.5; UP won Season 84 with 19.5% back) and averages by
+  team; season-pair pills; who stayed, left and joined per team. Checked by `tests/verify_continuity.cjs`.
+- Season 81 notes on the player pages (`profile_overrides` in `data/s84/season.json`): Ricci Rivero sat out for transfer
+  residency after leaving La Salle (Rappler); Noah Webb sat out because of bone spurs after recurring ankle injuries
+  (Tinig ng Plaridel, 2019: cleared to play, he chose to rest).
+
+### 2026-12-26: 3D trophy on the GOAT page
+- The GOAT page opens with the No. 1 player's trophy in 3D (`goatHero()`/`drawGoatTrophy()` in `js/pages/goat.js`):
+  a gold cup with a basketball on a two-tier wooden base, front and back plaques in the player's team color with his
+  name. Three.js r170 (MIT, single-file module) is vendored at `site/js/vendor/three.module.min.js` and loaded with
+  `import()` only on this page (about 170 KB gzipped); it is not a page script.
+- Decoration only: the hero text carries every fact and the canvas is `aria-hidden`. It turns slowly, can be dragged,
+  stays still under `prefers-reduced-motion`, pauses off screen, follows the theme toggle, and without WebGL (or if the
+  import fails) the flat trophy icon stays. Colors are new tokens `--trophy-gold`/`--trophy-base` (light and dark) plus
+  `--team-highlight` and `--brand`.
 
 ### 2026-12-26: GOAT ladder
 - New **GOAT** page (`#/goat`, `js/pages/goat.js`, in the main menu): UAAP men's players of Seasons 80–89 ranked by points,

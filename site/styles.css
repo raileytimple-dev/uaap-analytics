@@ -40,6 +40,7 @@
   --sun: #e2a114;
   --sun-ink: #84570a;
   --sun-soft: #fff3d6;
+  --trophy-gold: #d9a21b; --trophy-base: #3a2a1f; /* GOAT page 3D trophy (goat.js) */
   --red: #c0392b;
   --red-soft: #fbe7e3;
   --win: #2f7d3a;
@@ -98,6 +99,7 @@
     --brand: #f08a4b; --brand-ink: #ffac7c; --brand-soft: #3a2417; --brand-line: #6a3b1f; --chart-1: #e47d3c;
     --chart-r1: #26a07f; --chart-r2: #cf4a2a; --chart-po: #bf962e;
     --sun: #f2bb3d; --sun-ink: #f5c867; --sun-soft: #3a2d10;
+    --trophy-gold: #e0b04a; --trophy-base: #5a4130;
     --red: #ff8a7a; --red-soft: #3b1a15; --win: #74c47a; --win-soft: #18301a; --loss: #ff8a7a; --loss-soft: #3b1a15;
     --wood: #2a2119; --wood-2: #33271c; --court-line: rgb(255 214 170 / 14%); --grain: rgb(255 214 170 / 3%);
     --header-bg: #1a1612; --header-bg-2: #1a1612;
@@ -112,6 +114,7 @@
   --brand: #f08a4b; --brand-ink: #ffac7c; --brand-soft: #3a2417; --brand-line: #6a3b1f; --chart-1: #e47d3c;
   --chart-r1: #26a07f; --chart-r2: #cf4a2a; --chart-po: #bf962e;
   --sun: #f2bb3d; --sun-ink: #f5c867; --sun-soft: #3a2d10;
+  --trophy-gold: #e0b04a; --trophy-base: #5a4130;
   --red: #ff8a7a; --red-soft: #3b1a15; --win: #74c47a; --win-soft: #18301a; --loss: #ff8a7a; --loss-soft: #3b1a15;
   --wood: #2a2119; --wood-2: #33271c; --court-line: rgb(255 214 170 / 14%); --grain: rgb(255 214 170 / 3%);
   --header-bg: #1a1612; --header-bg-2: #1a1612;
@@ -1264,3 +1267,44 @@ td.history-chips { padding-top: 8px; padding-bottom: 8px; }
 .goat-rank { min-width: 1.8em; color: var(--muted); font-weight: 700; font-variant-numeric: tabular-nums; }
 .goat-total { margin-left: auto; color: var(--brand); font-weight: 800; font-variant-numeric: tabular-nums; }
 .goat-honors { display: block; max-width: 230px; margin-top: 2px; color: var(--muted); font-size: 12px; white-space: normal; line-height: 1.35; }
+
+.goat-hero { display: grid; grid-template-columns: minmax(200px, 280px) 1fr; gap: var(--s4); align-items: center;
+  margin: var(--s3) 0 var(--s4); padding: var(--s3) var(--s4); }
+.goat-trophy { position: relative; height: 260px; }
+.goat-trophy canvas { display: block; width: 100%; height: 100%; cursor: grab; touch-action: pan-y; }
+.goat-trophy canvas:active { cursor: grabbing; }
+.goat-trophy-fallback { position: absolute; inset: 0; width: 104px; height: 104px; margin: auto; color: var(--trophy-gold); }
+.goat-trophy.is-3d .goat-trophy-fallback { display: none; }
+.goat-hero-eyebrow { margin: 0; color: var(--brand); font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; }
+.goat-hero-name { margin: 4px 0 6px; font-size: clamp(24px, 4vw, 34px); font-weight: 800; line-height: 1.1; }
+.goat-hero-name a { color: inherit; }
+.goat-hero-points { margin: 0 0 var(--s2); font-size: 15px; }
+.goat-hero-points strong { color: var(--brand); font-size: 22px; font-variant-numeric: tabular-nums; }
+.goat-hero .note { margin-top: var(--s2); }
+@media (max-width: 640px) {
+  .goat-hero { grid-template-columns: 1fr; }
+  .goat-trophy { height: 210px; }
+}
+
+/* History: roster continuity */
+.continuity-teams { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: var(--s2); align-items: start; }
+.continuity-team { padding: 0; }
+.continuity-team > summary { display: flex; align-items: center; gap: 10px; padding: 12px 16px; cursor: pointer; list-style: none; }
+.continuity-team > summary::-webkit-details-marker { display: none; }
+.continuity-team > summary:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.continuity-team[open] > summary { border-bottom: 1px solid var(--line); }
+.continuity-team > div { padding: 8px 16px; }
+.continuity-team h4 { margin: 0 0 4px; font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+.continuity-team p { margin: 0; line-height: 1.6; }
+
+/* History: win loops */
+.loop-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 520px), 1fr)); gap: var(--s2); }
+.loop-card { padding: 14px 16px; }
+.loop-card h3 { margin: 0 0 10px; font-size: 16px; }
+.loop-chain { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 2px; }
+.loop-link { display: inline-flex; flex-direction: column; align-items: center; min-width: 46px; line-height: 1.1; cursor: help; }
+.loop-arrow { color: var(--brand); font-weight: 800; }
+.loop-score { color: var(--muted); font-size: 11px; font-variant-numeric: tabular-nums; }
+.loop-sentence { margin: 8px 0 0; font-size: 13px; color: var(--muted); }
+.loop-reason { margin: 0 0 6px; }
+.loop-card.is-broken .loop-chain { opacity: .8; }

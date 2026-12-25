@@ -89,6 +89,195 @@ function goatBreakdown(r) {
   </details>`;
 }
 
+// The No. 1 player's trophy, in 3D (Three.js, loaded only here). Decoration only: the hero text beside it carries
+// every fact, the canvas is aria-hidden, and without WebGL (or if the library fails to load) a flat trophy icon stays.
+// It turns slowly, can be spun by dragging, stays still under prefers-reduced-motion and stops when off screen.
+const GOAT_THREE_URL = "js/vendor/three.module.min.js";
+let goatThree;
+
+function goatTrophySlot(top) {
+  const team = top.teams.at(-1);
+  return chartSlot(`<div class="goat-trophy" data-team="${esc(team)}" aria-hidden="true">
+      <svg class="icon goat-trophy-fallback"><use href="#i-trophy"/></svg></div>`,
+    (slot) => drawGoatTrophy(slot.querySelector(".goat-trophy"), top));
+}
+
+function goatWebGL() {
+  try {
+    const canvas = document.createElement("canvas");
+    return Boolean(window.WebGLRenderingContext && (canvas.getContext("webgl2") || canvas.getContext("webgl")));
+  } catch { return false; }
+}
+
+async function drawGoatTrophy(box, top) {
+  if (!box || !goatWebGL()) return;
+  let THREE;
+  try {
+    goatThree ||= import(new URL(GOAT_THREE_URL, document.baseURI).href);
+    THREE = await goatThree;
+  } catch { goatThree = undefined; return; }
+  if (!box.isConnected) return;
+
+  const css = () => {
+    const style = getComputedStyle(box);
+    const read = (name) => style.getPropertyValue(name).trim();
+    return { gold: read("--trophy-gold"), base: read("--trophy-base"), team: read("--team-highlight") || read("--brand"),
+      ink: read("--surface"), ball: read("--brand") };
+  };
+  const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  renderer.outputColorSpace = THREE.SRGBColorSpace;
+  box.appendChild(renderer.domElement);
+  box.classList.add("is-3d");
+
+  const scene = new THREE.Scene();
+  const camera = new THREE.PerspectiveCamera(32, 1, 0.1, 50);
+  camera.position.set(0, 2.2, 8.4);
+  camera.lookAt(0, 1.75, 0);
+  scene.add(new THREE.HemisphereLight(0xfff4e6, 0x3a2a1f, 1.6));
+  const key = new THREE.DirectionalLight(0xffffff, 2.6);
+  key.position.set(3, 6, 5);
+  scene.add(key);
+  const rim = new THREE.DirectionalLight(0xffe2c2, 1.4);
+  rim.position.set(-4, 3, -3);
+  scene.add(rim);
+
+  const colors = css();
+  const gold = new THREE.MeshStandardMaterial({ color: colors.gold, metalness: 0.2, roughness: 0.32,
+    emissive: colors.gold, emissiveIntensity: 0.12, side: THREE.DoubleSide });
+  const base = new THREE.MeshStandardMaterial({ color: colors.base, metalness: 0.05, roughness: 0.7 });
+  const ball = new THREE.MeshStandardMaterial({ color: colors.ball, metalness: 0, roughness: 0.6 });
+  const trophy = new THREE.Group();
+
+  // the cup: a lathe profile from the stem up to the rim
+  const profile = [[0.16, 1.0], [0.11, 1.12], [0.1, 1.42], [0.2, 1.56], [0.48, 1.74], [0.68, 2.05], [0.78, 2.45], [0.82, 2.78], [0.86, 2.86]]
+    .map(([x, y]) => new THREE.Vector2(x, y));
+  trophy.add(new THREE.Mesh(new THREE.LatheGeometry(profile, 64), gold));
+  const knot = new THREE.Mesh(new THREE.TorusGeometry(0.13, 0.05, 12, 32), gold);
+  knot.rotation.x = Math.PI / 2;
+  knot.position.y = 1.3;
+  trophy.add(knot);
+  for (const side of [-1, 1]) {  // handles
+    // a half ring on the outside of the cup wall: the right half for the right handle, the left half for the left
+    const handle = new THREE.Mesh(new THREE.TorusGeometry(0.32, 0.06, 12, 32, Math.PI), gold);
+    handle.position.set(side * 0.74, 2.36, 0);
+    handle.rotation.z = -side * Math.PI / 2;
+    trophy.add(handle);
+  }
+  const collar = new THREE.Mesh(new THREE.CylinderGeometry(0.34, 0.42, 0.14, 48), gold);
+  collar.position.y = 0.93;
+  trophy.add(collar);
+  // a basketball in the cup
+  const sphere = new THREE.Mesh(new THREE.SphereGeometry(0.46, 40, 24), ball);
+  sphere.position.y = 2.98;
+  trophy.add(sphere);
+  const seamMaterial = new THREE.MeshBasicMaterial({ color: colors.base });
+  for (const [rx, ry] of [[0, 0], [Math.PI / 2, 0], [0, Math.PI / 2]]) {
+    const seam = new THREE.Mesh(new THREE.TorusGeometry(0.462, 0.012, 6, 64), seamMaterial);
+    seam.rotation.set(rx, ry, 0);
+    seam.position.y = 2.98;
+    trophy.add(seam);
+  }
+  // two-tier wooden base with the team-colored plaque
+  const lower = new THREE.Mesh(new THREE.BoxGeometry(1.9, 0.5, 1.5), base);
+  lower.position.y = 0.25;
+  const upper = new THREE.Mesh(new THREE.BoxGeometry(1.35, 0.36, 1.1), base);
+  upper.position.y = 0.68;
+  trophy.add(lower, upper);
+
+  const plaqueCanvas = document.createElement("canvas");
+  plaqueCanvas.width = 512; plaqueCanvas.height = 128;
+  const plaqueTexture = new THREE.CanvasTexture(plaqueCanvas);
+  plaqueTexture.colorSpace = THREE.SRGBColorSpace;
+  const paintPlaque = (c) => {
+    const g = plaqueCanvas.getContext("2d");
+    g.fillStyle = c.team; g.fillRect(0, 0, 512, 128);
+    g.strokeStyle = c.gold; g.lineWidth = 8; g.strokeRect(4, 4, 504, 120);
+    g.fillStyle = c.ink; g.textAlign = "center"; g.textBaseline = "middle";
+    const family = getComputedStyle(document.body).fontFamily || "sans-serif";
+    g.font = `800 26px ${family}`;
+    g.fillText(`GOAT · SEASONS ${goatData.seasons[0]}–${goatData.seasons.at(-1)}`, 256, 40);
+    let size = 44;
+    g.font = `800 ${size}px ${family}`;
+    const name = top.name.replace(/\s*["“][^"”]*["”]\s*/g, " ").toUpperCase();
+    while (g.measureText(name).width > 470 && size > 20) g.font = `800 ${--size}px ${family}`;
+    g.fillText(name, 256, 88);
+    plaqueTexture.needsUpdate = true;
+  };
+  paintPlaque(colors);
+  const plaqueMaterial = new THREE.MeshStandardMaterial({ map: plaqueTexture, roughness: 0.5 });
+  for (const side of [1, -1]) {  // front and back, so a plaque faces the viewer half the turn
+    const plaque = new THREE.Mesh(new THREE.PlaneGeometry(1.7, 0.425), plaqueMaterial);
+    plaque.position.set(0, 0.25, side * 0.752);
+    if (side < 0) plaque.rotation.y = Math.PI;
+    trophy.add(plaque);
+  }
+  scene.add(trophy);
+
+  const still = window.matchMedia?.("(prefers-reduced-motion: reduce)").matches;
+  let angle = -0.45, speed = still ? 0 : 0.35, visible = true, frame = 0, last = 0, drag = null;
+  const size = () => {
+    const w = box.clientWidth || 1, h = box.clientHeight || 1;
+    renderer.setSize(w, h, false);
+    camera.aspect = w / h;
+    camera.updateProjectionMatrix();
+    draw();
+  };
+  const draw = () => { trophy.rotation.y = angle; renderer.render(scene, camera); };
+  const stop = () => {
+    cancelAnimationFrame(frame);
+    renderer.dispose();
+    scene.traverse((o) => { o.geometry?.dispose(); o.material?.dispose?.(); });
+    plaqueTexture.dispose();
+  };
+  const tick = (t) => {
+    if (!box.isConnected) return stop();
+    const dt = last ? Math.min((t - last) / 1000, 0.1) : 0;
+    last = t;
+    if (!drag) angle += speed * dt;
+    draw();
+    if (visible && (speed || drag)) frame = requestAnimationFrame(tick);
+    else last = 0;
+  };
+  const resume = () => { cancelAnimationFrame(frame); last = 0; frame = requestAnimationFrame(tick); };
+
+  const canvas = renderer.domElement;
+  canvas.addEventListener("pointerdown", (e) => { drag = { x: e.clientX, angle }; canvas.setPointerCapture(e.pointerId); resume(); });
+  canvas.addEventListener("pointermove", (e) => { if (drag) angle = drag.angle + (e.clientX - drag.x) * 0.012; });
+  const release = () => { drag = null; if (!speed) draw(); };
+  canvas.addEventListener("pointerup", release);
+  canvas.addEventListener("pointercancel", release);
+
+  if (typeof IntersectionObserver === "function") {
+    new IntersectionObserver(([entry]) => { visible = entry.isIntersecting; if (visible) resume(); }).observe(box);
+  }
+  // follow the theme toggle and the device setting
+  const recolor = () => {
+    if (!box.isConnected) return;
+    const c = css();
+    gold.color.set(c.gold); gold.emissive.set(c.gold); base.color.set(c.base); ball.color.set(c.ball); seamMaterial.color.set(c.base);
+    paintPlaque(c);
+    draw();
+  };
+  new MutationObserver(recolor).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+  window.matchMedia?.("(prefers-color-scheme: dark)").addEventListener?.("change", recolor);
+  keepChartSized(box, size);
+  resume();
+}
+
+function goatHero(top, second) {
+  return `<section class="card goat-hero" aria-labelledby="goat-top-title">
+    ${goatTrophySlot(top)}
+    <div>
+      <p class="goat-hero-eyebrow">No. 1 · Seasons ${goatData.seasons[0]}–${goatData.seasons.at(-1)}</p>
+      <h2 class="goat-hero-name" id="goat-top-title">${goatPlayer(top, { full: true })}</h2>
+      <p class="goat-hero-points"><strong>${goatPoints(top.points)}</strong> points · ${esc(top.teams.join("/"))} · ${goatSpan(top)}</p>
+      <p>${esc(goatHighlights(top))}</p>
+      <p class="note">Ahead of ${goatPlayer(second, { full: true })} (${goatPoints(second.points)}). Drag the trophy to turn it.</p>
+    </div>
+  </section>`;
+}
+
 function pageGoat() {
   if (!goatData) return '<h1>GOAT ladder</h1><p class="muted">The GOAT ladder could not be loaded.</p>';
   const G = goatData;
@@ -112,8 +301,7 @@ function pageGoat() {
     <p class="muted">The best UAAP men's players of Seasons ${first}–${last} (2017–18 to 2026–27), ranked by points for awards, titles,
       dominant seasons, big games and seasons played. Winning the MVP, Finals MVP and title and making the Mythical Five in the same
       season counts extra.</p>
-    <p class="goat-lead"><strong>${goatPlayer(top, { full: true })}</strong> leads with ${goatPoints(top.points)} points
-      (${esc(goatHighlights(top))}), ahead of ${goatPlayer(second, { full: true })} with ${goatPoints(second.points)}.</p>
+    ${goatHero(top, second)}
     ${bars}
     <h2>The ladder</h2>
     ${table("goat", cols, players, { defaultKey: "points", scrollLabel: "GOAT ladder", compact: true })}

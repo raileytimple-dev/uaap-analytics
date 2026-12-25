@@ -89,6 +89,14 @@ const html = run('pageGoat()');
 for (const text of ['GOAT ladder', 'The ladder', 'How the points are counted', 'Season by season', 'Grand slam', 'Only Seasons 80–89 count']) {
   assert.ok(html.includes(text), text);
 }
+// The No. 1 player's 3D trophy: a chart slot with a flat fallback icon; Three.js is vendored and loaded only by goat.js.
+assert.ok(html.includes('class="goat-trophy"') && html.includes('goat-trophy-fallback') && html.includes('aria-hidden="true"'));
+assert.ok(html.indexOf('goat-hero') < html.indexOf('bar-list'), 'trophy hero above the bars');
+const { site, scriptFiles } = require('./site-path.cjs');
+const three = fs.readFileSync(require('node:path').join(site, 'js/vendor/three.module.min.js'), 'utf8');
+assert.match(three.slice(0, 200), /Copyright 2010-2024 Three\.js Authors[\s\S]*MIT/);
+assert.ok(!/from\s*"[^"]+"/.test(three.slice(0, 5000)), 'single-file build with no imports');
+assert.ok(!scriptFiles().some((src) => src.includes('three')), 'Three.js is not a page script');
 assert.ok(html.includes('bar-list'), 'top-ten bars above the table');
 assert.ok(html.indexOf('bar-list') < html.indexOf('The ladder'));
 

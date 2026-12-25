@@ -207,7 +207,7 @@ async function route() {
       switchData ? loadSeason(season) : DATA, coachData,
     ]);
     if (page === "sources" || page === "archive") await loadSourceSheets();
-    if (page === "history") await loadTeamHistory();
+    if (page === "history") await Promise.all([loadTeamHistory(), loadContinuity()]);
     if (page === "goat") await loadGoat();
     if (!page) await loadSearchIndex().catch(() => null);
     if (page === "ask") await prepareAnswer(current.params.get("q")).catch(() => null);

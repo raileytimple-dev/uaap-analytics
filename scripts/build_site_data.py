@@ -1937,6 +1937,10 @@ def main():
     import build_goat
     build_goat.main()
 
+    # roster continuity season to season (Seasons 80-89), for the Team history page
+    import build_continuity
+    build_continuity.main()
+
 
 if __name__ == "__main__":
     main()

@@ -18,6 +18,25 @@ function loadTeamHistory() {
   return teamHistoryRequest;
 }
 
+// Roster continuity (Seasons 80-89), from data/continuity.json (scripts/build_continuity.py). Optional: the rest of
+// the page still renders if it fails to load.
+let rosterContinuity;
+let rosterContinuityRequest;
+let historyContinuityPair = null;  // "88-89"; null = the latest pair
+
+function loadContinuity() {
+  if (!rosterContinuityRequest) {
+    rosterContinuityRequest = fetch("data/continuity.json")
+      .then((response) => {
+        if (!response.ok) throw new Error(`continuity.json: HTTP ${response.status}`);
+        return response.json();
+      })
+      .then((data) => { rosterContinuity = data; })
+      .catch(() => { rosterContinuityRequest = undefined; });
+  }
+  return rosterContinuityRequest;
+}
+
 // Season 69 (no La Salle) carries the asterisk the owner asked for; Season 67's awarded title a dagger.
 const HISTORY_MARKS = { 69: "*", 67: "†" };
 const historyYear = (s) => `${s.season + 1937}–${String(s.season + 1938).slice(2)}`;
@@ -366,6 +385,155 @@ function historyStreaks(facts, H) {
       ${historyRunCard("Longest losing streaks", games.lost, "Losses", { dates: true })}</div>`;
 }
 
+// ---- Win loops: every team beat the next and the last beat the first ----
+function historyLoopChain(s, links) {
+  const sentence = links.map((l, i) => (i ? `who beat ${l.loser}` : `${l.winner} beat ${l.loser}`)).join(", ");
+  const parts = links.map((l) => `${historyTeam(l.winner, s)}<span class="loop-link" title="${esc(`${l.winner} beat ${l.loser} ${l.score} (${l.stage})`)}">
+      <span class="loop-arrow" aria-hidden="true">→</span><span class="loop-score">${esc(l.score)}</span></span>`).join("");
+  return `<div class="loop-chain" role="img" aria-label="${esc(sentence + ".")}">${parts}${historyTeam(links[0].winner, s)}</div>
+    <p class="loop-sentence">${esc(sentence)}.</p>`;
+}
+
+function historyWinLoops(facts) {
+  const cards = [...facts.seasons].reverse().map((s) => {
+    const w = s.win_loop;
+    if (!w) return "";
+    const head = `<h3>${historySeason(s)} <span class="muted">${historyYear(s)}</span></h3>`;
+    if (w.loop) {
+      return `<section class="card loop-card">${head}${historyLoopChain(s, w.loop)}
+        <p class="note">One of ${w.count} possible loop${w.count === 1 ? "" : "s"} this season, starting with the champion${
+          w.games_on_file < w.games_total ? ` (from ${w.games_on_file} of ${w.games_total} elimination games on file)` : ""}.</p></section>`;
+    }
+    const closest = w.closest?.loop?.length
+      ? `<p class="note">Closest: a ${w.closest.loop.length}-team loop without ${w.closest.missing.join(", ")}.</p>${historyLoopChain(s, w.closest.loop)}` : "";
+    return `<section class="card loop-card is-broken">${head}
+      <p class="loop-reason"><strong>No loop.</strong> ${w.reasons.map(esc).join(" ")}</p>${closest}</section>`;
+  }).join("");
+  const made = facts.seasons.filter((s) => s.win_loop?.loop).length;
+  return `<p class="note">A win loop runs through every team: each beat the next, and the last beat the first (eliminations, Final Four
+      and Finals; seeding games left out). ${made} of ${facts.seasons.length} seasons have one. Under each arrow is the score of that win.</p>
+    <div class="loop-grid">${cards}</div>`;
+}
+
+// ---- Roster continuity ----
+const continuityPct = (n) => (n == null ? "—" : `${n.toFixed(1)}%`);
+const continuityRecord = (r) => (r ? `${r.w}–${r.l}` : "—");
+const continuityKey = (t) => `${t.from}-${t.to}`;
+
+function continuityPlayer(p, extra = "") {
+  return `<a href="${href("player/" + encodeURIComponent(p.id), "season", String(p.season))}" title="${esc(p.name)}">${esc(p.short)}</a>${extra}`;
+}
+
+// How a newcomer arrived, and where a departed player went, as short tags.
+function continuityHow(p) {
+  if (p.how === "rookie") return ' <span class="status-tag" title="Rookie">R</span>';
+  if (p.how === "transfer") return ` <span class="muted">from ${esc(p.from)}</span>`;
+  if (p.how === "returning") return ` <span class="muted">back (last S${p.last_season})</span>`;
+  return "";
+}
+const continuityTo = (p) => (p.to ? ` <span class="muted">→ ${esc(p.to)} (S${p.to_season})</span>` : "");
+
+// Every team-season pair, with the second season's result: the basis of the summary tables.
+function continuityRows(C) {
+  return C.transitions.flatMap((t) => t.teams.filter((x) => x.record_from && x.record_to).map((x) => ({ ...x, from: t.from, to: t.to })));
+}
+
+function continuityBuckets(rows) {
+  const buckets = [["70% or more", (v) => v >= 70], ["50% to 70%", (v) => v >= 50 && v < 70], ["Under 50%", (v) => v < 50]];
+  const body = buckets.map(([label, test]) => {
+    const list = rows.filter((r) => test(r.returning_min_pct));
+    const mean = (f) => (list.length ? (list.reduce((t, r) => t + f(r), 0) / list.length) : 0);
+    const change = mean((r) => r.record_to.w - r.record_from.w);
+    return `<tr><td class="left"><strong>${label}</strong></td><td>${list.length}</td><td>${mean((r) => r.record_to.w).toFixed(1)}</td>
+      <td>${change > 0 ? "+" : ""}${change.toFixed(1)}</td><td>${list.filter((r) => r.record_to.rank <= 4).length}</td>
+      <td>${list.filter((r) => r.record_to.champion).length}</td></tr>`;
+  }).join("");
+  return `<div class="table-wrap table-compact"><table><thead><tr><th class="left">Minutes back</th><th title="Team-seasons">Teams</th>
+    <th title="Average elimination wins in the new season">Wins</th><th title="Average change in wins from the season before">Change</th>
+    <th title="Top four in the eliminations">Final Four</th><th>Titles</th></tr></thead><tbody>${body}</tbody></table></div>`;
+}
+
+function continuityByTeam(rows) {
+  const teams = [...new Set(rows.map((r) => r.team))].map((team) => {
+    const list = rows.filter((r) => r.team === team);
+    const mean = (f) => list.reduce((t, r) => t + f(r), 0) / list.length;
+    return { team, n: list.length, stayed: mean((r) => r.stayed_pct), minutes: mean((r) => r.returning_min_pct),
+      wins: mean((r) => r.record_to.w), ff: list.filter((r) => r.record_to.rank <= 4).length,
+      titles: list.filter((r) => r.record_to.champion).length };
+  });
+  const cols = [
+    { key: "team", label: "Team", left: true, render: (t) => historyTeam(t.team), sortValue: (t) => t.team },
+    { key: "stayed", label: "Players back", title: "Average share of last season's players who stayed", render: (t) => continuityPct(t.stayed) },
+    { key: "minutes", label: "Minutes back", title: "Average share of last season's regular-season minutes that came back", render: (t) => continuityPct(t.minutes) },
+    { key: "wins", label: "Wins", title: "Average elimination wins in the new season", render: (t) => t.wins.toFixed(1) },
+    { key: "ff", label: "Final Four", title: "Top-four finishes in the new seasons" },
+    { key: "titles", label: "Titles" },
+  ];
+  return table("history-continuity-teams", cols, teams, { defaultKey: "minutes", compact: true, scrollLabel: "Continuity by team" });
+}
+
+function continuityPairTable(t) {
+  const cols = [
+    { key: "team", label: "Team", left: true, render: (x) => historyTeam(x.team), sortValue: (x) => x.team },
+    { key: "minutes", label: "Minutes back", title: `Share of S${t.from} regular-season minutes played by players who stayed`,
+      value: (x) => x.returning_min_pct, render: (x) => `<strong>${continuityPct(x.returning_min_pct)}</strong>` },
+    { key: "stayed", label: "Stayed", value: (x) => x.stayed.length,
+      render: (x) => `${x.stayed.length} <span class="muted">of ${x.roster_from} · ${continuityPct(x.stayed_pct)}</span>` },
+    { key: "departed", label: "Departed", value: (x) => x.departed.length,
+      render: (x) => { const moved = x.departed.filter((p) => p.to).length;
+        return `${x.departed.length}${moved ? ` <span class="muted">(${moved} to UAAP teams)</span>` : ""}`; } },
+    { key: "added", label: "Added", value: (x) => x.added.length,
+      render: (x) => { const r = x.added.filter((p) => p.how === "rookie").length, tr = x.added.filter((p) => p.how === "transfer").length;
+        const bits = [r && `${r} R`, tr && `${tr} transfer${tr > 1 ? "s" : ""}`].filter(Boolean);
+        return `${x.added.length} <span class="muted">· ${continuityPct(x.added_pct)}${bits.length ? ` · ${bits.join(", ")}` : ""}</span>`; } },
+    { key: "record", label: `S${t.from} → S${t.to}`, value: (x) => x.record_to?.w ?? -1,
+      render: (x) => `${continuityRecord(x.record_from)} → <strong>${continuityRecord(x.record_to)}</strong>${x.record_to?.champion ? ' <span class="status-tag">Champion</span>' : ""}` },
+  ];
+  return table(`history-continuity-${continuityKey(t)}`, cols, t.teams, { defaultKey: "minutes", compact: true,
+    scrollLabel: `Roster continuity, Season ${t.from} to Season ${t.to}` });
+}
+
+function continuityPeople(t) {
+  return `<div class="continuity-teams">${[...t.teams].sort((a, b) => b.returning_min_pct - a.returning_min_pct).map((x) => {
+    const list = (title, people, extra) => `<div><h4>${title} <span class="muted">${people.length}</span></h4>
+      <p>${people.map((p) => continuityPlayer(p, extra(p))).join(", ") || '<span class="muted">None</span>'}</p></div>`;
+    return `<details class="card continuity-team">
+      <summary>${historyTeam(x.team)} <span class="muted">${continuityPct(x.returning_min_pct)} of minutes back</span></summary>
+      ${list("Stayed", x.stayed, (p) => ` <span class="muted">${Math.round(p.min_before)} min</span>`)}
+      ${list("Departed", x.departed, continuityTo)}
+      ${list("Added", x.added, continuityHow)}
+    </details>`;
+  }).join("")}</div>`;
+}
+
+function historyContinuity() {
+  const C = rosterContinuity;
+  if (!C) return '<p class="muted">The roster continuity data could not be loaded.</p>';
+  const pairs = C.transitions;
+  const selected = pairs.find((t) => continuityKey(t) === historyContinuityPair) || pairs.at(-1);
+  const rows = continuityRows(C);
+  const low = rows.filter((r) => r.record_to.champion).sort((a, b) => a.returning_min_pct - b.returning_min_pct)[0];
+  const pills = pairs.map((t) => `<button type="button" class="cat-pill${t === selected ? " active" : ""}" data-continuity-pair="${continuityKey(t)}"
+    aria-pressed="${t === selected}">S${t.from} → S${t.to}</button>`).join("");
+  return `<p class="note">How much of each roster carried over, Seasons ${C.seasons[0]}–${C.seasons.at(-1)} (the seasons with every box score).
+      A roster is every player with minutes that season. <strong>Minutes back</strong> is the share of last season's regular-season
+      minutes played by players who stayed. Departed players who later played for another UAAP team are marked with that team; newcomers
+      are rookies (R), transfers from a UAAP team, players coming back to the team, or others new to the box scores (transfers from
+      outside the UAAP and players back from before Season ${C.seasons[0]}).</p>
+    <h3 class="ask-subhead">Does continuity win?</h3>
+    ${continuityBuckets(rows)}
+    <p class="note">${rows.length} team-seasons. ${low ? `The exception: ${historyTeam(low.team)} won Season ${low.to} with only
+      ${continuityPct(low.returning_min_pct)} of its minutes back${low.to - low.from > 1 ? " (two years apart; Season 83 was not held)" : ""}.` : ""}</p>
+    <h3 class="ask-subhead">By team</h3>
+    ${continuityByTeam(rows)}
+    <h3 class="ask-subhead">Season to season</h3>
+    <div class="cat-pills" role="group" aria-label="Season pair">${pills}</div>
+    ${selected.gap ? `<p class="note">${esc(selected.gap)}: these rosters are two years apart.</p>` : ""}
+    ${continuityPairTable(selected)}
+    <h3 class="ask-subhead">Who stayed, left and joined</h3>
+    ${continuityPeople(selected)}`;
+}
+
 function pageHistory() {
   if (!teamHistory) return '<h1>Team history</h1><p class="muted">The team history could not be loaded.</p>';
   const facts = historyFacts(teamHistory);
@@ -379,7 +547,8 @@ function pageHistory() {
     <nav class="cat-pills" aria-label="On this page">
       <a class="cat-pill" href="#history-all-time">All-time</a><a class="cat-pill" href="#history-seeds">Champions by seed</a>
       <a class="cat-pill" href="#history-finals">Finals</a><a class="cat-pill" href="#history-upsets">Twice-to-beat</a>
-      <a class="cat-pill" href="#history-oddities">Lucky and unlucky</a><a class="cat-pill" href="#history-streaks">Streaks</a></nav>
+      <a class="cat-pill" href="#history-oddities">Lucky and unlucky</a><a class="cat-pill" href="#history-streaks">Streaks</a>
+      <a class="cat-pill" href="#history-loops">Win loops</a><a class="cat-pill" href="#history-continuity">Roster continuity</a></nav>
     <h2 id="history-all-time">All-time records</h2>
     ${historyAllTime(facts)}
     <h2 id="history-seeds">Champions by seed</h2>
@@ -392,6 +561,10 @@ function pageHistory() {
     ${historyOddities(facts)}
     <h2 id="history-streaks">Streaks</h2>
     ${historyStreaks(facts, teamHistory)}
+    <h2 id="history-loops">Win loops</h2>
+    ${historyWinLoops(facts)}
+    <h2 id="history-continuity">Roster continuity</h2>
+    ${historyContinuity()}
     ${notes}`;
 }
 
@@ -401,6 +574,13 @@ app.addEventListener("click", (e) => {
     historyWinsThreshold = Number(pill.dataset.historyWins);
     render();
     app.querySelector(`[data-history-wins="${historyWinsThreshold}"]`)?.focus({ preventScroll: true });
+    return;
+  }
+  const pair = e.target.closest("[data-continuity-pair]");
+  if (pair) {
+    historyContinuityPair = pair.dataset.continuityPair;
+    render();
+    app.querySelector(`[data-continuity-pair="${historyContinuityPair}"]`)?.focus({ preventScroll: true });
     return;
   }
   const jump = e.target.closest('a[href^="#history-"]');

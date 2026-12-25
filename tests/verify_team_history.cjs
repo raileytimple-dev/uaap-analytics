@@ -93,4 +93,45 @@ assert.ok(html.includes('not S69, suspended'), 'the skipped suspension is named'
 run('historyWinsThreshold = 12;');
 assert.ok(run('pageHistory()').includes('Teams with 12+ wins'));
 
+// Win loops: every link is a real win that season, the loop visits every team once, and the loop count and the
+// no-loop seasons match a brute-force search over the season's games.
+let loops = 0;
+for (const s of H.seasons) {
+  const data = load(`s${s.season}`);
+  const teams = data.stages.season.standings.map((r) => r.team);
+  const beat = new Map(teams.map((t) => [t, new Set()]));
+  for (const g of data.games) {
+    if (!['season', 'r1', 'r2', 'playoffs'].includes(g.stage) || g.score_a == null || g.score_a === g.score_b) continue;
+    const [w, l] = g.score_a > g.score_b ? [g.team_a, g.team_b] : [g.team_b, g.team_a];
+    if (beat.has(w) && beat.has(l)) beat.get(w).add(l);
+  }
+  let count = 0;
+  const walk = (path) => {
+    if (path.length === teams.length) { if (beat.get(path.at(-1)).has(path[0])) count++; return; }
+    for (const next of beat.get(path.at(-1))) if (!path.includes(next)) walk([...path, next]);
+  };
+  walk([teams[0]]);
+  const w = s.win_loop;
+  if (w.loop) {
+    assert.equal(w.loop.length, teams.length);
+    assert.deepEqual([...new Set(w.loop.map((l) => l.winner))].sort(), [...teams].sort());
+    w.loop.forEach((l, i) => {
+      assert.ok(beat.get(l.winner).has(l.loser), `S${s.season}: ${l.winner} beat ${l.loser}`);
+      assert.equal(l.loser, w.loop[(i + 1) % w.loop.length].winner);
+    });
+    assert.equal(w.count, count, `S${s.season} loop count`);
+    loops++;
+  } else {
+    assert.equal(count, 0, `S${s.season}: a loop exists`);
+    assert.ok(w.reasons.length >= 1);
+  }
+}
+const loopOf = (n) => H.seasons.find((s) => s.season === n).win_loop;
+assert.match(loopOf(88).reasons[0], /^UE did not beat anyone \(0–14/);
+assert.match(loopOf(82).reasons[0], /^No one beat ADMU/);
+assert.match(loopOf(77).reasons[0], /UP and ADU beat only each other/);
+assert.match(loopOf(57).reasons[0], /^Only 16 of the 42 elimination games are on file/);
+assert.equal(loopOf(89).loop[0].winner, 'UP', 'the loop starts with the champion');
+assert.ok(html.includes('Win loops') && html.includes('who beat'));
+
 console.log(`Verified the team history: ${H.seasons.length} seasons, titles, seeds, unbeaten and winless teams, Finals reversals, twice-to-beat counts and a ${best}-game winning streak.`);
