@@ -85,7 +85,7 @@
       {"name": "Xyrus Dane Torres", "short_name": "X. Torres", "status": "Lineup"},
       {"name": "Reymark Rosete", "short_name": "R. Rosete", "status": "Reserve", "history_ids": {"88": "UE|M. Rosete"}},
       {"name": "Rojan Montemayor", "short_name": "R. Montemayor", "status": "Reserve", "history_ids": {"86": "FEU|R. Montemayor", "87": "FEU|R. Montemayor", "88": "FEU|R. Montemayor", "89": "FEU|R. Montemayor"}},
-      {"name": "Anaclito Dulatre", "short_name": "D. Dulatre", "status": "Reserve", "history_ids": {"84": "FEU|D. Dulatre"}},
+      {"name": "Anaclito \"JD\" Dulatre", "short_name": "D. Dulatre", "status": "Reserve", "history_ids": {"84": "FEU|D. Dulatre"}},
       {"name": "Mouhamed Faty", "short_name": "M. Faty", "status": "Reserve", "history_ids": {"84": "FEU|M. Faty", "86": "FEU|M. Faty"}}
     ],
     "NU": [

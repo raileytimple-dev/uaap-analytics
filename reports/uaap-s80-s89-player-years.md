@@ -53,8 +53,8 @@ and the R badge use them.
   are on Dugout's Season 81 "rookies to watch" lists, and Gallardo is a SPIN "newcomer", but that list also names the
   transferee Zamora, so it is not enough on its own. Colonia, Maata and Beltran are listed 2nd year in Season 84
   although they played in Season 81.
-- **Possible same players (not linked):** DLSU "Florencio Serrano" (Season 81, #18) and "Enco Serrano" (Season 82, #2);
-  UST "Garmy Mahinay" (Season 81, #26) and NU "Germy Mahinay" (Seasons 84-85, #26).
+- **Same players, linked (owner confirmed):** DLSU "Florencio Serrano" (Season 81) and "Enco Serrano" (Season 82);
+  UST "Garmy Mahinay" (Season 81) and NU "Germy Mahinay" (Seasons 84-85).
 
 ## Documented One-and-done and Two-and-through
 

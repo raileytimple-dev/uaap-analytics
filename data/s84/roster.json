@@ -81,7 +81,7 @@
       {"name":"Brandrey Bienes","jersey":"15","position":"C","height":"6'5","year":5,"status":"Lineup","short_name":"B. Bienes"},
       {"name":"Daniel Joe Celzo","jersey":"5","position":"F","height":"6'5","year":2,"status":"Lineup","short_name":"D. Celzo","history_ids":{"85":"FEU|D. Celzo"}},
       {"name":"Aevin Van Coquia","jersey":"16","position":"F","height":"6'3","year":1,"status":"Lineup","short_name":"A. Coquia"},
-      {"name":"Anaclito \"DJ\" Dulatre Jr.","jersey":"7","position":"C","height":"6'7","year":2,"status":"Lineup","short_name":"D. Dulatre"},
+      {"name":"Anaclito \"JD\" Dulatre","jersey":"7","position":"C","height":"6'7","year":2,"status":"Lineup","short_name":"D. Dulatre"},
       {"name":"Louell Jay \"LJ\" Gonzales","jersey":"13","position":"G","height":"5'11","year":3,"status":"Lineup","short_name":"L. Gonzales","history_ids":{"85":"FEU|L. Gonzales","86":"FEU|L. Gonzales"}},
       {"name":"Rodel Gravera","jersey":"12","position":"F","height":"6'5","year":1,"status":"Lineup","short_name":"R. Gravera","history_ids":{"85":"FEU|R. Gravera"}},
       {"name":"Jason Li","jersey":"26","status":"Lineup","short_name":"J. Li"},

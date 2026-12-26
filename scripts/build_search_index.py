@@ -213,8 +213,9 @@ def main():
                     people.union(here, (other_key, other_id))
 
     # UAAP men's player cards also treat an unchanged TEAM|Initial. Surname id as the
-    # same player from season to season (see playerHistoryRows in the site). Apply that
-    # rule only between nearby seasons (Season 83 was canceled) and matching full names.
+    # same player from season to season (see playerHistoryRows in the site). The same full
+    # name links across any gap (a player who sat out a season, e.g. Colonia S81 -> S84); a
+    # name known only by initials links only between nearby seasons (Season 83 was canceled).
     appearances = {}
     for entry in catalog:
         data = loaded.get(entry["season"])
@@ -227,8 +228,8 @@ def main():
     for pid, seen in appearances.items():
         seen.sort()
         for (n1, k1, name1), (n2, k2, name2) in zip(seen, seen[1:]):
-            same_name = name1 == name2 or INITIALS.match(name1) or INITIALS.match(name2)
-            if n2 - n1 <= 2 and same_name:
+            initials = INITIALS.match(name1) or INITIALS.match(name2)
+            if (name1 == name2 and not initials) or (n2 - n1 <= 2 and initials):
                 people.union((k1, pid), (k2, pid))
 
     seasons, teams, players, games, standings = [], {}, [], [], []

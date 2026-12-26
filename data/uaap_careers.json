@@ -1498,10 +1498,15 @@
     "id": "ADU|P. Zaldivar",
     "full_name": "Keith Howell \"Pong\" Zaldivar",
     "played": [
+      80,
+      81,
       82,
       84
     ],
-    "ids": {},
+    "ids": {
+      "80": "ADU|K. Zaldivar",
+      "81": "ADU|K. Zaldivar"
+    },
     "history_only": true
   },
   {
@@ -1812,5 +1817,182 @@
       "89": "ADMU|S. Reyes"
     },
     "history_only": true
+  },
+  {
+    "id": "DLSU|E. Serrano",
+    "played": [
+      81,
+      82
+    ],
+    "ids": {
+      "81": "DLSU|F. Serrano"
+    },
+    "history_only": true,
+    "note": "Same La Salle player: Season 81 sheets print Florencio Serrano, Season 82 sheets Enco Serrano; the owner confirmed he is Encho Serrano and asked for one name (December 2026).",
+    "full_name": "Florencio \"Encho\" Serrano"
+  },
+  {
+    "id": "NU|G. Mahinay",
+    "played": [
+      81,
+      84,
+      85
+    ],
+    "ids": {
+      "81": "UST|G. Mahinay"
+    },
+    "history_only": true,
+    "note": "Same player: UST in Season 81 (the sheets print Garmy Mahinay), NU in Seasons 84-85 (Germy Mahinay); the owner confirmed and asked for one name (December 2026).",
+    "full_name": "Germy Mahinay"
+  },
+  {
+    "id": "ADU|J. Colonia",
+    "played": [
+      81,
+      84,
+      85,
+      86
+    ],
+    "history_only": true,
+    "note": "Same Adamson player and id in Season 81 and Seasons 84-86 (Jed Cedrick Colonia); the Season 82 gap kept them apart."
+  },
+  {
+    "id": "ADU|W. Magbuhos",
+    "played": [
+      81,
+      85
+    ],
+    "history_only": true,
+    "note": "Same Adamson player and id in Seasons 81 and 85 (Wilfrey Magbuhos)."
+  },
+  {
+    "id": "UP|C. Catapusan",
+    "played": [
+      81,
+      84
+    ],
+    "ids": {
+      "81": "ADU|C. Catapusan"
+    },
+    "history_only": true,
+    "note": "Conrad Catapusan: Adamson in Season 81, UP in Season 84 (Conrad Joey \"CJ\" Catapusan, listed 3rd year)."
+  },
+  {
+    "id": "UE|N. Paranada",
+    "played": [
+      80,
+      84,
+      85
+    ],
+    "ids": {
+      "80": "ADU|N. Paranada"
+    },
+    "history_only": true,
+    "note": "Nicholas Paranada: Adamson in Season 80, UE in Seasons 84-85."
+  },
+  {
+    "id": "DLSU|J. Bartlett",
+    "played": [
+      80,
+      82
+    ],
+    "ids": {
+      "80": "NU|J. Bartlett"
+    },
+    "history_only": true,
+    "note": "Jordan Bartlett: NU in Season 80, La Salle in Season 82."
+  },
+  {
+    "id": "NU|T. Flores",
+    "played": [
+      80,
+      84
+    ],
+    "history_only": true,
+    "note": "Same NU player and id in Seasons 80 and 84 (Theo Flores; the Season 84 roster prints Theo Joshua Flores)."
+  },
+  {
+    "id": "FEU|B. Bienes",
+    "played": [
+      80,
+      81,
+      82,
+      84
+    ],
+    "ids": {
+      "82": "FEU|R. Bienes"
+    },
+    "history_only": true,
+    "note": "Same FEU player (#15): Season 82 sheets print Rey Bienes, the other seasons Brandrey Bienes. Same jersey in every season; the owner confirmed one player and asked for one name (December 2026).",
+    "full_name": "Brandrey Bienes"
+  },
+  {
+    "id": "UP|D. Longa",
+    "played": [
+      81,
+      82
+    ],
+    "ids": {
+      "82": "UP|P. Longa"
+    },
+    "history_only": true,
+    "note": "Same UP player (#33): Season 82 sheets print Pio Longa, Season 81 Dominic Longa. Same jersey in every season; the owner confirmed one player and asked for one name (December 2026).",
+    "full_name": "Dominic Longa"
+  },
+  {
+    "id": "UP|J. Tungcab",
+    "played": [
+      81,
+      82
+    ],
+    "ids": {
+      "81": "UP|F. Tungcab"
+    },
+    "history_only": true,
+    "note": "Same UP player (#11): Season 81 sheets print Frederick Tungcab, Season 82 Jaydee Tungcab. Same jersey in every season; the owner confirmed one player and asked for one name (December 2026).",
+    "full_name": "Frederick Jaydee Tungcab"
+  },
+  {
+    "id": "ADMU|Ma. Nieto",
+    "played": [
+      80,
+      81,
+      82
+    ],
+    "ids": {
+      "80": "ADMU|J. Nieto",
+      "81": "ADMU|J. Nieto"
+    },
+    "history_only": true,
+    "note": "Ateneo's Matt Nieto (#12), twin of Mike Nieto: Seasons 80-81 sheets print J. Nieto (Matthew), Season 82 Ma. Nieto. Same jersey in every season; the owner confirmed one player and asked for one name (December 2026).",
+    "full_name": "Matt Nieto"
+  },
+  {
+    "id": "ADMU|Mi. Nieto",
+    "played": [
+      80,
+      81,
+      82
+    ],
+    "ids": {
+      "80": "ADMU|M. Nieto",
+      "81": "ADMU|M. Nieto"
+    },
+    "history_only": true,
+    "note": "Ateneo's Mike Nieto (#7), twin of Matt Nieto: Seasons 80-81 sheets print M. Nieto (Michael), Season 82 Mi. Nieto. Same jersey in every season; the owner confirmed one player and asked for one name (December 2026).",
+    "full_name": "Mike Nieto"
+  },
+  {
+    "id": "FEU|D. Dulatre",
+    "played": [
+      82,
+      84
+    ],
+    "ids": {
+      "82": "FEU|J. Dulatre"
+    },
+    "history_only": true,
+    "note": "Same FEU player (#7): Season 82 sheets print JD Dulatre (a rookie), Season 84 D. Dulatre (2nd year; the Season 84 roster prints Anaclito \"DJ\" Dulatre Jr.). The owner confirmed one player and asked for one name (December 2026).",
+    "full_name": "Anaclito \"JD\" Dulatre"
   }
 ]

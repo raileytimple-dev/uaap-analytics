@@ -39,16 +39,16 @@ Each pair uses two different ids, so the site shows two separate careers. Confir
 
 | Seasons | Ids and names on the site | Question |
 | --- | --- | --- |
-| 80–81 vs 82 | ADMU|J. Nieto (Matthew, #12) and ADMU|M. Nieto (Michael, #7) vs ADMU|Ma. Nieto (Matt) and ADMU|Mi. Nieto (Mike) | Same twins; confirm Matt = #12 and Mike = #7 in Season 82 so the ids can be joined. |
-| 80–81 vs 82, 84 | ADU|K. Zaldivar (Keith) vs ADU|P. Zaldivar (Keith Howell "Pong") | Same player? |
-| 81 vs 84–85 | ADU|C. Catapusan (Conrad) vs UP|C. Catapusan (Conrad Joey "CJ") | Did he transfer from Adamson to UP? |
-| 81, 84 vs 82 | FEU|B. Bienes (Brandrey) vs FEU|R. Bienes (Rey) | Same player ("Rey" a nickname)? |
-| 81 vs 82 | DLSU|F. Serrano (Florencio) vs DLSU|E. Serrano (Enco) | Same player? |
-| 81 vs 82 | UP|D. Longa (Dominic) vs UP|P. Longa (Pio) | Same player? |
-| 81 vs 82 | UP|F. Tungcab (Frederick) vs UP|J. Tungcab (Jaydee) | Same player? |
-| 81 vs 82 | NU|D. Yu (Dave Wilson, #15) vs NU|P. Yu (Patrick Wilson) | Same player? (different jersey) |
-| 81 vs 82 | NU|J. Diputado (Jess, #5) vs NU|C. Diputado (Chami) | Same player? (different jersey) |
-| 82 vs 84 | FEU|J. Dulatre (JD) vs FEU|D. Dulatre (Anaclito) | Same player? |
+| 80–81 vs 82 | ADMU|J. Nieto (Matthew, #12) and ADMU|M. Nieto (Michael, #7) vs ADMU|Ma. Nieto (Matt) and ADMU|Mi. Nieto (Mike) | Linked (owner confirmed the twins; Matt #12, Mike #7 in every season); one name each: Matt Nieto, Mike Nieto. |
+| 80–81 vs 82, 84 | ADU|K. Zaldivar (Keith) vs ADU|P. Zaldivar (Keith Howell "Pong") | Linked; one name: Keith Howell "Pong" Zaldivar. |
+| 81 vs 84–85 | ADU|C. Catapusan (Conrad) vs UP|C. Catapusan (Conrad Joey "CJ") | Linked (Adamson to UP); one name: Conrad Joey "CJ" Catapusan. |
+| 81, 84 vs 82 | FEU|B. Bienes (Brandrey) vs FEU|R. Bienes (Rey) | Linked (owner confirmed, #15 every season); one name: Brandrey Bienes. |
+| 81 vs 82 | DLSU|F. Serrano (Florencio) vs DLSU|E. Serrano (Enco) | Linked (owner confirmed); one name: Florencio "Encho" Serrano. |
+| 81 vs 82 | UP|D. Longa (Dominic) vs UP|P. Longa (Pio) | Linked (owner confirmed, #33); one name: Dominic Longa. |
+| 81 vs 82 | UP|F. Tungcab (Frederick) vs UP|J. Tungcab (Jaydee) | Linked (owner confirmed, #11); one name: Frederick Jaydee Tungcab. |
+| 81 vs 82 | NU|D. Yu (Dave Wilson, #15) vs NU|P. Yu (Patrick Wilson) | Different players: brothers (owner, December 2026). |
+| 81 vs 82 | NU|J. Diputado (Jess, #5) vs NU|C. Diputado (Chami) | Different players (owner, December 2026). |
+| 82 vs 84 | FEU|J. Dulatre (JD) vs FEU|D. Dulatre (Anaclito) | Linked (owner confirmed, #7); one name: Anaclito "JD" Dulatre (the Season 84 roster prints "DJ" Dulatre Jr.). |
 | 85 | UP|R. Calimag (Recaredo Christian "RC", #14) and UST|R. Calimag ("Recaredo Calimag Jr.", #1) | Two different players both played Season 85; what is the UST player's real full name? (the source spelled him "J. Calimag") |
 
 Same person, I can join these without research (same full name, only the id differs): ADU Joseph Joshua
@@ -68,8 +68,7 @@ Seasons 80–82 and 84–89 have every box score.
 **Season 81 rookies.** 32 rookies are sourced (`data/uaap_documented_years.json`; list in
 `uaap-s80-s89-player-years.md`). Still to research, newcomers whose path into the UAAP is not confirmed: Ivan Maata
 (ADU), Taane Samuel (DLSU), Carl Brian Lacap, Allan Beltran, Ric Gallardo, Jason Strait, Leo Guion (UE), David Murrell,
-Dominic Longa, John Espanola (UP). Possible same players to confirm: DLSU Florencio Serrano (S81) / Enco Serrano (S82);
-UST Garmy Mahinay (S81) / NU Germy Mahinay (S84–85).
+Dominic Longa, John Espanola (UP). Linked (owner confirmed), one name each: Florencio "Encho" Serrano and Germy Mahinay.
 
 ## 4. Season facts not on the site
 

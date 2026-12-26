@@ -83,6 +83,26 @@ teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `streak`
 
 ## Change log
 
+### 2026-12-26: split players joined
+- Owner confirmed: La Salle's "Florencio Serrano" (S81) and "Enco Serrano" (S82) are one player, and UST's "Garmy
+  Mahinay" (S81) is NU's "Germy Mahinay" (S84–85). Linked in `data/uaap_careers.json`; at the owner's request each
+  has one name in every season (`data/uaap_player_names.json`, Season 82's display name): Florencio "Encho" Serrano
+  and Germy Mahinay. Ricci Rivero's Season 79 is still unknown, so his year labels are unchanged.
+- A scan of the search index found more players split in two. Same id and name across a skipped season: Colonia,
+  Wilfrey Magbuhos, Maata, Verano, Bienes, Jolo Mendoza. Changed id or team: Catapusan (ADU → UP), Nicholas Paranada
+  (ADU → UE), Jordan Bartlett (NU → DLSU), Keith "Pong" Zaldivar, Theo Flores. `build_search_index.py` now links the
+  same TEAM|I. Surname id across any gap when the full names match exactly (initials-only names: still two seasons at
+  most); the rest are career entries. The index has 1,522 players (was 1,535); no id or first-and-last name is split.
+- One name per player, at the owner's request: Seasons 80–81 now use the later, fuller names (`uaap_player_names.json`
+  and the Season 80/81 profiles): Conrad Joey "CJ" Catapusan (was "Conrad Catapusan"), Keith Howell "Pong" Zaldivar
+  (was "Keith Zaldivar"), Theo Joshua Flores (was "Theo Flores"). No UAAP person in the index has two names now.
+- Owner confirmed more pairs (same jersey every season), joined in `uaap_careers.json` with one name each: Brandrey
+  Bienes (FEU #15, "Rey" in S82), Dominic Longa (UP #33, "Pio" in S82), Frederick Jaydee Tungcab (UP #11), and the
+  Ateneo twins Matt Nieto (#12, "J. Nieto"/Matthew in S80–81) and Mike Nieto (#7, "M. Nieto"/Michael). NU's Dave
+  Wilson Yu and Patrick Wilson Yu are brothers, and Jess and Chami Diputado are different players: kept apart.
+  FEU's JD Dulatre (S82) and D. Dulatre (S84–85, #7) are one player: Anaclito "JD" Dulatre (the owner's form; the
+  Season 84 roster prints Anaclito "DJ" Dulatre Jr.).
+
 ### 2026-12-26: Win loops on the History page
 - New "Win loops" section on `#/history`: for every season, a loop through every team where each beat the next and the
   last beat the first (eliminations, Final Four and Finals; seeding games left out), from `win_loop()` in
