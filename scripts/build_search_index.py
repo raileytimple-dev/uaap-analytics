@@ -289,8 +289,11 @@ def main():
         for g in data.get("games") or []:
             if g.get("score_a") is None or g.get("score_b") is None:
                 continue
-            games.append([key, g["game_id"], g.get("date") or "", g.get("stage") or "",
-                          g["team_a"], g["score_a"], g["team_b"], g["score_b"], g.get("round") or ""])
+            # Season 79: only the games with official sheets have a known round (the rest stay "Regular Season")
+            printed = (meta.get("sheet_rounds") or {}).get(str(g["game_id"]))
+            games.append([key, g["game_id"], g.get("date") or "", printed or g.get("stage") or "",
+                          g["team_a"], g["score_a"], g["team_b"], g["score_b"],
+                          {"r1": "1st Round", "r2": "2nd Round"}[printed] if printed else g.get("round") or ""])
         for row in season_stage.get("standings") or []:
             standings.append([key, row["team"], row.get("rank"), row.get("w"), row.get("l"),
                               round_or_none(row.get("pf"), 1), round_or_none(row.get("pa"), 1)])

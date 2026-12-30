@@ -23,7 +23,7 @@ function pageRecordsLimited() {
   const close = (DATA.stages[stage].closest_games || []).map((g) => ({ ...g, team: g.team_a, opp: g.team_b, pts: g.score_a, opp_pts: g.score_b }));
   const leaders = stage === "season" ? DATA.official?.stat_leaders : undefined;
   return `
-    <h1>${stageLabel(stage)} Records</h1>
+    ${recordsHeading(`${stageLabel(stage)} Records`)}
     ${limitedNotice(leaders?.length ? "Published player averages and team records are available." :
       "Team records are based on the final scores.")}
     ${leaders?.length ? `<h2>Published player leaders</h2>
@@ -77,7 +77,7 @@ function recordTeamRows(games) {
 // The top RECORD_SHOW rows by value (ties broken by game order), with competition ranks and how many more share the last value.
 function recordTop(rows, valueOf, { low = false } = {}) {
   const scored = rows.map((row) => ({ row, value: valueOf(row) })).filter((x) => x.value != null && Number.isFinite(x.value));
-  scored.sort((a, b) => (low ? a.value - b.value : b.value - a.value) || a.row.game.game_id - b.row.game.game_id);
+  scored.sort((a, b) => (low ? a.value - b.value : b.value - a.value) || (a.row.game.order ?? a.row.game.game_id) - (b.row.game.order ?? b.row.game.game_id));
   const shown = scored.slice(0, RECORD_SHOW).map((x) => ({ ...x,
     rank: 1 + scored.filter((y) => (low ? y.value < x.value : y.value > x.value)).length }));
   const last = shown.at(-1);
@@ -97,8 +97,9 @@ function recordCard(id, title, top, { who, value, note = "" }) {
   const cols = [
     { key: "rank", label: "#", render: (x) => (tied(x) ? `T${x.rank}` : x.rank) },
     { key: "who", label: "", left: true, render: (x) => who(x.row) },
-    { key: "date", label: "Date", render: (x) => esc(x.row.game.date || `Game ${x.row.game.game_id}`) },
-    { key: "value", label: "", render: (x) => `<a class="record-value" href="${href("game/" + x.row.game.game_id)}">${value(x)}</a>` },
+    { key: "date", label: "Date", render: (x) => (x.row.game.season_label ? `<span class="record-season">${esc(x.row.game.season_label)}</span>` : "")
+      + esc(x.row.game.date || (x.row.game.season_label ? "" : `Game ${x.row.game.game_id}`)) },
+    { key: "value", label: "", render: (x) => `<a class="record-value" href="${href("game/" + x.row.game.game_id, current.stage, x.row.game.season_key || current.season)}">${value(x)}</a>` },
   ];
   return `<section class="card leader-card"><h3>${esc(title)}${note ? ` <span class="muted small">${esc(note)}</span>` : ""}</h3>
     ${table("records-" + id, cols, top.shown, { sortable: false, compact: true })}
@@ -190,7 +191,143 @@ function recordsTeamsPanel(stage, games) {
       <tbody>${closeRows}</tbody></table></div>` : ""}`;
 }
 
+// ---------- all seasons of the league on screen, from the search indexes (loaded when the view is opened) ----------
+
+let recordsScope = "season";
+
+function recordsHeading(title) {
+  const scopes = [["season", `Season ${DATA.meta.season}`], ["all", "All seasons"]];
+  return `<h1>${esc(title)} <span class="league-tag">${esc(leagueTitle())}</span></h1>
+    <div class="seg records-tabs" role="group" aria-label="Seasons">${scopes.map(([id, label]) => `<button type="button" data-records-scope="${id}"
+      aria-pressed="${id === recordsScope}" class="${id === recordsScope ? "active" : ""}">${esc(label)}</button>`).join("")}</div>`;
+}
+
+// The league's rows for the stage: player appearances, box-score team games and every final score.
+function recordsAllRows(stage) {
+  const seasons = seasonsIn(DATA.meta.league || "UAAP", DATA.meta.division || "Men's");
+  const byKey = new Map(seasons.map((s) => [s.key, s]));
+  // a round only counts in seasons that had two (UAAP Seasons 57-78 have no round on file)
+  const twoRounds = new Set(SEARCH.games.filter((g) => g.stage === "r2").map((g) => g.season));
+  const inStage = (g) => g && byKey.has(g.season) && (stage === "season" ? ["r1", "r2", "season"].includes(g.stage)
+    : g.stage === stage && (stage === "playoffs" || (twoRounds.has(g.season) && g.round !== "Regular Season")));
+  const gameCache = new Map();
+  const gameOf = (g) => {
+    const id = `${g.season}|${g.game_id}`;
+    if (!gameCache.has(id)) {
+      const meta = byKey.get(g.season);
+      gameCache.set(id, { game_id: g.game_id, date: g.date, season_key: g.season, season_label: `S${meta.number}`, order: meta.number * 1e5 + g.game_id });
+    }
+    return gameCache.get(id);
+  };
+  const twos = (r) => ({ fg2m: r.fgm == null || r.fg3m == null ? null : r.fgm - r.fg3m, fg2a: r.fga == null || r.fg3a == null ? null : r.fga - r.fg3a });
+  const shot = (r) => ({ ...r, ...twos(r), fgm: r.fgm, fga: r.fga });
+  const players = GAMES.appearances.filter((r) => inStage(r.game)).map((r) => ({ ...shot(r), plus_minus: r.pm, game: gameOf(r.game) }));
+  const boxes = GAMES.teamGames.filter((r) => inStage(r.game)).map((r) => ({ ...shot(r), game: gameOf(r.game) }));
+  const scores = SEARCH.games.filter(inStage).flatMap((g) => [[g.team_a, g.score_a, g.team_b, g.score_b], [g.team_b, g.score_b, g.team_a, g.score_a]]
+    .map(([team, pts, opp, opp_pts]) => ({ team, pts, opp, opp_pts, season: g.season, game: gameOf(g) })));
+  return { seasons, players, boxes, scores };
+}
+
+const RECORD_ALL_COUNTS = RECORD_COUNTS.filter(([key]) => key !== "oreb" && key !== "dreb");  // not in the search index
+
+function recordsAllPlayer(r, short) {
+  const label = short.get(`${r.season}|${r.id}`);
+  return `<a href="${href("player/" + encodeURIComponent(r.id), "season", r.season)}" title="${esc(r.name)}">${esc(label?.short || abbreviatePlayerName(r.name))}</a>`
+    + (label?.fsa ? '<span class="badge" title="Foreign Student-Athlete">FSA</span>' : "") + (r.rookie ? ROOKIE_BADGE : "");
+}
+
+function recordsAllCards(prefix, defs, rows, who) {
+  return defs.map(([key, label, valueOf = (r) => r[key], low = false]) => {
+    const top = recordTop(rows, valueOf, { low });
+    top.shown.forEach((x) => (x.display = key === "min" ? num(x.value, 1) : key === "plus_minus" || key === "margin" ? `${x.value > 0 ? "+" : ""}${x.value}` : x.value));
+    return recordCard(`${prefix}-${key}`, label, top, { who, value: (x) => `<strong>${x.display}</strong>` });
+  }).join("");
+}
+
+function recordsAllShots(prefix, rows, minimums, who) {
+  return RECORD_SHOTS.flatMap(([shot, label]) => [false, true].map((low) => {
+    const min = minimums[shot];
+    const top = recordTop(rows.filter((r) => r[shot + "a"] >= min), (r) => recordPct(r, shot) + (low ? -r[shot + "a"] : r[shot + "m"]) / 1e4, { low });
+    top.shown.forEach((x) => (x.display = `${recordPct(x.row, shot).toFixed(1)}%`));
+    top.more = 0;
+    return recordCard(`${prefix}-${shot}-${low ? "low" : "high"}`, `${low ? "Worst" : "Best"} ${label} %`, top, { who, note: min > 1 ? `${min}+ attempts` : "",
+      value: (x) => `<strong>${x.display}</strong> <span class="muted small">${x.row[shot + "m"]}–${x.row[shot + "a"]}</span>` });
+  })).join("");
+}
+
+// The best season averages by qualified players (the Leaders rule), all seasons together.
+function recordsAllAverages(seasons, short) {
+  const keys = new Set(seasons.map((s) => s.key));
+  const rows = SEARCH.players.filter((p) => keys.has(p.season) && p.stage === "season" && p.qualified);
+  const digits = isNcaa() ? 2 : 1;
+  const cards = [["pts", "Points"], ["reb", "Rebounds"], ["ast", "Assists"], ["stl", "Steals"], ["blk", "Blocks"], ["rating", RT().label]].map(([key, label]) => {
+    const top = rows.filter((p) => p[key] != null).sort((a, b) => b[key] - a[key] || b.meta.number - a.meta.number).slice(0, RECORD_SHOW);
+    if (!top.length) return "";
+    const cols = [
+      { key: "rank", label: "#", render: (p) => 1 + top.filter((q) => q[key] > p[key]).length },
+      { key: "who", label: "", left: true, render: (p) => recordsAllPlayer(p, short) },
+      { key: "team", label: "Team", left: true, render: (p) => teamLink(p.team, { season: p.season }) },
+      { key: "season", label: "Season", render: (p) => `S${p.meta.number}` },
+      { key: "value", label: "", render: (p) => `<strong>${num(p[key], key === "rating" ? RT().decimals : digits)}</strong>` },
+    ];
+    return `<section class="card leader-card"><h3>${esc(label)}${key === "rating" ? "" : " per game"}</h3>
+      ${table("records-all-avg-" + key, cols, top, { sortable: false, compact: true })}</section>`;
+  }).join("");
+  return `<h2>Best season averages</h2>
+    <p class="muted small">Elimination-round averages of qualified players (the Leaders rule), one line per season.</p>
+    <div class="leader-grid">${cards}</div>`;
+}
+
+function pageRecordsAll() {
+  const stage = current.stage;
+  // NCAA seasons name this stage differently (Elimination Round, Group Stage)
+  const title = `${stage === "season" && isNcaa() ? "Elimination" : stageLabel(stage)} Records`;
+  if (!SEARCH || !GAMES) return `${recordsHeading(title)}<p class="muted">The all-seasons records could not be loaded. Try again in a moment.</p>`;
+  const { seasons, players, boxes, scores } = recordsAllRows(stage);
+  const short = new Map(SEARCH.players.map((p) => [`${p.season}|${p.id}`, p]));
+  const span = (keys) => {
+    const list = seasons.filter((s) => keys.has(s.key)).map((s) => s.number).sort((a, b) => a - b);
+    return list.length > 1 ? `Seasons ${list[0]}–${list.at(-1)}` : list.length ? `Season ${list[0]}` : "";
+  };
+  const boxSeasons = new Set(boxes.map((r) => r.season)), scoreSeasons = new Set(scores.map((r) => r.season));
+  const partial = seasons.filter((s) => boxSeasons.has(s.key) && !s.stats_complete);
+  const matchup = (r) => `<div class="record-matchup">${teamLink(r.team, { season: r.season })} <span>vs</span> ${teamLink(r.opp, { season: r.season })}</div>`;
+  const whoPlayer = (r) => `${recordsAllPlayer(r, short)}${matchup(r)}`;
+  const whoTeam = (r) => `${teamLink(r.team, { season: r.season })}<div class="record-matchup"><span>vs</span> ${teamLink(r.opp, { season: r.season })} <span>${r.pts}–${r.opp_pts}</span></div>`;
+  const wins = scores.filter((r) => r.pts > r.opp_pts);
+  const view = recordsView === "teams" ? "teams" : "players";
+  return `${recordsHeading(title)}
+    <p class="muted">The ${esc(leagueTitle())} records of every season on file: the best five in each stat. Select a number for its game.</p>
+    <div class="seg records-tabs" role="tablist" aria-label="Records for">${[["players", "Players"], ["teams", "Teams"]].map(([id, label]) =>
+      `<button type="button" role="tab" data-records-view="${id}" aria-selected="${id === view}" class="${id === view ? "active" : ""}">${label}</button>`).join("")}</div>
+    <div data-records-panel="players" role="tabpanel"${view === "players" ? "" : " hidden"}>
+      <h2>Single-game highs</h2>
+      <p class="muted small">From the box scores of ${span(boxSeasons)}.</p>
+      <div class="leader-grid">${recordsAllCards("ap", [...RECORD_ALL_COUNTS, ...RECORD_PLAYER_EXTRA], players, whoPlayer)}</div>
+      <h2>Shooting in a game</h2>
+      <p class="muted small">Minimum attempts in the game: ${RECORD_SHOTS.map(([shot, label]) => `${label.toLowerCase()} ${RECORD_SHOT_MIN.player[shot]}`).join(", ")}.</p>
+      <div class="leader-grid">${recordsAllShots("ap", players, RECORD_SHOT_MIN.player, whoPlayer)}</div>
+      ${stage === "season" ? recordsAllAverages(seasons, short) : ""}
+    </div>
+    <div data-records-panel="teams" role="tabpanel"${view === "teams" ? "" : " hidden"}>
+      <h2>Scores</h2>
+      <p class="muted small">From every final score on file, ${span(scoreSeasons)}.</p>
+      <div class="leader-grid">${recordsAllCards("as", [["pts", "Most points"], ["fewest", "Fewest points", (r) => r.pts, true]], scores, whoTeam)}
+        ${recordsAllCards("as", [["margin", "Biggest wins", (r) => r.pts - r.opp_pts], ["total", "Highest-scoring games", (r) => r.pts + r.opp_pts],
+          ["total-low", "Lowest-scoring games", (r) => r.pts + r.opp_pts, true]], wins, whoTeam)}</div>
+      <h2>Single-game team highs</h2>
+      <p class="muted small">From the box scores of ${span(boxSeasons)}. Team totals add up the player rows, so they leave out team rebounds and
+        team turnovers and can differ slightly from the one-season view.</p>
+      <div class="leader-grid">${recordsAllCards("at", RECORD_ALL_COUNTS.filter(([key]) => key !== "pts"), boxes, whoTeam)}</div>
+      <h2>Team shooting in a game</h2>
+      <div class="leader-grid">${recordsAllShots("at", boxes, RECORD_SHOT_MIN.team, whoTeam)}</div>
+    </div>
+    <p class="limited-note">Overtime games count and seeding games are left out.${partial.length ? ` ${partial.map((s) =>
+      `Season ${s.number} has box scores for only ${s.coverage[0]} of its ${s.coverage[1]} elimination games`).join("; ")}.` : ""}</p>`;
+}
+
 function pageRecords() {
+  if (recordsScope === "all") return pageRecordsAll();
   if (!hasBoxScoreStats()) return pageRecordsLimited();
   const stage = DATA.stages[current.stage];
   const games = recordGames(current.stage);
@@ -226,7 +363,7 @@ function pageRecords() {
   const views = [["players", "Players"], ["teams", "Teams"]];
   const view = views.some(([id]) => id === recordsView) ? recordsView : "players";
   return `
-    <h1>${stageLabel(current.stage)} Records</h1>
+    ${recordsHeading(`${stageLabel(current.stage)} Records`)}
     ${statsCoverageNotice()}
     <div class="seg records-tabs" role="tablist" aria-label="Records for">${views.map(([id, label]) =>
       `<button type="button" role="tab" data-records-view="${id}" aria-selected="${id === view}" class="${id === view ? "active" : ""}">${label}</button>`).join("")}</div>
@@ -248,7 +385,21 @@ function pageRecords() {
     </div>`;
 }
 
-app.addEventListener("click", (e) => {
+app.addEventListener("click", async (e) => {
+  const scope = e.target.closest("[data-records-scope]");
+  if (scope) {
+    const id = scope.dataset.recordsScope, here = location.hash;
+    if (id === "all") {
+      scope.setAttribute("aria-busy", "true");
+      scope.textContent = "Loading…";
+      await loadGameIndex().catch(() => null);
+    }
+    recordsScope = id;
+    if (location.hash !== here) return;  // left the page while it loaded
+    render();
+    app.querySelector(`[data-records-scope="${id}"]`)?.focus({ preventScroll: true });
+    return;
+  }
   const tab = e.target.closest("[data-records-view]");
   if (!tab) return;
   recordsView = tab.dataset.recordsView;

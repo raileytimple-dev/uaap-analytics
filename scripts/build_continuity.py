@@ -10,38 +10,34 @@ For each pair of consecutive seasons (80->81 ... 88->89; 82->84 skips Season 83,
 - returning minutes: the share of the team's regular-season minutes in the first season played by players who stayed.
 Records are the final elimination standings (W-L) from the season files.
 
-Reads the built season files and search indexes, so run it after build_search_index.py (build_site_data.py does).
-"""
-import json
-from collections import defaultdict
-from pathlib import Path
+The other leagues get the same file for their own seasons (continuity-uaap-juniors.json, -ncaa.json, -ncaa-juniors.json;
+see leagues.py). "Transfer" always means from or to a team of the same league.
 
-ROOT = Path(__file__).resolve().parents[1]
-SITE_DATA = ROOT / "site" / "data"
-SEASONS = [80, 81, 82, 84, 85, 86, 87, 88, 89]
+Reads team-history*.json (Final Four teams), the built season files and search indexes, so run it after build_search_index.py (build_site_data.py does).
+"""
+from collections import defaultdict
+
+from leagues import LEAGUES, load, rows_of, same_person, season_file, season_keys, write
+
+FIRST_SEASON = 80
 REGULAR = {"r1", "r2", "season"}
 
 
-def load(name):
-    return json.loads((SITE_DATA / name).read_text(encoding="utf-8"))
-
-
-def rows_of(block):
-    return [dict(zip(block["fields"], row)) for row in block["rows"]]
-
-
-def main():
-    index = load("search-index.json")
-    games = load("search-games.json")
-    ids = rows_of(games["ids"])
+def build(league, index, games):
+    keys = season_keys(league, FIRST_SEASON)
+    number = {key: n for n, key in keys.items()}
+    SEASONS = list(keys)
+    merged = same_person(league, rows_of(index["players"]), keys)
+    ids = [{**who, "person": merged.get(who["person"], who["person"])} for who in rows_of(games["ids"])]
     stage_of = {(g["season"], g["game_id"]): g["stage"] for g in rows_of(index["games"])}
-    rookie = {(int(r["season"]), r["person"]) for r in rows_of(index["players"]) if r.get("rookie") and r["season"].isdigit()}
+    rookie = {(number[r["season"]], merged.get(r["person"], r["person"])) for r in rows_of(index["players"])
+              if r.get("rookie") and r["season"] in number}
 
     # season -> team -> person -> {minutes (regular season), id, name, short}
     roster = {s: defaultdict(dict) for s in SEASONS}
     short_of = {(r["season"], r["id"]): r["short"] for r in rows_of(index["players"])}
     for a in rows_of(games["appearances"]):
-        season = int(a["season"]) if a["season"].isdigit() else None
+        season = number.get(a["season"])
         if season not in roster or not a["min"]:
             continue
         who = ids[a["pid"]]
@@ -58,11 +54,14 @@ def main():
                 teams_by_person[person].setdefault(season, set()).add(team)
 
     records = {}
+    final_four = {(s["season"], r["team"]): r["playoffs"] for s in load(f"team-history{league['slug']}.json")["seasons"]
+                  for r in s["standings"]}
     for season in SEASONS:
-        data = load(f"s{season}.json")
+        data = load(season_file(keys[season]))
         champion = (data.get("playoffs") or {}).get("champion")
         for r in data["stages"]["season"]["standings"]:
-            records[(season, r["team"])] = {"w": r["w"], "l": r["l"], "rank": r["rank"], "champion": r["team"] == champion}
+            records[(season, r["team"])] = {"w": r["w"], "l": r["l"], "rank": r["rank"], "champion": r["team"] == champion,
+                                            "final_four": final_four[(season, r["team"])]}
 
     def player(p, extra=None):
         return {"id": p["id"], "name": p["name"], "short": p["short"], "season": p["season"], "min": round(p["min"], 1),
@@ -111,10 +110,14 @@ def main():
             })
         transitions.append({"from": a, "to": b, **({"gap": "Season 83 was not held"} if b - a > 1 else {}), "teams": teams})
 
-    out = {"seasons": SEASONS, "transitions": transitions}
-    path = SITE_DATA / "continuity.json"
-    path.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    print(f"Wrote {path.relative_to(ROOT)} ({path.stat().st_size // 1024} KB): {len(transitions)} season pairs")
+    out = {"league": league["name"], "seasons": SEASONS, "keys": keys, "transitions": transitions}
+    print(f"Wrote {write(f'continuity{league['slug']}.json', out)}: {len(transitions)} season pairs")
+
+
+def main():
+    index, games = load("search-index.json"), load("search-games.json")
+    for league in LEAGUES:
+        build(league, index, games)
 
 
 if __name__ == "__main__":

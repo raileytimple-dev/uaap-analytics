@@ -207,8 +207,12 @@ async function route() {
       switchData ? loadSeason(season) : DATA, coachData,
     ]);
     if (page === "sources" || page === "archive") await loadSourceSheets();
-    if (page === "history") await Promise.all([loadTeamHistory(), loadContinuity()]);
-    if (page === "goat") await loadGoat();
+    // History and GOAT have one file per league; the continuity section is optional, the rest of the page stands without it
+    const league = SEASONS.find((entry) => entry.season === season);
+    const history = page === "history" ? await Promise.all([loadLeagueFile("team-history", league),
+      loadLeagueFile("continuity", league).catch(() => undefined)]) : undefined;
+    const goat = page === "goat" ? await loadLeagueFile("goat", league) : undefined;
+    if (page === "records" && recordsScope === "all") await loadGameIndex();
     if (!page) await loadSearchIndex().catch(() => null);
     if (page === "ask") await prepareAnswer(current.params.get("q")).catch(() => null);
     if (page === "players" && !arg && requestedHash === location.hash) {
@@ -220,6 +224,8 @@ async function route() {
     const awardArchive = page === "awards" && arg ? await loadAwardHistory(seasonData) : undefined;
     if (requestedHash !== location.hash) return;
     ncaaAwardBaseline = baseline;
+    if (history) [teamHistory, rosterContinuity] = history;
+    if (goat) goatData = goat;
     if (awardArchive) awardHistoryArchive = awardArchive;
     if (switchData) showSeason(seasonData);
     if (coachSeasons) coachSeasonData = Object.fromEntries(coachSeasons);

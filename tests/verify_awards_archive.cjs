@@ -36,8 +36,8 @@ for(const key of ['s76','s79','s80','s81','s82']){
  if(dated) assert(context.fixture.stages.season.standings.every(row => row.streak), `${key}: dated season has streaks`);
  else assert(context.fixture.stages.season.standings.every(row => row.streak === null), `${key}: undated season has no streaks`);
  if(['s80','s81','s82'].includes(key)) assert(context.fixture.meta.box_score_archive && Object.keys(context.fixture.box_scores).length >= 10, `${key}: box-score archive`);
- if(!dated) assert(context.fixture.meta.note.includes('Elimination dates'));
- else assert(!context.fixture.meta.note.includes('Elimination dates'), `${key}: note should not say dates are missing`);
+ if(!dated) assert(/Elimination dates|Dates for the other/.test(context.fixture.meta.note));
+ else assert(!/Elimination dates|Dates for the other/.test(context.fixture.meta.note), `${key}: note should not say dates are missing`);
  for(const fn of ['pageStandings()','pageAwards()','pageExtraGames()','pageTeams()','pagePlayers()']) assert(evaluate(fn).length>100,`${key}: ${fn}`);
  assert(evaluate('DATA.playoffs.rounds ? pagePlayoffRounds() : pagePlayoffs()').includes('champion'));
 }

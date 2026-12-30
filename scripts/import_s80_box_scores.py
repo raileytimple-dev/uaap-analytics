@@ -5,7 +5,7 @@ Source (kept in data/s80/source/):
     @ompongski (Pong Ducanes, the league's statistician; post links below). The first ten (images in
     site/assets/sources/media) are La Salle's eight elimination games 2, 9, 15, 19, 20, 21, 24 and 52, its Final Four
     game against Adamson (57) and Finals Game 1 (60). Later sheets come from the full download of his Season 80 posts
-    (data/s80/source/ompongski_posts.json, images in data/s80/source/images/game<official no>_official.jpg): the
+    (data/s80/source/ompongski_posts.json, images in data/s80/source/images/S80_<round>_G<official no>-<teams>.jpg): the
     Ateneo-FEU Final Four games (58, 59) and Finals Games 2 and 3 (61, 62). Each team box keeps its printed Team and
     Totals lines and is checked against them (official_sheets.py).
 

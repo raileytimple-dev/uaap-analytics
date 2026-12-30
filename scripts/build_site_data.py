@@ -1814,6 +1814,8 @@ def build_season(key):
             "limited": limited,
             **({"box_score_archive": True, "box_score_source": config.get("box_score_source")}
                if box_score_archive else {}),
+            # rounds printed on the official sheets, when the season's full game order is unknown (Season 79)
+            **({"sheet_rounds": config["sheet_rounds"]} if config.get("sheet_rounds") else {}),
             "note": config.get("note"),
             "sources": config.get("sources", []),
         },
@@ -1925,7 +1927,7 @@ def main():
     with open(os.path.join(SITE_DATA, "source-sheets.json"), "w", encoding="utf-8") as f:
         json.dump(source_sheets(), f, ensure_ascii=False, separators=(",", ":"))
 
-    # every Final Four-era UAAP season in one file, for the Team history page
+    # each league's seasons in one file, for the Team history page (UAAP men's from Season 57)
     import build_team_history
     build_team_history.main()
 
@@ -1933,11 +1935,11 @@ def main():
     import build_search_index
     build_search_index.main()
 
-    # the GOAT ladder (Seasons 80-89); it links careers through the search index, so it runs last
+    # each league's GOAT ladder (UAAP men's Seasons 80-89); it links careers through the search index, so it runs last
     import build_goat
     build_goat.main()
 
-    # roster continuity season to season (Seasons 80-89), for the Team history page
+    # each league's roster continuity season to season (UAAP men's Seasons 80-89), for the Team history page
     import build_continuity
     build_continuity.main()
 

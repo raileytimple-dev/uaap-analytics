@@ -116,7 +116,17 @@ assert.match(text(answer('30 point games')), new RegExp(`in ${lineGames((v) => v
 const s89 = context.raw.seasons.find((s) => s.league === 'UAAP' && s.division === "Men's" && s.number === 89).key;
 assert.deepEqual(parse('season 89 20-20').seasons, [s89], 'the season next to a 20-20 is a season');
 assert.ok(!parse('Season 79 20-20').split, 'Season 79 20-20 is not a 79/20/20 split');
-assert.match(text(answer('Season 79 20-20')), /has no box scores on file/);
+// Season 79 has box scores for some games only: answers say so, use the round printed on the sheets, and never call a
+// run across its undated games a streak.
+assert.match(text(answer('Season 79 20-20')), /No player has had .* in the box scores on file for UAAP Season 79.*only 22 of 56 elimination games/);
+assert.match(text(answer('Season 78 20-20')), /has no box scores on file/);
+assert.match(text(answer('who led season 79 in scoring')), /only 22 of 56 regular-season games, so it has no leaders/);
+assert.match(text(answer('most points in a game season 79')), /Alejandro.*31.*Oct 05, 2016.*1st Round/);
+assert.match(text(answer('most points in a game season 79 2nd round')), /Ben Mbala.*29.*2nd Round/);
+{
+  const s79runs = vm.runInContext(`streakRuns(GAMES.appearances.filter((r) => r.season === '79'), { conds: [{ key: 'min', min: 0 }] }, null)`, context);
+  assert.ok(s79runs.length && s79runs.every((run) => run.len === 1), 'Season 79 games are not consecutive');
+}
 assert.deepEqual(parse('20-20 games this season').seasons, [parse('who led in scoring').seasons[0]]);
 for (const question of ['3 point percentage season 89', 'top 10 scorers', 'most points in a game']) assert.notEqual(parse(question).intent, 'statLine', question);
 // "NxK": N+ in at least K of points, rebounds, assists, steals and blocks ("4x4", "5x5"; a 10x3 is a triple-double).
@@ -170,9 +180,9 @@ assert.equal(parse('most consecutive 3x4').intent, 'streak');
   const multi = text(answer('players who average 10 + 3 + 3, 15 + 5 + 5'));
   assert.ok(multi.includes(`${count({ pts: 10, reb: 3, ast: 3 })} player-seasons averaged 10+ points`) && multi.includes(`${n} player-seasons averaged 15+`), multi.slice(0, 200));
   assert.match(text(answer('players who average 15 + 5 + 5 + 2 + 2')), count({ pts: 15, reb: 5, ast: 5, stl: 2, blk: 2 }) ? /player-season/ : /No qualified player has averaged .* Closest/);
-  // Season 81 is complete, so it is counted (Gomez de Liano, S81) and nothing is left out.
+  // Season 81 is complete, so it is counted (Gomez de Liano, S81); only the partial Season 79 is left out.
   assert.match(text(answer('players who average 15 5 5')), /Seasons 80–82 and 84–89.*Gomez de Liano UP S81/s);
-  assert.doesNotMatch(text(answer('players who average 15 5 5')), /left out/);
+  assert.match(text(answer('players who average 15 5 5')), /Season 79 left out \(box scores incomplete\) · seasons before 79 have no box scores/);
 }
 
 // A shared surname follows the season named: Alvin Pasaol (UE, Seasons 80-81), Janrey Pasaol (FEU, Season 89).
@@ -196,7 +206,8 @@ const dnps = Object.entries(s81data.box_scores).flatMap(([gid, sides]) => Object
   .flatMap(([team, rows]) => rows.filter((r) => r.dnp).map((r) => `${gid}|${team}|${r.player}`)));
 const s81played = new Set(ap.filter((r) => r[A('season')] === '81').map((r) => `${r[A('game_id')]}|${G.ids.rows[r[A('pid')]][2]}`));
 assert.ok(dnps.length && dnps.every((d) => !s81played.has(d)), 'a DNP is not a game played');
-assert.match(text(answer('most games played season 79')), /has no box scores on file/);
+assert.match(text(answer('most games played season 79')), /22 of 56 elimination games/);
+assert.match(text(answer('most games played season 78')), /has no box scores on file/);
 
 // Career minutes (summed from every appearance, shown as whole minutes) and one player's career total with its rank.
 for (const question of ['most total minutes player by a player during their uaap tenure in history', 'most career minutes',
@@ -225,8 +236,14 @@ const longestRun = (test) => {
   let best = 0;
   for (const rs of by.values()) {
     rs.sort((a, b) => seasonNo.get(a[A('season')]) - seasonNo.get(b[A('season')]) || gameDate.get(`${a[A('season')]}|${a[A('game_id')]}`) - gameDate.get(`${b[A('season')]}|${b[A('game_id')]}`) || a[A('game_id')] - b[A('game_id')]);
-    let run = 0;
-    for (const r of rs) { run = test((k) => r[A(k)] ?? 0) ? run + 1 : 0; best = Math.max(best, run); }
+    let run = 0, last = null;
+    for (const r of rs) {
+      // Season 79 has undated games without box scores, so none of its games are known to be consecutive
+      if (r[A('season')] === '79' || last === '79') run = 0;
+      last = r[A('season')];
+      run = test((k) => r[A(k)] ?? 0) ? run + 1 : 0;
+      best = Math.max(best, run);
+    }
   }
   return best;
 };

@@ -765,7 +765,7 @@ function answerSeasonLine(q) {
   });
   const sub = `Per-game averages over a full regular season · qualified players (the season's games rule)${q.stage && q.stage !== "regular" ? " · playoff averages are not included" : ""}`
     + `${skipped.length && !scope.explicit ? ` · Season${skipped.length > 1 ? "s" : ""} ${skipped.map((s) => s.number).join(", ")} left out (box scores incomplete)` : ""}`
-    + `${!scope.explicit ? " · seasons before 80 have no box scores" : ""}`;
+    + `${!scope.explicit ? ` · seasons before ${Math.min(...seasons.map((s) => s.number))} have no box scores` : ""}`;
   const who = (r) => (person ? `S${r.meta.number}` : seasons.length === 1 ? personLink(r) : `${personLink(r)} (S${r.meta.number})`);
   const related = ["Players who average 20 and 10", "Players who average 15 5 5", "Players who average 2 steals and 2 blocks",
     "Players who average 4 stocks", "Players who average 10 3 3, 15 5 5, 20 5 5"].filter((x) => normalizeText(x) !== normalizeText(q.raw)).slice(0, 4);
@@ -834,7 +834,7 @@ function gameScopeSeasons(q) {
 
 function spanText(q, seasons) {
   if (!seasons.length) return "";
-  if (q.scope.explicit && seasons.length === 1) return `in ${seasonTitle(seasons[0])}`;
+  if (q.scope.explicit && seasons.length === 1) return `in ${seasons[0].stats_complete === false ? "the box scores on file for " : ""}${seasonTitle(seasons[0])}`;
   const first = Math.min(...seasons.map((s) => s.number));
   return q.allLeagues ? "across every league on RAInalytics" : `in ${leagueName(seasons[0])} since Season ${first}`;
 }
@@ -1090,7 +1090,10 @@ function gamesBetween(a, b, stage) {
   if (!first || !second) return [];
   const i = first.index.get(a.game_id), j = second.index.get(b.game_id);
   const gap = first === second ? first.slice(i + 1, j) : [...first.slice(i + 1), ...second.slice(0, j)];
-  return gap.filter((g) => inStage(g, stage));
+  // Undated elimination games (Season 79) could fall anywhere, so they count as in between.
+  const undated = stage && !["regular", "r1", "r2"].includes(stage) ? []
+    : [...new Set([first, second])].flatMap((list) => list.filter((g) => !g.when && g.stage !== "playoffs"));
+  return [...undated, ...gap.filter((g) => g.when && inStage(g, stage))];
 }
 
 const playedOrder = (r) => [seasonOrder(r.meta), Date.parse(r.game?.date || "") || 0, r.game_id];
@@ -1871,9 +1874,23 @@ function suggestionChips() {
   return `<div class="ask-suggestions">${suggestionList().map((s) => `<a class="ask-chip" href="${askUrl(s)}">${esc(s)}</a>`).join("")}</div>`;
 }
 
+// A line under game-level answers that rest on a season with missing box scores (Season 79). Streaks and games
+// played already say so in their own sub-line.
+function partialSeasonNote(q) {
+  if (!GAME_INTENTS.has(q.intent) || ["streak", "gamesPlayed"].includes(q.intent)) return "";
+  const person = q.people[0];
+  const partial = gameScopeSeasons(q).filter((s) => s.stats_complete === false && s.coverage?.[1]
+    && (!person || GAMES.appearances.some((r) => r.person === person.id && r.season === s.key)));
+  return partial.length ? `<p class="muted small">${partial.map((s) => `${esc(seasonTitle(s))} has box scores for only ${s.coverage[0]} of ${s.coverage[1]} elimination games, so its other games are not counted.`).join(" ")}</p>` : "";
+}
+
 function answerQuestion(question) {
   const q = parseQuestion(question);
   if (GAME_INTENTS.has(q.intent) && !GAMES) return `<p class="card">Loading game logs…</p>`;
+  return answerFor(q) + partialSeasonNote(q);
+}
+
+function answerFor(q) {
   switch (q.intent) {
     case "streak": return answerStreak(q);
     case "seasonLine": return answerSeasonLine(q);

@@ -705,7 +705,7 @@ function pageAwards() {
         + (awardView === "dpoy" && inLine(p) && p.awardRank > 1 ? ` <span class="status-tag">${defenseTeamLabel}</span>` : "")
         + (officialWinnerIds.has(p.id) ? ` <span class="status-tag">${awardView === "mythical" ? "Official selection" : "Official winner"}</span>` : "")
         + (inLine(p) && award.canWin && !officialWinnerIds.size ? ' <span class="status-tag">Projected MVP</span>' : "")
-        + (award.canWin && !award.waiting && !award.canWin(p) ? ' <span class="status-tag status-blocked" title="Team did not reach the NCAA semifinals">MVP ineligible</span>' : "")
+        + (award.canWin && !award.waiting && !(isJuniors() && officialWinnerIds.size) && !award.canWin(p) ? ' <span class="status-tag status-blocked" title="Team did not reach the NCAA semifinals">MVP ineligible</span>' : "")
         + (blocked(p) ? ' <span class="status-tag status-blocked" title="Only one FSA can make the Mythical Team">FSA limit</span>' : "") },
     { key: "team", label: "Team", left: true, render: (p) => teamLink(p.team) },
     ...(award.candidateKey ? [{ key: "eligibility", label: "Eligibility evidence", left: true, render: candidateStatus }] : []),

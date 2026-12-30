@@ -16,14 +16,14 @@
   Each team box keeps its printed Team and Totals lines; the import checks every column against them, plus the
   final score, 200 minutes (225 with overtime) and five starters. Dates the sheet crops cut off come from the
   post date (each post is the same-day "Final Score").
-- `source/images/game<official no>_official.jpg` and `source/ompongski_posts.json`: every Season 80 men's sheet
+- `source/images/S80_<round>_G<official no>-<teams>.jpg` and `source/ompongski_posts.json`: every Season 80 men's sheet
   @ompongski posted (59 of the 62 games; downloaded from his account on December 25, 2026, kept as one image per
   game with the official sheet beside its quarter-by-quarter box score). The index gives each game's official
   number, date, image and post links (`sheet_post` is the post the sheet was read from). He posted no sheet for
   games 1, 2 or 5, and only halftime sheets (100 minutes) for games 13 and 17. The user supplied the full sheets
   for those five games (their index entries have `supplied_by` and no `sheet_post`, and the box score names the
-  user-supplied image as the source); the halftime posts are kept as `game13_halftime.jpg` and
-  `game17_halftime.jpg`. Game 13's user image is small (734×1024) but every cell is legible. Game 61's
+  user-supplied image as the source); the halftime posts are kept as `S80_R1_G13-USTvsFEU_halftime.jpg` and
+  `S80_R1_G17-FEUvsNU_halftime.jpg`. Game 13's user image is small (734×1024) but every cell is legible. Game 61's
   full-game sheet is the small 768×1024 image; the larger ones in that post are quarter-by-quarter sheets. Game 43
   was posted twice; the image uses the larger first post.
 - `fsa.csv`: foreign student-athletes in these box scores (Ikeh, Sarr, Mbala, Orizu, Ouattara, Akomo).

@@ -1,22 +1,12 @@
-// GOAT ladder: UAAP men's players ranked by points for awards, titles, dominance, big games and seasons played,
-// Seasons 80-89, from data/goat.json (scripts/build_goat.py, which holds the criteria).
+// GOAT ladder: each league's players ranked by points for awards, titles, dominance, big games and seasons played, from
+// data/goat*.json (scripts/build_goat.py, which holds the criteria): UAAP men's Seasons 80-89, UAAP juniors 87-88, NCAA
+// men's and juniors 100-102.
 
-let goatData;
-let goatRequest;
+let goatData;  // the league on screen; the router sets it
 
-function loadGoat() {
-  if (!goatRequest) {
-    goatRequest = fetch("data/goat.json")
-      .then((response) => {
-        if (!response.ok) throw new Error(`goat.json: HTTP ${response.status}`);
-        return response.json();
-      })
-      .then((data) => { goatData = data; })
-      .catch((error) => { goatRequest = undefined; throw error; });
-  }
-  return goatRequest;
-}
-
+const goatKey = (season) => goatData.keys?.[season] || String(season);
+const goatYear = (season) => `${season + goatData.first_year}–${String(season + goatData.first_year + 1).slice(2)}`;
+const goatRating = () => goatData.rating || "SP";
 const GOAT_PARTS = [
   ["awards", "Awards"], ["winning", "Winning"], ["dominance", "Dominance"], ["big_games", "Big games"], ["longevity", "Seasons"],
 ];
@@ -24,11 +14,11 @@ const goatPoints = (n) => (Number.isInteger(n) ? String(n) : n.toFixed(1));
 const goatTimes = (n, one, many = `${one}s`) => (n === 1 ? one : `${n} ${many}`);
 
 function goatPlayer(r, { full = false } = {}) {
-  return `<a href="${href("player/" + encodeURIComponent(r.id), "season", String(r.season))}" title="${esc(r.name)}">${esc(full ? r.name : r.short)}</a>`;
+  return `<a href="${href("player/" + encodeURIComponent(r.id), "season", goatKey(r.season))}" title="${esc(r.name)}">${esc(full ? r.name : r.short)}</a>`;
 }
 
 function goatTeams(r) {
-  return r.teams.map((code) => `<a class="team-label" data-team="${esc(code)}" href="${href("team/" + code, "season", String(r.season))}"
+  return r.teams.map((code) => `<a class="team-label" data-team="${esc(code)}" href="${href("team/" + code, "season", goatKey(r.season))}"
     aria-label="${esc(code)}">${teamLogo(code)}<span>${esc(code)}</span></a>`).join(" ");
 }
 
@@ -43,7 +33,8 @@ function goatHighlights(r) {
     c.finals_mvp && times(c.finals_mvp, "Finals MVP"),
     c.title_key + c.title_role && goatTimes(c.title_key + c.title_role, "title"),
     c.mythical && times(c.mythical, "Mythical Five"),
-    c.fsa && "Best FSA",
+    c.fsa && times(c.fsa, "Best FSA"),
+    c.dpoy && times(c.dpoy, "Defensive POY"),
     c.roy && "ROY",
     c.stat_title && goatTimes(c.stat_title, "stat title"),
   ].filter(Boolean).join(" · ") || "—";
@@ -52,14 +43,14 @@ function goatHighlights(r) {
 function goatCriteria(G) {
   const P = G.points;
   const rows = [
-    ["Awards", `MVP ${P.mvp} · Finals MVP ${P.finals_mvp} · Mythical Five ${P.mythical} · Best FSA ${P.fsa} · Rookie of the Year ${P.roy} ·
+    ["Awards", `MVP ${P.mvp} · Finals MVP ${P.finals_mvp} · Mythical Five ${P.mythical} · ${P.dpoy ? `Defensive Player of the Year ${P.dpoy}` : `Best FSA ${P.fsa}`} · Rookie of the Year ${P.roy} ·
       each stat title (scoring, rebounding, assists, steals, blocks leader) ${P.stat_title}`],
     ["Winning", `Title as a key player ${P.title_key} · as a role player (played in the Finals) ${P.title_role} · Finals loss as a key player
-      ${P.finals_loss_key}. A key player is the Finals MVP, a Mythical Five member, a top-${G.key_sp_rank} player in SP, or one of his
+      ${P.finals_loss_key}. A key player is the Finals MVP, a Mythical Five member, a top-${G.key_sp_rank} player in ${goatRating()}, or one of his
       team's top three in Finals minutes or points.`],
     ["Same season", `MVP, Finals MVP, a title as a key player and the Mythical Five in one season: two of them +${G.stack[2]},
       three +${G.stack[3]}, all four (a grand slam) +${G.stack[4]}`],
-    ["Dominance", `Season rank in SP (qualified players): 1st ${P.sp_1} · 2nd–5th ${P.sp_top5} · 6th–10th ${P.sp_top10}`],
+    ["Dominance", `Season rank in ${goatRating()} (qualified players): 1st ${P.sp_1} · 2nd–5th ${P.sp_top5} · 6th–10th ${P.sp_top10}`],
     ["Big games", `Each 30-point, 20-rebound, 10-assist, 20-20 or triple-double game ${P.big_game} (${P.big_game_playoffs} in the playoffs)`],
     ["Seasons", `${P.season} for each qualified season (the Leaders games rule)`],
   ];
@@ -74,7 +65,7 @@ function goatBreakdown(r) {
     if (s.sp_rank) honors.push(`Qualified season${plus(goatData.points.season)}`);
     const big = Object.entries(s.big_games).map(([tag, n]) => `${n > 1 ? `${n}× ` : ""}${esc(tag)}`);
     if (big.length) big[big.length - 1] += plus(s.big_points);
-    return `<tr><td class="left"><a href="${href("player/" + encodeURIComponent(s.id), "season", String(s.season))}">S${s.season}</a></td>
+    return `<tr><td class="left"><a href="${href("player/" + encodeURIComponent(s.id), "season", goatKey(s.season))}">S${s.season}</a></td>
       <td class="left">${goatTeams({ teams: [s.team], season: s.season })}</td>
       <td>${s.sp_rank ? `#${s.sp_rank}` : '<span class="muted" title="Not qualified for the leader boards">—</span>'}</td>
       <td class="left goat-rule">${honors.join(" · ") || '<span class="muted">—</span>'}${big.length ? `<div class="muted">${big.join(" · ")}</div>` : ""}</td>
@@ -83,7 +74,7 @@ function goatBreakdown(r) {
   return `<details class="card goat-player">
     <summary><span class="goat-rank">${r.rank}</span> <strong>${esc(r.name)}</strong> <span class="muted">${esc(r.teams.join("/"))} · ${goatSpan(r)}</span>
       <span class="goat-total">${goatPoints(r.points)}</span></summary>
-    <div class="table-wrap table-compact"><table><thead><tr><th class="left">Season</th><th class="left">Team</th><th title="Season rank in SP">SP</th>
+    <div class="table-wrap table-compact"><table><thead><tr><th class="left">Season</th><th class="left">Team</th><th title="Season rank in ${goatRating()}">${goatRating()}</th>
       <th class="left">Points from</th><th>Pts</th></tr></thead><tbody>${rows}</tbody></table></div>
     <p class="note">${GOAT_PARTS.map(([key, label]) => `${label} ${goatPoints(r.parts[key])}`).join(" · ")}. ${goatPlayer(r, { full: true })}'s player page.</p>
   </details>`;
@@ -297,8 +288,11 @@ function pageGoat() {
     ...GOAT_PARTS.map(([key, label]) => ({ key, label, value: (r) => r.parts[key], render: (r) => goatPoints(r.parts[key]) })),
   ];
   const partial = players.filter((r) => r.first === first).length;
-  return `<h1>GOAT ladder</h1>
-    <p class="muted">The best UAAP men's players of Seasons ${first}–${last} (2017–18 to 2026–27), ranked by points for awards, titles,
+  const span = `Seasons ${first}–${last}`;
+  const unfinished = (G.unfinished || []).map((n) => `Season ${n} has no champion on file yet: its MVP, Finals MVP, Mythical Five and title points
+      are not counted.`).join(" ");
+  return `<h1>GOAT ladder <span class="league-tag">${esc(G.league)}</span></h1>
+    <p class="muted">The best ${esc(G.league)} players of ${span} (${goatYear(first)} to ${goatYear(last)}), ranked by points for awards, titles,
       dominant seasons, big games and seasons played. Winning the MVP, Finals MVP and title and making the Mythical Five in the same
       season counts extra.</p>
     ${goatHero(top, second)}
@@ -310,7 +304,8 @@ function pageGoat() {
     <h2>Season by season</h2>
     <p class="note">Open a player to see where each point came from.</p>
     <div class="goat-players">${players.slice(0, 25).map(goatBreakdown).join("")}</div>
-    <p class="limited-note">Only Seasons ${first}–${last} count (Season 83 was not held): earlier seasons have no box scores on file, so a
+    <p class="limited-note">Only ${span} count${G.slug ? "" : " (Season 83 was not held)"}: earlier seasons have no box scores on file, so a
       career that began before Season ${first} is counted from Season ${first} on (${partial} players on this page start in Season ${first}).
-      Players are listed if they won an award, had a top-10 SP season or won a title as a key player; ${players.length} do.</p>`;
+      ${unfinished} Each league has its own ladder; points from another league or division do not carry over.
+      Players are listed if they won an award in the table above, had a top-10 ${goatRating()} season or won a title as a key player; ${players.length} do.</p>`;
 }

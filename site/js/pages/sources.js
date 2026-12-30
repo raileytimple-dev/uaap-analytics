@@ -49,7 +49,7 @@ function pageSources() {
       <div class="standings-heading"><p>UAAP Men's Basketball</p><h1 id="sources-title">Sources</h1></div>
     </section>
     <p class="muted">Official UAAP game-statistics sheets posted on X by
-      <a href="https://x.com/ompongski" target="_blank" rel="noopener">@ompongski</a>. The Season 80 and 81 box scores
+      <a href="https://x.com/ompongski" target="_blank" rel="noopener">@ompongski</a>. The Season 79 to 81 box scores
       for these games were transcribed from them and checked against the printed totals. Each box score links back
       to its sheet.</p>
     ${sections}`;

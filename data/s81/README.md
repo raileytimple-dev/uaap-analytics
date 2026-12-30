@@ -112,12 +112,12 @@
   - **User-supplied official sheets** (`source/user_official_sheets.csv`, December 2026): 42 sheets the user sent
     as images. The last 45 images (the user's folder "S81 SCHED", December 25, 2026; kept outside the repository) show each official sheet beside its
     quarter-by-quarter box score; 18 were new (games 5, 13, 14, 17, 20, 21, 22, 27, 29, 35, 36, 37, 38, 39, 42, 44,
-    46 and 62, stored as `game<no>_official.jpg`) and 27 were games already on file, which were not transcribed again
+    46 and 62, stored as `S81_<round>_G<official no>-<teams>.jpg`) and 27 were games already on file, which were not transcribed again
     (the printed totals of games 8 and 54 were checked and match). The user also sent the sheets for games 3, 12, 23 and 31 (they match the @ompongski transcriptions
     in every cell) and sent games 4, 12, 16, 30 and 52 a second time (they match what is stored). The sheet for
     game 4 confirms Adamson beat Ateneo 74–70.
   - **Images** (`source/images/`): every image the user sent for Season 81, named by official game number
-    (`game26_official.jpg`, with `_quarters` for the quarter-by-quarter scoring sheet and
+    (`S81_R1_G26-ADMUvsDLSU.jpg`, with `_quarters` for the quarter-by-quarter scoring sheet and
     `_overtime` for the overtime sheet); the league's team-ranking sheets after 42 games
     (`team_rankings_offense.jpg`, `team_rankings_defense.jpg`), whose points for and against match the first 42
     games of `games.csv` exactly; and `schedule_philippinebasketballteam.jpg`, a full-page capture of the schedule
@@ -133,7 +133,7 @@
 - **Elimination round: complete** (56 of 56 games). Season 81 is built like Seasons 84–89: statistical titles,
   search leaders, league ranks on player profiles, computed award races (official winners marked) and full team stats.
 - Games 2 (NU 75–UST 70), 9 (NU 88–UE 61), 41 (UST 79–UE 68), 11 (ADU 90–UE 76), 24 (FEU 73–NU 68) and
-  25 (UST 80–UE 66) came from the owner's sheet images (`source/images/game<no>_official.jpg`, each official sheet
+  25 (UST 80–UE 66) came from the owner's sheet images (`source/images/S81_<round>_G<official no>-<teams>.jpg`, each official sheet
   beside its quarter box score). The last three closed the season on Dec 26, 2026.
 - **FIBA LiveStats** (`source/livestats_box_scores.csv`): games 45, 47, 49, 50, 51 and 55 have no official sheet on
   file and come from the LiveStats game feeds (`https://fibalivestats.dcd.shared.geniussports.com/u/UAAP/<id>/`;

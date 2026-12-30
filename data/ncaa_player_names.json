@@ -3044,10 +3044,6 @@
       "full_name": "Xyriel Macahipay",
       "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=5"
     },
-    "JRU|A. Callueng": {
-      "full_name": "Azariah Callueng",
-      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
-    },
     "JRU|A. Gamboa": {
       "full_name": "Andre Gamboa",
       "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=31"
@@ -3095,6 +3091,10 @@
     "JRU|J. Zapata": {
       "full_name": "Jansen Zapata",
       "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=2"
+    },
+    "JRU|L. Callueng": {
+      "full_name": "Lexi Callueng",
+      "source": "https://ncaa.livestats.ph/tournaments/ncaa-season-102-juniors?game_id=77"
     },
     "JRU|L. Cinco": {
       "full_name": "Lorenz Cinco",

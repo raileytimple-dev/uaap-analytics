@@ -116,6 +116,21 @@ const seasonLabel = (season, league = DATA?.meta.league || "UAAP") => {
   return `Season ${season}${league === "UAAP" && number >= 57 && number <= 89 ? ` (${start}–${start + 1})` : ""}`;
 };
 const seasonName = () => isNcaa() ? `NCAA ${seasonLabel(DATA.meta.season)}${isJuniors() ? " Juniors" : ""}` : seasonLabel(DATA.meta.season);
+// The four leagues: "UAAP Men's", "UAAP Juniors", "NCAA Men's", "NCAA Juniors", and the ending of each league's own files
+// (data/goat-ncaa.json; no ending for the UAAP men). Takes a season's meta or a seasons.json entry; same rule in scripts/leagues.py.
+const leagueTitle = (x = DATA.meta) => `${x.league || "UAAP"} ${x.division === "Juniors'" ? "Juniors" : "Men's"}`;
+const leagueSlug = (x = DATA.meta) => (x.league === "NCAA" ? "-ncaa" : x.division === "Juniors'" ? "-uaap" : "")
+  + (x.division === "Juniors'" ? "-juniors" : "");
+const leagueFiles = new Map(); // file name -> request
+function loadLeagueFile(name, entry) {
+  const file = `${name}${leagueSlug(entry)}.json`;
+  if (!leagueFiles.has(file)) {
+    leagueFiles.set(file, fetch(`data/${file}`, { cache: "no-cache" })
+      .then((r) => { if (!r.ok) throw new Error(`${file}: HTTP ${r.status}`); return r.json(); })
+      .catch((error) => { leagueFiles.delete(file); throw error; }));
+  }
+  return leagueFiles.get(file);
+}
 const fsaEra = () => DATA.meta.fsa_era !== false; // the NCAA has no foreign student-athletes
 const playoffLabel = () => DATA.meta.playoff_label || "Final Four";
 // the MVP rating: UAAP Statistical Points (SP) or NCAA Player Average Value (PAV)
@@ -161,11 +176,11 @@ const teamLogoUrl = (code) => `assets/team-logos/${esc(code.toLowerCase())}.png`
 const teamLogo = (code, className = "team-logo") =>
   `<img class="${className}" src="${teamLogoUrl(code)}" alt="" decoding="async">`;
 
-function teamLink(code, { full = false } = {}) {
+function teamLink(code, { full = false, season = current.season } = {}) {
   if (!Object.hasOwn(DATA.teams, code)) return esc(code);
   const name = teamName(code);
   return `<a class="team-label${full ? " team-label-full" : ""}" data-team="${esc(code)}"
-    href="${href("team/" + code)}"${full ? "" : ` title="${esc(name)}" aria-label="${esc(code + " · " + name)}"`}>
+    href="${href("team/" + code, current.stage, season)}"${full ? "" : ` title="${esc(name)}" aria-label="${esc(code + " · " + name)}"`}>
     ${teamLogo(code)}<span>${esc(full ? name : code)}</span></a>`;
 }
 

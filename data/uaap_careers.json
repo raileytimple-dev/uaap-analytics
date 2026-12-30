@@ -1264,11 +1264,13 @@
     "id": "UP|R. Rivero",
     "full_name": "Ricci Paolo Rivero",
     "played": [
+      79,
       80,
       82,
       84
     ],
     "ids": {
+      "79": "DLSU|Ri. Rivero",
       "80": "DLSU|Ri. Rivero"
     },
     "history_only": true
@@ -1277,6 +1279,7 @@
     "id": "UP|N. Webb",
     "full_name": "Noah Gabriel Webb",
     "played": [
+      79,
       80,
       82,
       84
@@ -1574,11 +1577,14 @@
     "id": "NU|S. Ildefonso",
     "full_name": "Shaun Danielle Ildefonso",
     "played": [
+      79,
       81,
       82,
       84
     ],
-    "ids": {},
+    "ids": {
+      "79": "ADMU|S. Ildefonso"
+    },
     "history_only": true
   },
   {
@@ -1621,6 +1627,7 @@
     "id": "DLSU|J. Baltazar",
     "full_name": "Justine Baltazar",
     "played": [
+      79,
       80,
       81,
       82,
@@ -1774,10 +1781,12 @@
     "id": "UST|B. Paraiso",
     "full_name": "Brent Paraiso",
     "played": [
+      79,
       80,
       82
     ],
     "ids": {
+      "79": "DLSU|B. Paraiso",
       "80": "DLSU|B. Paraiso"
     },
     "history_only": true
@@ -1880,11 +1889,13 @@
   {
     "id": "UE|N. Paranada",
     "played": [
+      79,
       80,
       84,
       85
     ],
     "ids": {
+      "79": "ADU|N. Paranada",
       "80": "ADU|N. Paranada"
     },
     "history_only": true,
@@ -1914,6 +1925,7 @@
   {
     "id": "FEU|B. Bienes",
     "played": [
+      79,
       80,
       81,
       82,
@@ -1929,6 +1941,7 @@
   {
     "id": "UP|D. Longa",
     "played": [
+      79,
       81,
       82
     ],
@@ -1942,10 +1955,12 @@
   {
     "id": "UP|J. Tungcab",
     "played": [
+      79,
       81,
       82
     ],
     "ids": {
+      "79": "ADU|F. Tungcab",
       "81": "UP|F. Tungcab"
     },
     "history_only": true,
@@ -1955,11 +1970,13 @@
   {
     "id": "ADMU|Ma. Nieto",
     "played": [
+      79,
       80,
       81,
       82
     ],
     "ids": {
+      "79": "ADMU|J. Nieto",
       "80": "ADMU|J. Nieto",
       "81": "ADMU|J. Nieto"
     },
@@ -1970,11 +1987,13 @@
   {
     "id": "ADMU|Mi. Nieto",
     "played": [
+      79,
       80,
       81,
       82
     ],
     "ids": {
+      "79": "ADMU|M. Nieto",
       "80": "ADMU|M. Nieto",
       "81": "ADMU|M. Nieto"
     },

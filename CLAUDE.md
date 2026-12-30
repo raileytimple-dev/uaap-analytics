@@ -5,7 +5,7 @@ Guidance for Claude (and any other contributor) working in this repository.
 ## What this is
 
 **RAInalytics** is a StatMuse-style stats site for Philippine college basketball: the UAAP (Seasons 57–89,
-with full box scores for 80, 82 and 84–89), UAAP juniors (87–88) and the NCAA men's and juniors (100–102).
+with full box scores for 80–82 and 84–89, and some for 79), UAAP juniors (87–88) and the NCAA men's and juniors (100–102).
 Visitors type questions ("Who led UAAP Season 89 in scoring?", "most assists in a Finals game", "50 40 90")
 and get a one-sentence answer with the table behind it, plus standings, leaders, player careers, team pages,
 brackets, awards and box scores.
@@ -60,6 +60,8 @@ archive/               git-ignored leftovers from earlier work; nothing reads it
 - **Leader rules**: qualified by games played plus each season's attempt minimums (`meta.rules`); search uses
   the same rule (`qualifiedFor`) and `tests/verify_search.cjs` checks all 272 boards match the site.
 - **Cache busting**: after changing site JS or CSS, bump the `?v=` tags in `site/index.html`, or visitors keep old files.
+- **Sheet images** in `data/s<N>/source/images/` are named `S79_R1_G06-UPvsDLSU.jpg`: season, round (`R1`, `R2`, `PO` No. 4
+  seed playoff, `FF`, `Finals`), official game number, teams as on the sheet; extras end in `_quarters`, `_halftime`, `_overtime`.
 - **Seeding/tiebreaker games** are "Extra Games": excluded from player stats, game logs and search.
 - **Design** (chosen by the owner, December 2026): warm "hardwood" look, burnt-orange brand (`--brand`),
   charcoal text, warm off-white surfaces, team-tinted cards kept, Inter for everything, light/dark follows the
@@ -82,6 +84,47 @@ teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `streak`
 `champions`. Each answer is `answerCard()` (headline sentence + table + related questions).
 
 ## Change log
+
+### 2026-12-30: NCAA juniors Season 102 complete
+- The last seven games (semifinals, third place, Finals: Perpetual beat JRU 2-0) were added with
+  `scrape_uaap.py --refresh --season ncaa102j`. MVP Jhonlord Cruz, ROY Ethan Aguas and the Mythical Five are from Tiebreaker Times,
+  Finals MVP Sizco Roquid from Wikipedia (both in `sources`), so the Awards page has the Season 101 layout.
+- Owner confirmed: JRU's "Azariah Callueng" (games 2-76) and "Lexi Callueng" (games 77-81, Seasons 100-101) are one player, joined as
+  Lexi Callueng in `data/ncaa_player_aliases.json`. The MVP keeps the LiveStats spelling, Johnlord Cruz.
+- Juniors only: the "MVP ineligible" tags go away once an official MVP is on file (the men's page keeps them).
+
+### 2026-12-30: History, GOAT and Records for every league; lowest and highest scoring games
+- `#/history` and `#/goat` now follow the league menu: UAAP men's, UAAP juniors (S87–88), NCAA men's and NCAA juniors (S100–102)
+  each have their own file, `team-history*.json`, `goat*.json`, `continuity*.json` (no ending = UAAP men's; endings in `scripts/leagues.py`,
+  same rule as `leagueSlug()` in core.js). `loadLeagueFile()` fetches them and the router sets `teamHistory`, `rosterContinuity`, `goatData`.
+- History has "Lowest and highest scoring games" (`scoring_games()` in `build_team_history.py`): combined points without overtime,
+  eliminations and playoffs, ten a side plus ties; UAAP men's Seasons 80–89 only (`SCORING_FIRST`, the owner's choice). Overtime comes from the `ot` flag or, where there is none (NCAA, juniors), the
+  box-score minutes.
+- NCAA history: the Final Four is the semifinals; play-in and quarterfinal losses are in `exit`/`early`.
+- GOAT: same points in every league. The NCAA has no Best FSA, so Defensive Player of the Year takes its 3 points, and PAV replaces SP.
+  MIP, Freshman of the Year and All-Defensive do not score.
+- Records has "Season N / All seasons" (`pageRecordsAll()`, from the search indexes): the league's best single games, season averages
+  and team records over every season on file.
+- UAAP juniors known only by initials with the same team id in S87 and S88 count as one player in GOAT and continuity
+  (`same_person()`); the search index still keeps those 12 apart. Checked by `tests/verify_league_sections.cjs`.
+
+### 2026-12-27: sheet images renamed
+- Season 79-81 sheet images now carry the round, official game number and teams (see Conventions). Season 79 game 28 and
+  Season 81 game 40 are copied from the Sources page images so the folders are complete. Season 82 has no sheet images.
+  `data/s79/README.md` lists the 38 Season 79 games still needed, with teams and scores.
+
+### 2026-12-27: 23 Season 79 box scores
+- The owner's official sheets for 21 elimination games and the DLSU-ADU Final Four game are transcribed in
+  `data/s79/source/user_official_sheets.csv` (images `S79_<round>_G<official no>-<teams>.jpg`) and imported by
+  `scripts/import_s79_box_scores.py`. Official game 28 (FEU-NU) comes from the
+  @ompongski post on the Sources page (`ompongski_official_sheets.csv`). Partial (22 of 56): no stat titles, search leaders or league ranks. Site ids are not
+  official numbers; `data/s79/README.md` maps them and lists the missing games and the name joins (owner confirmed Marc = Chami Diputado,
+  Jose = Dominic Longa, Lee = Terrence Mustre, Jollo = Jose Go).
+- UP-UST (official game 50) corrected to 74-69 (`SCORE_CORRECTIONS`; the archive had 75-69).
+- 11 linked careers now include Season 79 (Ricci Rivero at La Salle, Tungcab at Adamson, Shaun Ildefonso at Ateneo...).
+- Only 27 of 61 games are dated, so there are no round views or streaks. The rounds printed on the sheets go to the search
+  index (`sheet_rounds`), undated games end a search streak, and answers that use Season 79 say how many games it covers
+  (`partialSeasonNote()`). Checked by `tests/verify_s79_box_scores.py` and `tests/verify_search.cjs`.
 
 ### 2026-12-26: split players joined
 - Owner confirmed: La Salle's "Florencio Serrano" (S81) and "Enco Serrano" (S82) are one player, and UST's "Garmy
@@ -189,7 +232,7 @@ teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `streak`
 
 ### 2026-12-26: Season 81 complete
 - The owner's sheets for the last three Season 81 games, 11 (ADU 90–UE 76), 24 (FEU 73–NU 68) and 25 (UST 80–UE 66),
-  are in `user_official_sheets.csv` (`images/game11_official.jpg`, `game24_official.jpg`, `game25_official.jpg`, each
+  are in `user_official_sheets.csv` (`images/S81_R1_G11-UEvsADU.jpg`, `S81_R1_G24-NUvsFEU.jpg`, `S81_R1_G25-USTvsUE.jpg`, each
   official sheet beside its quarter box score). Season 81 has all 62 box scores, so the import drops `limited`: stat titles,
   search leaders (Pasaol 24.4 PPG, Akhuetie 14.6 RPG, Gomez de Liano 5.5 APG), league ranks and computed award races, like
   Seasons 84–89. Every UAAP men's season from 80 to 89 now has every box score; the board check covers 272 boards.
@@ -224,7 +267,7 @@ teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `streak`
 
 ### 2026-12-25: Season 81 games 9 and 41, six games from FIBA LiveStats
 - The owner's sheets for games 9 (NU 88–UE 61) and 41 (UST 79–UE 68) are in `user_official_sheets.csv`
-  (`images/game09_official.jpg`, `game41_official.jpg`). Game 9's sheet header says 2nd Round; it is a 1st-round game.
+  (`images/S81_R1_G09-UEvsNU.jpg`, `S81_R2_G41-UEvsUST.jpg`). Game 9's sheet header says 2nd Round; it is a 1st-round game.
 - Games 45, 47, 49, 50, 51 and 55 come from the FIBA LiveStats feeds (`/data/<id>/data.json`, ids 1003653–1003663;
   `LIVESTATS_GAMES` in `import_s81_box_scores.py`) as `data/s81/source/livestats_box_scores.csv`, in the sheet layout
   and checked the same way. The feed is live entry: against game 41's sheet, points and makes agree but minutes,
@@ -294,7 +337,7 @@ teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `streak`
 
 ### 2026-12-25: Season 81 game 2
 - The owner's sheet for game 2 (NU 75–UST 70) is in `data/s81/source/user_official_sheets.csv` and
-  `images/game02_official.jpg`: Season 81 has 45 of 56 elimination box scores (11 missing, listed in `data/s81/README.md`).
+  `images/S81_R1_G02-NUvsUST.jpg`: Season 81 has 45 of 56 elimination box scores (11 missing, listed in `data/s81/README.md`).
 
 ### 2026-12-25: Seasons 80-82 use the Season 84-89 layout
 - Seasons 84-89 are the standard UI. A season with every box score is no longer built in "limited" mode: the Season 80
@@ -311,12 +354,12 @@ teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `streak`
 ### 2026-12-25: Season 80 complete: sheets from @ompongski and the owner, 62 of 62 box scores
 - @ompongski is Pong Ducanes, the UAAP's statistician. All his Season 80 posts were downloaded (gallery-dl, outside
   the repo): sheets for 59 of the 62 men's games (none for games 1, 2 and 5; halftime only for 13 and 17). Each game is one image in
-  `data/s80/source/images/game<official no>_official.jpg` (sheet beside its quarter box score), indexed with the
+  `data/s80/source/images/S80_<round>_G<official no>-<teams>.jpg` (sheet beside its quarter box score), indexed with the
   post links in `data/s80/source/ompongski_posts.json`. Season 80 site game ids are still not the official numbers
   (`data/s80/README.md` maps them).
 - Every sheet is transcribed into `data/s80/source/ompongski_official_sheets.csv`: Season 80 has all 62 box
   scores. The owner supplied the full sheets for games 1, 2, 5, 13 and 17 (no post; `USER_SHEET_NOTE`; the
-  halftime posts are kept as `game13_halftime.jpg`/`game17_halftime.jpg`). `stats_coverage` is now complete, so
+  halftime posts are kept as `S80_R1_G13-USTvsFEU_halftime.jpg`/`S80_R1_G17-FEUvsNU_halftime.jpg`). `stats_coverage` is now complete, so
   Season 80 has stat titles, league ranks and search leaders (Mbala leads scoring at 26.0 PPG);
   `tests/verify_charts.cjs` no longer draws Season 80 points hollow.
 - Every game is now dated, so the import drops `elimination_order_unknown`/`rounds` from `season.json`: Season 80
@@ -341,7 +384,7 @@ teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `streak`
 
 ### 2026-12-25: seventeen more Season 81 sheets and Finals Game 2
 - Transcribed the official sheets for elimination games 5, 13, 14, 17, 20, 21, 22, 27, 29, 35, 36, 37, 38, 39, 42, 44
-  and 46 and Finals Game 2 (62) into `data/s81/source/user_official_sheets.csv` (images `game<no>_official.jpg`, each sheet
+  and 46 and Finals Game 2 (62) into `data/s81/source/user_official_sheets.csv` (images `S81_<round>_G<no>-<teams>.jpg`, each sheet
   beside its quarter box score). Season 81 has 44 of 56 elimination box scores (still partial: no stat titles or
   search leaders); the 12 missing games are listed in `data/s81/README.md`. Game 62's sheet replaces the user CSV.
 - New ids: `UST|S. Akomo` (Season 80 id; added to the Season 81 FSAs) and `UST|J. Lagumen`. The sheets for games 23 and
@@ -409,7 +452,7 @@ teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `streak`
 
 ### 2026-12-24: Season 81 official game numbers
 - Season 81 game ids are now the official UAAP game numbers printed on the sheets (owner's request), not the old
-  site ids: `games.csv`, both sheet files, the schedule file and the images (`game<no>_official.jpg`) use them, and
+  site ids: `games.csv`, both sheet files, the schedule file and the images (`S81_<round>_G<no>-<teams>.jpg`) use them, and
   `site_game_id == sheet_game_no` on every sheet row. Numbers come from the sheets and the UAAP's 1st- and 2nd-round
   schedules (`data/s81/source/images/uaap_schedule_1st_round.jpg`, `uaap_schedule_2nd_round.jpg`); every number
   is confirmed. The 2nd-round schedule moves game 47 (UST–ADU) to Nov 7. `data/s81/README.md` lists the

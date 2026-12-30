@@ -1,0 +1,665 @@
+site_game_id,sheet_game_no,date,venue,round,team,opponent,team_score,opp_score,player_id,sheet_name,number,starter,min,pts,fgm,fga,fg3m,fg3a,ftm,fta,reb,oreb,ast,stl,tov,blk,blk_rec,pf,plus_minus
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,UP,DLSU,71,89,UP|P. Desiderio,"Desiderio, Andres",18,Yes,33.67,21,9,22,0,4,3,7,7,3,1,1,5,0,1,3,-18
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,UP,DLSU,71,89,UP|J. Manuel,"Manuel, Jose",6,Yes,23.33,13,6,11,1,3,0,0,5,0,3,0,9,0,1,3,-12
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,UP,DLSU,71,89,UP|A. Harris,"Harris, Andrew",21,No,21.17,8,4,4,0,0,0,0,8,3,1,1,1,0,0,3,-8
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,UP,DLSU,71,89,UP|D. Dario,"Dario, Diego",5,No,17.17,8,3,7,0,1,2,4,4,2,3,0,3,0,1,1,-9
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,UP,DLSU,71,89,UP|C. Vito,"Vito, Christopher",15,No,11.83,5,2,2,1,1,0,0,2,0,1,0,0,0,0,2,-5
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,UP,DLSU,71,89,UP|N. Webb,"Webb, Noah",9,Yes,15.00,4,2,4,0,0,0,0,5,2,1,0,2,0,0,4,2
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,UP,DLSU,71,89,UP|J. Lim,"Lim, Jarrell",12,No,12.67,4,1,4,0,1,2,2,2,1,1,1,2,0,1,0,8
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,UP,DLSU,71,89,UP|P. Romero,"Romero, Paolo",19,No,12.33,2,1,2,0,0,0,0,4,2,0,0,1,1,0,2,4
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,UP,DLSU,71,89,UP|Ja. Gomez de Liano,"Gomez De Liano, Javier",22,No,7.00,2,1,3,0,0,0,0,2,2,0,0,0,0,1,0,-15
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,UP,DLSU,71,89,UP|F. Jaboneta,"Jaboneta, Felixberto",17,No,5.00,2,1,2,0,0,0,0,1,0,0,0,0,0,0,1,-8
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,UP,DLSU,71,89,UP|K. Lao,"Lao, Kyles",4,No,4.67,2,0,1,0,0,2,2,0,0,0,0,2,0,1,0,-12
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,UP,DLSU,71,89,UP|R. Asilum,"Asilum, Renzar",14,Yes,14.17,0,0,4,0,1,0,0,3,2,2,2,6,0,0,3,-7
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,UP,DLSU,71,89,UP|J. Prado,"Prado, Jerson",20,Yes,13.00,0,0,1,0,0,0,0,1,1,0,0,0,0,0,2,-12
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,UP,DLSU,71,89,UP|D. Longa,"Longa, Jose",10,No,6.33,0,0,2,0,1,0,0,0,0,0,1,0,0,0,0,-1
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,UP,DLSU,71,89,UP|C. Moralde,"Moralde, Christian",8,No,2.67,0,0,0,0,0,0,0,2,1,1,0,2,0,0,1,3
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,UP,DLSU,71,89,TEAM,Team,,,,0,0,0,0,0,0,0,1,1,0,0,1,0,0,0,
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,UP,DLSU,71,89,TOTALS,Totals,,,200.00,71,30,69,2,12,9,15,47,20,14,6,34,1,6,25,-90
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,DLSU,UP,89,71,DLSU|B. Mbala,"Mbala, Ben",23,Yes,29.17,30,12,15,0,0,6,10,14,6,1,1,4,2,0,2,22
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,DLSU,UP,89,71,DLSU|A. Tratter,"Tratter, Abu",5,Yes,31.50,12,3,6,0,0,6,10,7,4,0,0,3,1,1,1,6
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,DLSU,UP,89,71,DLSU|J. Teng,"Teng, Jeron",21,Yes,27.67,12,6,17,0,0,0,3,1,1,1,2,4,0,0,1,4
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,DLSU,UP,89,71,DLSU|J. Go,"Go, Jollo",22,No,15.33,11,3,4,2,3,3,5,2,2,0,0,1,0,0,2,8
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,DLSU,UP,89,71,DLSU|K. Montalbo,"Montalbo, Kib",15,No,24.33,9,4,7,1,3,0,0,1,0,3,2,4,0,0,4,19
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,DLSU,UP,89,71,DLSU|T. Torres,"Torres, Thomas",18,Yes,21.67,8,4,8,0,2,0,0,1,0,5,0,1,1,0,3,0
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,DLSU,UP,89,71,DLSU|A. Caracut,"Caracut, Andrei",30,Yes,11.83,3,1,4,1,4,0,0,2,1,2,0,1,0,0,1,2
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,DLSU,UP,89,71,DLSU|J. Sargent,"Sargent, Julian",1,No,8.33,2,1,3,0,2,0,0,2,0,1,0,1,0,0,3,17
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,DLSU,UP,89,71,DLSU|Ri. Rivero,"Rivero, Ricci",6,No,3.67,2,1,2,0,0,0,0,2,2,0,0,2,0,0,1,2
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,DLSU,UP,89,71,DLSU|J. Baltazar,"Baltazar, Justine",35,No,11.00,0,0,1,0,0,0,0,5,2,0,0,2,1,0,2,2
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,DLSU,UP,89,71,DLSU|A. Melecio,"Melecio, Aljun",11,No,8.00,0,0,3,0,2,0,0,1,0,0,0,2,0,0,2,4
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,DLSU,UP,89,71,DLSU|Ra. Rivero,"Rivero, Prince",9,No,4.00,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,3
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,DLSU,UP,89,71,DLSU|M. Dyke,"Dyke, Mark",7,No,1.83,0,0,2,0,0,0,0,1,1,0,1,0,0,0,0,2
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,DLSU,UP,89,71,DLSU|B. Paraiso,"Paraiso, Brent",8,No,1.67,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,-1
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,DLSU,UP,89,71,TEAM,Team,,,,0,0,0,0,0,0,0,3,1,0,0,1,0,0,0,
+20,6,2016-09-10,Smart Araneta Coliseum,1st Round,DLSU,UP,89,71,TOTALS,Totals,,,200.00,89,35,72,4,16,15,28,42,20,14,6,26,6,1,22,90
+56,50,2016-11-06,San Juan Arena,2nd Round,UP,UST,74,69,UP|P. Desiderio,"Desiderio, Andres",18,Yes,32.17,16,5,15,1,5,5,7,13,2,7,1,3,0,1,2,2
+56,50,2016-11-06,San Juan Arena,2nd Round,UP,UST,74,69,UP|N. Webb,"Webb, Noah",9,Yes,26.50,9,4,6,0,0,1,2,2,0,0,0,1,3,0,3,1
+56,50,2016-11-06,San Juan Arena,2nd Round,UP,UST,74,69,UP|J. Manuel,"Manuel, Jose",6,Yes,24.17,8,2,13,1,4,3,6,1,1,1,3,1,0,0,3,-13
+56,50,2016-11-06,San Juan Arena,2nd Round,UP,UST,74,69,UP|D. Dario,"Dario, Diego",5,No,17.67,6,2,4,1,3,1,1,1,0,1,0,1,1,0,0,7
+56,50,2016-11-06,San Juan Arena,2nd Round,UP,UST,74,69,UP|C. Moralde,"Moralde, Christian",8,No,12.67,6,2,6,0,1,2,2,6,1,0,0,1,1,2,3,12
+56,50,2016-11-06,San Juan Arena,2nd Round,UP,UST,74,69,UP|Ja. Gomez de Liano,"Gomez De Liano, Javier",22,No,10.17,6,2,4,2,3,0,0,1,0,0,0,0,0,0,3,7
+56,50,2016-11-06,San Juan Arena,2nd Round,UP,UST,74,69,UP|K. Lao,"Lao, Kyles",4,No,6.67,6,3,5,0,1,0,0,0,0,0,0,0,0,0,1,5
+56,50,2016-11-06,San Juan Arena,2nd Round,UP,UST,74,69,UP|C. Vito,"Vito, Christopher",15,No,12.17,5,2,3,1,2,0,0,0,0,1,0,2,0,0,3,-2
+56,50,2016-11-06,San Juan Arena,2nd Round,UP,UST,74,69,UP|J. Prado,"Prado, Jerson",20,No,18.33,3,0,2,0,0,3,4,2,2,0,0,1,1,0,1,8
+56,50,2016-11-06,San Juan Arena,2nd Round,UP,UST,74,69,UP|J. Lim,"Lim, Jarrell",12,Yes,15.17,3,1,2,1,1,0,0,3,0,3,0,0,0,1,4,-2
+56,50,2016-11-06,San Juan Arena,2nd Round,UP,UST,74,69,UP|R. Asilum,"Asilum, Renzar",14,No,9.50,3,1,3,1,1,0,0,1,0,0,0,0,0,0,0,6
+56,50,2016-11-06,San Juan Arena,2nd Round,UP,UST,74,69,UP|A. Harris,"Harris, Andrew",21,Yes,9.33,3,1,2,0,0,1,1,0,0,0,0,0,0,0,2,-1
+56,50,2016-11-06,San Juan Arena,2nd Round,UP,UST,74,69,UP|P. Romero,"Romero, Paolo",19,No,3.33,0,0,0,0,0,0,0,1,1,0,0,0,0,0,0,-4
+56,50,2016-11-06,San Juan Arena,2nd Round,UP,UST,74,69,UP|J. Espanola,"Espanola, John",7,No,2.17,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,-1
+56,50,2016-11-06,San Juan Arena,2nd Round,UP,UST,74,69,TEAM,Team,,,,0,0,0,0,0,0,0,2,1,0,0,0,0,0,0,
+56,50,2016-11-06,San Juan Arena,2nd Round,UP,UST,74,69,TOTALS,Totals,,,200.00,74,25,65,8,21,16,23,33,8,13,4,12,6,4,25,25
+56,50,2016-11-06,San Juan Arena,2nd Round,UST,UP,69,74,UST|L. Vigil,"Vigil, Louie",18,Yes,31.50,16,6,17,0,4,4,6,8,1,2,1,2,1,2,5,-1
+56,50,2016-11-06,San Juan Arena,2nd Round,UST,UP,69,74,UST|Z. Huang,"Huang, Zachary",13,Yes,22.67,13,4,4,0,0,5,6,4,1,1,0,1,1,0,1,1
+56,50,2016-11-06,San Juan Arena,2nd Round,UST,UP,69,74,UST|J. Faundo,"Faundo, Jeepy",15,No,26.00,10,3,5,0,0,4,8,14,6,0,0,1,1,2,3,-6
+56,50,2016-11-06,San Juan Arena,2nd Round,UST,UP,69,74,UST|D. Lee,"Lee, Dean",9,No,19.50,9,4,9,1,5,0,0,2,0,2,0,1,0,1,3,-3
+56,50,2016-11-06,San Juan Arena,2nd Round,UST,UP,69,74,UST|J. Sheriff,"Sheriff, Jon",6,Yes,27.67,8,4,9,0,0,0,1,2,0,4,0,3,0,0,2,3
+56,50,2016-11-06,San Juan Arena,2nd Round,UST,UP,69,74,UST|K. Lao,"Lao, Kent",19,Yes,20.17,5,1,5,1,3,2,2,2,1,0,0,5,0,1,3,-4
+56,50,2016-11-06,San Juan Arena,2nd Round,UST,UP,69,74,UST|R. Basibas,"Basibas, Regie",5,No,18.33,4,2,6,0,2,0,0,5,1,1,0,2,1,0,4,-1
+56,50,2016-11-06,San Juan Arena,2nd Round,UST,UP,69,74,UST|R. Subido,"Subido, Henri",10,No,16.33,4,2,3,0,0,0,0,0,0,1,1,1,0,0,1,-6
+56,50,2016-11-06,San Juan Arena,2nd Round,UST,UP,69,74,UST|W. Afoakwah,"Afoakwah, William",17,Yes,14.00,0,0,1,0,0,0,0,7,1,0,1,2,0,0,1,1
+56,50,2016-11-06,San Juan Arena,2nd Round,UST,UP,69,74,UST|J. Macasaet,"Macasaet, Jan",12,No,3.50,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,-9
+56,50,2016-11-06,San Juan Arena,2nd Round,UST,UP,69,74,UST|R. Caunan,"Caunan, Enrique",11,No,0.17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+56,50,2016-11-06,San Juan Arena,2nd Round,UST,UP,69,74,UST|W. De Guzman,"De Guzman, Oliver",8,No,0.17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+56,50,2016-11-06,San Juan Arena,2nd Round,UST,UP,69,74,TEAM,Team,,,,0,0,0,0,0,0,0,3,2,0,0,1,0,0,0,
+56,50,2016-11-06,San Juan Arena,2nd Round,UST,UP,69,74,TOTALS,Totals,,,200.00,69,26,60,2,14,15,23,47,13,11,3,19,4,6,23,-25
+57,57,2016-11-23,Mall of Asia Arena,Final Four,DLSU,ADU,69,64,DLSU|J. Teng,"Teng, Jeron",21,Yes,26.67,25,10,18,0,1,5,5,4,1,1,0,7,1,1,3,8
+57,57,2016-11-23,Mall of Asia Arena,Final Four,DLSU,ADU,69,64,DLSU|B. Mbala,"Mbala, Ben",23,Yes,35.17,21,6,8,0,0,9,12,16,5,0,1,3,4,0,2,11
+57,57,2016-11-23,Mall of Asia Arena,Final Four,DLSU,ADU,69,64,DLSU|T. Torres,"Torres, Thomas",18,Yes,23.33,6,3,4,0,0,0,0,6,0,0,1,3,0,0,0,0
+57,57,2016-11-23,Mall of Asia Arena,Final Four,DLSU,ADU,69,64,DLSU|A. Melecio,"Melecio, Aljun",11,No,21.33,6,2,9,0,6,2,6,3,1,0,0,2,0,0,3,-3
+57,57,2016-11-23,Mall of Asia Arena,Final Four,DLSU,ADU,69,64,DLSU|A. Tratter,"Tratter, Abu",5,No,23.17,4,1,3,0,0,2,4,4,2,0,0,0,0,0,3,3
+57,57,2016-11-23,Mall of Asia Arena,Final Four,DLSU,ADU,69,64,DLSU|K. Montalbo,"Montalbo, Kib",15,No,24.00,3,1,5,1,4,0,0,4,0,1,1,2,0,0,2,12
+57,57,2016-11-23,Mall of Asia Arena,Final Four,DLSU,ADU,69,64,DLSU|Ra. Rivero,"Rivero, Prince",9,Yes,15.67,2,1,2,0,1,0,0,0,0,0,1,0,0,0,2,2
+57,57,2016-11-23,Mall of Asia Arena,Final Four,DLSU,ADU,69,64,DLSU|Ri. Rivero,"Rivero, Ricci",6,No,6.33,2,0,1,0,1,2,2,2,1,1,0,2,2,0,1,1
+57,57,2016-11-23,Mall of Asia Arena,Final Four,DLSU,ADU,69,64,DLSU|A. Caracut,"Caracut, Andrei",30,No,15.33,0,0,4,0,1,0,0,3,1,0,0,3,0,0,4,-5
+57,57,2016-11-23,Mall of Asia Arena,Final Four,DLSU,ADU,69,64,DLSU|B. Paraiso,"Paraiso, Brent",8,Yes,5.17,0,0,0,0,0,0,0,1,1,0,0,1,0,0,1,0
+57,57,2016-11-23,Mall of Asia Arena,Final Four,DLSU,ADU,69,64,DLSU|J. Perkins,"Perkins, Jason",10,No,3.83,0,0,0,0,0,0,0,1,1,0,0,2,0,0,2,-4
+57,57,2016-11-23,Mall of Asia Arena,Final Four,DLSU,ADU,69,64,TEAM,Team,,,,0,0,0,0,0,0,0,1,1,0,0,1,0,0,0,
+57,57,2016-11-23,Mall of Asia Arena,Final Four,DLSU,ADU,69,64,TOTALS,Totals,,,200.00,69,24,54,1,14,20,29,45,14,3,4,26,7,1,23,25
+57,57,2016-11-23,Mall of Asia Arena,Final Four,ADU,DLSU,64,69,ADU|S. Manganti,"Manganti, Sean",1,Yes,27.50,13,4,6,0,0,5,5,6,3,3,1,3,0,0,3,8
+57,57,2016-11-23,Mall of Asia Arena,Final Four,ADU,DLSU,64,69,ADU|R. Manalang,"Manalang, Robbie",0,Yes,31.83,12,4,16,2,10,2,2,4,0,2,2,0,0,1,4,0
+57,57,2016-11-23,Mall of Asia Arena,Final Four,ADU,DLSU,64,69,ADU|P. Sarr,"Sarr, Papi",21,Yes,27.67,11,4,10,0,0,3,3,7,6,0,0,0,0,3,3,6
+57,57,2016-11-23,Mall of Asia Arena,Final Four,ADU,DLSU,64,69,ADU|J. Ahanmisi,"Ahanmisi, Jerrick",2,Yes,35.50,9,3,13,1,6,2,2,4,1,2,3,1,0,0,0,1
+57,57,2016-11-23,Mall of Asia Arena,Final Four,ADU,DLSU,64,69,ADU|J. Espeleta,"Espeleta, Jonathan",11,Yes,25.33,9,4,12,1,5,0,0,4,1,0,1,3,1,1,3,8
+57,57,2016-11-23,Mall of Asia Arena,Final Four,ADU,DLSU,64,69,ADU|D. Ochea,"Ochea, Dawn",5,No,15.17,5,2,5,0,2,1,2,2,2,1,1,2,0,1,3,1
+57,57,2016-11-23,Mall of Asia Arena,Final Four,ADU,DLSU,64,69,ADU|F. Tungcab,"Tungcab, Frederick",7,No,11.33,3,1,2,1,2,0,0,1,0,1,1,0,0,0,1,-16
+57,57,2016-11-23,Mall of Asia Arena,Final Four,ADU,DLSU,64,69,ADU|K. Bernardo,"Bernardo, Kristian",20,No,4.33,2,1,1,0,0,0,0,0,0,0,0,0,0,0,4,-4
+57,57,2016-11-23,Mall of Asia Arena,Final Four,ADU,DLSU,64,69,ADU|T. Mustre,"Mustre, Lee",4,No,11.17,0,0,2,0,0,0,0,2,0,1,1,2,0,0,1,3
+57,57,2016-11-23,Mall of Asia Arena,Final Four,ADU,DLSU,64,69,ADU|N. Paranada,"Paranada, Nicholas",3,No,3.33,0,0,1,0,1,0,0,1,1,0,1,1,0,0,0,-5
+57,57,2016-11-23,Mall of Asia Arena,Final Four,ADU,DLSU,64,69,ADU|S. Camacho,"Camacho, Simon",10,No,3.00,0,0,3,0,0,0,0,0,0,0,0,1,0,0,1,-11
+57,57,2016-11-23,Mall of Asia Arena,Final Four,ADU,DLSU,64,69,ADU|A. Barrere,"Barrere, Alexis",16,No,2.83,0,0,1,0,0,0,0,2,2,0,0,0,0,1,2,-10
+57,57,2016-11-23,Mall of Asia Arena,Final Four,ADU,DLSU,64,69,ADU|R. Chua,"Chua, Ralph",8,No,0.67,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-4
+57,57,2016-11-23,Mall of Asia Arena,Final Four,ADU,DLSU,64,69,ADU|H. Ng,"Ng, Harold",17,No,0.33,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,-2
+57,57,2016-11-23,Mall of Asia Arena,Final Four,ADU,DLSU,64,69,TEAM,Team,,,,0,0,0,0,0,0,0,1,0,0,0,2,0,0,0,
+57,57,2016-11-23,Mall of Asia Arena,Final Four,ADU,DLSU,64,69,TOTALS,Totals,,,200.00,64,23,72,5,26,13,14,34,16,10,11,15,1,7,26,-25
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,NU,ADU,53,77,NU|J. Alejandro,"Alejandro, Rodolfo",7,No,31.00,15,3,16,0,4,9,14,6,5,3,0,4,0,3,1,-8
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,NU,ADU,53,77,NU|A. Aroga,"Aroga, Alfred",19,Yes,33.33,9,2,7,0,0,5,6,12,5,2,0,2,3,0,3,-24
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,NU,ADU,53,77,NU|M. Salem,"Salem, Matthew",11,Yes,26.83,8,3,10,2,8,0,0,3,1,0,0,0,0,0,3,-12
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,NU,ADU,53,77,NU|D. Yu,"Yu, Dave",15,No,13.67,6,2,3,2,2,0,2,2,0,0,0,0,0,0,2,-5
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,NU,ADU,53,77,NU|J. Diputado,"Diputado, Jess",5,Yes,30.00,5,2,10,0,0,1,2,4,2,2,2,2,0,2,1,-20
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,NU,ADU,53,77,NU|C. Mosqueda,"Mosqueda, Manuel",17,Yes,15.50,3,1,2,0,0,1,2,0,0,1,0,3,0,0,1,-26
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,NU,ADU,53,77,NU|R. Morido,"Morido, Reggie",6,Yes,17.33,2,1,3,0,1,0,0,3,2,3,0,4,0,0,0,-8
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,NU,ADU,53,77,NU|M. Salim,"Salim, Mohammad",14,No,13.17,2,1,2,0,0,0,0,5,1,1,0,1,0,0,1,-12
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,NU,ADU,53,77,NU|T. Rangel,"Rangel, Tzaddy",8,No,6.67,2,1,1,0,0,0,0,2,1,0,0,0,0,0,1,0
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,NU,ADU,53,77,NU|N. Abatayo,"Abatayo, Nico",10,No,5.00,1,0,0,0,0,1,2,1,0,0,0,1,0,0,1,-2
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,NU,ADU,53,77,NU|C. Diputado,"Diputado, Marc",20,No,7.50,0,0,0,0,0,0,0,0,0,1,0,2,0,0,1,-3
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,NU,ADU,53,77,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,NU,ADU,53,77,TOTALS,Totals,,,200.00,53,16,54,4,15,17,28,38,17,13,2,22,3,5,15,-120
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,ADU,NU,77,53,ADU|P. Sarr,"Sarr, Papi",21,Yes,30.50,22,9,13,0,0,4,4,15,4,0,1,1,0,1,2,34
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,ADU,NU,77,53,ADU|J. Espeleta,"Espeleta, Jonathan",11,Yes,23.50,15,6,7,1,1,2,3,3,1,4,0,2,0,0,3,29
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,ADU,NU,77,53,ADU|F. Tungcab,"Tungcab, Frederick",7,No,12.67,9,4,7,1,2,0,0,0,0,3,0,1,0,0,2,1
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,ADU,NU,77,53,ADU|R. Manalang,"Manalang, Robbie",0,Yes,24.00,8,3,7,2,5,0,0,1,0,2,0,0,0,0,0,26
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,ADU,NU,77,53,ADU|S. Manganti,"Manganti, Sean",1,Yes,13.33,6,3,6,0,0,0,0,3,1,1,1,1,2,1,2,2
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,ADU,NU,77,53,ADU|J. Ahanmisi,"Ahanmisi, Jerrick",2,Yes,27.83,5,2,5,1,3,0,0,3,0,1,0,6,0,0,1,26
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,ADU,NU,77,53,ADU|N. Paranada,"Paranada, Nicholas",3,No,13.00,5,2,5,0,1,1,1,0,0,0,1,1,1,0,2,-6
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,ADU,NU,77,53,ADU|T. Mustre,"Mustre, Lee",4,No,11.50,3,1,2,1,2,0,0,0,0,2,0,1,0,0,1,8
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,ADU,NU,77,53,ADU|S. Camacho,"Camacho, Simon",10,No,16.00,2,1,3,0,0,0,0,5,2,0,2,0,1,0,1,2
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,ADU,NU,77,53,ADU|K. Bernardo,"Bernardo, Kristian",20,No,9.33,2,1,1,0,0,0,0,0,0,0,0,1,1,0,2,-10
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,ADU,NU,77,53,ADU|D. Ochea,"Ochea, Dawn",5,No,13.67,0,0,5,0,2,0,0,3,0,2,1,1,0,1,2,14
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,ADU,NU,77,53,ADU|F. Pasturan,"Pasturan, Frederick",6,No,2.83,0,0,0,0,0,0,0,0,0,0,0,1,0,0,3,-8
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,ADU,NU,77,53,ADU|H. Ng,"Ng, Harold",17,No,1.33,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,2
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,ADU,NU,77,53,ADU|R. Chua,"Chua, Ralph",8,No,0.50,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,ADU,NU,77,53,TEAM,Team,,,,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,
+29,56,2016-11-13,Smart Araneta Coliseum,2nd Round,ADU,NU,77,53,TOTALS,Totals,,,200.00,77,32,62,6,17,7,8,35,8,15,6,17,5,3,21,120
+31,40,2016-10-19,San Juan Arena,2nd Round,DLSU,NU,113,88,DLSU|B. Mbala,"Mbala, Ben",23,Yes,30.50,29,12,20,0,0,5,5,14,7,0,0,8,2,2,3,7
+31,40,2016-10-19,San Juan Arena,2nd Round,DLSU,NU,113,88,DLSU|A. Melecio,"Melecio, Aljun",11,No,18.67,18,7,12,4,8,0,0,1,1,1,0,1,0,0,1,24
+31,40,2016-10-19,San Juan Arena,2nd Round,DLSU,NU,113,88,DLSU|J. Teng,"Teng, Jeron",21,Yes,28.67,13,4,14,0,0,5,8,5,2,4,0,3,1,0,2,1
+31,40,2016-10-19,San Juan Arena,2nd Round,DLSU,NU,113,88,DLSU|T. Torres,"Torres, Thomas",18,Yes,19.83,12,6,10,0,2,0,0,3,2,1,2,0,0,0,2,4
+31,40,2016-10-19,San Juan Arena,2nd Round,DLSU,NU,113,88,DLSU|A. Tratter,"Tratter, Abu",5,Yes,19.67,8,3,5,0,0,2,2,7,4,0,0,1,0,1,1,9
+31,40,2016-10-19,San Juan Arena,2nd Round,DLSU,NU,113,88,DLSU|Ri. Rivero,"Rivero, Ricci",6,No,8.00,6,2,4,2,2,0,0,0,0,1,0,1,0,0,1,9
+31,40,2016-10-19,San Juan Arena,2nd Round,DLSU,NU,113,88,DLSU|A. Caracut,"Caracut, Andrei",30,Yes,16.17,5,2,7,1,3,0,0,4,2,2,0,1,0,1,1,0
+31,40,2016-10-19,San Juan Arena,2nd Round,DLSU,NU,113,88,DLSU|K. Montalbo,"Montalbo, Kib",15,No,15.50,5,2,6,0,2,1,2,0,0,1,2,1,0,0,3,11
+31,40,2016-10-19,San Juan Arena,2nd Round,DLSU,NU,113,88,DLSU|J. Perkins,"Perkins, Jason",10,No,12.00,4,2,2,0,0,0,0,0,0,0,0,2,0,0,5,13
+31,40,2016-10-19,San Juan Arena,2nd Round,DLSU,NU,113,88,DLSU|J. Baltazar,"Baltazar, Justine",35,No,8.00,4,1,1,0,0,2,2,6,2,0,1,0,2,0,1,19
+31,40,2016-10-19,San Juan Arena,2nd Round,DLSU,NU,113,88,DLSU|Ra. Rivero,"Rivero, Prince",9,No,7.50,4,2,3,0,0,0,0,4,4,0,0,0,0,0,0,1
+31,40,2016-10-19,San Juan Arena,2nd Round,DLSU,NU,113,88,DLSU|J. Sargent,"Sargent, Julian",1,No,7.67,2,1,3,0,0,0,0,1,0,1,1,1,0,0,2,11
+31,40,2016-10-19,San Juan Arena,2nd Round,DLSU,NU,113,88,DLSU|J. Go,"Go, Jollo",22,No,3.67,2,1,1,0,0,0,0,1,0,1,0,1,0,0,0,14
+31,40,2016-10-19,San Juan Arena,2nd Round,DLSU,NU,113,88,DLSU|M. Dyke,"Dyke, Mark",7,No,2.33,1,0,0,0,0,1,2,1,1,0,0,0,0,0,1,1
+31,40,2016-10-19,San Juan Arena,2nd Round,DLSU,NU,113,88,DLSU|B. Paraiso,"Paraiso, Brent",8,No,1.83,0,0,1,0,0,0,0,1,0,0,0,0,0,0,2,1
+31,40,2016-10-19,San Juan Arena,2nd Round,DLSU,NU,113,88,TEAM,Team,,,,0,0,0,0,0,0,0,3,3,0,0,1,0,0,0,
+31,40,2016-10-19,San Juan Arena,2nd Round,DLSU,NU,113,88,TOTALS,Totals,,,200.00,113,45,89,7,17,16,21,51,28,12,6,21,5,4,25,125
+31,40,2016-10-19,San Juan Arena,2nd Round,NU,DLSU,88,113,NU|J. Diputado,"Diputado, Jess",5,Yes,27.50,23,10,15,3,4,0,0,2,0,5,1,3,0,0,2,-3
+31,40,2016-10-19,San Juan Arena,2nd Round,NU,DLSU,88,113,NU|J. Alejandro,"Alejandro, Rodolfo",7,Yes,24.33,17,7,12,3,6,0,0,3,0,1,1,6,0,1,2,-20
+31,40,2016-10-19,San Juan Arena,2nd Round,NU,DLSU,88,113,NU|R. Morido,"Morido, Reggie",6,Yes,27.67,13,5,8,3,5,0,0,6,5,0,1,6,0,0,2,-19
+31,40,2016-10-19,San Juan Arena,2nd Round,NU,DLSU,88,113,NU|J. Gallego,"Gallego, John",12,No,14.50,10,2,4,0,0,6,9,2,1,6,0,3,0,0,3,-1
+31,40,2016-10-19,San Juan Arena,2nd Round,NU,DLSU,88,113,NU|M. Salem,"Salem, Matthew",11,Yes,26.50,6,2,5,2,4,0,0,2,1,0,1,2,0,1,1,-11
+31,40,2016-10-19,San Juan Arena,2nd Round,NU,DLSU,88,113,NU|M. Pate,"Pate, Michael",4,No,18.67,6,2,4,0,0,2,2,0,0,1,1,1,1,1,3,-8
+31,40,2016-10-19,San Juan Arena,2nd Round,NU,DLSU,88,113,NU|M. Salim,"Salim, Mohammad",14,No,10.67,5,1,1,0,0,3,4,3,1,1,0,2,1,0,0,-15
+31,40,2016-10-19,San Juan Arena,2nd Round,NU,DLSU,88,113,NU|C. Mosqueda,"Mosqueda, Manuel",17,No,4.50,4,2,3,0,0,0,0,0,0,0,0,0,0,0,0,-5
+31,40,2016-10-19,San Juan Arena,2nd Round,NU,DLSU,88,113,NU|A. Aroga,"Aroga, Alfred",19,Yes,14.83,2,0,3,0,0,2,2,2,0,5,0,1,2,1,5,-8
+31,40,2016-10-19,San Juan Arena,2nd Round,NU,DLSU,88,113,NU|C. Diputado,"Diputado, Marc",20,No,9.33,2,1,3,0,0,0,0,1,0,1,1,2,0,0,1,-14
+31,40,2016-10-19,San Juan Arena,2nd Round,NU,DLSU,88,113,NU|N. Abatayo,"Abatayo, Nico",10,No,7.17,0,0,2,0,1,0,0,0,0,1,0,0,0,1,2,0
+31,40,2016-10-19,San Juan Arena,2nd Round,NU,DLSU,88,113,NU|K. Go,"Go, Kins",16,No,7.17,0,0,0,0,0,0,0,1,0,0,0,0,0,0,2,-7
+31,40,2016-10-19,San Juan Arena,2nd Round,NU,DLSU,88,113,NU|J. Sinclair,"Sinclair, Joshua",9,No,3.50,0,0,1,0,0,0,0,1,0,0,1,1,0,0,0,-5
+31,40,2016-10-19,San Juan Arena,2nd Round,NU,DLSU,88,113,NU|T. Rangel,"Rangel, Tzaddy",8,No,2.17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,-1
+31,40,2016-10-19,San Juan Arena,2nd Round,NU,DLSU,88,113,NU|D. Yu,"Yu, Dave",15,No,1.50,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,-8
+31,40,2016-10-19,San Juan Arena,2nd Round,NU,DLSU,88,113,TEAM,Team,,,,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,
+31,40,2016-10-19,San Juan Arena,2nd Round,NU,DLSU,88,113,TOTALS,Totals,,,200.00,88,32,62,11,20,13,17,24,8,21,7,27,4,5,25,-125
+19,22,2016-09-28,Mall of Asia Arena,1st Round,UE,DLSU,78,84,UE|A. Pasaol,"Pasaol, Alvin",23,Yes,22.33,22,9,17,2,7,2,2,6,2,1,1,2,1,0,2,13
+19,22,2016-09-28,Mall of Asia Arena,1st Round,UE,DLSU,78,84,UE|E. Batiller,"Batiller, Edson",15,No,17.67,13,4,10,2,4,3,4,1,1,3,0,1,0,1,5,-3
+19,22,2016-09-28,Mall of Asia Arena,1st Round,UE,DLSU,78,84,UE|P. Varilla,"Varilla, Paul",10,Yes,21.00,8,2,6,0,1,4,4,9,3,1,1,3,0,0,5,2
+19,22,2016-09-28,Mall of Asia Arena,1st Round,UE,DLSU,78,84,UE|C. Derige,"Derige, Clark",11,No,20.83,8,3,11,2,7,0,0,2,0,1,0,1,1,1,3,2
+19,22,2016-09-28,Mall of Asia Arena,1st Round,UE,DLSU,78,84,UE|P. Manalang,"Manalang, Philip",18,Yes,29.17,7,2,7,1,4,2,2,3,1,2,1,3,0,1,4,5
+19,22,2016-09-28,Mall of Asia Arena,1st Round,UE,DLSU,78,84,UE|E. Palma,"Palma, Emil",16,Yes,19.00,7,3,7,0,0,1,2,8,5,2,4,5,1,0,0,-3
+19,22,2016-09-28,Mall of Asia Arena,1st Round,UE,DLSU,78,84,UE|R. De Leon,"De Leon, Ronnie",7,Yes,19.33,4,2,11,0,1,0,0,3,0,0,0,1,0,2,3,11
+19,22,2016-09-28,Mall of Asia Arena,1st Round,UE,DLSU,78,84,UE|W. Bartolome,"Bartolome, Wilson",21,No,12.67,4,1,2,0,0,2,2,2,0,0,0,0,1,0,2,-1
+19,22,2016-09-28,Mall of Asia Arena,1st Round,UE,DLSU,78,84,UE|R. Penuela,"Penuela, Ralph",14,No,9.00,4,1,2,0,1,2,2,0,0,1,0,1,0,0,2,-12
+19,22,2016-09-28,Mall of Asia Arena,1st Round,UE,DLSU,78,84,UE|E. Charcos,"Charcos, Edgar",8,No,6.17,1,0,2,0,0,1,2,1,0,3,0,2,0,0,1,1
+19,22,2016-09-28,Mall of Asia Arena,1st Round,UE,DLSU,78,84,UE|S. Gagate,"Gagate, Shannon",6,No,5.17,0,0,2,0,0,0,0,3,2,0,0,3,0,0,1,-10
+19,22,2016-09-28,Mall of Asia Arena,1st Round,UE,DLSU,78,84,UE|M. Olayon,"Olayon, Mark",2,No,5.17,0,0,1,0,0,0,0,1,1,1,0,0,0,0,2,-4
+19,22,2016-09-28,Mall of Asia Arena,1st Round,UE,DLSU,78,84,UE|N. Abanto,"Abanto, Nick",3,No,5.00,0,0,2,0,0,0,0,0,0,0,0,1,0,0,1,-13
+19,22,2016-09-28,Mall of Asia Arena,1st Round,UE,DLSU,78,84,UE|A. Armenion,"Armenion, Andrey",4,No,4.67,0,0,2,0,1,0,0,0,0,0,0,2,0,0,1,-12
+19,22,2016-09-28,Mall of Asia Arena,1st Round,UE,DLSU,78,84,UE|R. Acuno,"Acuno, Rey",17,No,2.83,0,0,2,0,0,0,0,1,0,0,0,0,0,0,0,-6
+19,22,2016-09-28,Mall of Asia Arena,1st Round,UE,DLSU,78,84,TEAM,Team,,,,0,0,0,0,0,0,0,4,2,0,0,0,0,0,0,
+19,22,2016-09-28,Mall of Asia Arena,1st Round,UE,DLSU,78,84,TOTALS,Totals,,,200.00,78,27,84,7,26,17,20,44,17,15,7,25,4,5,32,-30
+19,22,2016-09-28,Mall of Asia Arena,1st Round,DLSU,UE,84,78,DLSU|B. Mbala,"Mbala, Ben",23,Yes,25.83,19,4,9,0,0,11,17,17,5,3,1,6,3,2,4,6
+19,22,2016-09-28,Mall of Asia Arena,1st Round,DLSU,UE,84,78,DLSU|J. Baltazar,"Baltazar, Justine",35,No,23.00,14,5,9,0,0,4,4,9,5,0,0,2,2,0,1,1
+19,22,2016-09-28,Mall of Asia Arena,1st Round,DLSU,UE,84,78,DLSU|Ra. Rivero,"Rivero, Prince",9,No,10.17,11,1,1,0,0,9,10,8,4,2,0,0,0,0,0,2
+19,22,2016-09-28,Mall of Asia Arena,1st Round,DLSU,UE,84,78,DLSU|K. Montalbo,"Montalbo, Kib",15,No,24.33,9,3,8,1,4,2,4,2,1,5,3,4,0,0,2,6
+19,22,2016-09-28,Mall of Asia Arena,1st Round,DLSU,UE,84,78,DLSU|A. Caracut,"Caracut, Andrei",30,No,11.33,9,3,6,2,3,1,1,4,3,2,0,3,0,1,2,2
+19,22,2016-09-28,Mall of Asia Arena,1st Round,DLSU,UE,84,78,DLSU|J. Teng,"Teng, Jeron",21,Yes,26.00,7,3,10,0,0,1,3,4,2,1,0,6,0,0,2,-5
+19,22,2016-09-28,Mall of Asia Arena,1st Round,DLSU,UE,84,78,DLSU|A. Melecio,"Melecio, Aljun",11,No,17.33,5,2,10,1,7,0,0,6,1,1,2,0,0,0,2,15
+19,22,2016-09-28,Mall of Asia Arena,1st Round,DLSU,UE,84,78,DLSU|T. Torres,"Torres, Thomas",18,Yes,27.50,4,2,8,0,4,0,0,6,1,4,0,5,0,0,2,-2
+19,22,2016-09-28,Mall of Asia Arena,1st Round,DLSU,UE,84,78,DLSU|J. Go,"Go, Jollo",22,No,7.17,4,1,3,0,2,2,3,1,1,1,0,0,0,0,1,4
+19,22,2016-09-28,Mall of Asia Arena,1st Round,DLSU,UE,84,78,DLSU|J. Perkins,"Perkins, Jason",10,No,7.33,2,1,1,0,0,0,2,3,1,0,0,3,0,0,1,12
+19,22,2016-09-28,Mall of Asia Arena,1st Round,DLSU,UE,84,78,DLSU|A. Tratter,"Tratter, Abu",5,Yes,13.83,0,0,4,0,0,0,0,4,2,0,0,5,0,1,4,-10
+19,22,2016-09-28,Mall of Asia Arena,1st Round,DLSU,UE,84,78,DLSU|B. Paraiso,"Paraiso, Brent",8,Yes,3.33,0,0,1,0,0,0,0,0,0,0,0,1,0,0,1,0
+19,22,2016-09-28,Mall of Asia Arena,1st Round,DLSU,UE,84,78,DLSU|Ri. Rivero,"Rivero, Ricci",6,No,2.83,0,0,3,0,1,0,0,0,0,0,0,1,0,0,1,-1
+19,22,2016-09-28,Mall of Asia Arena,1st Round,DLSU,UE,84,78,TEAM,Team,,,,0,0,0,0,0,0,0,3,2,0,0,0,0,0,1,
+19,22,2016-09-28,Mall of Asia Arena,1st Round,DLSU,UE,84,78,TOTALS,Totals,,,200.00,84,25,73,4,21,30,44,67,28,19,6,36,5,4,24,30
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,NU,DLSU,66,75,NU|M. Salem,"Salem, Matthew",11,Yes,21.00,15,6,13,3,9,0,2,9,3,3,1,1,0,0,4,5
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,NU,DLSU,66,75,NU|J. Alejandro,"Alejandro, Rodolfo",7,Yes,34.00,14,4,12,2,7,4,4,3,1,2,0,3,0,1,0,0
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,NU,DLSU,66,75,NU|J. Diputado,"Diputado, Jess",5,Yes,31.17,10,5,8,0,2,0,0,5,3,4,3,6,0,1,0,-5
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,NU,DLSU,66,75,NU|R. Morido,"Morido, Reggie",6,Yes,31.33,7,3,7,0,3,1,2,3,2,2,0,1,0,0,1,-4
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,NU,DLSU,66,75,NU|J. Sinclair,"Sinclair, Joshua",9,No,7.33,6,3,5,0,1,0,0,2,1,0,1,2,0,0,0,-1
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,NU,DLSU,66,75,NU|N. Abatayo,"Abatayo, Nico",10,No,7.67,4,1,1,0,0,2,2,0,0,1,0,1,0,0,2,-5
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,NU,DLSU,66,75,NU|M. Aquino,"Aquino, Matthew",13,No,14.50,3,1,3,1,2,0,0,3,2,1,0,0,1,0,3,4
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,NU,DLSU,66,75,NU|A. Aroga,"Aroga, Alfred",19,No,21.83,2,1,5,0,0,0,0,3,2,2,1,7,0,0,3,-17
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,NU,DLSU,66,75,NU|M. Salim,"Salim, Mohammad",14,No,6.50,2,1,1,0,0,0,0,3,0,0,0,1,0,0,1,-11
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,NU,DLSU,66,75,NU|C. Diputado,"Diputado, Marc",20,No,6.33,2,0,0,0,0,2,2,0,0,1,1,2,0,0,0,-1
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,NU,DLSU,66,75,NU|C. Mosqueda,"Mosqueda, Manuel",17,No,1.50,1,0,0,0,0,1,2,1,0,0,0,0,0,0,0,-1
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,NU,DLSU,66,75,NU|T. Rangel,"Rangel, Tzaddy",8,Yes,9.67,0,0,2,0,0,0,0,1,1,1,0,1,1,0,4,3
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,NU,DLSU,66,75,NU|D. Yu,"Yu, Dave",15,No,4.50,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,-5
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,NU,DLSU,66,75,NU|J. Gallego,"Gallego, John",12,No,2.67,0,0,1,0,0,0,0,0,0,0,0,2,0,0,0,-2
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,NU,DLSU,66,75,TEAM,Team,,,,0,0,0,0,0,0,0,4,2,0,0,2,0,0,0,
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,NU,DLSU,66,75,TOTALS,Totals,,,200.00,66,25,58,6,24,10,14,37,17,17,7,29,2,2,19,-40
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,DLSU,NU,75,66,DLSU|J. Teng,"Teng, Jeron",21,No,28.83,23,11,18,0,0,1,2,2,1,3,0,4,0,0,4,6
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,DLSU,NU,75,66,DLSU|B. Mbala,"Mbala, Ben",23,Yes,32.50,16,7,14,0,0,2,5,15,7,1,2,6,1,1,4,11
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,DLSU,NU,75,66,DLSU|A. Tratter,"Tratter, Abu",5,Yes,27.33,6,2,6,0,0,2,2,8,4,2,0,3,0,0,3,-3
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,DLSU,NU,75,66,DLSU|Ri. Rivero,"Rivero, Ricci",6,No,10.83,6,3,4,0,1,0,0,1,0,0,1,0,1,0,2,12
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,DLSU,NU,75,66,DLSU|K. Montalbo,"Montalbo, Kib",15,No,32.67,5,2,8,1,5,0,0,2,1,2,5,1,0,0,3,22
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,DLSU,NU,75,66,DLSU|T. Torres,"Torres, Thomas",18,Yes,20.83,4,2,7,0,1,0,0,1,1,2,1,1,0,1,1,-8
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,DLSU,NU,75,66,DLSU|A. Melecio,"Melecio, Aljun",11,No,12.33,4,1,4,0,2,2,2,3,1,1,0,4,0,0,1,4
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,DLSU,NU,75,66,DLSU|A. Caracut,"Caracut, Andrei",30,No,10.50,3,1,3,0,1,1,2,1,0,2,0,0,0,0,3,8
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,DLSU,NU,75,66,DLSU|J. Go,"Go, Jollo",22,Yes,8.00,3,1,1,1,1,0,0,0,0,1,0,2,0,0,0,-3
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,DLSU,NU,75,66,DLSU|J. Baltazar,"Baltazar, Justine",35,No,6.83,3,1,1,0,0,1,2,1,1,0,0,0,0,0,1,1
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,DLSU,NU,75,66,DLSU|Ra. Rivero,"Rivero, Prince",9,No,2.17,2,1,1,0,0,0,0,1,1,0,0,0,0,0,0,1
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,DLSU,NU,75,66,DLSU|J. Sargent,"Sargent, Julian",1,Yes,7.17,0,0,0,0,0,0,0,0,0,1,0,0,0,0,2,-11
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,DLSU,NU,75,66,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+18,13,2016-09-18,Smart Araneta Coliseum,1st Round,DLSU,NU,75,66,TOTALS,Totals,,,200.00,75,32,67,2,11,9,15,35,17,15,9,21,2,2,24,40
+21,10,2016-09-14,Mall of Asia Arena,1st Round,DLSU,UST,100,62,DLSU|B. Mbala,"Mbala, Ben",23,Yes,25.00,18,4,8,0,0,10,14,16,6,1,1,3,1,0,2,29
+21,10,2016-09-14,Mall of Asia Arena,1st Round,DLSU,UST,100,62,DLSU|J. Teng,"Teng, Jeron",21,No,19.50,13,6,20,0,0,1,6,5,2,2,2,2,0,2,3,13
+21,10,2016-09-14,Mall of Asia Arena,1st Round,DLSU,UST,100,62,DLSU|T. Torres,"Torres, Thomas",18,Yes,18.17,11,5,14,1,8,0,0,0,0,1,2,0,0,0,1,30
+21,10,2016-09-14,Mall of Asia Arena,1st Round,DLSU,UST,100,62,DLSU|A. Tratter,"Tratter, Abu",5,Yes,29.17,10,5,7,0,0,0,0,9,4,0,0,2,0,0,1,44
+21,10,2016-09-14,Mall of Asia Arena,1st Round,DLSU,UST,100,62,DLSU|A. Melecio,"Melecio, Aljun",11,No,19.67,8,4,10,0,2,0,0,1,1,3,1,2,0,0,2,21
+21,10,2016-09-14,Mall of Asia Arena,1st Round,DLSU,UST,100,62,DLSU|K. Montalbo,"Montalbo, Kib",15,No,19.33,8,3,6,2,5,0,0,2,1,4,1,1,0,0,2,31
+21,10,2016-09-14,Mall of Asia Arena,1st Round,DLSU,UST,100,62,DLSU|J. Sargent,"Sargent, Julian",1,Yes,11.17,7,3,5,0,1,1,3,1,1,1,1,1,1,0,4,10
+21,10,2016-09-14,Mall of Asia Arena,1st Round,DLSU,UST,100,62,DLSU|J. Go,"Go, Jollo",22,No,10.83,7,2,5,1,3,2,2,1,1,1,3,1,0,0,2,9
+21,10,2016-09-14,Mall of Asia Arena,1st Round,DLSU,UST,100,62,DLSU|Ri. Rivero,"Rivero, Ricci",6,Yes,9.00,5,2,5,1,4,0,0,2,1,1,0,1,1,0,1,8
+21,10,2016-09-14,Mall of Asia Arena,1st Round,DLSU,UST,100,62,DLSU|A. Caracut,"Caracut, Andrei",30,No,8.83,5,2,3,1,2,0,0,3,1,1,0,2,0,0,2,-3
+21,10,2016-09-14,Mall of Asia Arena,1st Round,DLSU,UST,100,62,DLSU|Ra. Rivero,"Rivero, Prince",9,No,7.83,3,1,2,0,1,1,3,4,3,1,0,4,0,0,0,4
+21,10,2016-09-14,Mall of Asia Arena,1st Round,DLSU,UST,100,62,DLSU|B. Paraiso,"Paraiso, Brent",8,No,3.50,3,0,1,0,0,3,4,0,0,0,0,1,0,0,1,1
+21,10,2016-09-14,Mall of Asia Arena,1st Round,DLSU,UST,100,62,DLSU|J. Baltazar,"Baltazar, Justine",35,No,12.17,2,0,7,0,0,2,2,8,6,0,0,1,5,0,5,1
+21,10,2016-09-14,Mall of Asia Arena,1st Round,DLSU,UST,100,62,DLSU|M. Dyke,"Dyke, Mark",7,No,5.83,0,0,1,0,0,0,0,3,0,1,1,1,0,0,2,2
+21,10,2016-09-14,Mall of Asia Arena,1st Round,DLSU,UST,100,62,TEAM,Team,,,,0,0,0,0,0,0,0,4,2,0,0,0,0,0,0,
+21,10,2016-09-14,Mall of Asia Arena,1st Round,DLSU,UST,100,62,TOTALS,Totals,,,200.00,100,37,94,6,26,20,34,59,29,17,12,22,8,2,28,200
+21,10,2016-09-14,Mall of Asia Arena,1st Round,UST,DLSU,62,100,UST|R. Subido,"Subido, Henri",10,Yes,29.00,18,6,14,0,4,6,9,2,1,4,3,9,0,1,2,-30
+21,10,2016-09-14,Mall of Asia Arena,1st Round,UST,DLSU,62,100,UST|J. Sheriff,"Sheriff, Jon",6,Yes,19.50,11,5,8,0,0,1,1,2,0,3,0,3,0,0,2,-8
+21,10,2016-09-14,Mall of Asia Arena,1st Round,UST,DLSU,62,100,UST|J. Faundo,"Faundo, Jeepy",15,Yes,24.33,5,1,3,0,0,3,6,6,1,0,0,1,0,1,2,-35
+21,10,2016-09-14,Mall of Asia Arena,1st Round,UST,DLSU,62,100,UST|L. Vigil,"Vigil, Louie",18,No,12.17,5,2,2,0,0,1,2,4,1,2,2,7,0,0,2,-20
+21,10,2016-09-14,Mall of Asia Arena,1st Round,UST,DLSU,62,100,UST|R. Basibas,"Basibas, Regie",5,No,12.00,5,2,3,0,0,1,2,2,0,0,0,2,0,0,4,-8
+21,10,2016-09-14,Mall of Asia Arena,1st Round,UST,DLSU,62,100,UST|W. Afoakwah,"Afoakwah, William",17,Yes,25.67,4,2,7,0,0,0,0,10,3,0,1,3,1,0,5,-13
+21,10,2016-09-14,Mall of Asia Arena,1st Round,UST,DLSU,62,100,UST|K. Lao,"Lao, Kent",19,No,14.00,4,1,4,0,1,2,4,3,2,0,0,3,0,1,2,-18
+21,10,2016-09-14,Mall of Asia Arena,1st Round,UST,DLSU,62,100,UST|J. Macasaet,"Macasaet, Jan",12,No,18.17,3,1,6,0,0,1,2,3,0,0,0,2,1,2,1,-7
+21,10,2016-09-14,Mall of Asia Arena,1st Round,UST,DLSU,62,100,UST|M. Bonleon,"Bonleon, Mario",14,No,6.00,3,1,1,1,1,0,0,1,0,0,0,3,0,0,2,-12
+21,10,2016-09-14,Mall of Asia Arena,1st Round,UST,DLSU,62,100,UST|R. Caunan,"Caunan, Enrique",11,Yes,9.33,2,1,2,0,0,0,0,0,0,0,0,2,0,0,0,-7
+21,10,2016-09-14,Mall of Asia Arena,1st Round,UST,DLSU,62,100,UST|Z. Huang,"Huang, Zachary",13,No,5.00,2,1,2,0,0,0,2,1,0,0,0,0,0,0,1,3
+21,10,2016-09-14,Mall of Asia Arena,1st Round,UST,DLSU,62,100,UST|W. De Guzman,"De Guzman, Oliver",8,No,11.00,0,0,1,0,0,0,0,2,0,1,0,1,0,1,0,-11
+21,10,2016-09-14,Mall of Asia Arena,1st Round,UST,DLSU,62,100,UST|D. Lee,"Lee, Dean",9,No,8.00,0,0,1,0,0,0,0,0,0,1,0,3,0,1,0,-16
+21,10,2016-09-14,Mall of Asia Arena,1st Round,UST,DLSU,62,100,UST|J. Arana,"Arana, Justin",16,No,5.83,0,0,2,0,0,0,0,1,1,0,0,1,0,1,2,-18
+21,10,2016-09-14,Mall of Asia Arena,1st Round,UST,DLSU,62,100,TEAM,Team,,,,0,0,0,0,0,0,0,4,0,0,0,0,0,0,0,
+21,10,2016-09-14,Mall of Asia Arena,1st Round,UST,DLSU,62,100,TOTALS,Totals,,,200.00,62,23,56,1,6,15,28,41,9,11,6,40,2,8,25,-200
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,UE,FEU,61,64,UE|P. Varilla,"Varilla, Paul",10,Yes,31.50,13,5,9,1,1,2,2,5,2,2,0,1,0,0,4,-1
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,UE,FEU,61,64,UE|P. Manalang,"Manalang, Philip",18,Yes,29.83,8,3,6,0,1,2,2,5,2,3,0,2,0,1,2,-6
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,UE,FEU,61,64,UE|E. Palma,"Palma, Emil",16,Yes,25.67,8,4,10,0,1,0,0,4,1,2,0,3,0,0,1,-2
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,UE,FEU,61,64,UE|R. Acuno,"Acuno, Rey",17,Yes,16.83,8,3,6,0,0,2,2,5,2,1,0,0,0,0,1,12
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,UE,FEU,61,64,UE|W. Bartolome,"Bartolome, Wilson",21,No,19.50,7,3,10,0,0,1,1,7,4,0,0,2,0,0,5,-10
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,UE,FEU,61,64,UE|E. Batiller,"Batiller, Edson",15,No,18.00,6,3,10,0,1,0,2,5,2,1,1,1,0,1,0,-3
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,UE,FEU,61,64,UE|M. Olayon,"Olayon, Mark",2,No,18.17,5,2,6,0,1,1,2,5,1,3,2,1,1,0,3,-9
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,UE,FEU,61,64,UE|N. Abanto,"Abanto, Nick",3,No,15.17,2,1,3,0,0,0,0,0,0,0,0,0,0,0,1,1
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,UE,FEU,61,64,UE|A. Pasaol,"Pasaol, Alvin",23,Yes,11.50,2,1,11,0,3,0,0,4,2,0,0,1,0,0,4,5
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,UE,FEU,61,64,UE|A. Armenion,"Armenion, Andrey",4,No,4.67,2,1,2,0,0,0,0,1,0,1,0,1,0,0,0,-1
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,UE,FEU,61,64,UE|E. Charcos,"Charcos, Edgar",8,No,5.50,0,0,0,0,0,0,0,1,1,0,0,1,0,0,1,4
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,UE,FEU,61,64,UE|S. Gagate,"Gagate, Shannon",6,No,3.67,0,0,1,0,0,0,0,0,0,0,0,0,0,1,1,-5
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,UE,FEU,61,64,TEAM,Team,,,,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,UE,FEU,61,64,TOTALS,Totals,,,200.00,61,26,74,1,8,8,11,44,17,13,3,13,1,3,23,-15
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,FEU,UE,64,61,FEU|A. Inigo,"Inigo, Alejandrino",5,Yes,28.33,16,6,7,3,4,1,2,6,0,4,0,2,0,0,2,2
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,FEU,UE,64,61,FEU|R. Jose,"Jose, Raymar",6,Yes,28.17,11,3,10,0,0,5,8,12,6,0,0,3,1,0,2,4
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,FEU,UE,64,61,FEU|R. Escoto,"Escoto, Richard",21,Yes,22.17,11,4,7,0,0,3,3,3,2,1,0,1,0,1,0,-1
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,FEU,UE,64,61,FEU|W. Comboy,"Comboy, Wendelino",10,No,22.50,10,2,6,1,5,5,8,5,1,4,2,1,1,0,1,2
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,FEU,UE,64,61,FEU|P. Orizu,"Orizu, Prince",17,No,15.50,8,2,4,0,0,4,7,6,5,0,0,1,1,0,2,5
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,FEU,UE,64,61,FEU|K. Holmqvist,"Holmqvist, Ken",18,No,11.33,4,2,4,0,0,0,0,5,0,0,0,0,0,0,0,5
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,FEU,UE,64,61,FEU|K. Bayquin,"Bayquin, Kimlee",9,Yes,15.83,3,1,2,1,2,0,0,1,0,0,0,0,0,0,2,-1
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,FEU,UE,64,61,FEU|K. Tuffin,"Tuffin, Kenneth",20,Yes,19.83,1,0,6,0,2,1,2,3,1,0,0,2,0,0,1,-3
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,FEU,UE,64,61,FEU|J. Nunag,"Nunag, Joseph",13,No,13.50,0,0,4,0,2,0,0,1,0,3,0,3,0,0,1,10
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,FEU,UE,64,61,FEU|A. Trinidad,"Trinidad, Allen",4,No,12.17,0,0,7,0,5,0,0,3,0,1,0,1,0,0,0,4
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,FEU,UE,64,61,FEU|M. Arong,"Arong, Monbert",12,No,4.00,0,0,1,0,0,0,0,1,0,0,0,1,0,0,2,-6
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,FEU,UE,64,61,FEU|R. Dennison,"Dennison, Ron",7,No,4.00,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,1
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,FEU,UE,64,61,FEU|B. Bienes,"Bienes, Brandrey",15,No,2.67,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-7
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,FEU,UE,64,61,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+39,37,2016-11-16,Mall of Asia Arena,2nd Round,FEU,UE,64,61,TOTALS,Totals,,,200.00,64,20,58,5,20,19,30,46,15,13,2,15,3,1,14,15
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,UST,DLSU,56,99,UST|L. Vigil,"Vigil, Louie",18,Yes,30.00,18,6,17,0,2,6,11,7,3,3,1,5,1,2,3,-32
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,UST,DLSU,56,99,UST|R. Subido,"Subido, Henri",10,No,21.17,9,2,9,1,3,4,4,1,0,1,3,4,0,1,2,-15
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,UST,DLSU,56,99,UST|J. Sheriff,"Sheriff, Jon",6,Yes,21.50,6,3,8,0,1,0,0,0,0,2,2,3,0,1,2,-31
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,UST,DLSU,56,99,UST|Z. Huang,"Huang, Zachary",13,No,8.00,6,1,1,0,0,4,6,3,2,1,0,1,0,0,0,-9
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,UST,DLSU,56,99,UST|D. Lee,"Lee, Dean",9,Yes,25.50,5,2,12,1,8,0,0,2,0,1,1,4,0,1,3,-30
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,UST,DLSU,56,99,UST|J. Arana,"Arana, Justin",16,No,14.83,5,2,5,0,0,1,3,2,1,0,1,2,0,1,2,-12
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,UST,DLSU,56,99,UST|K. Lao,"Lao, Kent",19,No,20.50,3,1,4,1,4,0,0,4,0,0,1,0,0,0,1,-24
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,UST,DLSU,56,99,UST|J. Faundo,"Faundo, Jeepy",15,Yes,21.83,2,1,3,0,0,0,0,2,1,0,0,1,2,0,5,-20
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,UST,DLSU,56,99,UST|W. De Guzman,"De Guzman, Oliver",8,No,7.33,2,1,4,0,2,0,0,1,0,1,0,3,0,0,1,-7
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,UST,DLSU,56,99,UST|W. Afoakwah,"Afoakwah, William",17,Yes,23.17,0,0,5,0,0,0,0,11,5,0,0,3,0,1,3,-25
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,UST,DLSU,56,99,UST|J. Macasaet,"Macasaet, Jan",12,No,6.17,0,0,1,0,0,0,0,2,1,0,0,0,0,0,0,-5
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,UST,DLSU,56,99,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,UST,DLSU,56,99,TOTALS,Totals,,,200.00,56,19,69,3,20,15,24,35,13,9,9,26,3,7,23,-210
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,DLSU,UST,99,56,DLSU|B. Mbala,"Mbala, Ben",23,Yes,22.67,21,5,7,0,0,11,15,15,4,0,0,2,5,0,2,33
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,DLSU,UST,99,56,DLSU|J. Teng,"Teng, Jeron",21,Yes,22.67,16,8,16,0,1,0,1,4,3,3,0,3,0,0,2,33
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,DLSU,UST,99,56,DLSU|J. Baltazar,"Baltazar, Justine",35,No,13.50,10,5,8,0,0,0,0,12,6,2,1,2,1,1,1,11
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,DLSU,UST,99,56,DLSU|Ri. Rivero,"Rivero, Ricci",6,No,8.83,9,3,4,1,1,2,2,1,1,1,1,1,0,1,1,10
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,DLSU,UST,99,56,DLSU|J. Perkins,"Perkins, Jason",10,No,17.00,8,3,6,0,0,2,2,5,2,1,1,0,0,0,5,14
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,DLSU,UST,99,56,DLSU|T. Torres,"Torres, Thomas",18,Yes,21.00,5,1,4,0,1,3,3,0,0,2,1,3,0,0,2,26
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,DLSU,UST,99,56,DLSU|K. Montalbo,"Montalbo, Kib",15,No,17.67,5,2,6,0,3,1,2,3,1,3,3,3,0,0,1,16
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,DLSU,UST,99,56,DLSU|A. Tratter,"Tratter, Abu",5,Yes,20.17,4,2,3,0,0,0,2,10,3,3,0,2,1,0,2,20
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,DLSU,UST,99,56,DLSU|J. Sargent,"Sargent, Julian",1,No,9.17,4,2,4,0,0,0,0,3,1,1,0,0,0,0,3,7
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,DLSU,UST,99,56,DLSU|M. Dyke,"Dyke, Mark",7,No,7.00,4,2,5,0,1,0,0,2,1,0,0,0,0,0,1,5
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,DLSU,UST,99,56,DLSU|B. Paraiso,"Paraiso, Brent",8,No,6.67,4,1,5,0,2,2,2,2,2,0,2,1,0,1,3,3
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,DLSU,UST,99,56,DLSU|Ra. Rivero,"Rivero, Prince",9,No,6.50,4,2,3,0,1,0,0,3,1,1,0,0,0,0,2,8
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,DLSU,UST,99,56,DLSU|A. Melecio,"Melecio, Aljun",11,No,13.33,3,1,7,1,5,0,0,3,1,0,0,4,0,0,1,8
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,DLSU,UST,99,56,DLSU|A. Caracut,"Caracut, Andrei",30,Yes,13.83,2,1,4,0,2,0,0,2,0,1,0,3,0,0,2,16
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,DLSU,UST,99,56,TEAM,Team,,,,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,
+52,43,2016-10-23,Smart Araneta Coliseum,2nd Round,DLSU,UST,99,56,TOTALS,Totals,,,200.00,99,38,82,2,17,21,29,66,26,18,9,24,7,3,28,210
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,UP,FEU,49,51,UP|P. Desiderio,"Desiderio, Andres",18,Yes,31.67,15,3,14,1,4,8,15,4,1,1,1,3,0,1,4,-1
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,UP,FEU,49,51,UP|C. Moralde,"Moralde, Christian",8,No,27.17,13,4,14,1,4,4,6,11,1,3,2,2,0,1,1,8
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,UP,FEU,49,51,UP|J. Manuel,"Manuel, Jose",6,Yes,22.83,8,3,12,0,3,2,3,3,1,0,0,3,0,2,3,4
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,UP,FEU,49,51,UP|D. Dario,"Dario, Diego",5,No,12.00,6,2,4,2,3,0,0,3,0,0,1,2,0,0,0,-7
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,UP,FEU,49,51,UP|Ja. Gomez de Liano,"Gomez De Liano, Javier",22,No,9.17,3,1,4,0,3,1,2,3,1,0,0,0,1,0,1,0
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,UP,FEU,49,51,UP|J. Espanola,"Espanola, John",7,No,10.00,2,1,1,0,0,0,0,0,0,0,1,0,0,0,1,7
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,UP,FEU,49,51,UP|J. Prado,"Prado, Jerson",20,No,9.00,2,1,2,0,0,0,0,3,2,0,0,0,0,0,0,-1
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,UP,FEU,49,51,UP|A. Harris,"Harris, Andrew",21,Yes,25.33,0,0,4,0,0,0,2,10,5,0,0,1,1,1,3,-2
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,UP,FEU,49,51,UP|N. Webb,"Webb, Noah",9,Yes,18.33,0,0,2,0,0,0,0,2,1,0,0,0,0,0,1,-2
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,UP,FEU,49,51,UP|J. Lim,"Lim, Jarrell",12,Yes,11.50,0,0,2,0,1,0,0,1,0,0,0,0,0,1,0,-2
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,UP,FEU,49,51,UP|C. Vito,"Vito, Christopher",15,No,6.83,0,0,4,0,1,0,0,3,1,0,0,0,0,0,1,-5
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,UP,FEU,49,51,UP|R. Asilum,"Asilum, Renzar",14,No,5.67,0,0,2,0,0,0,0,0,0,0,1,1,0,0,0,0
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,UP,FEU,49,51,UP|F. Jaboneta,"Jaboneta, Felixberto",17,No,5.33,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,-3
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,UP,FEU,49,51,UP|K. Lao,"Lao, Kyles",4,No,2.83,0,0,2,0,0,0,0,0,0,0,0,0,0,0,0,-5
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,UP,FEU,49,51,UP|P. Romero,"Romero, Paolo",19,No,2.33,0,0,1,0,0,0,0,1,0,0,0,0,0,0,0,-1
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,UP,FEU,49,51,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,UP,FEU,49,51,TOTALS,Totals,,,200.00,49,15,68,4,19,15,28,45,13,4,6,13,2,6,15,-10
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,FEU,UP,51,49,FEU|M. Arong,"Arong, Monbert",12,Yes,23.67,14,5,10,1,2,3,4,4,1,1,1,2,0,0,1,3
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,FEU,UP,51,49,FEU|A. Trinidad,"Trinidad, Allen",4,No,16.50,7,2,6,2,4,1,2,3,0,1,0,1,0,0,1,-2
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,FEU,UP,51,49,FEU|K. Holmqvist,"Holmqvist, Ken",18,No,7.67,7,3,6,0,0,1,1,2,1,0,0,0,0,1,5,5
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,FEU,UP,51,49,FEU|R. Jose,"Jose, Raymar",6,Yes,26.50,6,3,10,0,1,0,2,8,2,1,0,3,0,0,1,3
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,FEU,UP,51,49,FEU|W. Comboy,"Comboy, Wendelino",10,No,18.67,6,2,9,2,6,0,0,3,0,0,1,2,2,0,0,-4
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,FEU,UP,51,49,FEU|J. Nunag,"Nunag, Joseph",13,No,6.83,4,2,3,0,1,0,0,3,1,1,0,1,0,0,1,2
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,FEU,UP,51,49,FEU|R. Dennison,"Dennison, Ron",7,Yes,13.17,2,1,5,0,1,0,0,3,1,2,2,1,0,0,3,1
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,FEU,UP,51,49,FEU|B. Bienes,"Bienes, Brandrey",15,No,10.83,2,1,4,0,0,0,0,1,0,1,0,2,0,0,0,6
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,FEU,UP,51,49,FEU|B. Ebona,"Ebona, Kevin",8,No,8.67,2,1,1,0,0,0,2,2,2,0,0,0,0,0,1,-6
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,FEU,UP,51,49,FEU|P. Orizu,"Orizu, Prince",17,Yes,22.33,1,0,3,0,0,1,2,15,4,0,1,2,4,0,2,-1
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,FEU,UP,51,49,FEU|A. Inigo,"Inigo, Alejandrino",5,Yes,19.50,0,0,2,0,1,0,0,3,0,2,0,1,0,1,3,8
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,FEU,UP,51,49,FEU|K. Bayquin,"Bayquin, Kimlee",9,No,12.50,0,0,4,0,2,0,0,2,0,1,1,4,0,0,3,-3
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,FEU,UP,51,49,FEU|K. Tuffin,"Tuffin, Kenneth",20,No,9.67,0,0,1,0,0,0,0,2,0,0,0,0,0,0,1,-4
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,FEU,UP,51,49,FEU|A. Denila,"Denila, Augus",11,No,3.50,0,0,1,0,0,0,0,0,0,0,1,0,0,0,1,2
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,FEU,UP,51,49,TEAM,Team,,,,0,0,0,0,0,0,0,4,2,0,0,1,0,0,0,
+27,19,2016-09-25,Smart Araneta Coliseum,1st Round,FEU,UP,51,49,TOTALS,Totals,,,200.00,51,20,65,5,18,6,13,55,14,10,7,20,6,2,23,10
+13,21,2016-09-28,Mall of Asia Arena,1st Round,ADMU,UP,79,64,ADMU|T. Ravena,"Ravena, Thirdy",0,No,30.17,22,7,10,1,1,7,10,10,1,3,0,0,1,0,1,14
+13,21,2016-09-28,Mall of Asia Arena,1st Round,ADMU,UP,79,64,ADMU|C. Ikeh,"Ikeh, Chibueze",21,No,26.00,14,6,11,0,0,2,3,7,6,1,2,1,1,0,2,24
+13,21,2016-09-28,Mall of Asia Arena,1st Round,ADMU,UP,79,64,ADMU|A. Asistio,"Asistio, Antonio",4,Yes,24.50,10,3,7,2,5,2,2,1,0,3,0,0,0,0,3,7
+13,21,2016-09-28,Mall of Asia Arena,1st Round,ADMU,UP,79,64,ADMU|M. Nieto,"Nieto, Michael",7,Yes,19.67,7,2,6,1,4,2,2,6,0,1,1,4,1,0,0,2
+13,21,2016-09-28,Mall of Asia Arena,1st Round,ADMU,UP,79,64,ADMU|V. Tolentino,"Tolentino, Manuel",5,Yes,18.67,7,3,7,0,1,1,4,6,3,2,0,3,0,0,3,-1
+13,21,2016-09-28,Mall of Asia Arena,1st Round,ADMU,UP,79,64,ADMU|A. Wong,"Wong, John",3,Yes,23.67,6,1,6,0,2,4,4,2,0,1,0,2,0,1,3,6
+13,21,2016-09-28,Mall of Asia Arena,1st Round,ADMU,UP,79,64,ADMU|J. Nieto,"Nieto, Matthew",12,No,17.83,5,1,2,1,1,2,2,5,1,3,0,2,0,1,1,10
+13,21,2016-09-28,Mall of Asia Arena,1st Round,ADMU,UP,79,64,ADMU|R. Verano,"Verano, Rafael",22,No,15.17,4,1,3,0,0,2,3,3,2,1,0,2,0,0,0,14
+13,21,2016-09-28,Mall of Asia Arena,1st Round,ADMU,UP,79,64,ADMU|G. Babilonia,"Babilonia, Gideon",18,Yes,14.00,2,1,1,0,0,0,0,1,0,1,0,1,0,0,2,-9
+13,21,2016-09-28,Mall of Asia Arena,1st Round,ADMU,UP,79,64,ADMU|Kr. Porter,"Porter, Kristoffer",14,No,4.33,2,1,1,0,0,0,0,0,0,0,0,0,0,0,1,10
+13,21,2016-09-28,Mall of Asia Arena,1st Round,ADMU,UP,79,64,ADMU|I. Go,"Go, George",11,No,3.00,0,0,1,0,0,0,0,0,0,0,0,2,0,0,0,-1
+13,21,2016-09-28,Mall of Asia Arena,1st Round,ADMU,UP,79,64,ADMU|S. Ildefonso,"Ildefonso, Shaun",17,No,1.83,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,-1
+13,21,2016-09-28,Mall of Asia Arena,1st Round,ADMU,UP,79,64,ADMU|J. Mendoza,"Mendoza, Jose",10,No,1.17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+13,21,2016-09-28,Mall of Asia Arena,1st Round,ADMU,UP,79,64,TEAM,Team,,,,0,0,0,0,0,0,0,1,0,0,0,2,0,0,0,
+13,21,2016-09-28,Mall of Asia Arena,1st Round,ADMU,UP,79,64,TOTALS,Totals,,,200.00,79,26,55,5,14,22,30,42,13,16,3,20,3,2,17,75
+13,21,2016-09-28,Mall of Asia Arena,1st Round,UP,ADMU,64,79,UP|P. Desiderio,"Desiderio, Andres",18,Yes,33.33,25,10,17,1,2,4,4,6,2,0,1,4,0,0,3,-4
+13,21,2016-09-28,Mall of Asia Arena,1st Round,UP,ADMU,64,79,UP|J. Manuel,"Manuel, Jose",6,Yes,32.67,17,7,17,1,5,2,2,8,4,3,0,2,0,1,2,-10
+13,21,2016-09-28,Mall of Asia Arena,1st Round,UP,ADMU,64,79,UP|J. Lim,"Lim, Jarrell",12,Yes,16.67,7,3,5,1,2,0,0,1,0,0,1,0,0,0,2,-4
+13,21,2016-09-28,Mall of Asia Arena,1st Round,UP,ADMU,64,79,UP|C. Moralde,"Moralde, Christian",8,Yes,20.67,6,2,10,0,4,2,4,1,0,1,2,2,0,1,2,-14
+13,21,2016-09-28,Mall of Asia Arena,1st Round,UP,ADMU,64,79,UP|D. Dario,"Dario, Diego",5,No,9.83,4,1,5,0,0,2,2,2,1,0,0,0,0,0,2,-8
+13,21,2016-09-28,Mall of Asia Arena,1st Round,UP,ADMU,64,79,UP|J. Espanola,"Espanola, John",7,No,17.17,3,1,2,1,1,0,0,0,0,1,0,1,1,0,2,-1
+13,21,2016-09-28,Mall of Asia Arena,1st Round,UP,ADMU,64,79,UP|J. Prado,"Prado, Jerson",20,No,11.67,2,1,2,0,0,0,0,2,0,0,1,2,0,0,4,-16
+13,21,2016-09-28,Mall of Asia Arena,1st Round,UP,ADMU,64,79,UP|A. Harris,"Harris, Andrew",21,Yes,19.00,0,0,0,0,0,0,0,6,5,0,0,2,0,0,3,8
+13,21,2016-09-28,Mall of Asia Arena,1st Round,UP,ADMU,64,79,UP|N. Webb,"Webb, Noah",9,No,12.17,0,0,2,0,0,0,0,1,1,0,0,0,0,0,0,-17
+13,21,2016-09-28,Mall of Asia Arena,1st Round,UP,ADMU,64,79,UP|R. Asilum,"Asilum, Renzar",14,No,6.33,0,0,3,0,1,0,0,0,0,0,0,0,0,0,0,2
+13,21,2016-09-28,Mall of Asia Arena,1st Round,UP,ADMU,64,79,UP|Ja. Gomez de Liano,"Gomez De Liano, Javier",22,No,5.33,0,0,2,0,0,0,0,0,0,0,0,1,1,1,1,-7
+13,21,2016-09-28,Mall of Asia Arena,1st Round,UP,ADMU,64,79,UP|F. Jaboneta,"Jaboneta, Felixberto",17,No,5.00,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,4
+13,21,2016-09-28,Mall of Asia Arena,1st Round,UP,ADMU,64,79,UP|D. Longa,"Longa, Jose",10,No,3.67,0,0,1,0,1,0,0,0,0,0,1,0,0,0,1,-3
+13,21,2016-09-28,Mall of Asia Arena,1st Round,UP,ADMU,64,79,UP|C. Vito,"Vito, Christopher",15,No,3.33,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0
+13,21,2016-09-28,Mall of Asia Arena,1st Round,UP,ADMU,64,79,UP|P. Romero,"Romero, Paolo",19,No,3.17,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,-5
+13,21,2016-09-28,Mall of Asia Arena,1st Round,UP,ADMU,64,79,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+13,21,2016-09-28,Mall of Asia Arena,1st Round,UP,ADMU,64,79,TOTALS,Totals,,,200.00,64,25,66,4,16,10,12,29,13,5,6,16,2,3,24,-75
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UST,UP,83,77,UST|L. Vigil,"Vigil, Louie",18,Yes,36.83,18,6,17,1,6,5,5,6,4,7,2,5,0,0,2,7
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UST,UP,83,77,UST|R. Basibas,"Basibas, Regie",5,No,18.83,11,2,6,1,3,6,6,7,2,0,0,3,1,1,3,7
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UST,UP,83,77,UST|W. De Guzman,"De Guzman, Oliver",8,No,11.67,11,4,7,2,4,1,2,2,1,0,0,0,0,0,1,0
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UST,UP,83,77,UST|K. Lao,"Lao, Kent",19,Yes,24.50,10,2,7,1,4,5,8,4,2,1,0,1,0,0,3,-3
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UST,UP,83,77,UST|R. Subido,"Subido, Henri",10,No,20.33,10,2,8,2,7,4,4,2,1,3,0,2,0,0,3,6
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UST,UP,83,77,UST|J. Faundo,"Faundo, Jeepy",15,No,26.83,6,1,4,0,0,4,6,9,4,0,0,0,0,0,1,6
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UST,UP,83,77,UST|J. Sheriff,"Sheriff, Jon",6,Yes,20.33,6,3,5,0,0,0,0,2,2,3,3,2,0,0,1,-2
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UST,UP,83,77,UST|D. Lee,"Lee, Dean",9,No,13.83,6,2,7,2,6,0,0,1,0,2,0,0,1,0,2,4
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UST,UP,83,77,UST|Z. Huang,"Huang, Zachary",13,Yes,10.50,4,1,2,0,0,2,2,5,1,0,0,3,1,0,2,6
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UST,UP,83,77,UST|W. Afoakwah,"Afoakwah, William",17,Yes,10.00,1,0,2,0,0,1,2,5,1,0,0,1,0,1,2,2
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UST,UP,83,77,UST|J. Macasaet,"Macasaet, Jan",12,No,6.33,0,0,0,0,0,0,0,1,0,0,0,0,0,0,1,-3
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UST,UP,83,77,TEAM,Team,,,,0,0,0,0,0,0,0,2,2,0,0,0,0,0,0,
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UST,UP,83,77,TOTALS,Totals,,,200.00,83,23,65,9,30,28,35,46,20,16,5,17,3,2,21,30
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UP,UST,77,83,UP|J. Manuel,"Manuel, Jose",6,Yes,26.17,19,5,12,1,6,8,9,2,1,2,0,2,0,0,4,-3
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UP,UST,77,83,UP|D. Dario,"Dario, Diego",5,Yes,22.67,14,5,15,4,9,0,3,2,1,1,0,0,0,1,1,-4
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UP,UST,77,83,UP|Ja. Gomez de Liano,"Gomez De Liano, Javier",22,No,15.67,12,5,9,2,4,0,0,2,2,1,0,0,0,0,0,-5
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UP,UST,77,83,UP|P. Desiderio,"Desiderio, Andres",18,Yes,30.67,10,5,13,0,2,0,0,8,1,7,0,3,0,1,3,-8
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UP,UST,77,83,UP|N. Webb,"Webb, Noah",9,No,15.00,9,4,6,0,0,1,1,2,0,0,2,0,0,0,3,-2
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UP,UST,77,83,UP|P. Romero,"Romero, Paolo",19,Yes,13.83,4,2,3,0,0,0,0,3,3,0,0,1,1,0,4,-3
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UP,UST,77,83,UP|A. Harris,"Harris, Andrew",21,Yes,19.83,3,1,4,0,0,1,3,6,3,0,0,3,1,1,2,-1
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UP,UST,77,83,UP|J. Espanola,"Espanola, John",7,No,6.17,3,1,1,1,1,0,0,0,0,1,0,2,0,0,0,-3
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UP,UST,77,83,UP|D. Longa,"Longa, Jose",10,No,8.67,2,0,2,0,2,2,2,0,0,0,0,0,0,0,1,6
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UP,UST,77,83,UP|K. Lao,"Lao, Kyles",4,No,6.00,1,0,2,0,0,1,2,1,0,0,0,1,0,0,0,5
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UP,UST,77,83,UP|R. Asilum,"Asilum, Renzar",14,No,12.17,0,0,3,0,0,0,0,4,1,4,0,1,0,1,1,1
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UP,UST,77,83,UP|J. Prado,"Prado, Jerson",20,No,9.67,0,0,0,0,0,0,0,2,1,0,0,1,0,0,3,-3
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UP,UST,77,83,UP|F. Jaboneta,"Jaboneta, Felixberto",17,No,9.17,0,0,1,0,1,0,0,2,0,1,2,0,0,0,3,-6
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UP,UST,77,83,UP|J. Lim,"Lim, Jarrell",12,No,4.33,0,0,1,0,1,0,0,0,0,1,0,0,0,0,0,-1
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UP,UST,77,83,TEAM,Team,,,,0,0,0,0,0,0,0,6,3,0,0,4,0,0,0,
+49,11,2016-09-17,Smart Araneta Coliseum,1st Round,UP,UST,77,83,TOTALS,Totals,,,200.00,77,28,72,8,26,13,20,40,16,18,4,18,2,4,25,-27
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,UP,NU,71,66,UP|J. Manuel,"Manuel, Jose",6,Yes,28.00,19,5,13,1,6,8,8,5,0,2,2,2,0,0,1,-5
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,UP,NU,71,66,UP|C. Vito,"Vito, Christopher",15,No,18.83,15,6,8,3,5,0,0,4,0,0,0,1,0,0,3,-2
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,UP,NU,71,66,UP|Ja. Gomez de Liano,"Gomez De Liano, Javier",22,No,13.33,13,5,9,0,2,3,4,4,2,2,1,2,1,0,4,6
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,UP,NU,71,66,UP|P. Desiderio,"Desiderio, Andres",18,Yes,33.33,11,2,10,0,2,7,9,13,6,3,0,2,2,0,1,13
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,UP,NU,71,66,UP|C. Moralde,"Moralde, Christian",8,No,11.17,6,3,7,0,1,0,0,0,0,1,1,0,0,1,1,-1
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,UP,NU,71,66,UP|F. Jaboneta,"Jaboneta, Felixberto",17,Yes,5.33,3,1,2,1,2,0,0,0,0,0,0,0,1,0,1,1
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,UP,NU,71,66,UP|D. Dario,"Dario, Diego",5,No,20.33,2,0,3,0,1,2,2,3,0,3,1,0,0,0,3,5
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,UP,NU,71,66,UP|N. Webb,"Webb, Noah",9,No,18.17,2,1,3,0,0,0,0,5,5,0,1,0,0,0,5,-2
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,UP,NU,71,66,UP|J. Prado,"Prado, Jerson",20,Yes,12.00,0,0,0,0,0,0,0,0,0,1,0,2,0,0,0,9
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,UP,NU,71,66,UP|J. Lim,"Lim, Jarrell",12,No,9.50,0,0,2,0,1,0,0,0,0,0,1,1,0,1,2,-4
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,UP,NU,71,66,UP|R. Asilum,"Asilum, Renzar",14,No,8.00,0,0,1,0,0,0,0,2,1,1,0,0,0,0,1,12
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,UP,NU,71,66,UP|D. Longa,"Longa, Jose",10,No,7.67,0,0,1,0,0,0,0,0,0,0,0,0,0,0,2,0
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,UP,NU,71,66,UP|K. Lao,"Lao, Kyles",4,No,6.00,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,-2
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,UP,NU,71,66,UP|P. Romero,"Romero, Paolo",19,No,3.00,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,UP,NU,71,66,UP|J. Espanola,"Espanola, John",7,Yes,2.83,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,-7
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,UP,NU,71,66,UP|A. Harris,"Harris, Andrew",21,No,2.50,0,0,0,0,0,0,0,0,0,0,0,1,0,0,2,0
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,UP,NU,71,66,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,UP,NU,71,66,TOTALS,Totals,,,200.00,71,23,60,5,21,20,23,37,14,13,7,13,4,2,26,25
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,NU,UP,66,71,NU|J. Alejandro,"Alejandro, Rodolfo",7,No,24.33,23,7,17,2,9,7,8,2,0,1,0,2,1,1,4,3
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,NU,UP,66,71,NU|M. Salem,"Salem, Matthew",11,No,28.33,12,3,12,1,7,5,6,7,4,0,0,1,1,1,2,-3
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,NU,UP,66,71,NU|J. Diputado,"Diputado, Jess",5,Yes,29.33,7,2,8,1,3,2,4,4,3,2,0,3,0,0,2,-5
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,NU,UP,66,71,NU|M. Pate,"Pate, Michael",4,Yes,15.00,5,2,3,0,0,1,2,6,3,0,0,3,0,1,0,-3
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,NU,UP,66,71,NU|R. Morido,"Morido, Reggie",6,Yes,25.67,4,0,5,0,3,4,4,5,4,1,1,0,0,1,5,0
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,NU,UP,66,71,NU|J. Gallego,"Gallego, John",12,Yes,15.83,4,2,5,0,0,0,0,2,1,2,0,4,0,0,1,-8
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,NU,UP,66,71,NU|M. Salim,"Salim, Mohammad",14,No,17.33,3,1,2,0,0,1,1,9,2,0,1,2,0,0,2,-7
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,NU,UP,66,71,NU|C. Diputado,"Diputado, Marc",20,No,10.67,3,1,2,0,0,1,2,1,0,1,0,0,0,0,0,0
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,NU,UP,66,71,NU|K. Go,"Go, Kins",16,No,4.67,3,1,3,1,2,0,0,1,0,0,0,0,0,0,0,4
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,NU,UP,66,71,NU|A. Aroga,"Aroga, Alfred",19,Yes,14.67,2,1,3,0,0,0,0,5,2,0,0,3,0,0,5,-1
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,NU,UP,66,71,NU|C. Mosqueda,"Mosqueda, Manuel",17,No,10.67,0,0,1,0,0,0,0,0,0,0,0,1,0,0,0,-7
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,NU,UP,66,71,NU|N. Abatayo,"Abatayo, Nico",10,No,3.50,0,0,0,0,0,0,0,0,0,1,0,1,0,0,1,2
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,NU,UP,66,71,TEAM,Team,,,,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,
+47,46,2016-10-26,Smart Araneta Coliseum,2nd Round,NU,UP,66,71,TOTALS,Totals,,,200.00,66,20,61,5,24,21,27,43,19,8,2,20,2,4,22,-25
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADMU,ADU,61,62,ADMU|A. Asistio,"Asistio, Antonio",4,No,24.33,12,4,13,2,9,2,3,1,0,1,1,2,0,0,2,-3
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADMU,ADU,61,62,ADMU|Kr. Porter,"Porter, Kristoffer",14,No,16.33,8,3,4,2,3,0,0,1,0,1,0,0,0,0,1,2
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADMU,ADU,61,62,ADMU|M. Nieto,"Nieto, Michael",7,Yes,28.17,7,3,5,0,0,1,2,8,3,3,0,1,1,0,1,3
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADMU,ADU,61,62,ADMU|J. Nieto,"Nieto, Matthew",12,Yes,23.33,7,2,6,0,0,3,3,2,0,3,1,2,0,0,2,4
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADMU,ADU,61,62,ADMU|V. Tolentino,"Tolentino, Manuel",5,Yes,23.00,6,3,6,0,1,0,0,4,2,2,0,1,1,0,0,-5
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADMU,ADU,61,62,ADMU|C. Ikeh,"Ikeh, Chibueze",21,Yes,25.50,5,2,6,0,0,1,3,10,6,1,2,2,0,1,1,-3
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADMU,ADU,61,62,ADMU|J. Mendoza,"Mendoza, Jose",10,No,6.50,5,1,5,1,1,2,2,0,0,1,0,1,0,1,0,0
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADMU,ADU,61,62,ADMU|A. Wong,"Wong, John",3,No,18.67,4,2,5,0,1,0,0,3,1,2,0,2,0,0,1,-5
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADMU,ADU,61,62,ADMU|R. Verano,"Verano, Rafael",22,No,7.83,4,2,3,0,0,0,0,3,1,0,0,1,0,0,1,-6
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADMU,ADU,61,62,ADMU|T. Ravena,"Ravena, Thirdy",0,Yes,12.17,3,1,5,1,2,0,0,1,0,0,0,2,0,0,3,-2
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADMU,ADU,61,62,ADMU|G. Babilonia,"Babilonia, Gideon",18,No,10.17,0,0,1,0,0,0,0,1,1,0,0,0,0,0,2,0
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADMU,ADU,61,62,ADMU|I. Go,"Go, George",11,No,4.00,0,0,1,0,0,0,0,2,1,0,0,1,0,0,2,0
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADMU,ADU,61,62,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,3,0,0,0,
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADMU,ADU,61,62,TOTALS,Totals,,,200.00,61,23,60,6,17,9,13,36,15,14,4,18,2,2,16,-15
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADU,ADMU,62,61,ADU|R. Manalang,"Manalang, Robbie",0,Yes,27.83,15,6,14,3,7,0,0,1,1,0,0,2,0,0,1,6
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADU,ADMU,62,61,ADU|J. Ahanmisi,"Ahanmisi, Jerrick",2,Yes,34.83,13,4,6,1,1,4,4,2,0,3,0,1,0,1,0,4
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADU,ADMU,62,61,ADU|P. Sarr,"Sarr, Papi",21,Yes,33.50,13,6,10,0,0,1,3,16,7,0,1,4,0,1,2,-3
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADU,ADMU,62,61,ADU|S. Manganti,"Manganti, Sean",1,No,12.33,6,3,4,0,0,0,0,1,0,0,0,2,0,0,1,4
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADU,ADMU,62,61,ADU|J. Espeleta,"Espeleta, Jonathan",11,Yes,16.83,4,1,6,0,0,2,2,1,0,3,1,1,0,0,3,5
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADU,ADMU,62,61,ADU|T. Mustre,"Mustre, Lee",4,No,7.67,4,1,4,0,1,2,3,1,0,0,0,1,0,0,1,6
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADU,ADMU,62,61,ADU|K. Bernardo,"Bernardo, Kristian",20,No,6.50,3,1,1,0,0,1,1,2,1,0,0,0,0,0,1,6
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADU,ADMU,62,61,ADU|F. Tungcab,"Tungcab, Frederick",7,No,14.17,2,1,4,0,0,0,4,4,0,2,0,1,0,0,1,-3
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADU,ADMU,62,61,ADU|D. Ochea,"Ochea, Dawn",5,Yes,11.50,2,1,2,0,1,0,0,1,0,0,0,0,0,0,4,-6
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADU,ADMU,62,61,ADU|S. Camacho,"Camacho, Simon",10,No,16.17,0,0,0,0,0,0,0,3,1,0,0,2,2,0,3,5
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADU,ADMU,62,61,ADU|F. Pasturan,"Pasturan, Frederick",6,No,6.67,0,0,0,0,0,0,0,0,0,1,0,1,0,0,2,-5
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADU,ADMU,62,61,ADU|R. Chua,"Chua, Ralph",8,No,6.17,0,0,1,0,0,0,0,0,0,0,0,0,0,0,1,-5
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADU,ADMU,62,61,ADU|H. Ng,"Ng, Harold",17,No,3.33,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-3
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADU,ADMU,62,61,ADU|N. Paranada,"Paranada, Nicholas",3,No,2.50,0,0,1,0,1,0,0,0,0,0,0,1,0,0,0,4
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADU,ADMU,62,61,TEAM,Team,,,,0,0,0,0,0,0,0,4,2,0,0,2,0,0,0,
+1,12,2016-09-17,Smart Araneta Coliseum,1st Round,ADU,ADMU,62,61,TOTALS,Totals,,,200.00,62,24,53,4,11,10,17,36,12,9,2,18,2,2,20,15
+2,17,2016-09-24,Mall of Asia Arena,1st Round,ADU,DLSU,75,91,ADU|J. Ahanmisi,"Ahanmisi, Jerrick",2,Yes,36.33,22,7,18,4,12,4,4,4,2,2,0,3,0,1,1,-7
+2,17,2016-09-24,Mall of Asia Arena,1st Round,ADU,DLSU,75,91,ADU|R. Manalang,"Manalang, Robbie",0,Yes,30.67,15,5,13,5,11,0,0,1,0,3,2,3,0,0,1,-6
+2,17,2016-09-24,Mall of Asia Arena,1st Round,ADU,DLSU,75,91,ADU|P. Sarr,"Sarr, Papi",21,Yes,35.50,14,2,6,0,0,10,10,15,11,2,2,3,1,1,3,-16
+2,17,2016-09-24,Mall of Asia Arena,1st Round,ADU,DLSU,75,91,ADU|F. Pasturan,"Pasturan, Frederick",6,No,16.67,9,2,6,2,4,3,4,0,0,2,0,3,0,0,1,-5
+2,17,2016-09-24,Mall of Asia Arena,1st Round,ADU,DLSU,75,91,ADU|S. Manganti,"Manganti, Sean",1,No,24.67,6,3,8,0,0,0,2,7,2,1,0,0,2,0,2,-4
+2,17,2016-09-24,Mall of Asia Arena,1st Round,ADU,DLSU,75,91,ADU|F. Tungcab,"Tungcab, Frederick",7,No,13.83,5,2,3,0,1,1,2,1,0,3,1,2,0,0,3,-6
+2,17,2016-09-24,Mall of Asia Arena,1st Round,ADU,DLSU,75,91,ADU|J. Espeleta,"Espeleta, Jonathan",11,Yes,4.83,2,1,1,0,0,0,0,1,1,0,0,0,0,0,2,-4
+2,17,2016-09-24,Mall of Asia Arena,1st Round,ADU,DLSU,75,91,ADU|D. Ochea,"Ochea, Dawn",5,Yes,16.67,1,0,6,0,0,1,2,2,1,1,1,3,0,1,4,-3
+2,17,2016-09-24,Mall of Asia Arena,1st Round,ADU,DLSU,75,91,ADU|T. Mustre,"Mustre, Lee",4,No,6.50,1,0,2,0,2,1,2,0,0,1,0,1,0,0,0,-1
+2,17,2016-09-24,Mall of Asia Arena,1st Round,ADU,DLSU,75,91,ADU|H. Ng,"Ng, Harold",17,No,4.83,0,0,3,0,2,0,0,1,0,0,1,0,0,1,3,-14
+2,17,2016-09-24,Mall of Asia Arena,1st Round,ADU,DLSU,75,91,ADU|K. Bernardo,"Bernardo, Kristian",20,No,4.50,0,0,0,0,0,0,0,0,0,0,0,1,1,0,0,0
+2,17,2016-09-24,Mall of Asia Arena,1st Round,ADU,DLSU,75,91,ADU|R. Chua,"Chua, Ralph",8,No,3.33,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,-7
+2,17,2016-09-24,Mall of Asia Arena,1st Round,ADU,DLSU,75,91,ADU|S. Camacho,"Camacho, Simon",10,No,1.67,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,-7
+2,17,2016-09-24,Mall of Asia Arena,1st Round,ADU,DLSU,75,91,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+2,17,2016-09-24,Mall of Asia Arena,1st Round,ADU,DLSU,75,91,TOTALS,Totals,,,200.00,75,22,66,11,32,20,26,32,17,15,7,22,4,4,20,-80
+2,17,2016-09-24,Mall of Asia Arena,1st Round,DLSU,ADU,91,75,DLSU|B. Mbala,"Mbala, Ben",23,Yes,30.67,21,9,11,0,0,3,4,16,4,2,4,7,3,0,4,17
+2,17,2016-09-24,Mall of Asia Arena,1st Round,DLSU,ADU,91,75,DLSU|J. Teng,"Teng, Jeron",21,Yes,28.83,15,6,17,0,0,3,3,3,1,4,0,4,0,0,2,9
+2,17,2016-09-24,Mall of Asia Arena,1st Round,DLSU,ADU,91,75,DLSU|A. Melecio,"Melecio, Aljun",11,No,11.33,13,5,8,3,5,0,0,2,0,0,1,2,0,0,0,9
+2,17,2016-09-24,Mall of Asia Arena,1st Round,DLSU,ADU,91,75,DLSU|K. Montalbo,"Montalbo, Kib",15,No,27.33,12,4,8,3,4,1,2,8,1,6,2,3,0,0,4,13
+2,17,2016-09-24,Mall of Asia Arena,1st Round,DLSU,ADU,91,75,DLSU|T. Torres,"Torres, Thomas",18,Yes,22.67,11,3,8,1,4,4,4,3,0,3,0,3,0,0,4,7
+2,17,2016-09-24,Mall of Asia Arena,1st Round,DLSU,ADU,91,75,DLSU|J. Baltazar,"Baltazar, Justine",35,No,15.67,7,3,7,0,0,1,2,9,9,1,0,1,1,2,2,7
+2,17,2016-09-24,Mall of Asia Arena,1st Round,DLSU,ADU,91,75,DLSU|A. Tratter,"Tratter, Abu",5,Yes,33.33,6,3,9,0,0,0,2,8,3,0,0,3,0,1,3,7
+2,17,2016-09-24,Mall of Asia Arena,1st Round,DLSU,ADU,91,75,DLSU|J. Go,"Go, Jollo",22,No,7.50,2,0,1,0,0,2,3,2,2,1,0,1,0,1,3,5
+2,17,2016-09-24,Mall of Asia Arena,1st Round,DLSU,ADU,91,75,DLSU|J. Sargent,"Sargent, Julian",1,Yes,6.67,2,1,1,0,0,0,0,0,0,0,1,0,0,0,1,2
+2,17,2016-09-24,Mall of Asia Arena,1st Round,DLSU,ADU,91,75,DLSU|Ri. Rivero,"Rivero, Ricci",6,No,3.33,2,0,1,0,1,2,2,0,0,0,0,0,0,0,2,2
+2,17,2016-09-24,Mall of Asia Arena,1st Round,DLSU,ADU,91,75,DLSU|A. Caracut,"Caracut, Andrei",30,No,12.67,0,0,1,0,0,0,0,2,2,1,0,1,0,0,2,2
+2,17,2016-09-24,Mall of Asia Arena,1st Round,DLSU,ADU,91,75,TEAM,Team,,,,0,0,0,0,0,0,0,1,1,0,0,1,0,0,0,
+2,17,2016-09-24,Mall of Asia Arena,1st Round,DLSU,ADU,91,75,TOTALS,Totals,,,200.00,91,34,72,7,14,16,22,54,23,18,8,26,4,4,27,80
+44,30,2016-10-08,Mall of Asia Arena,2nd Round,ADMU,UP,52,56,ADMU|A. Wong,"Wong, John",3,Yes,28.17,10,4,13,1,6,1,2,1,0,2,1,4,0,1,1,4
+44,30,2016-10-08,Mall of Asia Arena,2nd Round,ADMU,UP,52,56,ADMU|C. Ikeh,"Ikeh, Chibueze",21,No,11.67,10,3,3,0,0,4,5,2,1,0,0,4,1,0,5,0
+44,30,2016-10-08,Mall of Asia Arena,2nd Round,ADMU,UP,52,56,ADMU|M. Nieto,"Nieto, Michael",7,Yes,22.33,9,3,6,1,4,2,2,2,0,1,0,1,2,0,0,0
+44,30,2016-10-08,Mall of Asia Arena,2nd Round,ADMU,UP,52,56,ADMU|R. Verano,"Verano, Rafael",22,No,15.50,9,3,7,0,2,3,4,3,2,1,1,2,0,0,2,-5
+44,30,2016-10-08,Mall of Asia Arena,2nd Round,ADMU,UP,52,56,ADMU|T. Ravena,"Ravena, Thirdy",0,No,24.67,6,2,11,0,5,2,3,9,3,2,2,2,1,2,2,-5
+44,30,2016-10-08,Mall of Asia Arena,2nd Round,ADMU,UP,52,56,ADMU|V. Tolentino,"Tolentino, Manuel",5,Yes,21.83,5,2,4,0,0,1,1,7,2,0,1,3,0,0,2,2
+44,30,2016-10-08,Mall of Asia Arena,2nd Round,ADMU,UP,52,56,ADMU|G. Babilonia,"Babilonia, Gideon",18,Yes,28.17,3,1,2,0,0,1,4,11,4,2,1,2,1,1,2,-4
+44,30,2016-10-08,Mall of Asia Arena,2nd Round,ADMU,UP,52,56,ADMU|A. Asistio,"Asistio, Antonio",4,Yes,25.83,0,0,7,0,5,0,0,3,0,2,1,0,1,1,1,5
+44,30,2016-10-08,Mall of Asia Arena,2nd Round,ADMU,UP,52,56,ADMU|J. Nieto,"Nieto, Matthew",12,No,11.83,0,0,4,0,2,0,0,1,0,1,1,0,0,0,0,-8
+44,30,2016-10-08,Mall of Asia Arena,2nd Round,ADMU,UP,52,56,ADMU|J. Mendoza,"Mendoza, Jose",10,No,7.33,0,0,1,0,0,0,0,1,0,0,0,1,0,0,1,-5
+44,30,2016-10-08,Mall of Asia Arena,2nd Round,ADMU,UP,52,56,ADMU|Kr. Porter,"Porter, Kristoffer",14,No,2.67,0,0,1,0,0,0,0,1,0,1,0,0,0,0,0,-4
+44,30,2016-10-08,Mall of Asia Arena,2nd Round,ADMU,UP,52,56,TEAM,Team,,,,0,0,0,0,0,0,0,2,2,0,0,2,0,0,0,
+44,30,2016-10-08,Mall of Asia Arena,2nd Round,ADMU,UP,52,56,TOTALS,Totals,,,200.00,52,18,59,2,24,14,21,43,14,12,8,21,6,5,16,-20
+44,30,2016-10-08,Mall of Asia Arena,2nd Round,UP,ADMU,56,52,UP|J. Manuel,"Manuel, Jose",6,Yes,28.33,15,5,12,1,5,4,4,5,1,0,0,5,0,0,1,-5
+44,30,2016-10-08,Mall of Asia Arena,2nd Round,UP,ADMU,56,52,UP|P. Desiderio,"Desiderio, Andres",18,Yes,32.67,9,3,13,1,3,2,2,5,1,2,2,1,2,1,3,8
+44,30,2016-10-08,Mall of Asia Arena,2nd Round,UP,ADMU,56,52,UP|C. Moralde,"Moralde, Christian",8,No,18.33,8,4,10,0,2,0,0,5,1,1,2,2,0,1,1,8
+44,30,2016-10-08,Mall of Asia Arena,2nd Round,UP,ADMU,56,52,UP|J. Lim,"Lim, Jarrell",12,No,17.50,8,4,6,0,1,0,0,0,0,2,0,1,0,1,2,3
+44,30,2016-10-08,Mall of Asia Arena,2nd Round,UP,ADMU,56,52,UP|C. Vito,"Vito, Christopher",15,Yes,18.50,7,3,9,1,4,0,0,5,3,1,0,2,0,1,3,-7
+44,30,2016-10-08,Mall of Asia Arena,2nd Round,UP,ADMU,56,52,UP|F. Jaboneta,"Jaboneta, Felixberto",17,No,15.33,3,1,3,1,3,0,0,1,1,0,0,1,0,0,3,4
+44,30,2016-10-08,Mall of Asia Arena,2nd Round,UP,ADMU,56,52,UP|J. Prado,"Prado, Jerson",20,No,14.00,2,1,2,0,0,0,0,3,1,1,0,0,0,0,2,5
+44,30,2016-10-08,Mall of Asia Arena,2nd Round,UP,ADMU,56,52,UP|D. Dario,"Dario, Diego",5,Yes,11.83,2,1,2,0,0,0,0,3,1,0,0,1,0,0,1,-7
+44,30,2016-10-08,Mall of Asia Arena,2nd Round,UP,ADMU,56,52,UP|Ja. Gomez de Liano,"Gomez De Liano, Javier",22,No,4.83,2,1,3,0,1,0,0,1,0,0,0,1,0,1,1,-4
+44,30,2016-10-08,Mall of Asia Arena,2nd Round,UP,ADMU,56,52,UP|N. Webb,"Webb, Noah",9,No,15.17,0,0,4,0,0,0,0,6,3,0,1,0,0,0,2,8
+44,30,2016-10-08,Mall of Asia Arena,2nd Round,UP,ADMU,56,52,UP|R. Asilum,"Asilum, Renzar",14,No,10.67,0,0,4,0,0,0,0,2,1,0,0,2,0,0,2,8
+44,30,2016-10-08,Mall of Asia Arena,2nd Round,UP,ADMU,56,52,UP|A. Harris,"Harris, Andrew",21,No,7.17,0,0,1,0,0,0,0,8,4,1,1,2,1,1,0,4
+44,30,2016-10-08,Mall of Asia Arena,2nd Round,UP,ADMU,56,52,UP|P. Romero,"Romero, Paolo",19,Yes,5.67,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,-5
+44,30,2016-10-08,Mall of Asia Arena,2nd Round,UP,ADMU,56,52,TEAM,Team,,,,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,
+44,30,2016-10-08,Mall of Asia Arena,2nd Round,UP,ADMU,56,52,TOTALS,Totals,,,200.00,56,23,69,4,19,6,6,45,17,8,6,18,5,6,21,20
+36,42,2016-10-22,Smart Araneta Coliseum,2nd Round,UE,ADU,71,79,UE|A. Pasaol,"Pasaol, Alvin",23,Yes,23.67,16,6,15,3,9,1,2,5,1,5,0,3,1,0,2,5
+36,42,2016-10-22,Smart Araneta Coliseum,2nd Round,UE,ADU,71,79,UE|P. Varilla,"Varilla, Paul",10,Yes,20.83,13,3,8,2,3,5,6,6,2,3,1,0,0,1,4,-19
+36,42,2016-10-22,Smart Araneta Coliseum,2nd Round,UE,ADU,71,79,UE|N. Abanto,"Abanto, Nick",3,No,26.83,10,5,6,0,0,0,0,4,1,0,0,3,0,1,4,8
+36,42,2016-10-22,Smart Araneta Coliseum,2nd Round,UE,ADU,71,79,UE|R. Penuela,"Penuela, Ralph",14,No,14.17,8,3,8,0,1,2,2,3,2,1,0,0,0,0,1,17
+36,42,2016-10-22,Smart Araneta Coliseum,2nd Round,UE,ADU,71,79,UE|P. Manalang,"Manalang, Philip",18,Yes,31.17,4,1,6,1,4,1,2,1,0,1,0,2,0,0,0,-17
+36,42,2016-10-22,Smart Araneta Coliseum,2nd Round,UE,ADU,71,79,UE|E. Palma,"Palma, Emil",16,Yes,22.00,4,2,5,0,0,0,0,3,1,0,2,1,0,1,3,-30
+36,42,2016-10-22,Smart Araneta Coliseum,2nd Round,UE,ADU,71,79,UE|W. Bartolome,"Bartolome, Wilson",21,No,19.33,4,2,6,0,0,0,0,5,3,2,0,2,0,2,2,8
+36,42,2016-10-22,Smart Araneta Coliseum,2nd Round,UE,ADU,71,79,UE|M. Olayon,"Olayon, Mark",2,No,14.67,4,1,2,0,1,2,4,6,1,2,0,2,0,0,1,-5
+36,42,2016-10-22,Smart Araneta Coliseum,2nd Round,UE,ADU,71,79,UE|A. Armenion,"Armenion, Andrey",4,No,8.83,4,2,2,0,0,0,0,1,0,0,0,1,0,0,2,9
+36,42,2016-10-22,Smart Araneta Coliseum,2nd Round,UE,ADU,71,79,UE|R. De Leon,"De Leon, Ronnie",7,Yes,12.33,2,1,5,0,0,0,0,3,2,1,0,1,0,0,1,-19
+36,42,2016-10-22,Smart Araneta Coliseum,2nd Round,UE,ADU,71,79,UE|S. Gagate,"Gagate, Shannon",6,No,6.17,2,0,0,0,0,2,2,2,1,1,0,0,0,0,1,3
+36,42,2016-10-22,Smart Araneta Coliseum,2nd Round,UE,ADU,71,79,TEAM,Team,,,,0,0,0,0,0,0,0,1,0,0,0,3,0,0,0,
+36,42,2016-10-22,Smart Araneta Coliseum,2nd Round,UE,ADU,71,79,TOTALS,Totals,,,200.00,71,26,63,6,18,13,18,40,14,16,3,18,1,5,21,-40
+36,42,2016-10-22,Smart Araneta Coliseum,2nd Round,ADU,UE,79,71,ADU|P. Sarr,"Sarr, Papi",21,Yes,34.33,25,9,18,0,0,7,9,15,6,1,0,2,3,0,3,11
+36,42,2016-10-22,Smart Araneta Coliseum,2nd Round,ADU,UE,79,71,ADU|J. Ahanmisi,"Ahanmisi, Jerrick",2,Yes,31.17,17,6,10,4,7,1,1,3,0,3,1,3,0,0,4,17
+36,42,2016-10-22,Smart Araneta Coliseum,2nd Round,ADU,UE,79,71,ADU|R. Manalang,"Manalang, Robbie",0,Yes,24.83,9,2,8,2,6,3,3,1,0,2,0,3,0,0,2,12
+36,42,2016-10-22,Smart Araneta Coliseum,2nd Round,ADU,UE,79,71,ADU|S. Manganti,"Manganti, Sean",1,Yes,20.67,8,3,5,0,0,2,2,4,0,3,1,1,1,0,3,11
+36,42,2016-10-22,Smart Araneta Coliseum,2nd Round,ADU,UE,79,71,ADU|T. Mustre,"Mustre, Lee",4,No,18.17,7,3,6,1,3,0,0,4,0,1,1,1,0,0,3,5
+36,42,2016-10-22,Smart Araneta Coliseum,2nd Round,ADU,UE,79,71,ADU|J. Espeleta,"Espeleta, Jonathan",11,Yes,26.33,4,2,9,0,2,0,0,3,2,5,0,3,1,0,1,0
+36,42,2016-10-22,Smart Araneta Coliseum,2nd Round,ADU,UE,79,71,ADU|S. Camacho,"Camacho, Simon",10,No,8.33,4,1,2,0,0,2,2,2,1,0,0,0,0,0,0,10
+36,42,2016-10-22,Smart Araneta Coliseum,2nd Round,ADU,UE,79,71,ADU|N. Paranada,"Paranada, Nicholas",3,No,12.17,3,1,3,0,1,1,2,1,0,1,0,0,0,0,3,-2
+36,42,2016-10-22,Smart Araneta Coliseum,2nd Round,ADU,UE,79,71,ADU|K. Bernardo,"Bernardo, Kristian",20,No,9.33,2,0,1,0,0,2,2,4,2,1,0,0,0,0,0,-3
+36,42,2016-10-22,Smart Araneta Coliseum,2nd Round,ADU,UE,79,71,ADU|D. Ochea,"Ochea, Dawn",5,No,7.33,0,0,1,0,0,0,0,1,1,0,0,1,0,1,2,-13
+36,42,2016-10-22,Smart Araneta Coliseum,2nd Round,ADU,UE,79,71,ADU|H. Ng,"Ng, Harold",17,No,4.50,0,0,2,0,2,0,0,0,0,0,1,0,0,0,1,5
+36,42,2016-10-22,Smart Araneta Coliseum,2nd Round,ADU,UE,79,71,ADU|F. Pasturan,"Pasturan, Frederick",6,No,1.67,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-10
+36,42,2016-10-22,Smart Araneta Coliseum,2nd Round,ADU,UE,79,71,ADU|R. Chua,"Chua, Ralph",8,No,1.17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,-3
+36,42,2016-10-22,Smart Araneta Coliseum,2nd Round,ADU,UE,79,71,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,
+36,42,2016-10-22,Smart Araneta Coliseum,2nd Round,ADU,UE,79,71,TOTALS,Totals,,,200.00,79,27,65,7,21,18,21,38,12,17,4,16,5,1,23,40
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UP,UE,67,80,UP|J. Manuel,"Manuel, Jose",6,Yes,30.50,13,3,10,1,7,6,10,7,1,0,1,4,0,0,2,-23
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UP,UE,67,80,UP|C. Moralde,"Moralde, Christian",8,Yes,22.00,13,3,8,0,0,7,9,6,0,1,0,1,0,2,1,-2
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UP,UE,67,80,UP|P. Desiderio,"Desiderio, Andres",18,No,27.00,12,5,13,1,1,1,3,8,4,1,0,2,0,0,5,-16
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UP,UE,67,80,UP|N. Webb,"Webb, Noah",9,Yes,28.17,6,2,4,0,0,2,2,9,4,2,1,0,0,1,4,-12
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UP,UE,67,80,UP|Ja. Gomez de Liano,"Gomez De Liano, Javier",22,No,21.00,5,2,7,1,3,0,0,2,0,3,1,1,0,1,3,-2
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UP,UE,67,80,UP|C. Vito,"Vito, Christopher",15,No,10.83,5,2,5,1,4,0,0,2,0,1,0,1,0,0,1,1
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UP,UE,67,80,UP|R. Asilum,"Asilum, Renzar",14,Yes,10.50,5,2,4,1,1,0,0,0,0,0,0,1,0,1,1,-4
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UP,UE,67,80,UP|D. Dario,"Dario, Diego",5,No,14.50,3,1,2,1,2,0,0,3,0,1,1,0,0,0,1,2
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UP,UE,67,80,UP|J. Lim,"Lim, Jarrell",12,No,14.50,2,0,6,0,4,2,2,4,0,1,0,1,0,1,1,-10
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UP,UE,67,80,UP|K. Lao,"Lao, Kyles",4,No,5.00,2,1,2,0,0,0,0,0,0,1,1,1,0,0,1,-2
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UP,UE,67,80,UP|A. Harris,"Harris, Andrew",21,No,4.17,1,0,0,0,0,1,2,0,0,0,0,0,0,0,2,-1
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UP,UE,67,80,UP|J. Prado,"Prado, Jerson",20,Yes,8.00,0,0,2,0,0,0,0,2,1,0,0,0,0,0,0,1
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UP,UE,67,80,UP|F. Jaboneta,"Jaboneta, Felixberto",17,No,3.83,0,0,2,0,2,0,0,0,0,1,0,1,0,0,1,-2
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UP,UE,67,80,TEAM,Team,,,,0,0,0,0,0,0,0,1,1,0,0,2,0,0,0,
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UP,UE,67,80,TOTALS,Totals,,,200.00,67,21,65,6,24,19,28,44,11,12,5,15,0,6,23,-70
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UE,UP,80,67,UE|P. Manalang,"Manalang, Philip",18,Yes,26.83,14,4,8,0,2,6,7,6,1,2,2,2,0,0,0,9
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UE,UP,80,67,UE|E. Palma,"Palma, Emil",16,Yes,21.50,14,6,11,0,0,2,3,4,2,0,1,2,1,0,0,13
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UE,UP,80,67,UE|E. Batiller,"Batiller, Edson",15,No,18.33,14,5,10,1,4,3,4,3,1,0,1,2,0,0,2,4
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UE,UP,80,67,UE|A. Pasaol,"Pasaol, Alvin",23,Yes,20.17,11,4,16,0,2,3,3,6,3,1,0,2,0,0,4,12
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UE,UP,80,67,UE|W. Bartolome,"Bartolome, Wilson",21,No,17.33,7,3,5,0,0,1,1,1,1,0,0,1,2,0,3,-1
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UE,UP,80,67,UE|P. Varilla,"Varilla, Paul",10,Yes,20.83,6,2,4,0,1,2,2,5,1,1,0,2,0,0,3,0
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UE,UP,80,67,UE|M. Olayon,"Olayon, Mark",2,No,19.17,5,2,6,1,4,0,0,4,0,3,0,0,0,0,3,8
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UE,UP,80,67,UE|C. Derige,"Derige, Clark",11,No,3.67,3,1,2,0,1,1,1,2,0,0,0,0,0,0,0,7
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UE,UP,80,67,UE|N. Abanto,"Abanto, Nick",3,No,19.83,2,1,5,0,0,0,0,7,1,0,0,0,1,0,2,2
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UE,UP,80,67,UE|R. Acuno,"Acuno, Rey",17,Yes,11.33,2,1,3,0,0,0,0,2,1,1,1,0,1,0,0,5
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UE,UP,80,67,UE|S. Gagate,"Gagate, Shannon",6,No,7.67,2,0,1,0,0,2,2,3,2,0,0,0,1,0,2,9
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UE,UP,80,67,UE|E. Charcos,"Charcos, Edgar",8,No,13.33,0,0,2,0,2,0,0,2,0,1,0,2,0,0,0,2
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UE,UP,80,67,TEAM,Team,,,,0,0,0,0,0,0,0,3,0,0,0,0,0,0,0,
+48,55,2016-11-13,Smart Araneta Coliseum,2nd Round,UE,UP,80,67,TOTALS,Totals,,,200.00,80,29,73,2,16,20,23,48,13,9,5,13,6,0,19,70
+53,34,2016-10-12,Mall of Asia Arena,2nd Round,UST,FEU,48,59,UST|L. Vigil,"Vigil, Louie",18,Yes,29.50,18,6,16,1,3,5,7,6,2,2,0,7,1,1,4,-6
+53,34,2016-10-12,Mall of Asia Arena,2nd Round,UST,FEU,48,59,UST|D. Lee,"Lee, Dean",9,No,24.33,12,4,15,2,9,2,2,5,2,0,0,1,0,0,5,-10
+53,34,2016-10-12,Mall of Asia Arena,2nd Round,UST,FEU,48,59,UST|J. Faundo,"Faundo, Jeepy",15,No,33.67,10,4,11,0,0,2,4,17,7,2,1,3,0,4,1,-3
+53,34,2016-10-12,Mall of Asia Arena,2nd Round,UST,FEU,48,59,UST|W. Afoakwah,"Afoakwah, William",17,Yes,27.17,2,1,2,0,0,0,0,5,0,1,0,1,2,0,3,-5
+53,34,2016-10-12,Mall of Asia Arena,2nd Round,UST,FEU,48,59,UST|J. Sheriff,"Sheriff, Jon",6,Yes,25.17,2,1,8,0,0,0,0,1,0,1,3,0,0,0,3,-7
+53,34,2016-10-12,Mall of Asia Arena,2nd Round,UST,FEU,48,59,UST|J. Arana,"Arana, Justin",16,No,12.17,2,1,2,0,0,0,0,3,0,1,0,2,0,0,0,-6
+53,34,2016-10-12,Mall of Asia Arena,2nd Round,UST,FEU,48,59,UST|R. Subido,"Subido, Henri",10,No,8.67,2,1,6,0,2,0,0,1,1,0,0,1,0,1,0,-8
+53,34,2016-10-12,Mall of Asia Arena,2nd Round,UST,FEU,48,59,UST|Z. Huang,"Huang, Zachary",13,Yes,19.83,0,0,5,0,1,0,0,5,3,2,0,2,1,0,3,-4
+53,34,2016-10-12,Mall of Asia Arena,2nd Round,UST,FEU,48,59,UST|J. Macasaet,"Macasaet, Jan",12,Yes,7.00,0,0,3,0,0,0,0,1,1,0,0,1,0,0,2,-8
+53,34,2016-10-12,Mall of Asia Arena,2nd Round,UST,FEU,48,59,UST|K. Lao,"Lao, Kent",19,No,6.33,0,0,1,0,0,0,0,1,0,0,0,0,0,0,1,-2
+53,34,2016-10-12,Mall of Asia Arena,2nd Round,UST,FEU,48,59,UST|W. De Guzman,"De Guzman, Oliver",8,No,6.17,0,0,0,0,0,0,0,1,0,0,0,1,0,0,0,4
+53,34,2016-10-12,Mall of Asia Arena,2nd Round,UST,FEU,48,59,TEAM,Team,,,,0,0,0,0,0,0,0,1,0,0,0,2,0,0,0,
+53,34,2016-10-12,Mall of Asia Arena,2nd Round,UST,FEU,48,59,TOTALS,Totals,,,200.00,48,18,69,3,15,9,13,47,16,9,4,21,4,6,22,-55
+53,34,2016-10-12,Mall of Asia Arena,2nd Round,FEU,UST,59,48,FEU|A. Trinidad,"Trinidad, Allen",4,Yes,23.33,16,5,13,4,9,2,2,3,1,1,1,1,0,0,2,16
+53,34,2016-10-12,Mall of Asia Arena,2nd Round,FEU,UST,59,48,FEU|R. Jose,"Jose, Raymar",6,Yes,22.00,9,4,10,0,0,1,1,14,3,2,0,6,0,2,0,8
+53,34,2016-10-12,Mall of Asia Arena,2nd Round,FEU,UST,59,48,FEU|W. Comboy,"Comboy, Wendelino",10,No,27.83,8,3,7,1,3,1,2,6,2,5,0,3,1,0,1,1
+53,34,2016-10-12,Mall of Asia Arena,2nd Round,FEU,UST,59,48,FEU|R. Escoto,"Escoto, Richard",21,No,20.50,8,3,6,0,1,2,3,3,1,0,0,1,0,0,1,10
+53,34,2016-10-12,Mall of Asia Arena,2nd Round,FEU,UST,59,48,FEU|K. Holmqvist,"Holmqvist, Ken",18,No,13.83,6,3,6,0,0,0,0,5,2,1,0,1,0,0,2,7
+53,34,2016-10-12,Mall of Asia Arena,2nd Round,FEU,UST,59,48,FEU|P. Orizu,"Orizu, Prince",17,Yes,22.00,4,2,4,0,0,0,0,5,0,0,0,0,5,0,2,2
+53,34,2016-10-12,Mall of Asia Arena,2nd Round,FEU,UST,59,48,FEU|R. Dennison,"Dennison, Ron",7,No,20.83,3,1,7,0,0,1,2,7,1,0,0,1,0,1,1,2
+53,34,2016-10-12,Mall of Asia Arena,2nd Round,FEU,UST,59,48,FEU|K. Bayquin,"Bayquin, Kimlee",9,No,11.17,3,1,2,0,1,1,2,2,1,1,1,1,0,0,1,0
+53,34,2016-10-12,Mall of Asia Arena,2nd Round,FEU,UST,59,48,FEU|M. Arong,"Arong, Monbert",12,Yes,20.33,2,1,9,0,4,0,0,0,0,2,1,3,0,1,1,10
+53,34,2016-10-12,Mall of Asia Arena,2nd Round,FEU,UST,59,48,FEU|K. Tuffin,"Tuffin, Kenneth",20,Yes,12.00,0,0,0,0,0,0,2,1,0,1,0,2,0,0,2,6
+53,34,2016-10-12,Mall of Asia Arena,2nd Round,FEU,UST,59,48,FEU|A. Denila,"Denila, Augus",11,No,3.83,0,0,1,0,1,0,0,0,0,0,0,3,0,0,2,0
+53,34,2016-10-12,Mall of Asia Arena,2nd Round,FEU,UST,59,48,FEU|B. Ebona,"Ebona, Kevin",8,No,1.67,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-5
+53,34,2016-10-12,Mall of Asia Arena,2nd Round,FEU,UST,59,48,FEU|S. Roxas,"Roxas, Stephen",16,No,0.67,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-2
+53,34,2016-10-12,Mall of Asia Arena,2nd Round,FEU,UST,59,48,TEAM,Team,,,,0,0,0,0,0,0,0,2,1,0,0,0,0,0,0,
+53,34,2016-10-12,Mall of Asia Arena,2nd Round,FEU,UST,59,48,TOTALS,Totals,,,200.00,59,23,65,5,19,8,14,48,12,13,3,22,6,4,15,55
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,83,71,ADMU|A. Black,"Black, Norman",8,No,19.00,16,7,10,0,0,2,4,7,2,0,0,5,1,1,1,6
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,83,71,ADMU|J. Nieto,"Nieto, Matthew",12,No,24.33,15,6,8,0,2,3,4,2,0,4,2,2,0,0,2,17
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,83,71,ADMU|A. Wong,"Wong, John",3,Yes,16.50,11,4,7,2,5,1,2,0,0,5,2,3,0,0,3,-3
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,83,71,ADMU|I. Go,"Go, George",11,No,23.17,10,4,7,0,1,2,2,7,2,0,0,2,1,0,4,15
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,83,71,ADMU|A. Asistio,"Asistio, Antonio",4,Yes,17.33,9,3,7,3,7,0,0,1,0,1,0,1,0,0,1,5
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,83,71,ADMU|R. Verano,"Verano, Rafael",22,No,19.50,6,3,7,0,1,0,0,6,3,1,0,5,1,0,1,8
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,83,71,ADMU|T. Ravena,"Ravena, Thirdy",0,No,26.50,4,1,3,0,0,2,5,9,1,5,1,5,0,0,2,14
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,83,71,ADMU|V. Tolentino,"Tolentino, Manuel",5,Yes,15.83,4,2,3,0,0,0,0,4,2,0,2,2,0,0,4,2
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,83,71,ADMU|M. Nieto,"Nieto, Michael",7,Yes,14.67,4,2,8,0,3,0,0,5,2,1,1,1,0,0,1,-6
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,83,71,ADMU|J. Mendoza,"Mendoza, Jose",10,No,3.50,4,1,3,1,1,1,2,0,0,0,0,0,0,0,0,1
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,83,71,ADMU|C. Ikeh,"Ikeh, Chibueze",21,No,13.00,0,0,2,0,0,0,2,4,2,2,0,0,1,1,4,2
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,83,71,ADMU|G. Babilonia,"Babilonia, Gideon",18,Yes,6.67,0,0,0,0,0,0,0,2,1,1,0,0,0,0,4,-1
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,83,71,TEAM,Team,,,,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,ADMU,DLSU,83,71,TOTALS,Totals,,,200.00,83,33,65,6,20,11,21,48,15,20,8,26,4,2,27,60
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,DLSU,ADMU,71,83,DLSU|J. Teng,"Teng, Jeron",21,Yes,27.17,18,6,17,1,2,5,8,3,1,3,0,1,1,1,5,-7
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,DLSU,ADMU,71,83,DLSU|B. Mbala,"Mbala, Ben",23,Yes,31.83,17,5,13,0,0,7,11,15,10,1,0,7,1,1,4,-5
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,DLSU,ADMU,71,83,DLSU|A. Melecio,"Melecio, Aljun",11,No,24.83,11,4,13,3,11,0,1,0,0,0,1,0,0,0,2,-9
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,DLSU,ADMU,71,83,DLSU|K. Montalbo,"Montalbo, Kib",15,No,27.17,6,1,7,0,3,4,4,2,1,3,9,0,0,1,3,-14
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,DLSU,ADMU,71,83,DLSU|A. Caracut,"Caracut, Andrei",30,Yes,15.67,6,2,5,1,4,1,1,0,0,1,0,1,0,0,1,1
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,DLSU,ADMU,71,83,DLSU|Ra. Rivero,"Rivero, Prince",9,No,6.83,4,2,2,0,0,0,0,2,1,0,0,0,0,0,0,-2
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,DLSU,ADMU,71,83,DLSU|J. Perkins,"Perkins, Jason",10,Yes,17.67,3,1,2,0,1,1,2,6,3,0,0,2,0,0,1,-4
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,DLSU,ADMU,71,83,DLSU|T. Torres,"Torres, Thomas",18,Yes,17.67,3,1,7,0,4,1,3,6,2,2,1,0,0,0,1,-2
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,DLSU,ADMU,71,83,DLSU|A. Tratter,"Tratter, Abu",5,No,16.33,3,1,9,0,0,1,1,5,5,0,0,2,0,1,0,-16
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,DLSU,ADMU,71,83,DLSU|J. Go,"Go, Jollo",22,No,6.83,0,0,1,0,1,0,0,1,1,0,0,4,0,0,2,1
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,DLSU,ADMU,71,83,DLSU|Ri. Rivero,"Rivero, Ricci",6,No,5.00,0,0,4,0,0,0,0,0,0,0,0,1,0,0,1,-5
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,DLSU,ADMU,71,83,DLSU|J. Baltazar,"Baltazar, Justine",35,No,2.17,0,0,0,0,0,0,0,0,0,0,0,1,0,0,1,0
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,DLSU,ADMU,71,83,DLSU|J. Sargent,"Sargent, Julian",1,No,0.83,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,2
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,DLSU,ADMU,71,83,TEAM,Team,,,,0,0,0,0,0,0,0,3,1,0,0,1,0,0,0,
+16,48,2016-11-05,Smart Araneta Coliseum,2nd Round,DLSU,ADMU,71,83,TOTALS,Totals,,,200.00,71,23,80,5,26,20,31,43,25,10,11,20,2,4,22,-60
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,FEU,ADU,75,65,FEU|A. Inigo,"Inigo, Alejandrino",5,No,22.33,13,5,7,1,1,2,3,4,2,4,1,1,0,0,1,18
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,FEU,ADU,75,65,FEU|R. Escoto,"Escoto, Richard",21,No,17.00,13,5,10,0,0,3,6,5,5,0,0,4,0,1,3,3
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,FEU,ADU,75,65,FEU|R. Jose,"Jose, Raymar",6,Yes,28.67,11,4,14,0,1,3,6,12,7,1,1,6,0,1,2,12
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,FEU,ADU,75,65,FEU|K. Bayquin,"Bayquin, Kimlee",9,Yes,20.00,9,3,6,1,3,2,2,3,1,1,1,1,0,0,1,9
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,FEU,ADU,75,65,FEU|M. Arong,"Arong, Monbert",12,No,14.67,7,3,9,0,1,1,1,4,1,0,0,1,0,2,2,-4
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,FEU,ADU,75,65,FEU|K. Holmqvist,"Holmqvist, Ken",18,No,8.17,5,2,2,0,0,1,1,2,1,0,0,0,0,0,5,-2
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,FEU,ADU,75,65,FEU|P. Orizu,"Orizu, Prince",17,Yes,20.17,3,1,3,0,0,1,1,7,2,0,0,2,3,0,4,6
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,FEU,ADU,75,65,FEU|J. Nunag,"Nunag, Joseph",13,No,15.83,3,1,5,0,1,1,2,2,0,1,0,2,0,0,1,4
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,FEU,ADU,75,65,FEU|K. Tuffin,"Tuffin, Kenneth",20,No,9.67,3,1,3,1,2,0,0,0,0,0,0,1,0,0,0,-8
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,FEU,ADU,75,65,FEU|R. Dennison,"Dennison, Ron",7,Yes,14.67,2,1,3,0,0,0,0,2,0,2,0,0,0,0,5,11
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,FEU,ADU,75,65,FEU|A. Trinidad,"Trinidad, Allen",4,Yes,13.50,2,0,5,0,2,2,2,3,1,3,0,1,0,0,0,-1
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,FEU,ADU,75,65,FEU|W. Comboy,"Comboy, Wendelino",10,No,8.67,2,1,3,0,1,0,0,4,1,2,0,0,0,0,1,4
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,FEU,ADU,75,65,FEU|B. Bienes,"Bienes, Brandrey",15,No,2.67,2,1,1,0,0,0,0,3,1,0,0,0,0,0,0,-2
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,FEU,ADU,75,65,FEU|B. Ebona,"Ebona, Kevin",8,No,2.83,0,0,0,0,0,0,0,2,1,0,0,1,0,0,0,3
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,FEU,ADU,75,65,FEU|A. Denila,"Denila, Augus",11,No,1.17,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,-3
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,FEU,ADU,75,65,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,FEU,ADU,75,65,TOTALS,Totals,,,200.00,75,28,71,3,12,16,24,53,23,14,3,21,3,4,25,50
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,ADU,FEU,65,75,ADU|J. Ahanmisi,"Ahanmisi, Jerrick",2,Yes,33.50,19,5,10,1,3,8,10,5,0,3,0,0,0,0,0,-8
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,ADU,FEU,65,75,ADU|P. Sarr,"Sarr, Papi",21,Yes,28.83,11,4,10,0,0,3,7,7,3,2,0,4,0,0,4,0
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,ADU,FEU,65,75,ADU|T. Mustre,"Mustre, Lee",4,No,15.50,10,3,8,2,6,2,3,3,0,0,1,2,0,0,1,-4
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,ADU,FEU,65,75,ADU|R. Manalang,"Manalang, Robbie",0,Yes,28.50,8,2,9,2,6,2,2,1,1,1,1,3,0,0,0,-8
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,ADU,FEU,65,75,ADU|S. Manganti,"Manganti, Sean",1,No,24.50,6,3,6,0,0,0,2,7,2,2,1,1,1,2,4,-10
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,ADU,FEU,65,75,ADU|J. Espeleta,"Espeleta, Jonathan",11,No,9.83,4,2,5,0,1,0,0,3,2,2,0,1,1,1,3,3
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,ADU,FEU,65,75,ADU|S. Camacho,"Camacho, Simon",10,No,12.83,3,1,2,0,0,1,1,2,0,1,0,0,2,0,3,-5
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,ADU,FEU,65,75,ADU|F. Pasturan,"Pasturan, Frederick",6,No,11.33,2,1,3,0,0,0,0,2,0,1,1,0,0,0,2,-1
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,ADU,FEU,65,75,ADU|D. Ochea,"Ochea, Dawn",5,Yes,9.50,2,1,1,0,0,0,0,0,0,0,0,1,0,0,4,3
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,ADU,FEU,65,75,ADU|F. Tungcab,"Tungcab, Frederick",7,Yes,14.83,0,0,3,0,0,0,0,2,0,1,0,4,0,0,1,-10
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,ADU,FEU,65,75,ADU|H. Ng,"Ng, Harold",17,No,6.83,0,0,1,0,1,0,0,0,0,1,1,0,0,0,2,-2
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,ADU,FEU,65,75,ADU|K. Bernardo,"Bernardo, Kristian",20,No,4.00,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,-8
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,ADU,FEU,65,75,TEAM,Team,,,,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,
+3,7,2016-09-11,Smart Araneta Coliseum,1st Round,ADU,FEU,65,75,TOTALS,Totals,,,200.00,65,22,58,5,17,16,25,34,8,14,5,18,4,3,24,-50

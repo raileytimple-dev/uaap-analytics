@@ -14,41 +14,49 @@
     "mvp": {
       "full_name": "Ben Mbala",
       "fsa": true,
-      "team": "DLSU"
+      "team": "DLSU",
+      "id": "DLSU|B. Mbala"
     },
     "roy": {
       "full_name": "Aljun Jay Melecio",
-      "team": "DLSU"
+      "team": "DLSU",
+      "id": "DLSU|A. Melecio"
     },
     "finals_mvp": {
       "full_name": "Jeron Teng",
-      "team": "DLSU"
+      "team": "DLSU",
+      "id": "DLSU|J. Teng"
     },
     "mythical": [
       {
         "full_name": "Ben Mbala",
         "fsa": true,
-        "team": "DLSU"
+        "team": "DLSU",
+        "id": "DLSU|B. Mbala"
       },
       {
         "full_name": "Jeron Teng",
-        "team": "DLSU"
+        "team": "DLSU",
+        "id": "DLSU|J. Teng"
       },
       {
         "full_name": "Paul Desiderio",
-        "team": "UP"
+        "team": "UP",
+        "id": "UP|P. Desiderio"
       },
       {
         "full_name": "Raymar Jose",
-        "team": "FEU"
+        "team": "FEU",
+        "id": "FEU|R. Jose"
       },
       {
         "full_name": "Thirdy Ravena",
-        "team": "ADMU"
+        "team": "ADMU",
+        "id": "ADMU|T. Ravena"
       }
     ]
   },
-  "note": "All elimination and playoff scores are available. Elimination dates, round-by-round order, complete rosters, player box scores and SP breakdowns still need source records.",
+  "note": "All elimination and playoff scores are available. Box scores cover 22 of the 56 elimination games and 1 of the 5 Final Four and Finals games. 27 of 61 games have dates. Dates for the other 34 elimination games, round-by-round order, complete rosters and the other box scores still need source records.",
   "official_elimination_order": [
     {
       "rank": 1,
@@ -99,5 +107,516 @@
       "l": 11
     }
   ],
-  "official_elimination_order_source": "https://en.wikipedia.org/wiki/UAAP_Season_79_basketball_tournaments"
+  "official_elimination_order_source": "https://en.wikipedia.org/wiki/UAAP_Season_79_basketball_tournaments",
+  "box_score_source": "Official UAAP game-statistics sheets supplied by the user (data/s79/source/user_official_sheets.csv, images in data/s79/source/images/) and one posted by @ompongski (data/s79/source/ompongski_official_sheets.csv)",
+  "profile_overrides": {
+    "ADMU|A. Asistio": {
+      "full_name": "Antonio Asistio",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "ADMU|A. Black": {
+      "full_name": "Aaron Black",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "ADMU|A. Wong": {
+      "full_name": "Adrian Wong",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "ADMU|C. Ikeh": {
+      "full_name": "Chiz Ikeh",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "ADMU|G. Babilonia": {
+      "full_name": "Gideon Babilonia",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 21 (user-supplied image)"
+    },
+    "ADMU|I. Go": {
+      "full_name": "Isaac Go",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "ADMU|J. Mendoza": {
+      "full_name": "Jose Lorenzo \"Jolo\" Mendoza",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "ADMU|J. Nieto": {
+      "full_name": "Matt Nieto",
+      "full_name_source": "Linked career in data/uaap_careers.json"
+    },
+    "ADMU|Kr. Porter": {
+      "full_name": "Kris Porter",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "ADMU|M. Nieto": {
+      "full_name": "Mike Nieto",
+      "full_name_source": "Linked career in data/uaap_careers.json"
+    },
+    "ADMU|R. Verano": {
+      "full_name": "Rafael Lorenzo “Raffy” Verano",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "ADMU|S. Ildefonso": {
+      "full_name": "Shaun Danielle Ildefonso",
+      "full_name_source": "Linked career in data/uaap_careers.json"
+    },
+    "ADMU|T. Ravena": {
+      "full_name": "Thirdy Ravena",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "ADMU|V. Tolentino": {
+      "full_name": "Vince Tolentino",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "ADU|A. Barrere": {
+      "full_name": "Alexis Barrere",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 57 (user-supplied image)"
+    },
+    "ADU|D. Ochea": {
+      "full_name": "Dawn Ochea",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "ADU|F. Pasturan": {
+      "full_name": "Frederick Pasturan",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 56 (user-supplied image)"
+    },
+    "ADU|F. Tungcab": {
+      "full_name": "Frederick Jaydee Tungcab",
+      "full_name_source": "Linked career in data/uaap_careers.json"
+    },
+    "ADU|H. Ng": {
+      "full_name": "Harold Ng",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 57 (user-supplied image)"
+    },
+    "ADU|J. Ahanmisi": {
+      "full_name": "Jerrick Ahanmisi",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "ADU|J. Espeleta": {
+      "full_name": "Jonathan Espeleta",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "ADU|K. Bernardo": {
+      "full_name": "Kristian Bernardo",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "ADU|N. Paranada": {
+      "full_name": "Nicholas Paranada",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "ADU|P. Sarr": {
+      "full_name": "Papi Sarr",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "ADU|R. Chua": {
+      "full_name": "Ralph Chua",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "ADU|R. Manalang": {
+      "full_name": "Robbie Manalang",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "ADU|S. Camacho": {
+      "full_name": "Simon Camacho",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "ADU|S. Manganti": {
+      "full_name": "Sean Manganti",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "ADU|T. Mustre": {
+      "full_name": "Terrence Mustre",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "DLSU|A. Caracut": {
+      "full_name": "Andrei Caracut",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "DLSU|A. Melecio": {
+      "full_name": "Aljun Melecio",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "DLSU|A. Tratter": {
+      "full_name": "Abu Tratter",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "DLSU|B. Mbala": {
+      "full_name": "Ben Mbala",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "DLSU|B. Paraiso": {
+      "full_name": "Brent Paraiso",
+      "full_name_source": "Linked career in data/uaap_careers.json"
+    },
+    "DLSU|J. Baltazar": {
+      "full_name": "Justine Baltazar",
+      "full_name_source": "Linked career in data/uaap_careers.json"
+    },
+    "DLSU|J. Go": {
+      "full_name": "Jose Go",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "DLSU|J. Perkins": {
+      "full_name": "Jason Perkins",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 57 (user-supplied image)"
+    },
+    "DLSU|J. Sargent": {
+      "full_name": "Julian Sargent",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 6 (user-supplied image)"
+    },
+    "DLSU|J. Teng": {
+      "full_name": "Jeron Teng",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 6 (user-supplied image)"
+    },
+    "DLSU|K. Montalbo": {
+      "full_name": "Kirell Montalbo",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "DLSU|M. Dyke": {
+      "full_name": "Mark Dyke",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "DLSU|Ra. Rivero": {
+      "full_name": "Rasleigh Rivero",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "DLSU|Ri. Rivero": {
+      "full_name": "Ricci Paolo Rivero",
+      "full_name_source": "Linked career in data/uaap_careers.json"
+    },
+    "DLSU|T. Torres": {
+      "full_name": "Thomas Torres",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 6 (user-supplied image)"
+    },
+    "FEU|A. Denila": {
+      "full_name": "Augus Denila",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 19 (user-supplied image)"
+    },
+    "FEU|A. Inigo": {
+      "full_name": "Alejandrino Inigo",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "FEU|A. Trinidad": {
+      "full_name": "Allen Trinidad",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "FEU|B. Bienes": {
+      "full_name": "Brandrey Bienes",
+      "full_name_source": "Linked career in data/uaap_careers.json"
+    },
+    "FEU|B. Ebona": {
+      "full_name": "Barkley Ebona",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "FEU|J. Nunag": {
+      "full_name": "Joseph Nunag",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "FEU|K. Bayquin": {
+      "full_name": "Kimlee Bayquin",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "FEU|K. Holmqvist": {
+      "full_name": "Ken Holmqvist",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 37 (user-supplied image)"
+    },
+    "FEU|K. Tuffin": {
+      "full_name": "Ken Tuffin",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "FEU|M. Arong": {
+      "full_name": "Monbert Arong",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 37 (user-supplied image)"
+    },
+    "FEU|P. Orizu": {
+      "full_name": "Prince Orizu",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "FEU|R. Dennison": {
+      "full_name": "Ron Dennison",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "FEU|R. Escoto": {
+      "full_name": "Richard Escoto",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "FEU|R. Jose": {
+      "full_name": "Raymar Jose",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 37 (user-supplied image)"
+    },
+    "FEU|S. Roxas": {
+      "full_name": "Stephen Roxas",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 34 (user-supplied image)"
+    },
+    "FEU|W. Comboy": {
+      "full_name": "Wendell Comboy",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "NU|A. Aroga": {
+      "full_name": "Alfred Aroga",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 56 (user-supplied image)"
+    },
+    "NU|C. Diputado": {
+      "full_name": "Chami Diputado",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "NU|C. Mosqueda": {
+      "full_name": "Chino Mosqueda",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "NU|D. Yu": {
+      "full_name": "Dave Wilson Yu",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "NU|J. Alejandro": {
+      "full_name": "Jayjay Alejandro",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "NU|J. Diputado": {
+      "full_name": "Jess Diputado",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "NU|J. Gallego": {
+      "full_name": "JV Gallego",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "NU|J. Sinclair": {
+      "full_name": "Joshua Sinclair",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "NU|K. Go": {
+      "full_name": "Kins Go",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 40 (user-supplied image)"
+    },
+    "NU|M. Aquino": {
+      "full_name": "Matthew Aquino",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "NU|M. Pate": {
+      "full_name": "Michael Pate",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 40 (user-supplied image)"
+    },
+    "NU|M. Salem": {
+      "full_name": "Matt Salem",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "NU|M. Salim": {
+      "full_name": "Mohammad Al-Yousouf Salim",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "NU|N. Abatayo": {
+      "full_name": "Nico Abatayo",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "NU|R. Morido": {
+      "full_name": "Reggie Morido",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "NU|T. Rangel": {
+      "full_name": "Tzaddy Rangel",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UE|A. Armenion": {
+      "full_name": "Andrey Armenion",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UE|A. Pasaol": {
+      "full_name": "Alvin Pasaol",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UE|C. Derige": {
+      "full_name": "Clark Derige",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UE|E. Batiller": {
+      "full_name": "Edson Batiller",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 22 (user-supplied image)"
+    },
+    "UE|E. Charcos": {
+      "full_name": "Edgar Charcos",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 22 (user-supplied image)"
+    },
+    "UE|E. Palma": {
+      "full_name": "Emil Palma",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 22 (user-supplied image)"
+    },
+    "UE|M. Olayon": {
+      "full_name": "Mark Olayon",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UE|N. Abanto": {
+      "full_name": "Nick Abanto",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UE|P. Manalang": {
+      "full_name": "Phillip Manalang",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UE|P. Varilla": {
+      "full_name": "Paul Varilla",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 22 (user-supplied image)"
+    },
+    "UE|R. Acuno": {
+      "full_name": "Rey Mark Acuno",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UE|R. De Leon": {
+      "full_name": "Ronnie De Leon",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 22 (user-supplied image)"
+    },
+    "UE|R. Penuela": {
+      "full_name": "Ralph Penuela",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 22 (user-supplied image)"
+    },
+    "UE|S. Gagate": {
+      "full_name": "Shannon Gagate",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UE|W. Bartolome": {
+      "full_name": "Wilson Bartolome",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UP|A. Harris": {
+      "full_name": "Andrew Harris",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UP|C. Moralde": {
+      "full_name": "Christian Moralde",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 6 (user-supplied image)"
+    },
+    "UP|C. Vito": {
+      "full_name": "Christopher Vito",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UP|D. Dario": {
+      "full_name": "Diego Dario",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UP|D. Longa": {
+      "full_name": "Dominic Longa",
+      "full_name_source": "Linked career in data/uaap_careers.json"
+    },
+    "UP|F. Jaboneta": {
+      "full_name": "Felix Jaboneta",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UP|J. Espanola": {
+      "full_name": "John Espanola",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UP|J. Lim": {
+      "full_name": "Jarrell Lim",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UP|J. Manuel": {
+      "full_name": "Jose Manuel",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 6 (user-supplied image)"
+    },
+    "UP|J. Prado": {
+      "full_name": "Jerson Prado",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UP|Ja. Gomez de Liano": {
+      "full_name": "Javi Gomez de Liano",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UP|K. Lao": {
+      "full_name": "Kyles Lao",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UP|N. Webb": {
+      "full_name": "Noah Gabriel Webb",
+      "full_name_source": "Linked career in data/uaap_careers.json"
+    },
+    "UP|P. Desiderio": {
+      "full_name": "Paul Desiderio",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UP|P. Romero": {
+      "full_name": "Paolo Romero",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UP|R. Asilum": {
+      "full_name": "Renzar Asilum",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 6 (user-supplied image)"
+    },
+    "UST|D. Lee": {
+      "full_name": "Dean Marvin Lee",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UST|J. Arana": {
+      "full_name": "Justin Arana",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UST|J. Faundo": {
+      "full_name": "Jeepy Faundo",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UST|J. Macasaet": {
+      "full_name": "Jon Macasaet",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UST|J. Sheriff": {
+      "full_name": "Jon Sheriff",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 50 (user-supplied image)"
+    },
+    "UST|K. Lao": {
+      "full_name": "Kent Lao",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 50 (user-supplied image)"
+    },
+    "UST|L. Vigil": {
+      "full_name": "Louie Vigil",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 50 (user-supplied image)"
+    },
+    "UST|M. Bonleon": {
+      "full_name": "Mario Bonleon II",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UST|R. Basibas": {
+      "full_name": "Regie Basibas",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UST|R. Caunan": {
+      "full_name": "Riq Caunan",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UST|R. Subido": {
+      "full_name": "Renzo Subido",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UST|W. Afoakwah": {
+      "full_name": "William Afoakwah",
+      "full_name_source": "Official UAAP game-statistics sheet, Season 79 game 50 (user-supplied image)"
+    },
+    "UST|W. De Guzman": {
+      "full_name": "Wendell De Guzman",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UST|Z. Huang": {
+      "full_name": "Zach Huang",
+      "full_name_source": "Same player id and name in later UAAP seasons"
+    }
+  },
+  "sheet_rounds": {
+    "20": "r1",
+    "56": "r2",
+    "29": "r2",
+    "31": "r2",
+    "19": "r1",
+    "18": "r1",
+    "21": "r1",
+    "39": "r2",
+    "52": "r2",
+    "27": "r1",
+    "13": "r1",
+    "49": "r1",
+    "47": "r2",
+    "1": "r1",
+    "2": "r1",
+    "44": "r2",
+    "36": "r2",
+    "48": "r2",
+    "53": "r2",
+    "16": "r2",
+    "3": "r1",
+    "25": "r1"
+  }
 }

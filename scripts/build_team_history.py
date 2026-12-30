@@ -1,17 +1,21 @@
-"""Build site/data/team-history.json: every UAAP men's season of the Final Four era (Season 57 on) in one small file.
+"""Build site/data/team-history.json: every UAAP men's season of the Final Four era (Season 57 on) in one small file,
+and the same for the other leagues (team-history-uaap-juniors.json, -ncaa.json, -ncaa-juniors.json; see leagues.py).
 
 For each season: the final elimination standings (seed, W-L), the playoff teams, the semifinal series (who had the
 twice-to-beat advantage and whether it held), the Finals game by game, the official champion and notes (Season 67's
 forfeited title, Season 69 without La Salle) and the season's win loop (win_loop()). Also the elimination games of the seasons whose every game is dated
 (Seasons 80-89), in order, for winning and losing streaks.
 
+Each file also has the league's lowest- and highest-scoring games without overtime (scoring_games()). In the NCAA the
+Final Four is the semifinals: earlier rounds (play-in, quarterfinals) are kept in `early`, and a team that lost there has
+the round in `exit`. A season still being played has no champion and `finals` is null.
+
 Reads the built season files in site/data/, so run it after build_site_data.py (which calls it at the end).
 """
-import json
-from pathlib import Path
+from datetime import datetime
 
-ROOT = Path(__file__).resolve().parents[1]
-SITE_DATA = ROOT / "site" / "data"
+from leagues import LEAGUES, load, season_file, season_keys, write
+
 FIRST_SEASON = 57  # the first Final Four season (1994-95)
 
 NOTES = {
@@ -22,11 +26,17 @@ NOTES = {
 SUSPENDED = {69: ["DLSU"]}
 
 
-def season_files():
-    seasons = json.loads((SITE_DATA / "seasons.json").read_text(encoding="utf-8"))
-    for entry in seasons:
-        if entry["league"] == "UAAP" and entry["division"] == "Men's" and entry["number"] >= FIRST_SEASON:
-            yield entry["number"], json.loads((SITE_DATA / entry["file"]).read_text(encoding="utf-8"))
+def played_on(game):
+    """The game's date, or None when it is not on file."""
+    text = game.get("date")
+    if not text:
+        return None
+    for fmt in ("%b %d, %Y", "%m/%d/%y"):
+        try:
+            return datetime.strptime(text, fmt)
+        except ValueError:
+            pass
+    raise ValueError(f"game {game['game_id']}: date {text!r}")
 
 
 def winner_of(game):
@@ -44,19 +54,24 @@ def series_games(data, ids):
     return out
 
 
-def playoff_series(data, seed_of):
-    """(semifinal series, Finals series, playoff teams) in one shape for both playoff formats."""
+def playoff_series(data, seed_of, uaap_men):
+    """(semifinal series, Finals series, seeding games, playoff teams, earlier rounds) in one shape for every format."""
     p = data["playoffs"]
-    semis, seeding, playoff_teams = [], [], set()
+    semis, seeding, playoff_teams, early = [], [], set(), []
     if p.get("format") == "rounds":
         for rnd in p["rounds"]:
             if rnd["name"] == "Seeding playoffs":
                 seeding += [{"teams": s["teams"], "winner": s["winner"]} for s in rnd["series"]]
                 continue
             for s in rnd["series"]:
-                playoff_teams.update(s["teams"])
                 if rnd["name"] == "Semifinals":
                     semis.append(s)
+                if uaap_men or rnd["name"] == "Semifinals":  # UAAP stepladder: all four teams made the playoffs
+                    playoff_teams.update(s["teams"])
+                elif rnd["name"] not in ("Finals", "Third place"):
+                    early.append({"round": rnd["name"], "teams": s["teams"], "seeds": [seed_of(t) for t in s["teams"]],
+                                  "labels": s["seeds"], "rule": s["rule"], "winner": s["winner"], "loser": s["loser"],
+                                  "games": [g["winner"] for g in series_games(data, s["games"])]})
     else:
         playoff_teams.update(p["seeds"])
         seeding += [{"teams": s["teams"], "winner": s["winner"]} for s in p.get("seeding", [])]
@@ -68,13 +83,15 @@ def playoff_series(data, seed_of):
         hi, lo = sorted(s["teams"], key=seed_of)
         out.append({"teams": [hi, lo], "seeds": [seed_of(hi), seed_of(lo)], "rule": s.get("rule"),
                     "winner": s["winner"], "games": [g["winner"] for g in series_games(data, s["games"])]})
-    f = p["finals"]
+    f = p.get("finals")
+    if not f or not p.get("champion"):  # still being played
+        return out, None, seeding, playoff_teams, early
     finals = {"teams": sorted(f["teams"], key=seed_of), "games": series_games(data, f["games"])}
     played = max(finals["teams"], key=lambda t: sum(g["winner"] == t for g in finals["games"]))
     finals["played_winner"] = played
     finals["winner"] = p["champion"]
     playoff_teams.update(finals["teams"])
-    return out, finals, seeding, playoff_teams
+    return out, finals, seeding, playoff_teams, early
 
 
 ELIMINATION = ("season", "r1", "r2")
@@ -90,17 +107,20 @@ def win_loop(data, standings):
     order = {t: i for i, t in enumerate(teams)}
     record = {r["team"]: f"{r['w']}–{r['l']}" for r in standings}
     beat = {t: {} for t in teams}
+    two_rounds = any(g.get("stage") == "r2" for g in data["games"]) or data["meta"].get("league") != "NCAA"
     elimination = 0
     for g in data["games"]:
         stage = g.get("stage")
         if stage not in ELIMINATION + ("playoffs",) or g.get("score_a") is None or g["score_a"] == g["score_b"]:
             continue
         elimination += stage in ELIMINATION
+        # a league with one round (or groups) names it in the game's round
+        label = STAGE_LABEL.get(stage) if two_rounds else (g.get("round") or "eliminations").lower() if stage in ELIMINATION else None
         w, l = (g["team_a"], g["team_b"]) if g["score_a"] > g["score_b"] else (g["team_b"], g["team_a"])
         ws, ls = max(g["score_a"], g["score_b"]), min(g["score_a"], g["score_b"])
         link = {"game_id": g["game_id"], "score": f"{ws}–{ls}",
-                "stage": STAGE_LABEL.get(stage) or g.get("round") or "playoffs"}
-        if w in beat and l in beat and (l not in beat[w] or (stage in ELIMINATION and beat[w][l]["stage"] not in STAGE_LABEL.values())):
+                "stage": label or g.get("round") or "playoffs", "elimination": stage in ELIMINATION}
+        if w in beat and l in beat and (l not in beat[w] or (stage in ELIMINATION and not beat[w][l]["elimination"])):
             beat[w][l] = link
     expected = sum(r["w"] + r["l"] for r in standings) // 2
     start = data["playoffs"]["champion"] if data["playoffs"]["champion"] in beat else teams[0]
@@ -123,7 +143,7 @@ def win_loop(data, standings):
     walk([start], {start})
 
     def links(path):
-        return [{"winner": a, "loser": b, **beat[a][b]} for a, b in zip(path, path[1:] + path[:1])]
+        return [{"winner": a, "loser": b, **{k: v for k, v in beat[a][b].items() if k != "elimination"}} for a, b in zip(path, path[1:] + path[:1])]
 
     out = {"teams": n, "games_on_file": elimination, "games_total": expected}
     if found:
@@ -181,46 +201,92 @@ def win_loop(data, standings):
     return {**out, "loop": None, "reasons": reasons, "closest": closest}
 
 
-def main():
-    seasons, streak_games, teams = [], {}, {}
-    for number, data in sorted(season_files(), key=lambda item: item[0]):
+def overtimes(data, game):
+    """How many overtimes a game had: the season file's flag, or the box score's minutes (200 a team, plus 25 each)."""
+    sides = (data.get("box_scores") or {}).get(str(game["game_id"])) or {}
+    minutes = max((sum(p.get("seconds") or 0 for p in rows) / 60 for rows in sides.values()), default=0)
+    return max(round((minutes - 200) / 25), 1 if game.get("ot") else 0, 0)
+
+
+SCORING_ROWS, SCORING_TIES = 10, 13
+SCORING_FIRST = 80  # the owner's choice: UAAP men's Seasons 80-89, the seasons with every score, date and box score
+
+
+def scoring_games(loaded):
+    """The lowest and highest combined scores without overtime, eliminations through the Finals (seeding games left
+    out), newest first among equal totals. Ten rows a side, plus the games tied with the tenth when they fit."""
+    regulation, overtime = [], []
+    loaded = [entry for entry in loaded if entry[0] >= SCORING_FIRST]
+    for number, key, data in loaded:
+        for g in data["games"]:
+            if g.get("stage") not in ELIMINATION + ("playoffs",) or g.get("score_a") is None:
+                continue
+            a_won = g["score_a"] > g["score_b"]
+            date = played_on(g)
+            row = {"season": number, "key": key, "game_id": g["game_id"], "date": date and date.strftime("%Y-%m-%d"),
+                   "total": g["score_a"] + g["score_b"],
+                   "winner": g["team_a"] if a_won else g["team_b"], "loser": g["team_b"] if a_won else g["team_a"],
+                   "score": [max(g["score_a"], g["score_b"]), min(g["score_a"], g["score_b"])]}
+            if g["stage"] == "playoffs":
+                row["round"] = g.get("round") or "Playoffs"
+            ot = overtimes(data, g)
+            (overtime if ot else regulation).append({**row, **({"ot": ot} if ot else {})})
+
+    def side(sign):
+        ranked = sorted(regulation, key=lambda r: (sign * r["total"], -r["season"], -int((r["date"] or "0").replace("-", "")), -r["game_id"]))
+        cut = ranked[:SCORING_ROWS][-1]["total"]
+        tied = [r for r in ranked if sign * r["total"] <= sign * cut]
+        shown = tied if len(tied) <= SCORING_TIES else ranked[:SCORING_ROWS]
+        return {"games": shown, "more": len(tied) - len(shown)}
+
+    return {"first": loaded[0][0], "last": loaded[-1][0], "counted": len(regulation), "overtime": len(overtime), "lowest": side(1), "highest": side(-1),
+            "overtime_high": max(overtime, key=lambda r: (r["total"], r["season"])) if overtime else None}
+
+
+def build(league):
+    uaap_men = league["slug"] == ""
+    seasons, streak_games, teams, loaded = [], {}, {}, []
+    for number, key in season_keys(league, FIRST_SEASON).items():
+        data = load(season_file(key))
+        loaded.append((number, key, data))
         standings = data["stages"]["season"]["standings"]
         seeds = {r["team"]: r["rank"] for r in standings}
-        semis, finals, seeding, playoff_teams = playoff_series(data, lambda t: seeds[t])
+        semis, finals, seeding, playoff_teams, early = playoff_series(data, lambda t: seeds[t], uaap_men)
         teams.update(data["teams"])
         p = data["playoffs"]
         if p.get("seeds"):  # the classic bracket lists the seeds; they must agree with the standings
             assert [seeds[t] for t in p["seeds"]] == [1, 2, 3, 4], f"Season {number}: seeds differ from the standings"
         for s in semis:
-            assert s["winner"] in s["teams"]
+            assert s["winner"] in s["teams"] or not finals
+        exits = {s["loser"]: s["round"] for s in early if s["loser"]}
+        groups = data["meta"].get("groups")
         seasons.append({
             "season": number, "key": data["meta"]["key"], "year": data["meta"].get("academic_year"),
             "format": data["meta"].get("playoff_label", "Final Four"), "games": max(r["w"] + r["l"] for r in standings),
             "standings": [{"team": r["team"], "seed": r["rank"], "w": r["w"], "l": r["l"],
-                           "playoffs": r["team"] in playoff_teams} for r in standings],
+                           "playoffs": r["team"] in playoff_teams,
+                           **({"exit": exits[r["team"]]} if r["team"] in exits else {})} for r in standings],
             "seeding": seeding, "semis": semis, "finals": finals, "champion": p["champion"], "runner_up": p["runner_up"],
-            **({"note": NOTES[number]} if number in NOTES else {}),
-            **({"suspended": SUSPENDED[number]} if number in SUSPENDED else {}),
+            **({"early": early} if early else {}),
+            **({"groups": groups} if groups else {}),
+            **({"note": NOTES[number]} if uaap_men and number in NOTES else {}),
+            **({"suspended": SUSPENDED[number]} if uaap_men and number in SUSPENDED else {}),
             "win_loop": win_loop(data, standings),
         })
-        elimination = [g for g in data["games"] if g.get("stage") in ("season", "r1", "r2")]
+        elimination = [g for g in data["games"] if g.get("stage") in ELIMINATION]
         if len(elimination) == sum(r["w"] + r["l"] for r in standings) // 2 and all(g.get("date") for g in elimination):
-            from datetime import datetime
-            def when(g):
-                text = g["date"]
-                for fmt in ("%b %d, %Y", "%m/%d/%y"):
-                    try:
-                        return datetime.strptime(text, fmt)
-                    except ValueError:
-                        pass
-                raise ValueError(f"Season {number} game {g['game_id']}: date {text!r}")
-            games = sorted(elimination, key=lambda g: (when(g), g["game_id"]))
-            streak_games[number] = [[g["team_a"], g["team_b"], winner_of(g), when(g).strftime("%Y-%m-%d"), g["game_id"]] for g in games]
-    out = {"first_season": FIRST_SEASON, "teams": teams, "seasons": seasons, "streak_games": streak_games}
-    path = SITE_DATA / "team-history.json"
-    path.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    print(f"Wrote {path.relative_to(ROOT)} ({path.stat().st_size // 1024} KB): {len(seasons)} seasons, "
+            games = sorted(elimination, key=lambda g: (played_on(g), g["game_id"]))
+            streak_games[number] = [[g["team_a"], g["team_b"], winner_of(g), played_on(g).strftime("%Y-%m-%d"), g["game_id"]] for g in games]
+    out = {"league": league["name"], "slug": league["slug"], "first_year": league["first_year"],
+           "first_season": seasons[0]["season"], "teams": teams, "seasons": seasons, "streak_games": streak_games,
+           "scoring": scoring_games(loaded)}
+    print(f"Wrote {write(f'team-history{league['slug']}.json', out)}: {len(seasons)} seasons, "
           f"game streaks from Seasons {', '.join(map(str, streak_games))}")
+
+
+def main():
+    for league in LEAGUES:
+        build(league)
 
 
 if __name__ == "__main__":

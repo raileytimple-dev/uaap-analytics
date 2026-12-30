@@ -447,9 +447,9 @@
   "division": "Juniors'",
   "label": "Season 102",
   "file": "ncaa102j.json",
-  "complete": false,
+  "complete": true,
   "limited": false,
-  "champion": null
+  "champion": "UPHSD"
  },
  {
   "season": "ncaa101j",

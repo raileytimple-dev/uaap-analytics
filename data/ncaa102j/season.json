@@ -9,6 +9,16 @@
     "https://tiebreakertimes.com.ph/tbt/jhonlord-cruz-brings-juniors-mvp-honors-back-to-jru-after-12-years/392454"
   ],
   "awards": {
+    "mvp": { "full_name": "Jhonlord Cruz", "team": "JRU" },
+    "roy": { "full_name": "Ethan Aguas", "team": "CSJL" },
+    "finals_mvp": { "full_name": "Sizco Roquid", "team": "UPHSD" },
+    "mythical": [
+      { "full_name": "Cris Parame", "team": "MU" },
+      { "full_name": "Ethan Aguas", "team": "CSJL" },
+      { "full_name": "Jhonlord Cruz", "team": "JRU" },
+      { "full_name": "Patrick Pasinos", "team": "CSB" },
+      { "full_name": "Josef Calo-oy", "team": "CSB" }
+    ],
     "dpoy": {
       "full_name": "Cris Parame",
       "team": "MU"

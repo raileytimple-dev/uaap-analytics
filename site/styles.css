@@ -1308,3 +1308,39 @@ td.history-chips { padding-top: 8px; padding-bottom: 8px; }
 .loop-sentence { margin: 8px 0 0; font-size: 13px; color: var(--muted); }
 .loop-reason { margin: 0 0 6px; }
 .loop-card.is-broken .loop-chain { opacity: .8; }
+
+/* League name beside a page title (Records, GOAT, History) */
+.league-tag { display: inline-block; margin-left: 6px; padding: 4px 10px; border-radius: 999px; background: var(--brand-soft); color: var(--brand-ink);
+  font-size: 13px; font-weight: 700; letter-spacing: 0; line-height: 1.2; vertical-align: middle; }
+.record-season { display: block; color: var(--text); font-weight: 700; }
+
+/* History: lowest and highest scoring games, side by side */
+.scoring-scope { margin: 0 0 var(--s3); color: var(--muted); font-size: 12px; font-weight: 700; letter-spacing: .05em; text-transform: uppercase; }
+.scoring-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: var(--s4); align-items: start; margin-bottom: var(--s3); }
+.scoring-card { --side: var(--sun-ink); --side-soft: var(--sun-soft); --head: light-dark(var(--text), var(--surface-3)); --head-ink: light-dark(var(--surface), var(--text));
+  padding: 0; overflow: hidden; }
+.scoring-card.is-highest { --side: var(--brand-ink); --side-soft: var(--brand-soft); }
+.scoring-card table { width: 100%; border-collapse: collapse; }
+.scoring-card th { position: static; padding: 8px 6px; border-bottom: 2px solid var(--side); background: var(--head); color: var(--head-ink);
+  font-size: 11px; font-weight: 700; letter-spacing: .04em; text-align: center; text-transform: uppercase; }
+.scoring-card td { height: 42px; padding: 4px 6px; border-bottom: 1px solid var(--line); font-size: 13px; text-align: center; }
+.scoring-card tbody tr:last-child td { border-bottom: 0; }
+.scoring-card td.scoring-total { width: 64px; background: var(--side-soft); color: var(--text); font-size: 15px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.scoring-card tbody tr:first-child td.scoring-total { background: var(--side); color: var(--surface); }
+.scoring-card .team-label { font-size: 12px; font-weight: 600; }
+.scoring-card .is-winner .team-label { font-weight: 700; }
+.scoring-card .team-label .team-logo { width: 20px; height: 20px; }
+.scoring-card td.scoring-score { font-size: 13.5px; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.scoring-score a { color: var(--text); }
+.scoring-card td.scoring-date { font-size: 12px; white-space: nowrap; }
+.scoring-meta { display: block; margin-top: 1px; font-size: 11px; }
+.scoring-tag { display: inline-block; padding: 1px 5px; border-radius: 5px; background: var(--head); color: var(--head-ink); font-size: 9px; font-weight: 700; text-transform: uppercase; }
+@media (max-width: 520px) {
+  .scoring-card th { padding: 7px 1px; font-size: 10px; letter-spacing: 0; }
+  .scoring-card td { padding: 4px 2px; }
+  .scoring-card td.scoring-total { width: 50px; font-size: 14px; }
+  .scoring-card td.scoring-score { font-size: 13px; }
+  .scoring-card td.scoring-date { font-size: 11px; }
+  .scoring-card .team-label { gap: 4px; padding-inline: 3px; font-size: 11.5px; }
+  .scoring-tag { display: block; width: fit-content; margin: 2px auto 0; }
+}

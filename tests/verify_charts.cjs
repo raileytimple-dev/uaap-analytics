@@ -27,8 +27,9 @@ function trend(season, id) {
 // Season 83 was not held: Season 82 to Season 84 is not a gap.
 assert.deepEqual(trend(85, 'ADMU|A. Kouame'), [
   { season: 81, partial: false, gap: false }, { season: 82, partial: false, gap: false }, { season: 84, partial: false, gap: false }, { season: 85, partial: false, gap: false }]);
-// Seasons 80-82 all have every box score now, so no point is hollow.
+// Seasons 80-82 have every box score; Season 79 has only some, so its point is hollow.
 assert.deepEqual(trend(82, 'DLSU|A. Melecio'), [
+  { season: 79, partial: true, gap: false },
   { season: 80, partial: false, gap: false }, { season: 81, partial: false, gap: false }, { season: 82, partial: false, gap: false }]);
 // One season of games draws no chart.
 assert.equal(evaluate('playerTrendMarkup([{ row: { season: 89 } }])'), '');
