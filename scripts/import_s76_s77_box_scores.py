@@ -1,4 +1,4 @@
-"""Import the Season 76 and 77 box scores we have.
+"""Import the Season 76, 77 and 78 box scores we have.
 
 Sources: the owner's iPad screenshots of the official UAAP "Official Game Statistics" reports (data/s76/*.jpg,
 data/s77/*.jpg), typed one sheet per file in data/s<N>/source/raw/ and checked line by line (points = 3*3PM + 2*2PM + FT,
@@ -10,6 +10,8 @@ players plus Team line = printed Totals, quarters = final score, minutes).
              (data/s77/source/images/, post links in source/new_images_posts.json). No sheet for official games 1, 3 and 4
              (UE-UP, ADMU-ADU, NU-UST). 2014 layout; the sheets for games 7-24 print fouls received instead of
              plus-minus, so plus-minus stays blank there.
+  Season 78  58 of 61 games, from sheets posted on X (data/s78/source/images/). No full sheet for games 23, 24 and 45. Site game
+             ids are the official game numbers. Converted from the score-only layout like Season 77; see data/s78/README.md.
 
 Season 77 was a score-only "published standings" season. This script first converts it to the Season 76/79 layout
 (data/s77/games.csv: 56 elimination games in the order of the published list, then the nine playoff games by date, ids

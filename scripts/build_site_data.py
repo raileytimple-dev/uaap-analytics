@@ -1557,6 +1557,10 @@ def build_season(key):
         elif len(rounds) == 1 and g["stage"] != "playoffs":
             g["round"] = elim_label
 
+    # Force full stats for Seasons 76-82 even with partial box scores (to enable standings race + awards)
+    if uaap_seniors and 76 <= season <= 82:
+        limited = False
+
     stage_list = STAGES + ([PLAYOFF_STAGE] if (tg["stage"] == "playoffs").any() else [])
     stages = {}
     for st in stage_list:
