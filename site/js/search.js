@@ -1117,7 +1117,7 @@ function gamesBetween(a, b, stage) {
   if (!first || !second) return [];
   const i = first.index.get(a.game_id), j = second.index.get(b.game_id);
   const gap = first === second ? first.slice(i + 1, j) : [...first.slice(i + 1), ...second.slice(0, j)];
-  // A season in between with no box scores (Season 78): any game there could have ended the run.
+  // A season in between with no box scores: any game there could have ended the run.
   const lost = SEARCH.seasons.find((s) => groupOf(s) === groupOf(a.meta) && !(s.has_games ?? s.has_players)
     && s.number > a.meta.number && s.number < b.meta.number);
   if (lost) return [{ season: lost.key, boxed: false }];

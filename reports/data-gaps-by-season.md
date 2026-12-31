@@ -24,13 +24,18 @@ A game is "complete" when we have page 1 (every player, Team and Totals rows) an
 
 ## 2. Season by season
 
-### Seasons 57-75 and 78 (no box scores at all)
+### Season 78 (2015): 58 of 61 box scores (updated January 1, 2027)
+- Have: every date and venue; box scores for all but three games; quarter points for Finals Games 1 and 2.
+- Missing: the full sheets of official games 23 (ADMU 56-43 UP, Sept 30), 24 (UST 77-61 DLSU, Sept 30) and 45 (FEU 82-69 ADU, Oct 28); only their
+  halftime sheets were found. Quarter points for the other games. Details: `data/s78/README.md`.
+
+### Seasons 57-75 (no box scores at all)
 - Have: final scores, standings. Some seasons have only part of the games or dates: dated games are S57 16 of 22, S60 18 of 24, S65 6 of 62,
-  S70 5 of 61, S75 4 of 60, S78 5 of 61.
+  S70 5 of 61, S75 4 of 60.
 - Missing: every box score, game dates, venues, rosters with jersey numbers.
 - Find: official sheets or any box-score images for these games. Unknown whether any exist; the Season 76 images on X date from 2013, so
   Season 75 (2012) and maybe earlier are worth checking. Report first, per season: how many games have images, whether they show
-  per-player stats or only scores, and whether a quarters page exists. Season 78 (2015) has not been checked at all.
+  per-player stats or only scores, and whether a quarters page exists.
 
 ### Season 76 (2013): 7 of 62 box scores
 - Have box scores: site games 51, 57, 58, 59, 60, 62, 63 (owner's screenshots).

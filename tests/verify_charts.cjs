@@ -72,7 +72,7 @@ assert.equal(evaluate('marginText(-18)'), '−18');
 assert.equal(evaluate('marginText(25)'), '+25');
 
 // Standings race: only for fully dated elimination rounds that match every team's W-L.
-for (const key of ['76', '77', '79', '80', '81', '82', '84', '85', '86', '87', '88', '89']) {
+for (const key of ['76', '77', '78', '79', '80', '81', '82', '84', '85', '86', '87', '88', '89']) {
   context.fx = byKey(key);
   const race = plain('standingsRace(fx, "season")');
   assert.ok(race, `Season ${key} has a standings race`);
@@ -83,7 +83,7 @@ for (const key of ['76', '77', '79', '80', '81', '82', '84', '85', '86', '87', '
   }
   assert.deepEqual(race.map((l) => l.key), byKey(key).stages.season.standings.map((r) => r.team), 'race lines follow the standings order');
 }
-for (const key of ['57', '64', '78']) {  // incomplete games, or undated
+for (const key of ['57', '64', '75']) {  // incomplete games, or undated
   context.fx = byKey(key);
   assert.equal(evaluate('standingsRace(fx, "season")'), null, `Season ${key} has no standings race`);
 }

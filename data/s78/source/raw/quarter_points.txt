@@ -1,0 +1,36 @@
+# Season 78, Finals Games 1 and 2: each player's points in quarters 1-4. No sheet prints the four quarters side by side, so each quarter is
+# the difference between the sheets posted after Q1, at halftime, after Q3 and at the end (data/s78/source/images/S78_Finals_G59*, G60*).
+# "game" is the site game id, which in Season 78 is the official game number. Format and checks as in
+# data/s81/source/raw/quarter_points.txt (scripts/import_quarter_points.py).
+game 59
+UST 20 8 3 6 2
+UST 7 6 3 1 5
+UST 18 2 4 0 2
+UST 9 4 0 2 0
+UST 8 2 0 2 0
+UST 14 0 0 4 2
+UST 6 2 0 2 2
+FEU 16 12 3 0 0
+FEU 13 5 2 3 4
+FEU 8 4 2 2 4
+FEU 17 1 5 2 2
+FEU 12 4 0 3 6
+FEU 6 2 2 0 0
+FEU 5 0 3 0 2
+FEU 15 0 2 0 0
+game 60
+FEU 12 7 2 5 2
+FEU 16 4 6 2 0
+FEU 6 0 0 3 6
+FEU 13 2 2 1 2
+FEU 17 3 0 0 0
+FEU 18 2 0 0 3
+FEU 7 2 0 0 0
+FEU 5 0 0 0 2
+UST 7 4 0 24 1
+UST 20 5 0 0 6
+UST 8 4 3 0 3
+UST 18 0 1 2 2
+UST 14 0 0 0 3
+UST 19 0 2 0 0
+UST 9 0 2 0 0

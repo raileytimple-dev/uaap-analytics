@@ -60,7 +60,7 @@ let best = 0;
 for (const code of Object.keys(H.teams)) {
   let runLength = 0, previous = null;
   for (const season of Object.keys(H.streak_games).map(Number).sort((a, b) => a - b)) {
-    if (previous && H.seasons.some((s) => s.season > previous && s.season < season)) runLength = 0; // Season 78 is undated
+    if (previous && H.seasons.some((s) => s.season > previous && s.season < season)) runLength = 0; // a season with undated games in between
     previous = season;
     for (const [a, b, winner] of H.streak_games[season]) {
       if (a !== code && b !== code) continue;

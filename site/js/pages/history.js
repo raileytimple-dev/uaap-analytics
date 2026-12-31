@@ -125,7 +125,7 @@ function historyGameRuns(H) {
   };
   let previous = null;
   for (const season of order) {
-    // A season in between with undated games (Season 78) ends every run; Season 83 was not held and does not.
+    // A season in between with undated games ends every run; Season 83 was not held and does not.
     if (H.seasons.some((s) => s.season > previous && s.season < season) && previous) [...open.keys()].forEach(close);
     previous = season;
     for (const [a, b, winner, date] of H.streak_games[season]) {
@@ -415,7 +415,7 @@ function historyStreaks(facts, H) {
   return `${cards ? `<div class="leader-grid">${cards}</div>` : '<p class="muted">No season streaks yet.</p>'}
     <h3 class="ask-subhead">Winning and losing streaks, game by game</h3>
     <p class="note">Elimination games in date order across Seasons ${games.seasons[0]}–${games.seasons.at(-1)}, ${historyIsUaapMen() ? `the seasons whose
-      every game is dated (Season 83 was not held; Season 78 has undated games and ends every streak)` : "every season on file"}. Playoff and seeding games are left out.</p>
+      every game is dated (Season 83 was not held)` : "every season on file"}. Playoff and seeding games are left out.</p>
     <div class="leader-grid">${historyRunCard("Longest winning streaks", games.won, "Wins", { dates: true })}
       ${historyRunCard("Longest losing streaks", games.lost, "Losses", { dates: true })}</div>`;
 }

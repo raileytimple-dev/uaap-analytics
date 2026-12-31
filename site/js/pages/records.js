@@ -206,7 +206,7 @@ function recordsHeading(title) {
 function recordsAllRows(stage) {
   const seasons = seasonsIn(DATA.meta.league || "UAAP", DATA.meta.division || "Men's");
   const byKey = new Map(seasons.map((s) => [s.key, s]));
-  // a round only counts in seasons that had two (UAAP Seasons 57-78 have no round on file)
+  // a round only counts in seasons that had two (UAAP Seasons 57-75 have no round on file)
   const twoRounds = new Set(SEARCH.games.filter((g) => g.stage === "r2").map((g) => g.season));
   const inStage = (g) => g && byKey.has(g.season) && (stage === "season" ? ["r1", "r2", "season"].includes(g.stage)
     : g.stage === stage && (stage === "playoffs" || (twoRounds.has(g.season) && g.round !== "Regular Season")));

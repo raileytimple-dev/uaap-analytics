@@ -5,7 +5,7 @@ Guidance for Claude (and any other contributor) working in this repository.
 ## What this is
 
 **RAInalytics** is a StatMuse-style stats site for Philippine college basketball: the UAAP (Seasons 57–89,
-with full box scores for 79–82 and 84–89, 62 of 65 games for 77 and some for 76), UAAP juniors (87–88) and the NCAA men's and juniors (100–102).
+with full box scores for 79–82 and 84–89, 62 of 65 games for 77, 58 of 61 for 78 and some for 76), UAAP juniors (87–88) and the NCAA men's and juniors (100–102).
 Visitors type questions ("Who led UAAP Season 89 in scoring?", "most assists in a Finals game", "50 40 90")
 and get a one-sentence answer with the table behind it, plus standings, leaders, player careers, team pages,
 brackets, awards and box scores.
@@ -84,6 +84,18 @@ teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `streak`
 `champions`. Each answer is `answerCard()` (headline sentence + table + related questions).
 
 ## Change log
+
+### 2027-01-01: Season 78, 58 of 61 box scores
+- Official sheets posted on X by @ompongski, @abscbnsports and @ImperiumDotPh (`data/s78/source/images/`, links in `new_images_posts.json`) are typed in
+  `data/s78/source/raw/` and imported by `import_s76_s77_box_scores.py`, which first converts the score-only season (`convert()`): 1,425 player rows, 53 of 56
+  elimination games, all playoffs. Site ids are the official game numbers. Games 23, 24 and 45 have only halftime sheets, so the season stays
+  partial (`limited`: no leaders or stat titles). Overtimes (game 12 had two, game 39 one) come from the sheets.
+- Every game is dated: 1st/2nd Round splits, standings race and streaks run unbroken from Season 76 (Season 78 used to end every streak).
+- Quarter points for Finals Games 1 and 2 only, from the sheets posted after each quarter: Kevin Ferrer's 24 in the 3rd quarter of Game 2 is the best
+  single quarter on file (was 21).
+- Joined to neighbouring seasons by team, surname and jersey; transfers (Cani, Pingoy, Arvin Tolentino, Apacible, Sta Ana, Garcia) are not linked. The joins,
+  the open names and UP's Kone (not marked as an FSA) are in `data/s78/README.md` for the owner to confirm.
+- Tests that used Season 78 as the empty season now use Season 75; `verify_search.cjs` recounts streaks from every team's schedule.
 
 ### 2026-12-31: Player of the Week for Seasons 80-82; Seasons 82, 85 and 86 source checks
 - Weekly winners (8, 11 and 8) from the Wikipedia season pages are in `player_of_the_week` of each `season.json`, with the published "week ending" date.

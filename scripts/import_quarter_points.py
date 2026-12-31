@@ -1,4 +1,4 @@
-"""Seasons 76, 77, 79, 80 and 81 points by quarter for each player, typed from the official sheets' "_quarters" pages.
+"""Seasons 76-81 points by quarter for each player, typed from the official sheets' "_quarters" pages.
 
 Reads data/s<N>/source/raw/quarter_points.txt ("game <site game id>" then "TEAM jersey q1 q2 q3 q4 [ot]"), checks every row against
 the player's total points in data/s81/player_game_stats.csv (matched by game, team and jersey), checks that a player
@@ -14,7 +14,7 @@ from pathlib import Path
 import pandas as pd
 
 ROOT = Path(__file__).parents[1]
-SEASONS = ["76", "77", "79", "80", "81"]  # Season 81 site ids are the official game numbers; Seasons 76, 77, 79 and 80 use site ids (data/s<N>/README.md)
+SEASONS = ["76", "77", "78", "79", "80", "81"]  # Season 78 and 81 site ids are the official game numbers; Seasons 76, 77, 79 and 80 use site ids (data/s<N>/README.md)
 
 
 def parse(raw):

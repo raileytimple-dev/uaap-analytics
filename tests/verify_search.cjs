@@ -119,7 +119,7 @@ assert.ok(!parse('Season 79 20-20').split, 'Season 79 20-20 is not a 79/20/20 sp
 // Season 79 is complete: its games count for leaders, rounds and streaks. Season 77 still has box scores for some games only.
 assert.match(text(answer('Season 79 20-20')), new RegExp(`${twenty.filter((r) => r[A('season')] === '79').length} games?`));
 assert.doesNotMatch(text(answer('Season 79 20-20')), /of 56 elimination games/);
-assert.match(text(answer('Season 78 20-20')), /has no box scores on file/);
+assert.match(text(answer('Season 75 20-20')), /has no box scores on file/);
 assert.match(text(answer('who led season 79 in scoring')), /Ben Mbala.*20\.6/);
 assert.match(text(answer('who led season 77 in scoring')), /only \d+ of 56 regular-season games, so it has no leaders/);
 assert.match(text(answer('most points in a game season 79')), /Alejandro.*31.*Oct 05, 2016.*1st Round/);
@@ -181,9 +181,9 @@ assert.equal(parse('most consecutive 3x4').intent, 'streak');
   const multi = text(answer('players who average 10 + 3 + 3, 15 + 5 + 5'));
   assert.ok(multi.includes(`${count({ pts: 10, reb: 3, ast: 3 })} player-seasons averaged 10+ points`) && multi.includes(`${n} player-seasons averaged 15+`), multi.slice(0, 200));
   assert.match(text(answer('players who average 15 + 5 + 5 + 2 + 2')), count({ pts: 15, reb: 5, ast: 5, stl: 2, blk: 2 }) ? /player-season/ : /No qualified player has averaged .* Closest/);
-  // Season 81 is complete, so it is counted (Gomez de Liano, S81); only the partial Seasons 76 and 77 are left out.
+  // Season 81 is complete, so it is counted (Gomez de Liano, S81); only the partial Seasons 76, 77 and 78 are left out.
   assert.match(text(answer('players who average 15 5 5')), /Seasons 79–82 and 84–89.*Gomez de Liano UP S81/s);
-  assert.match(text(answer('players who average 15 5 5')), /Seasons 77, 76 left out \(box scores incomplete\) · seasons before 76 have no box scores/);
+  assert.match(text(answer('players who average 15 5 5')), /Seasons 78, 77, 76 left out \(box scores incomplete\) · seasons before 76 have no box scores/);
 }
 
 // A shared surname follows the season named: Alvin Pasaol (UE, Seasons 80-81), Janrey Pasaol (FEU, Season 89).
@@ -208,7 +208,7 @@ const dnps = Object.entries(s81data.box_scores).flatMap(([gid, sides]) => Object
 const s81played = new Set(ap.filter((r) => r[A('season')] === '81').map((r) => `${r[A('game_id')]}|${G.ids.rows[r[A('pid')]][2]}`));
 assert.ok(dnps.length && dnps.every((d) => !s81played.has(d)), 'a DNP is not a game played');
 assert.match(text(answer('most games played season 77')), /\d+ of 56 elimination games/);
-assert.match(text(answer('most games played season 78')), /has no box scores on file/);
+assert.match(text(answer('most games played season 75')), /has no box scores on file/);
 
 // Career minutes (summed from every appearance, shown as whole minutes) and one player's career total with its rank.
 for (const question of ['most total minutes player by a player during their uaap tenure in history', 'most career minutes',
@@ -231,6 +231,22 @@ assert.equal(parse('most field goals made during entire history').stat, 'fgm');
 assert.equal(parse('most free throws made in history').stat, 'ftm');
 const gameDate = new Map(context.raw.games.rows.map((r) => [`${r[0]}|${r[1]}`, Date.parse(r[context.raw.games.fields.indexOf('date')]) || 0]));
 const seasonNo = new Map(context.raw.seasons.map((s) => [s.key, s.number]));
+// Every team's final scores in date order; a streak ends when a game without a box score falls between two appearances.
+const GF = (n) => context.raw.games.fields.indexOf(n);
+const boxed = new Set(ap.map((r) => `${r[A('season')]}|${r[A('game_id')]}`));
+const schedule = new Map();
+for (const r of context.raw.games.rows) if (uaapSeniors.has(r[0]) && r[GF('stage')] !== 'extra') for (const team of [r[GF('team_a')], r[GF('team_b')]]) {
+  const key = `${r[0]}|${team}`;
+  if (!schedule.has(key)) schedule.set(key, []);
+  schedule.get(key).push({ id: r[1], when: gameDate.get(`${r[0]}|${r[1]}`), boxed: boxed.has(`${r[0]}|${r[1]}`) });
+}
+for (const list of schedule.values()) list.sort((a, b) => a.when - b.when || a.id - b.id);
+const unboxedBetween = (a, b) => {  // a, b: [season, team, game id]
+  const first = schedule.get(`${a[0]}|${a[1]}`), second = schedule.get(`${b[0]}|${b[1]}`);
+  const i = first.findIndex((g) => g.id === a[2]), j = second.findIndex((g) => g.id === b[2]);
+  const gap = first === second ? first.slice(i + 1, j) : [...first.slice(i + 1), ...second.slice(0, j)];
+  return gap.some((g) => !g.boxed);
+};
 const longestRun = (test) => {
   const by = new Map();
   for (const r of ap) if (uaapSeniors.has(r[A('season')])) { const p = G.ids.rows[r[A('pid')]][0]; if (!by.has(p)) by.set(p, []); by.get(p).push(r); }
@@ -239,11 +255,9 @@ const longestRun = (test) => {
     rs.sort((a, b) => seasonNo.get(a[A('season')]) - seasonNo.get(b[A('season')]) || gameDate.get(`${a[A('season')]}|${a[A('game_id')]}`) - gameDate.get(`${b[A('season')]}|${b[A('game_id')]}`) || a[A('game_id')] - b[A('game_id')]);
     let run = 0, last = null;
     for (const r of rs) {
-      // Season 78, with no box scores, separates Season 77 from 79. Season 77's three missing games are the first of every team but
-      // DLSU and FEU, so they separate Seasons 76 and 77 for the others. Season 76's games on file are each team's last ones, in a row.
-      const season = r[A('season')], team = G.ids.rows[r[A('pid')]][1].split('|')[0];
-      if ((last === '77' && season !== '77') || (last === '76' && !(season === '77' && ['DLSU', 'FEU'].includes(team)))  && season !== '76') run = 0;
-      last = season;
+      const now = [r[A('season')], G.ids.rows[r[A('pid')]][2].split('|')[0], r[A('game_id')]];
+      if (last && unboxedBetween(last, now)) run = 0;
+      last = now;
       run = test((k) => r[A(k)] ?? 0) ? run + 1 : 0;
       best = Math.max(best, run);
     }

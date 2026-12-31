@@ -77,7 +77,12 @@ SCHEDULED = {"76": {"26": ("06/29/13", MOA, "r1"), "21": ("06/29/13", MOA, "r1")
                     "30": ("09/11/13", MOA, "r2"), "36": ("09/14/13", MOA, "r2"), "52": ("09/14/13", MOA, "r2"),
                     "48": ("09/18/13", ARANETA, "r2")},
              "77": {"41": ("07/12/14", "Smart Araneta Coliseum", "r1"), "1": ("07/13/14", "Smart Araneta Coliseum", "r1"),
-                    "35": ("07/13/14", "Smart Araneta Coliseum", "r1")}}
+                    "35": ("07/13/14", "Smart Araneta Coliseum", "r1")},
+             # Season 78 games with no full sheet; only halftime pages and the UAAP schedule (data/s78/README.md)
+             "78": {"23": ("09/30/15", MOA, "r1"), "24": ("09/30/15", MOA, "r1"), "45": ("10/28/15", MOA, "r2")}}
+# Season 78 site ids are the official game numbers. Numbers of the games without a sheet: teams and score -> number.
+NO_SHEET_NUMBERS = {"78": {frozenset({("ADMU", 56), ("UP", 43)}): 23, frozenset({("UST", 77), ("DLSU", 61)}): 24,
+                           frozenset({("ADU", 69), ("FEU", 82)}): 45}}
 # Player ids the first-initial rule gets wrong (same initial and surname on one team): (season, team, printed name) -> id.
 ID_OVERRIDES = {
     # FEU #13 (Chris Michael "Mike" Tolomia) and #4 (Carl Bryan Cruz) are printed two ways in Season 77
@@ -89,14 +94,28 @@ ID_OVERRIDES = {
     ("76", "NU", "Parks, Bobby Ray"): "NU|Bo. Parks",
     # Jay-Jay Alejandro: "Alejandro, Jay" (#8) in Season 76, "Alejandro, Rodolfo" (#7) in Season 77, NU|J. Alejandro in Season 79
     # (Wikipedia's Season 77 Finals leaders call the Season 77 sheet's Rodolfo Alejandro Jay-Jay Alejandro)
-    ("77", "NU", "Alejandro, Rodolfo"): "NU|J. Alejandro",
+    ("77", "NU", "Alejandro, Rodolfo"): "NU|J. Alejandro", ("78", "NU", "Alejandro, Rodolfo"): "NU|J. Alejandro",
+    # Season 78 (data/s78/README.md gives the basis of each): same team, surname and jersey as the neighbouring seasons' id
+    ("78", "FEU", "Escoto, Russel"): "FEU|Ru. Escoto",
+    ("78", "ADMU", "Nieto, Matthew"): "ADMU|J. Nieto",  # the twins: Matt is J. Nieto and Mike M. Nieto in Seasons 79-81
+    ("78", "ADMU", "Tolentino, Manuel"): "ADMU|V. Tolentino",
+    ("78", "FEU", "Trinidad, Joe"): "FEU|A. Trinidad",
+    ("78", "NU", "Diputado, Adven"): "NU|J. Diputado",
+    ("78", "UP", "Desiderio, Andres"): "UP|P. Desiderio",
+    ("78", "UP", "Longa, Piero"): "UP|D. Longa",
+    ("78", "UP", "Gallarza, JR"): "UP|R. Gallarza",
+    ("78", "UST", "Caunan, Enrique"): "UST|R. Caunan",
+    ("78", "UST", "Lee, Marvin"): "UST|D. Lee",
+    ("78", "DLSU", "Trater, Abu"): "DLSU|A. Tratter",
 }
-SEEDING = {"76": {57}, "77": {57, 58}}  # games 57+ that are seeding (extra) games
+SEEDING = {"76": {57}, "77": {57, 58}, "78": set()}  # games 57+ that are seeding (extra) games
 FSA = {"76": ["UST|K. Abdul", "NU|E. Mbe", "FEU|A. Hargrove"],  # the owner's list (2026-12-31); no ADMU, DLSU or UP; Sewa (ADU) is in no sheet on file
-       "77": ["UST|K. Abdul", "NU|A. Aroga", "FEU|A. Hargrove", "UE|C. Mammie"]}
+       "77": ["UST|K. Abdul", "NU|A. Aroga", "FEU|A. Hargrove", "UE|C. Mammie"],
+       "78": ["ADMU|C. Ikeh", "ADU|P. Sarr", "FEU|P. Orizu", "NU|A. Aroga", "UST|K. Abdul"]}  # Kone (UP): no source found, for the owner
 LATER_SEASONS = ("79", "80", "81", "82", "84", "85")
 SOURCE_NOTE = ("Official UAAP game-statistics reports supplied by the user as screenshots "
                "(data/s{n}/*.jpg, typed in data/s{n}/source/raw/)")
+SOURCE_NOTES = {"78": "Official UAAP game-statistics reports posted by @ompongski, @abscbnsports and @ImperiumDotPh (data/s78/source/images/, typed in data/s78/source/raw/)"}
 NOTE = ("All elimination and playoff scores are available. Box scores cover {elim} of the 56 elimination games and "
         "{po} of the {npo} Final Four and Finals games{extra}. {dated} of {total} games have dates. Dates for the other "
         "{undated} elimination games, round-by-round order, complete rosters and the other box scores still need source records.")
@@ -117,9 +136,9 @@ def read_games(season):
         return reader.fieldnames, list(reader)
 
 
-def convert_s77():
-    """Season 77 from published scores to the games.csv layout (once; later runs find games.csv)."""
-    folder = ROOT / "data" / "s77"
+def convert(season):
+    """Season 77 or 78 from published scores to the games.csv layout (once; later runs find games.csv)."""
+    folder = ROOT / "data" / f"s{season}"
     config_path = folder / "season.json"
     config = json.loads(config_path.read_text(encoding="utf-8"))
     if "published_standings" not in config:
@@ -132,6 +151,13 @@ def convert_s77():
         rows.append(dict(date="", venue="", team_a=g["team_a"], score_a=g["score_a"], team_b=g["team_b"], score_b=g["score_b"],
                          ot=int(bool(g.get("ot")))))
     assert len(rows) == 56
+    if season in NO_SHEET_NUMBERS:
+        numbers = dict(NO_SHEET_NUMBERS[season])
+        for path in (folder / "source" / "raw").glob("*.txt"):
+            if path.stem not in SKIP:
+                sheet = parse_sheet(path, season)
+                numbers.setdefault(frozenset(sheet["score"].items()), int(sheet["no"]))
+        rows.sort(key=lambda row: numbers[frozenset({(row["team_a"], int(row["score_a"])), (row["team_b"], int(row["score_b"]))})])
     playoffs = sorted(config["published_playoff_games"], key=lambda g: g["game_id"])
     leaders = {}
     for g in playoffs:
@@ -160,7 +186,7 @@ def convert_s77():
                official_elimination_order=[{k: row[k] for k in ("rank", "team", "w", "l")} for row in config["published_standings"]],
                official_elimination_order_source=config["sources"][0])
     config_path.write_text(json.dumps(new, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\r\n")
-    print("Season 77 converted: data/s77/games.csv (65 games), season.json, game_leaders.json")
+    print(f"Season {season} converted: data/s{season}/games.csv ({len(rows)} games), season.json, game_leaders.json")
 
 
 def parse_sheet(path, season):
@@ -217,7 +243,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--audit", action="store_true", help="print the name audit and stop")
     args = parser.parse_args()
-    convert_s77()
+    convert("77")
+    convert("78")
 
     names_path = ROOT / "data" / "uaap_player_names.json"
     names = json.loads(names_path.read_text(encoding="utf-8"))
@@ -227,7 +254,7 @@ def main():
         for player_id, name in names.get(season, {}).items():
             later.setdefault(player_id, (season, name))
     result = {}
-    for season in ("77", "76"):  # 77 first: Season 76 takes its spelling for players on both
+    for season in ("77", "76", "78"):  # 77 first: Seasons 76 and 78 take its spelling for players on both
         fields, games = read_games(season)
         games_by_id = {g["game_id"]: g for g in games}
         by_score = {}
@@ -250,6 +277,8 @@ def main():
             assert set(sheet["teams"]) == {team_a, team_b}, path.name
             gid = game["game_id"]
             official_no[gid] = sheet["no"]
+            if season == "78":  # the published list has no overtime marks: game 12 had two, game 39 one
+                game["ot"] = str(max(len(quarters) for quarters in sheet["q"].values()) - 4)
             if not sheet["date"] and game["date"]:  # the sheet has none (s77-up-admu: the owner supplied Sept 3, 2014)
                 month, day, year = game["date"].split("/")
                 sheet["date"] = f"20{year}-{month}-{day}"
@@ -293,7 +322,7 @@ def main():
                 zero = dict(pts=0, fgm=0, fga=0, fg3m=0, fg3a=0, ftm=0, fta=0, reb=0, oreb=0, ast=0, stl=0, tov=0, blk=0, blk_rec=0, pf=0)
                 records.append(dict(base, player_id="TEAM", **{**zero, "reb": tl["reb"], "oreb": tl["oreb"], "tov": tl["tov"],
                                                                  "pf": tl["pf"]}))
-                if season == "77":  # the printed minutes: 200 (+25 per overtime), and the rows add up to them
+                if season != "76":  # the printed minutes: 200 (+25 per overtime), and the rows add up to them
                     minutes, regular = sum(p["min"] for p in players), 200 + 25 * int(game["ot"])
                     assert abs(minutes - tot["min"]) < 0.13, f"{path.name} {team}: minutes {minutes:.2f} vs {tot['min']}"
                     assert tot["min"] == regular or (season, gid) in MINUTES_EXCEPTIONS, f"{path.name} {team}: {tot['min']}"
@@ -329,7 +358,7 @@ def main():
         for pid, (printed, gid) in sorted(sheet_names.items()):
             if pid in linked:
                 documented[pid], sources[pid] = linked[pid], "Linked career in data/uaap_careers.json"
-            elif pid in later and plain(later[pid][1]).split()[-1] != plain(printed).split()[-1]:
+            elif pid in later and plain(later[pid][1].removesuffix(" II")).split()[-1] != plain(printed).split()[-1]:
                 documented[pid], sources[pid] = printed, f"Printed on the official sheet (game {official_no[gid]})"
                 audit.append(("DIFFERENT", pid, printed, f"S{later[pid][0]}: {later[pid][1]}; used the printed name"))
             elif pid in later:
@@ -337,7 +366,7 @@ def main():
                 documented[pid], sources[pid] = name, f"Same player id in Season {s}"
                 same = plain(name).split()[-1] == plain(printed).split()[-1] and plain(name)[0] == plain(printed)[0]
                 audit.append(("same" if same else "DIFFERENT", pid, printed, f"S{s}: {name}"))
-            elif season == "76" and pid in result["77"]["documented"]:
+            elif season != "77" and pid in result["77"]["documented"]:
                 documented[pid], sources[pid] = result["77"]["documented"][pid], "Same player id in Season 77"
                 audit.append(("S77", pid, printed, result["77"]["documented"][pid]))
             else:
@@ -391,7 +420,7 @@ def main():
         names[season] = d["documented"]
         config_path = folder / "season.json"
         config = json.loads(config_path.read_text(encoding="utf-8"))
-        config["box_score_source"] = SOURCE_NOTE.format(n=season)
+        config["box_score_source"] = SOURCE_NOTES.get(season, SOURCE_NOTE).format(n=season)
         config["profile_overrides"] = {pid: {"full_name": name, "full_name_source": d["sources"][pid]}
                                        for pid, name in d["documented"].items()}
         config["sheet_rounds"] = d["rounds"]

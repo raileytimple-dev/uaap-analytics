@@ -1279,6 +1279,7 @@
     "id": "UP|N. Webb",
     "full_name": "Noah Gabriel Webb",
     "played": [
+      78,
       79,
       80,
       82,
@@ -1941,6 +1942,7 @@
   {
     "id": "UP|D. Longa",
     "played": [
+      78,
       79,
       81,
       82
@@ -1955,11 +1957,13 @@
   {
     "id": "UP|J. Tungcab",
     "played": [
+      78,
       79,
       81,
       82
     ],
     "ids": {
+      "78": "ADU|F. Tungcab",
       "79": "ADU|F. Tungcab",
       "81": "UP|F. Tungcab"
     },
@@ -1970,12 +1974,14 @@
   {
     "id": "ADMU|Ma. Nieto",
     "played": [
+      78,
       79,
       80,
       81,
       82
     ],
     "ids": {
+      "78": "ADMU|J. Nieto",
       "79": "ADMU|J. Nieto",
       "80": "ADMU|J. Nieto",
       "81": "ADMU|J. Nieto"
@@ -1987,12 +1993,14 @@
   {
     "id": "ADMU|Mi. Nieto",
     "played": [
+      78,
       79,
       80,
       81,
       82
     ],
     "ids": {
+      "78": "ADMU|M. Nieto",
       "79": "ADMU|M. Nieto",
       "80": "ADMU|M. Nieto",
       "81": "ADMU|M. Nieto"
@@ -2063,6 +2071,7 @@
     "id": "NU|M. Salim",
     "played": [
       77,
+      78,
       79,
       81
     ],
@@ -2077,12 +2086,14 @@
     "id": "UST|R. Subido",
     "played": [
       77,
+      78,
       79,
       81,
       82
     ],
     "ids": {
-      "77": "UST|H. Subido"
+      "77": "UST|H. Subido",
+      "78": "UST|H. Subido"
     },
     "history_only": true,
     "source": "The owner confirmed one player (December 31, 2026): Season 77 UST #17 (printed Henri Subido), Seasons 79, 81 and 82 UST.",
