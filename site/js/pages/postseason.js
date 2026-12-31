@@ -222,7 +222,7 @@ function playersOfTheWeek() {
   }).join("");
   const source = DATA.player_of_the_week_source;
   return `<h2>Player of the Week · ${seasonName()}</h2>
-    <p class="muted small">Picked each week by the Collegiate Press Corps.${DATA.meta.complete ? "" : " Updated as new weeks are announced."}
+    <p class="muted small">${DATA.meta.season >= 85 ? "Picked each week by the Collegiate Press Corps." : "The weekly award of the elimination rounds."}${DATA.meta.complete ? "" : " Updated as new weeks are announced."}
       ${picks.some((w) => w.stats) ? "Stats cover the games in each published week." : ""}
       ${source ? `<a class="icon-link" href="${esc(source)}" target="_blank" rel="noopener">Source${icon("external")}</a>` : ""}</p>
     <ol class="pow-grid">${cards}</ol>`;

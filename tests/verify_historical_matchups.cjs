@@ -4,7 +4,8 @@ const context=vm.createContext({document:{addEventListener(){},getElementById:()
 const source=require('./site-path.cjs').appSource();
 vm.runInContext(source.slice(0,source.indexOf('window.addEventListener("hashchange"')),context);
 const run=code=>vm.runInContext(code,context);
-for(const season of [65,67,68,69,70,71,72,73,74,75,77,78]){
+// Season 77 now has box scores (like 76 and 79), so it no longer uses the published-scores caption
+for(const season of [65,67,68,69,70,71,72,73,74,75,78]){
  const data=read(season);context.fixture=data;
  run('DATA=fixture; current=parseHash(); current.stage="season"');
  const games=data.games.filter(game=>game.stage==='r1'||game.stage==='r2');

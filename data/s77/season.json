@@ -1,119 +1,9 @@
 {
   "complete": true,
   "limited": true,
-  "published_standings": [
-    {
-      "rank": 1,
-      "team": "ADMU",
-      "w": 11,
-      "l": 3,
-      "gp": 14,
-      "pct": 0.786,
-      "pf": null,
-      "pa": null,
-      "diff": null,
-      "streak": null,
-      "gb": "—",
-      "qualification": "Twice-to-beat in the semifinals"
-    },
-    {
-      "rank": 2,
-      "team": "FEU",
-      "w": 10,
-      "l": 4,
-      "gp": 14,
-      "pct": 0.714,
-      "pf": null,
-      "pa": null,
-      "diff": null,
-      "streak": null,
-      "gb": "1",
-      "qualification": "Twice-to-beat in the semifinals"
-    },
-    {
-      "rank": 3,
-      "team": "DLSU",
-      "w": 10,
-      "l": 4,
-      "gp": 14,
-      "pct": 0.714,
-      "pf": null,
-      "pa": null,
-      "diff": null,
-      "streak": null,
-      "gb": "1",
-      "qualification": "Twice-to-win in the semifinals"
-    },
-    {
-      "rank": 4,
-      "team": "NU",
-      "w": 9,
-      "l": 5,
-      "gp": 14,
-      "pct": 0.643,
-      "pf": null,
-      "pa": null,
-      "diff": null,
-      "streak": null,
-      "gb": "2",
-      "qualification": "Twice-to-win in the semifinals"
-    },
-    {
-      "rank": 5,
-      "team": "UE",
-      "w": 9,
-      "l": 5,
-      "gp": 14,
-      "pct": 0.643,
-      "pf": null,
-      "pa": null,
-      "diff": null,
-      "streak": null,
-      "gb": "2",
-      "qualification": null
-    },
-    {
-      "rank": 6,
-      "team": "UST",
-      "w": 5,
-      "l": 9,
-      "gp": 14,
-      "pct": 0.357,
-      "pf": null,
-      "pa": null,
-      "diff": null,
-      "streak": null,
-      "gb": "6",
-      "qualification": null
-    },
-    {
-      "rank": 7,
-      "team": "UP",
-      "w": 1,
-      "l": 13,
-      "gp": 14,
-      "pct": 0.071,
-      "pf": null,
-      "pa": null,
-      "diff": null,
-      "streak": null,
-      "gb": "10",
-      "qualification": null
-    },
-    {
-      "rank": 8,
-      "team": "ADU",
-      "w": 1,
-      "l": 13,
-      "gp": 14,
-      "pct": 0.071,
-      "pf": null,
-      "pa": null,
-      "diff": null,
-      "streak": null,
-      "gb": "10",
-      "qualification": null
-    }
+  "source": "Published historical UAAP results",
+  "sources": [
+    "https://en.wikipedia.org/wiki/UAAP_Season_77_basketball_tournaments"
   ],
   "awards": {
     "mvp": {
@@ -152,243 +42,7 @@
       }
     ]
   },
-  "champion": "NU",
-  "runner_up": "FEU",
-  "series_wins": {
-    "FEU": 1,
-    "NU": 2
-  },
-  "note": "Published standings, playoff scores and official awards are available. 56 of 56 elimination game scores have been imported; missing dates, player box scores and SP values remain unavailable.",
-  "sources": [
-    "https://en.wikipedia.org/wiki/UAAP_Season_77_basketball_tournaments"
-  ],
-  "published_playoff_games": [
-    {
-      "venue": "Smart Araneta Coliseum",
-      "team_a": "UE",
-      "score_a": 49,
-      "team_b": "NU",
-      "score_b": 51,
-      "ot": false,
-      "leaders": {
-        "a": {
-          "pts": "Roi Sumang 19",
-          "reb": "Charles Mammie 14",
-          "ast": "Irvin Alberto 3"
-        },
-        "b": {
-          "pts": "Glenn Khobuntin 12",
-          "reb": "Troy Rosario 9",
-          "ast": "Paolo Javelona 6"
-        }
-      },
-      "date": "09/20/14",
-      "time": "4:00 p.m.",
-      "game_id": 1,
-      "stage": "playoffs",
-      "winner": "NU"
-    },
-    {
-      "venue": "Mall of Asia Arena",
-      "team_a": "FEU",
-      "score_a": 65,
-      "team_b": "DLSU",
-      "score_b": 60,
-      "ot": false,
-      "leaders": {
-        "a": {
-          "pts": "Mike Tolomia 19",
-          "reb": "Mac Belo 10",
-          "ast": "Pogoy, Inigo, 3 each"
-        },
-        "b": {
-          "pts": "Jason Perkins 15",
-          "reb": "Jason Perkins 13",
-          "ast": "Jason Perkins 3"
-        }
-      },
-      "date": "09/21/14",
-      "time": "4:00 p.m.",
-      "game_id": 2,
-      "stage": "playoffs",
-      "winner": "FEU"
-    },
-    {
-      "team_a": "ADMU",
-      "team_b": "NU",
-      "score_a": 74,
-      "score_b": 78,
-      "date": "09/24/14",
-      "time": "4:00 p.m.",
-      "venue": "Smart Araneta Coliseum",
-      "ot": false,
-      "leaders": {
-        "a": {
-          "pts": "Kiefer Ravena 24",
-          "reb": "Chris Newsome 7",
-          "ast": "Chris Newsome 4"
-        },
-        "b": {
-          "pts": "Jay-Jay Alejandro 20",
-          "reb": "Rosario, Aroga, 13 each",
-          "ast": "Jay-Jay Alejandro 4"
-        }
-      },
-      "game_id": 3,
-      "stage": "playoffs",
-      "winner": "NU"
-    },
-    {
-      "team_a": "FEU",
-      "team_b": "DLSU",
-      "score_a": 73,
-      "score_b": 94,
-      "date": "09/27/14",
-      "time": "4:00 p.m.",
-      "venue": "Mall of Asia Arena",
-      "ot": false,
-      "leaders": {
-        "a": {
-          "pts": "Mac Belo 32",
-          "reb": "Tolomia, Cruz, 7 each",
-          "ast": "Mike Tolomia 4"
-        },
-        "b": {
-          "pts": "Jeron Teng 25",
-          "reb": "Jason Perkins 12",
-          "ast": "Vosotros, Perkins, 4 each"
-        }
-      },
-      "game_id": 4,
-      "stage": "playoffs",
-      "winner": "DLSU"
-    },
-    {
-      "team_a": "ADMU",
-      "team_b": "NU",
-      "score_a": 63,
-      "score_b": 65,
-      "date": "10/01/14",
-      "time": "2:00 p.m.",
-      "venue": "Smart Araneta Coliseum",
-      "ot": false,
-      "leaders": {
-        "a": {
-          "pts": "Chris Newsome 22",
-          "reb": "Chris Newsome 6",
-          "ast": "K. Ravena, Elorde 7 each"
-        },
-        "b": {
-          "pts": "Alfred Aroga 14",
-          "reb": "Alfred Aroga 12",
-          "ast": "4 players, 2 each"
-        }
-      },
-      "game_id": 5,
-      "stage": "playoffs",
-      "winner": "NU"
-    },
-    {
-      "team_a": "FEU",
-      "team_b": "DLSU",
-      "score_a": 67,
-      "score_b": 64,
-      "date": "10/01/14",
-      "time": "6:00 p.m.",
-      "venue": "Smart Araneta Coliseum",
-      "ot": false,
-      "leaders": {
-        "a": {
-          "pts": "Mac Belo 23",
-          "reb": "RR Pogoy 11",
-          "ast": "Mike Tolomia 6"
-        },
-        "b": {
-          "pts": "Jeron Teng 13",
-          "reb": "Jason Perkins 12",
-          "ast": "Jeron Teng 6"
-        }
-      },
-      "game_id": 6,
-      "stage": "playoffs",
-      "winner": "FEU"
-    },
-    {
-      "team_a": "NU",
-      "team_b": "FEU",
-      "score_a": 70,
-      "score_b": 75,
-      "date": "10/04/14",
-      "time": "3:30 p.m.",
-      "venue": "Mall of Asia Arena",
-      "ot": false,
-      "leaders": {
-        "a": {
-          "pts": "Alfred Aroga 17",
-          "reb": "Aroga, Rosario, 8 each",
-          "ast": "Paolo Javelona 4"
-        },
-        "b": {
-          "pts": "Mike Tolomia 15",
-          "reb": "3 players, 7 each",
-          "ast": "3 players, 3 each"
-        }
-      },
-      "game_id": 7,
-      "stage": "playoffs",
-      "winner": "FEU"
-    },
-    {
-      "team_a": "NU",
-      "team_b": "FEU",
-      "score_a": 62,
-      "score_b": 47,
-      "date": "10/08/14",
-      "time": "4:00 p.m.",
-      "venue": "Smart Araneta Coliseum",
-      "ot": false,
-      "leaders": {
-        "a": {
-          "pts": "Troy Rosario 19",
-          "reb": "Troy Rosario 14",
-          "ast": "Paolo Javelona 4"
-        },
-        "b": {
-          "pts": "Mac Belo 17",
-          "reb": "RR Pogoy 9",
-          "ast": "Achie Inigo 3"
-        }
-      },
-      "game_id": 8,
-      "stage": "playoffs",
-      "winner": "NU"
-    },
-    {
-      "team_a": "NU",
-      "team_b": "FEU",
-      "score_a": 75,
-      "score_b": 59,
-      "date": "10/15/14",
-      "time": "3:30 p.m.",
-      "venue": "Smart Araneta Coliseum",
-      "ot": false,
-      "leaders": {
-        "a": {
-          "pts": "Alfred Aroga 24",
-          "reb": "Alfred Aroga 18",
-          "ast": "Paolo Javelona 5"
-        },
-        "b": {
-          "pts": "Mike Tolomia 23",
-          "reb": "Mac Belo 13",
-          "ast": "Mike Tolomia 3"
-        }
-      },
-      "game_id": 9,
-      "stage": "playoffs",
-      "winner": "NU"
-    }
-  ],
+  "note": "All scores, dates and venues are available. Box scores cover 53 of the 56 elimination games, 7 of the 7 Final Four and Finals games and 2 seeding games. No sheet is on file for the other 3 elimination games.",
   "playoffs": {
     "final": "f",
     "rounds": [
@@ -408,7 +62,7 @@
             ],
             "rule": "single",
             "game_ids": [
-              1
+              57
             ]
           },
           {
@@ -423,7 +77,7 @@
             ],
             "rule": "single",
             "game_ids": [
-              2
+              58
             ]
           }
         ]
@@ -444,8 +98,8 @@
             ],
             "rule": "ttb",
             "game_ids": [
-              3,
-              5
+              59,
+              61
             ]
           },
           {
@@ -460,8 +114,8 @@
             ],
             "rule": "ttb",
             "game_ids": [
-              4,
-              6
+              60,
+              62
             ]
           }
         ]
@@ -482,1025 +136,563 @@
             ],
             "rule": "bo3",
             "game_ids": [
-              7,
-              8,
-              9
+              63,
+              64,
+              65
             ]
           }
         ]
       }
     ]
   },
-  "published_regular_games": [
+  "official_elimination_order": [
     {
-      "team_a": "ADU",
-      "team_b": "ADMU",
-      "score_a": 57,
-      "score_b": 79,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1001,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "ADMU"
+      "rank": 1,
+      "team": "ADMU",
+      "w": 11,
+      "l": 3
     },
     {
-      "team_a": "ADU",
-      "team_b": "DLSU",
-      "score_a": 48,
-      "score_b": 67,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1002,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "DLSU"
+      "rank": 2,
+      "team": "FEU",
+      "w": 10,
+      "l": 4
     },
     {
-      "team_a": "ADU",
-      "team_b": "FEU",
-      "score_a": 62,
-      "score_b": 71,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1003,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "FEU"
+      "rank": 3,
+      "team": "DLSU",
+      "w": 10,
+      "l": 4
     },
     {
-      "team_a": "ADU",
-      "team_b": "NU",
-      "score_a": 25,
-      "score_b": 62,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1004,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "NU"
+      "rank": 4,
+      "team": "NU",
+      "w": 9,
+      "l": 5
     },
     {
-      "team_a": "ADU",
-      "team_b": "UE",
-      "score_a": 72,
-      "score_b": 99,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1005,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "UE"
+      "rank": 5,
+      "team": "UE",
+      "w": 9,
+      "l": 5
     },
     {
-      "team_a": "ADU",
-      "team_b": "UP",
-      "score_a": 64,
-      "score_b": 77,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1006,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "UP"
+      "rank": 6,
+      "team": "UST",
+      "w": 5,
+      "l": 9
     },
     {
-      "team_a": "ADU",
-      "team_b": "UST",
-      "score_a": 49,
-      "score_b": 50,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1007,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "UST"
+      "rank": 7,
+      "team": "UP",
+      "w": 1,
+      "l": 13
     },
     {
-      "team_a": "ADMU",
-      "team_b": "ADU",
-      "score_a": 67,
-      "score_b": 52,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1008,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "ADMU"
-    },
-    {
-      "team_a": "ADMU",
-      "team_b": "DLSU",
-      "score_a": 97,
-      "score_b": 86,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1009,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "ADMU"
-    },
-    {
-      "team_a": "ADMU",
-      "team_b": "FEU",
-      "score_a": 81,
-      "score_b": 78,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1010,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "ADMU"
-    },
-    {
-      "team_a": "ADMU",
-      "team_b": "NU",
-      "score_a": 60,
-      "score_b": 64,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1011,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "NU"
-    },
-    {
-      "team_a": "ADMU",
-      "team_b": "UE",
-      "score_a": 93,
-      "score_b": 91,
-      "ot": true,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1012,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "ADMU"
-    },
-    {
-      "team_a": "ADMU",
-      "team_b": "UP",
-      "score_a": 86,
-      "score_b": 75,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1013,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "ADMU"
-    },
-    {
-      "team_a": "ADMU",
-      "team_b": "UST",
-      "score_a": 63,
-      "score_b": 61,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1014,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "ADMU"
-    },
-    {
-      "team_a": "DLSU",
-      "team_b": "ADU",
-      "score_a": 66,
-      "score_b": 57,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1015,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "DLSU"
-    },
-    {
-      "team_a": "DLSU",
-      "team_b": "ADMU",
-      "score_a": 88,
-      "score_b": 86,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1016,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "DLSU"
-    },
-    {
-      "team_a": "DLSU",
-      "team_b": "FEU",
-      "score_a": 77,
-      "score_b": 82,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1017,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "FEU"
-    },
-    {
-      "team_a": "DLSU",
-      "team_b": "NU",
-      "score_a": 57,
-      "score_b": 55,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1018,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "DLSU"
-    },
-    {
-      "team_a": "DLSU",
-      "team_b": "UE",
-      "score_a": 60,
-      "score_b": 58,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1019,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "DLSU"
-    },
-    {
-      "team_a": "DLSU",
-      "team_b": "UP",
-      "score_a": 74,
-      "score_b": 53,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1020,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "DLSU"
-    },
-    {
-      "team_a": "DLSU",
-      "team_b": "UST",
-      "score_a": 83,
-      "score_b": 70,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1021,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "DLSU"
-    },
-    {
-      "team_a": "FEU",
-      "team_b": "ADU",
-      "score_a": 90,
-      "score_b": 73,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1022,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "FEU"
-    },
-    {
-      "team_a": "FEU",
-      "team_b": "ADMU",
-      "score_a": 64,
-      "score_b": 68,
-      "ot": true,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1023,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "ADMU"
-    },
-    {
-      "team_a": "FEU",
-      "team_b": "DLSU",
-      "score_a": 74,
-      "score_b": 70,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1024,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "FEU"
-    },
-    {
-      "team_a": "FEU",
-      "team_b": "NU",
-      "score_a": 71,
-      "score_b": 62,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1025,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "FEU"
-    },
-    {
-      "team_a": "FEU",
-      "team_b": "UE",
-      "score_a": 73,
-      "score_b": 63,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1026,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "FEU"
-    },
-    {
-      "team_a": "FEU",
-      "team_b": "UP",
-      "score_a": 85,
-      "score_b": 71,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1027,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "FEU"
-    },
-    {
-      "team_a": "FEU",
-      "team_b": "UST",
-      "score_a": 67,
-      "score_b": 69,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1028,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "UST"
-    },
-    {
-      "team_a": "NU",
-      "team_b": "ADU",
-      "score_a": 71,
-      "score_b": 50,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1029,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "NU"
-    },
-    {
-      "team_a": "NU",
-      "team_b": "ADMU",
-      "score_a": 76,
-      "score_b": 66,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1030,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "NU"
-    },
-    {
-      "team_a": "NU",
-      "team_b": "DLSU",
-      "score_a": 56,
-      "score_b": 68,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1031,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "DLSU"
-    },
-    {
-      "team_a": "NU",
-      "team_b": "FEU",
-      "score_a": 70,
-      "score_b": 74,
-      "ot": true,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1032,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "FEU"
-    },
-    {
-      "team_a": "NU",
-      "team_b": "UE",
-      "score_a": 57,
-      "score_b": 55,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1033,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "NU"
-    },
-    {
-      "team_a": "NU",
-      "team_b": "UP",
-      "score_a": 70,
-      "score_b": 59,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1034,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "NU"
-    },
-    {
-      "team_a": "NU",
-      "team_b": "UST",
-      "score_a": 59,
-      "score_b": 40,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1035,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "NU"
-    },
-    {
-      "team_a": "UE",
-      "team_b": "ADU",
-      "score_a": 72,
-      "score_b": 59,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1036,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "UE"
-    },
-    {
-      "team_a": "UE",
-      "team_b": "ADMU",
-      "score_a": 73,
-      "score_b": 78,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1037,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "ADMU"
-    },
-    {
-      "team_a": "UE",
-      "team_b": "DLSU",
-      "score_a": 68,
-      "score_b": 66,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1038,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "UE"
-    },
-    {
-      "team_a": "UE",
-      "team_b": "FEU",
-      "score_a": 94,
-      "score_b": 71,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1039,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "UE"
-    },
-    {
-      "team_a": "UE",
-      "team_b": "NU",
-      "score_a": 64,
-      "score_b": 55,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1040,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "UE"
-    },
-    {
-      "team_a": "UE",
-      "team_b": "UP",
-      "score_a": 87,
-      "score_b": 59,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1041,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "UE"
-    },
-    {
-      "team_a": "UE",
-      "team_b": "UST",
-      "score_a": 72,
-      "score_b": 62,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1042,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "UE"
-    },
-    {
-      "team_a": "UP",
-      "team_b": "ADU",
-      "score_a": 63,
-      "score_b": 67,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1043,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "ADU"
-    },
-    {
-      "team_a": "UP",
-      "team_b": "ADMU",
-      "score_a": 69,
-      "score_b": 70,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1044,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "ADMU"
-    },
-    {
-      "team_a": "UP",
-      "team_b": "DLSU",
-      "score_a": 65,
-      "score_b": 86,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1045,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "DLSU"
-    },
-    {
-      "team_a": "UP",
-      "team_b": "FEU",
-      "score_a": 69,
-      "score_b": 75,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1046,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "FEU"
-    },
-    {
-      "team_a": "UP",
-      "team_b": "NU",
-      "score_a": 51,
-      "score_b": 66,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1047,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "NU"
-    },
-    {
-      "team_a": "UP",
-      "team_b": "UE",
-      "score_a": 48,
-      "score_b": 68,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1048,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "UE"
-    },
-    {
-      "team_a": "UP",
-      "team_b": "UST",
-      "score_a": 57,
-      "score_b": 73,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1049,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "UST"
-    },
-    {
-      "team_a": "UST",
-      "team_b": "ADU",
-      "score_a": 61,
-      "score_b": 59,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1050,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "UST"
-    },
-    {
-      "team_a": "UST",
-      "team_b": "ADMU",
-      "score_a": 58,
-      "score_b": 69,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1051,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "ADMU"
-    },
-    {
-      "team_a": "UST",
-      "team_b": "DLSU",
-      "score_a": 60,
-      "score_b": 67,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1052,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "DLSU"
-    },
-    {
-      "team_a": "UST",
-      "team_b": "FEU",
-      "score_a": 55,
-      "score_b": 66,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1053,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "FEU"
-    },
-    {
-      "team_a": "UST",
-      "team_b": "NU",
-      "score_a": 64,
-      "score_b": 75,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1054,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "NU"
-    },
-    {
-      "team_a": "UST",
-      "team_b": "UE",
-      "score_a": 73,
-      "score_b": 78,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1055,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "UE"
-    },
-    {
-      "team_a": "UST",
-      "team_b": "UP",
-      "score_a": 77,
-      "score_b": 65,
-      "ot": false,
-      "date": "",
-      "time": "",
-      "venue": "",
-      "game_id": 1056,
-      "stage": "r1",
-      "round": "Regular Season",
-      "winner": "UST"
+      "rank": 8,
+      "team": "ADU",
+      "w": 1,
+      "l": 13
     }
   ],
-  "published_head_to_head": {
-    "ADU/ADMU": {
-      "w": 0,
-      "l": 2
+  "official_elimination_order_source": "https://en.wikipedia.org/wiki/UAAP_Season_77_basketball_tournaments",
+  "box_score_source": "Official UAAP game-statistics reports supplied by the user as screenshots (data/s77/*.jpg, typed in data/s77/source/raw/)",
+  "profile_overrides": {
+    "ADMU|A. Asistio": {
+      "full_name": "Antonio Asistio",
+      "full_name_source": "Same player id in Season 79"
     },
-    "ADU/UE": {
-      "w": 0,
-      "l": 2
+    "ADMU|A. Gotladera": {
+      "full_name": "Alfonso Gotladera",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "ADU/UST": {
-      "w": 0,
-      "l": 2
+    "ADMU|A. Tolentino": {
+      "full_name": "Arvin Tolentino",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "ADU/NU": {
-      "w": 0,
-      "l": 2
+    "ADMU|C. Doliguez": {
+      "full_name": "Clint Doliguez",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "ADU/DLSU": {
-      "w": 0,
-      "l": 2
+    "ADMU|C. Newsome": {
+      "full_name": "Chris Newsome",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "ADU/UP": {
-      "w": 1,
-      "l": 1
+    "ADMU|G. Babilonia": {
+      "full_name": "Gideon Babilonia",
+      "full_name_source": "Same player id in Season 79"
     },
-    "ADU/FEU": {
-      "w": 0,
-      "l": 2
+    "ADMU|G. Capacio": {
+      "full_name": "Gwayne Capacio",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "ADMU/ADU": {
-      "w": 2,
-      "l": 0
+    "ADMU|I. Lim": {
+      "full_name": "Isaac Lim",
+      "full_name_source": "Printed on the official sheet (game 11)"
     },
-    "ADMU/DLSU": {
-      "w": 1,
-      "l": 1
+    "ADMU|J. Apacible": {
+      "full_name": "John Apacible",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "ADMU/UP": {
-      "w": 2,
-      "l": 0
+    "ADMU|J. Javellosa": {
+      "full_name": "Jay Javellosa",
+      "full_name_source": "Printed on the official sheet (game 11)"
     },
-    "ADMU/NU": {
-      "w": 0,
-      "l": 2
+    "ADMU|K. Ravena": {
+      "full_name": "Kiefer Ravena",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "ADMU/FEU": {
-      "w": 2,
-      "l": 0
+    "ADMU|Kr. Porter": {
+      "full_name": "Kris Porter",
+      "full_name_source": "Same player id in Season 79"
     },
-    "ADMU/UST": {
-      "w": 2,
-      "l": 0
+    "ADMU|N. Elorde": {
+      "full_name": "Nico Elorde",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "ADMU/UE": {
-      "w": 2,
-      "l": 0
+    "ADMU|T. Ravena": {
+      "full_name": "Thirdy Ravena",
+      "full_name_source": "Same player id in Season 79"
     },
-    "DLSU/FEU": {
-      "w": 0,
-      "l": 2
+    "ADMU|V. Pessumal": {
+      "full_name": "Von Pessumal",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "DLSU/ADMU": {
-      "w": 1,
-      "l": 1
+    "ADMU|V. Tolentino": {
+      "full_name": "Vince Tolentino",
+      "full_name_source": "Same player id in Season 79"
     },
-    "DLSU/NU": {
-      "w": 2,
-      "l": 0
+    "ADU|A. Barrera": {
+      "full_name": "Alexis Barrera",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "DLSU/UE": {
-      "w": 1,
-      "l": 1
+    "ADU|A. Inigo": {
+      "full_name": "Alex Inigo",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "DLSU/ADU": {
-      "w": 2,
-      "l": 0
+    "ADU|C. Garcia": {
+      "full_name": "Chris Garcia",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "DLSU/UP": {
-      "w": 2,
-      "l": 0
+    "ADU|C. Trollano": {
+      "full_name": "Celedonio Trollano",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "DLSU/UST": {
-      "w": 2,
-      "l": 0
+    "ADU|D. Ochea": {
+      "full_name": "Dawn Ochea",
+      "full_name_source": "Same player id in Season 79"
     },
-    "FEU/DLSU": {
-      "w": 2,
-      "l": 0
+    "ADU|F. Donahue": {
+      "full_name": "Francis Donahue",
+      "full_name_source": "Printed on the official sheet (game 6)"
     },
-    "FEU/UST": {
-      "w": 1,
-      "l": 1
+    "ADU|H. Butron": {
+      "full_name": "Harold Butron",
+      "full_name_source": "Printed on the official sheet (game 6)"
     },
-    "FEU/UP": {
-      "w": 2,
-      "l": 0
+    "ADU|I. Villanueva": {
+      "full_name": "Ivan Villanueva",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "FEU/UE": {
-      "w": 1,
-      "l": 1
+    "ADU|J. Nalos": {
+      "full_name": "Joseph Nalos",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "FEU/ADMU": {
-      "w": 0,
-      "l": 2
+    "ADU|J. Pedrosa": {
+      "full_name": "Jessie Pedrosa",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "FEU/NU": {
-      "w": 2,
-      "l": 0
+    "ADU|J. Rios": {
+      "full_name": "Jansen Rios",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "FEU/ADU": {
-      "w": 2,
-      "l": 0
+    "ADU|K. Baytan": {
+      "full_name": "Kevin Baytan",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "NU/UST": {
-      "w": 2,
-      "l": 0
+    "ADU|M. Aquino": {
+      "full_name": "Matthew Aquino",
+      "full_name_source": "Linked career in data/uaap_careers.json"
     },
-    "NU/UP": {
-      "w": 2,
-      "l": 0
+    "ADU|R. Gumtang": {
+      "full_name": "Ryan Gumtang",
+      "full_name_source": "Printed on the official sheet (game 6)"
     },
-    "NU/DLSU": {
-      "w": 0,
-      "l": 2
+    "ADU|R. Monteclaro": {
+      "full_name": "Ryan Monteclaro",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "NU/ADMU": {
-      "w": 2,
-      "l": 0
+    "ADU|W. Polican": {
+      "full_name": "William Polican",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "NU/ADU": {
-      "w": 2,
-      "l": 0
+    "DLSU|A. Tratter": {
+      "full_name": "Abu Tratter",
+      "full_name_source": "Same player id in Season 79"
     },
-    "NU/UE": {
-      "w": 1,
-      "l": 1
+    "DLSU|A. Van Opstal": {
+      "full_name": "Arnold Van Opstal",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "NU/FEU": {
-      "w": 0,
-      "l": 2
+    "DLSU|A. Vosotros": {
+      "full_name": "Almond Vosotros",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "UE/UP": {
-      "w": 2,
-      "l": 0
+    "DLSU|J. Perkins": {
+      "full_name": "Jason Perkins",
+      "full_name_source": "Same player id in Season 79"
     },
-    "UE/ADU": {
-      "w": 2,
-      "l": 0
+    "DLSU|J. Sargent": {
+      "full_name": "Julian Sargent",
+      "full_name_source": "Same player id in Season 79"
     },
-    "UE/DLSU": {
-      "w": 1,
-      "l": 1
+    "DLSU|J. Teng": {
+      "full_name": "Jeron Teng",
+      "full_name_source": "Same player id in Season 79"
     },
-    "UE/FEU": {
-      "w": 1,
-      "l": 1
+    "DLSU|K. Montalbo": {
+      "full_name": "Kirell Montalbo",
+      "full_name_source": "Same player id in Season 79"
     },
-    "UE/NU": {
-      "w": 1,
-      "l": 1
+    "DLSU|M. Salem": {
+      "full_name": "Matt Salem",
+      "full_name_source": "Linked career in data/uaap_careers.json"
     },
-    "UE/ADMU": {
-      "w": 0,
-      "l": 2
+    "DLSU|N. Torres": {
+      "full_name": "Norbert Torres",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "UE/UST": {
-      "w": 2,
-      "l": 0
+    "DLSU|P. Rivero": {
+      "full_name": "Paolo Rivero",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "UP/UE": {
-      "w": 0,
-      "l": 2
+    "DLSU|R. Bolick": {
+      "full_name": "Robert Bolick",
+      "full_name_source": "Printed on the official sheet (game 60)"
     },
-    "UP/NU": {
-      "w": 0,
-      "l": 2
+    "DLSU|T. Mustre": {
+      "full_name": "Terrence Mustre",
+      "full_name_source": "Linked career in data/uaap_careers.json"
     },
-    "UP/ADMU": {
-      "w": 0,
-      "l": 2
+    "DLSU|T. Torres": {
+      "full_name": "Thomas Torres",
+      "full_name_source": "Same player id in Season 79"
     },
-    "UP/FEU": {
-      "w": 0,
-      "l": 2
+    "DLSU|Y. Andrada": {
+      "full_name": "Yutien Andrada",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "UP/UST": {
-      "w": 0,
-      "l": 2
+    "FEU|A. Denila": {
+      "full_name": "Augus Denila",
+      "full_name_source": "Same player id in Season 79"
     },
-    "UP/DLSU": {
-      "w": 0,
-      "l": 2
+    "FEU|A. Hargrove": {
+      "full_name": "Anthony Hargrove",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "UP/ADU": {
-      "w": 1,
-      "l": 1
+    "FEU|A. Inigo": {
+      "full_name": "Alejandrino Inigo",
+      "full_name_source": "Same player id in Season 79"
     },
-    "UST/NU": {
-      "w": 0,
-      "l": 2
+    "FEU|C. Cruz": {
+      "full_name": "Carl Cruz",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "UST/FEU": {
-      "w": 1,
-      "l": 1
+    "FEU|F. Tamsi": {
+      "full_name": "Francis Tamsi",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "UST/ADU": {
-      "w": 2,
-      "l": 0
+    "FEU|J. David": {
+      "full_name": "Jason David",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "UST/UP": {
-      "w": 2,
-      "l": 0
+    "FEU|J. Delfinado": {
+      "full_name": "Jeson Delfinado",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "UST/ADMU": {
-      "w": 0,
-      "l": 2
+    "FEU|J. Lee Yu": {
+      "full_name": "Joel Lee Yu",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "UST/DLSU": {
-      "w": 0,
-      "l": 2
+    "FEU|M. Belo": {
+      "full_name": "Mark Belo",
+      "full_name_source": "Printed on the official sheet (game )"
     },
-    "UST/UE": {
-      "w": 0,
-      "l": 2
+    "FEU|M. Tolomia": {
+      "full_name": "Mike Tolomia",
+      "full_name_source": "Printed on the official sheet (game )"
+    },
+    "FEU|R. Dennison": {
+      "full_name": "Ron Dennison",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "FEU|R. Escoto": {
+      "full_name": "Richard Escoto",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "FEU|R. Jose": {
+      "full_name": "Raymar Jose",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "FEU|R. Pogoy": {
+      "full_name": "Roger Pogoy",
+      "full_name_source": "Printed on the official sheet (game )"
+    },
+    "FEU|R. Ugsang": {
+      "full_name": "Reeve Ugsang",
+      "full_name_source": "Printed on the official sheet (game )"
+    },
+    "FEU|Ru. Escoto": {
+      "full_name": "Russel Escoto",
+      "full_name_source": "Printed on the official sheet (game 60)"
+    },
+    "NU|A. Alolino": {
+      "full_name": "Angelo Alolino",
+      "full_name_source": "Printed on the official sheet (game )"
+    },
+    "NU|A. Aroga": {
+      "full_name": "Alfred Aroga",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "NU|A. Salim": {
+      "full_name": "Mohammad Al-Yousouf Salim",
+      "full_name_source": "Linked career in data/uaap_careers.json"
+    },
+    "NU|D. Yu": {
+      "full_name": "Dave Wilson Yu",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "NU|G. Khobuntin": {
+      "full_name": "Glenn Khobuntin",
+      "full_name_source": "Printed on the official sheet (game )"
+    },
+    "NU|J. Alejandro": {
+      "full_name": "Rodolfo Jayjay Alejandro",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "NU|J. Betayene": {
+      "full_name": "Joel Betayene",
+      "full_name_source": "Printed on the official sheet (game )"
+    },
+    "NU|J. Cauilan": {
+      "full_name": "Jp Cauilan",
+      "full_name_source": "Same player id in Season 80"
+    },
+    "NU|J. Diputado": {
+      "full_name": "Jess Diputado",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "NU|J. Rosario": {
+      "full_name": "Jeth Rosario",
+      "full_name_source": "Printed on the official sheet (game )"
+    },
+    "NU|K. Neypes": {
+      "full_name": "Kyle Neypes",
+      "full_name_source": "Printed on the official sheet (game )"
+    },
+    "NU|N. Javelona": {
+      "full_name": "Nico Javelona",
+      "full_name_source": "Printed on the official sheet (game )"
+    },
+    "NU|R. Atangan": {
+      "full_name": "Rap Atangan",
+      "full_name_source": "Printed on the official sheet (game )"
+    },
+    "NU|R. Celda": {
+      "full_name": "Reden Celda",
+      "full_name_source": "Printed on the official sheet (game )"
+    },
+    "NU|R. Tansingco": {
+      "full_name": "Ralph Tansingco",
+      "full_name_source": "Printed on the official sheet (game )"
+    },
+    "NU|T. Perez": {
+      "full_name": "Tristan Perez",
+      "full_name_source": "Printed on the official sheet (game )"
+    },
+    "UE|C. Derige": {
+      "full_name": "Clark Derige",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "UE|C. Javier": {
+      "full_name": "Chris Javier",
+      "full_name_source": "Printed on the official sheet (game 44)"
+    },
+    "UE|C. Mammie": {
+      "full_name": "Charles Mammie",
+      "full_name_source": "Printed on the official sheet (game 44)"
+    },
+    "UE|D. Alberto": {
+      "full_name": "Dan Alberto",
+      "full_name_source": "Printed on the official sheet (game 44)"
+    },
+    "UE|D. Guiang": {
+      "full_name": "Daryll Guiang",
+      "full_name_source": "Printed on the official sheet (game 44)"
+    },
+    "UE|E. Charcos": {
+      "full_name": "Edgar Charcos",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "UE|E. Palma": {
+      "full_name": "Emil Palma",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "UE|G. Jumao-as": {
+      "full_name": "Gino Jumao-as",
+      "full_name_source": "Printed on the official sheet (game 44)"
+    },
+    "UE|I. Hernandez": {
+      "full_name": "Ivan Hernandez",
+      "full_name_source": "Printed on the official sheet (game 5)"
+    },
+    "UE|M. Arafat": {
+      "full_name": "Moustapha Arafat",
+      "full_name_source": "Printed on the official sheet (game 44)"
+    },
+    "UE|M. Olayon": {
+      "full_name": "Mark Olayon",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "UE|P. Galanza": {
+      "full_name": "Pedrito Galanza",
+      "full_name_source": "Printed on the official sheet (game 44)"
+    },
+    "UE|P. Varilla": {
+      "full_name": "Paul Varilla",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "UE|R. De Leon": {
+      "full_name": "Ronnie De Leon",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "UE|R. Sumang": {
+      "full_name": "Roi Sumang",
+      "full_name_source": "Printed on the official sheet (game 57)"
+    },
+    "UE|S. Cudal": {
+      "full_name": "Steven Cudal",
+      "full_name_source": "Printed on the official sheet (game 5)"
+    },
+    "UP|A. Amar": {
+      "full_name": "Agustini Amar",
+      "full_name_source": "Printed on the official sheet (game 15)"
+    },
+    "UP|A. Harris": {
+      "full_name": "Andrew Harris",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "UP|A. Vito": {
+      "full_name": "Angelo Vito",
+      "full_name_source": "Printed on the official sheet (game )"
+    },
+    "UP|D. Dario": {
+      "full_name": "Diego Dario",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "UP|D. Moralde": {
+      "full_name": "Dave Moralde",
+      "full_name_source": "Printed on the official sheet (game )"
+    },
+    "UP|H. Asilum": {
+      "full_name": "Henry Asilum",
+      "full_name_source": "Printed on the official sheet (game )"
+    },
+    "UP|J. Lim": {
+      "full_name": "Jarrell Lim",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "UP|K. Lao": {
+      "full_name": "Kyles Lao",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "UP|M. Gingerich": {
+      "full_name": "Moriah Gingerich",
+      "full_name_source": "Printed on the official sheet (game )"
+    },
+    "UP|M. Juruena": {
+      "full_name": "Mark Juruena",
+      "full_name_source": "Printed on the official sheet (game )"
+    },
+    "UP|M. Reyes": {
+      "full_name": "Miguel Reyes",
+      "full_name_source": "Printed on the official sheet (game )"
+    },
+    "UP|N. Gonzales": {
+      "full_name": "Nhomer Gonzales",
+      "full_name_source": "Printed on the official sheet (game 35)"
+    },
+    "UP|R. Gallarza": {
+      "full_name": "Rey Gallarza",
+      "full_name_source": "Printed on the official sheet (game )"
+    },
+    "UP|V. Bederi": {
+      "full_name": "Vince Bederi",
+      "full_name_source": "Printed on the official sheet (game 11)"
+    },
+    "UST|A. Gayosa": {
+      "full_name": "Alfren Gayosa",
+      "full_name_source": "Printed on the official sheet (game 48)"
+    },
+    "UST|A. Mariano": {
+      "full_name": "Aljon Mariano",
+      "full_name_source": "Printed on the official sheet (game 48)"
+    },
+    "UST|E. Daquioag": {
+      "full_name": "Ed Daquioag",
+      "full_name_source": "Printed on the official sheet (game 48)"
+    },
+    "UST|H. Subido": {
+      "full_name": "Renzo Subido",
+      "full_name_source": "Linked career in data/uaap_careers.json"
+    },
+    "UST|J. Faundo": {
+      "full_name": "Jeepy Faundo",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "UST|J. Macasaet": {
+      "full_name": "Jon Macasaet",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "UST|K. Abdul": {
+      "full_name": "Karim Abdul",
+      "full_name_source": "Printed on the official sheet (game 48)"
+    },
+    "UST|K. Ferrer": {
+      "full_name": "Kevin Ferrer",
+      "full_name_source": "Printed on the official sheet (game 5)"
+    },
+    "UST|K. Lao": {
+      "full_name": "Kent Lao",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "UST|K. Lo": {
+      "full_name": "Kim Lo",
+      "full_name_source": "Printed on the official sheet (game 48)"
+    },
+    "UST|L. Dela Cruz": {
+      "full_name": "Levi Dela Cruz",
+      "full_name_source": "Printed on the official sheet (game 13)"
+    },
+    "UST|L. Vigil": {
+      "full_name": "Louie Vigil",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "UST|P. Pe": {
+      "full_name": "Paolo Pe",
+      "full_name_source": "Printed on the official sheet (game 48)"
+    },
+    "UST|R. Basibas": {
+      "full_name": "Regie Basibas",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "UST|R. Sablan": {
+      "full_name": "Raymart Sablan",
+      "full_name_source": "Printed on the official sheet (game 13)"
+    },
+    "UST|S. Sheriff": {
+      "full_name": "Sheak Sheriff",
+      "full_name_source": "Printed on the official sheet (game 48)"
     }
   }
 }

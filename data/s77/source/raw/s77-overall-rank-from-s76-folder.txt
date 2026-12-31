@@ -1,0 +1,110 @@
+NOTE,source s76-overall rank.jpg: "INDIVIDUAL RANKING - OVERALL STATISTICS 2" (uaap-reports/individual_ranking page)
+NOTE,this page is SEASON 77 (2014), not Season 76: Alfred Aroga (NU) and Arvin Tolentino (ADMU) debuted in Season 77, Charles Mammie/Moustapha Arafat are UE's Season 77 bigs, and it comes from the same uaap-reports system as s76-gadu-admu.jpg (Season 77); games played go up to 13, so it was taken late in the Season 77 eliminations
+TABLE,TOTAL REBOUNDS
+Rk,Name,Team,G,Total,Avg
+1,"Perkins, Jason",DLSU,12,119,9.9
+2,"Mammie, Charles",UE,12,116,9.7
+3,"Aroga, Alfred",NU,12,110,9.2
+4,"Abdul, Karim",UST,11,107,8.9
+5,"Rosario, Jeth",NU,12,101,8.4
+6,"Rios, Jansen",ADU,13,103,7.9
+7,"Khobuntin, Glenn",NU,12,88,7.3
+8,"Newsome, Chris",ADMU,13,95,7.3
+9,"Teng, Jeron",DLSU,12,86,7.2
+10,"Belo, Mark",FEU,13,91,7.0
+TABLE,OFFENSIVE REBOUNDS
+Rk,Name,Team,G,Total,Avg
+1,"Mammie, Charles",UE,12,51,4.3
+2,"Abdul, Karim",UST,11,36,3.3
+3,"Torres, Norbert",DLSU,11,33,3.0
+4,"Teng, Jeron",DLSU,12,32,2.7
+5,"Newsome, Chris",ADMU,13,32,2.5
+6,"Perkins, Jason",DLSU,12,32,2.7
+7,"Belo, Mark",FEU,13,31,2.4
+8,"Rosario, Jeth",NU,12,31,2.6
+9,"Khobuntin, Glenn",NU,12,31,2.6
+10,"Gallarza, Rey",UP,13,30,2.3
+TABLE,ASSISTS
+Rk,Name,Team,G,Total,Avg
+1,"Ravena, Kiefer",ADMU,13,73,5.6
+2,"Teng, Jeron",DLSU,12,48,4.0
+3,"Elorde, Nico",ADMU,13,51,3.9
+4,"Sumang, Roi",UE,10,44,3.7
+5,"Tolomia, Mike",FEU,13,41,3.2
+6,"Inigo, Alejandrino",FEU,13,40,3.1
+7,"Alolino, Angelo",NU,12,31,2.6
+8,"Sheriff, Sheak",UST,12,31,2.6
+9,"Belo, Mark",FEU,13,33,2.5
+10,"Newsome, Chris",ADMU,13,33,2.5
+TABLE,ASSIST TO TURNOVER RATIO
+Rk,Name,Team,G,Total,Ratio
+1,"Ravena, Kiefer",ADMU,13,73:33,2.2
+2,"Inigo, Alejandrino",FEU,13,40:20,2.0
+3,"Celda, Reden",NU,10,7:4,1.8
+4,"Elorde, Nico",ADMU,13,51:30,1.7
+5,"Montalbo, Kib",DLSU,12,17:10,1.7
+6,"Cruz, Carl",FEU,13,26:16,1.6
+7,"Bolick, Robert",DLSU,12,8:5,1.6
+8,"Monteclaro, Ryan",ADU,13,30:19,1.6
+9,"Sumang, Roi",UE,10,44:31,1.4
+10,"Teng, Jeron",DLSU,12,48:35,1.4
+TABLE,STEALS
+Rk,Name,Team,G,Total,Avg
+1,"Sheriff, Sheak",UST,12,21,1.8
+2,"Ravena, Kiefer",ADMU,13,19,1.5
+3,"Newsome, Chris",ADMU,13,14,1.1
+4,"Asilum, Henry",UP,12,14,1.1
+5,"Gallarza, Rey",UP,13,13,1.0
+6,"Alolino, Angelo",NU,12,12,1.0
+7,"Elorde, Nico",ADMU,13,11,0.8
+8,"Daquioag, Ed",UST,10,10,0.8
+9,"Pogoy, Roger",FEU,13,10,0.8
+10,"Inigo, Alejandrino",FEU,13,10,0.8
+TABLE,BLOCKS
+Rk,Name,Team,G,Total,Avg
+1,"Aroga, Alfred",NU,12,30,2.5
+2,"Abdul, Karim",UST,11,17,1.4
+3,"Arafat, Moustapha",UE,12,16,1.3
+4,"Mammie, Charles",UE,12,13,1.1
+5,"Gotladera, Alfonso",ADMU,13,13,1.0
+6,"Betayene, Joel",NU,11,12,1.0
+7,"Newsome, Chris",ADMU,13,12,0.9
+8,"Gallarza, Rey",UP,13,11,0.8
+9,"Aquino, Matthew",ADU,13,11,0.8
+10,"Belo, Mark",FEU,13,10,0.8
+TABLE,TURNOVERS
+Rk,Name,Team,G,Total,Avg
+1,"Abdul, Karim",UST,11,45,4.1
+2,"Van Opstal, Arnold",DLSU,8,29,3.6
+3,"Tolomia, Mike",FEU,13,45,3.5
+4,"Mammie, Charles",UE,12,40,3.3
+5,"Khobuntin, Glenn",NU,12,38,3.2
+6,"Sumang, Roi",UE,10,31,3.1
+7,"Rios, Jansen",ADU,13,40,3.1
+8,"Belo, Mark",FEU,13,39,3.0
+9,"Newsome, Chris",ADMU,13,39,3.0
+10,"Reyes, Miguel",UP,13,38,2.9
+TABLE,TOTAL FOULS
+Rk,Name,Team,G,Off,Def,Tot,Avg
+1,"Varilla, Paul",UE,12,2,41,43,3.6
+2,"Ferrer, Kevin",UST,8,7,19,26,3.3
+3,"Van Opstal, Arnold",DLSU,8,6,19,25,3.1
+4,"Juruena, Mark",UP,13,1,39,40,3.1
+5,"Hargrove, Anthony",FEU,13,5,34,39,3.0
+6,"Newsome, Chris",ADMU,13,7,30,37,2.8
+7,"Mariano, Aljon",UST,12,4,30,34,2.8
+8,"Gallarza, Rey",UP,13,3,32,35,2.7
+9,"Tolentino, Arvin",ADMU,13,4,31,35,2.7
+10,"Vito, Angelo",UP,13,3,32,35,2.7
+TABLE,TECH FOULS
+Rk,Name,Team,G,Total,Avg
+1,"Vigil, Loiue",UST,11,3,0.3
+2,"Hargrove, Anthony",FEU,13,3,0.2
+3,"David, Jason",FEU,5,1,0.2
+4,"Mammie, Charles",UE,12,2,0.2
+5,"Tolentino, Arvin",ADMU,13,2,0.2
+6,"Gayosa, Alfren",UST,8,1,0.1
+7,"Daquioag, Ed",UST,10,1,0.1
+8,"Polican, William",ADU,10,1,0.1
+9,"Escoto, Russel",FEU,10,1,0.1
+10,"Abdul, Karim",UST,11,1,0.1

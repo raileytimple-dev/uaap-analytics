@@ -3,9 +3,10 @@
 Writes data/s<N>/box_score_details.json, the same file Season 82 uses for its game pages.
 
   Seasons 87-89  UAAP LiveStats game pages (cache/s<N>/game_<id>.html; missing ones are downloaded)
-  Seasons 85-86  archived LiveStats snapshots (cache/s<N>/<id>.js)
-  Season 84      no LiveStats pages survive: team totals and starter/bench points are summed
-                 from the player rows, and only the playoff games have published quarter scores
+  Seasons 85-86  archived LiveStats snapshots (cache/s<N>/<id>.js); games with no snapshot (Season 85
+                 Finals Games 1 and 3) use the owner's typed official sheets in uaap_s<N>_mens_stat_sheets/
+  Season 84      no LiveStats pages survive: official sheets typed in data/s84/source/raw/team_sheets.txt
+                 (quarters, totals and analysis for 60 games; official games 1 and 2 print totals only)
 
 Nothing is estimated. Quarter scores are kept only when they add up to the final score, and
 team totals only when their points do; anything else falls back to the next source or is left out.
@@ -152,6 +153,87 @@ def archived_page(path):
     return quarters, totals, analysis
 
 
+SHEET_TEAMS = {"ATENEO": "ADMU", "LA SALLE": "DLSU"}
+# (season, site game id, team): printed totals that are wrong. Season 85 G14 (official 13): the 2P column dropped one
+# of Faye's misses (FG 20/61 = 2P 15/39 + 3P 5/22; paint + perimeter and contested + uncontested both give 61).
+TOTAL_CORRECTIONS = {(85, 14, "UST"): {"fg2a": 39}}
+
+
+def sheet_games(season):
+    """{(team, score) pairs: (quarters, totals, analysis)} from the owner's typed official sheets
+    (data/s<N>/uaap_s<N>_mens_stat_sheets/, Seasons 85-86): the fallback for games with no archived page."""
+    folder = ROOT / "data" / f"s{season}" / f"uaap_s{season}_mens_stat_sheets"
+    path = folder / f"uaap_s{season}_mens_team_boxscores.csv"
+    if not path.exists():
+        return {}
+    by_game = {}
+    for row in read_csv(path):
+        by_game.setdefault(row["game_no"], []).append(row)
+    games = {}
+    for rows in by_game.values():
+        quarters, totals, analysis = {}, {}, {}
+        for row in rows:
+            team = SHEET_TEAMS.get(row["team"], row["team"])
+            quarters[team] = [int(row[k]) for k in ("q1", "q2", "q3", "q4", "ot1", "ot2", "ot3") if row.get(k)]
+            total = {"seconds": clock(row["min"])}
+            for shot in SHOTS:
+                total[shot + "m"], total[shot + "a"] = int(row[shot + "m"]), int(row[shot + "a"])
+            for key in ("oreb", "dreb", "reb", "ast", "tov", "stl", "blk", "pf"):
+                total[key] = int(row[key])
+            total.update(fouls_drawn=int(row["fd"]), plus_minus=int(row["plus_minus"]), pts=int(row["pts"]))
+            totals[team] = total
+            points = {key: int(row[column].split()[0]) for key, column in (
+                ("second_chance_points", "second_chance_points"), ("points_off_turnovers", "points_off_turnovers"),
+                ("fast_break_points", "fastbreak_points"), ("starter_points", "starters_points"),
+                ("bench_points", "bench_points"), ("perimeter_points", "perimeter_points"),
+                ("points_in_paint", "points_in_paint"), ("biggest_lead", "biggest_lead"))}
+            analysis[team] = {**points, "offensive_rebounds": total["oreb"], "turnovers": total["tov"],
+                              "contested_fg": re.search(r"\((\d+/\d+)\)", row["contested_fg"])[1],
+                              "uncontested_fg": re.search(r"\((\d+/\d+)\)", row["uncontested_fg"])[1]}
+        games[frozenset((team, total["pts"]) for team, total in totals.items())] = (quarters, totals, analysis)
+    return games
+
+
+def typed_team_sheets(season):
+    """The same as sheet_games, from data/s<N>/source/raw/team_sheets.txt (Season 84). Official game numbers are
+    not the site ids, so games are matched by teams and score. A "-" is a value the sheet does not print."""
+    by_game = {}
+    for line in (ROOT / "data" / f"s{season}" / "source" / "raw" / "team_sheets.txt").read_text(encoding="utf-8").splitlines():
+        if line.strip() and not line.startswith("#"):
+            (number, team), quarters, printed, _, points = (part.split() for part in line.split("|"))
+            by_game.setdefault(int(number), []).append((team, quarters, printed, points))
+    games = {}
+    for number, rows in by_game.items():
+        quarters, totals, analysis = {}, {}, {}
+        for team, periods, printed, points in rows:
+            if periods != ["-"]:
+                quarters[team] = [int(value) for value in periods]
+            # Every sheet prints 200:00 (225:00 with overtime) except UP's in official game 8 (199:55).
+            total = {"seconds": 11995 if (season, number, team) == (84, 8, "UP") else 13500 if len(periods) == 5 else 12000}
+            for shot, value in zip(("fg2", "fg3", "ft"), printed):
+                total[shot + "m"], total[shot + "a"] = map(int, value.split("/"))
+            total.update(fgm=total["fg2m"] + total["fg3m"], fga=total["fg2a"] + total["fg3a"])
+            keys = ("oreb", "dreb", "reb", "ast", "tov", "stl", "blk", "pf", "fouls_drawn", "plus_minus", "pts")
+            if len(printed) != 3 + len(keys) or total["fg2m"] * 2 + total["fg3m"] * 3 + total["ftm"] != int(printed[-1]):
+                raise ValueError(f"Season {season} official game {number} {team}: team line does not add up")
+            total.update((key, int(value)) for key, value in zip(keys, printed[3:]) if value != "-")
+            totals[team] = total
+            if points != ["-"]:
+                keys = ("points_off_turnovers", "points_in_paint", "second_chance_points", "fast_break_points",
+                        "bench_points", "biggest_lead", "perimeter_points", "contested_points", "contested_fg",
+                        "uncontested_points", "uncontested_fg", "starter_points")
+                if len(points) == 10:  # the early sheets: five values, five not printed
+                    points = points[:5] + ["-"] * 7
+                analysis[team] = {key: value if "/" in value else int(value)
+                                  for key, value in zip(keys, points, strict=True)
+                                  if value != "-" and key not in ("contested_points", "uncontested_points")}
+                analysis[team].update(offensive_rebounds=total["oreb"], turnovers=total["tov"])
+        games[frozenset((team, total["pts"]) for team, total in totals.items())] = (quarters, totals, analysis)
+    if len(games) != len(by_game):
+        raise ValueError(f"Season {season}: two sheets have the same teams and score")
+    return games
+
+
 def wikipedia_quarters(season):
     """{(team, score, team, score): {team: [quarters]}} for the published playoff games."""
     cache = ROOT / "cache" / "ext" / f"playoff-quarters{season}.txt"
@@ -192,8 +274,11 @@ def season_details(season):
     for row in read_csv(data / "player_game_stats.csv"):
         players.setdefault((int(row["game_id"]), row["team"]), []).append(row)
 
-    snapshots = {}
-    if season in (85, 86):
+    snapshots, sheets = {}, {}
+    if season == 84:
+        sheets = typed_team_sheets(season)
+    elif season in (85, 86):
+        sheets = sheet_games(season)
         for path in (ROOT / "cache" / f"s{season}").glob("*.js"):
             _, _, scores, _ = parse_snapshot(path)
             snapshots[frozenset(scores.items())] = path
@@ -214,6 +299,9 @@ def season_details(season):
         elif key in snapshots:
             quarters, totals, analysis = archived_page(snapshots[key])
             source = "Archived UAAP LiveStats"
+        elif key in sheets:
+            quarters, totals, analysis = sheets[key]
+            source = "Official sheet"
 
         def adds_up(values):
             return (values.keys() == score.keys() and len({len(v) for v in values.values()}) == 1
@@ -230,6 +318,10 @@ def season_details(season):
             no_quarters.append(gid)
 
         sums = {team: summed(players[gid, team]) for team in score}
+        for team in totals:
+            totals[team].update(TOTAL_CORRECTIONS.get((season, gid, team), {}))
+            if season == 84 and "fouls_drawn" in sums.get(team, {}):  # official game 2's sheet does not print them
+                totals[team].setdefault("fouls_drawn", sums[team]["fouls_drawn"])
         if totals.keys() == score.keys() and all(totals[team]["pts"] == score[team] for team in score):
             detail["totals"] = {team: totals[team] for team in score}
             detail["totals_source"] = source
@@ -245,8 +337,22 @@ def season_details(season):
             detail["totals"], detail["totals_source"] = sums, "player rows"
             analysis = {}
 
+        if season == 84 and analysis:
+            for team in score:  # starter and bench points the sheet leaves out or prints wrong (they must make the score)
+                own, rows = analysis[team], players[gid, team]
+                printed = own.get("starter_points"), own.get("bench_points")
+                if None in printed or sum(printed) != score[team]:
+                    starters = sum(int(row["pts"]) for row in rows if row["starter"] == "True")
+                    if None not in printed:
+                        report.append(f"G{gid} {team}: printed starter/bench points {printed} do not make {score[team]}; "
+                                      f"player rows used ({starters}, {score[team] - starters})")
+                    elif printed[1] not in (None, score[team] - starters):
+                        raise ValueError(f"Season 84 G{gid} {team}: bench points {printed[1]}, player rows {score[team] - starters}")
+                    own.update(starter_points=starters, bench_points=score[team] - starters)
         if analysis:
-            if analysis.keys() != score.keys() or any(not set(ANALYSIS.values()) <= analysis[team].keys() for team in score):
+            if analysis.keys() != score.keys() or any(
+                    not set(ANALYSIS.values()) - ({"perimeter_points"} if season == 84 else set()) <= analysis[team].keys()
+                    for team in score):
                 raise ValueError(f"Season {season} G{gid}: incomplete game analysis {analysis}")
             bad = [team for team in score
                    if analysis[team].get("starter_points", 0) + analysis[team].get("bench_points", 0) != score[team]]

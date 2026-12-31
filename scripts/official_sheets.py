@@ -55,11 +55,14 @@ def printed_full_name(sheet_name):
     return f"{first} {last.strip()}{suffix}".strip()
 
 
-def sheet_rows(season, records, games_by_id, source_for):
+def sheet_rows(season, records, games_by_id, source_for, exceptions=None, minutes_tolerance=0.1):
     """Player rows from the sheet records, after checking every team box against its printed lines.
 
     Returns the rows and {player_id: (printed full name, source)} for the first sheet each player appears on.
+    exceptions: {(site_game_id, team): {columns}} where the sheet's own printed Totals do not match its player rows
+    (kept as printed, listed by the import script). A blank plus_minus (sheets without one) stays blank.
     """
+    exceptions = exceptions or {}
     rows, sheet_names, boxes = [], {}, {}
     for r in records:
         boxes.setdefault((r["site_game_id"], r["team"]), []).append(r)
@@ -70,15 +73,17 @@ def sheet_rows(season, records, games_by_id, source_for):
         totals = next(r for r in box if r["player_id"] == "TOTALS")
         for column in SHEET_TOTAL_COLUMNS:  # every column must reproduce the printed totals
             total = sum(int(r[column]) for r in players) + int(team_line[column] or 0)
+            if column in exceptions.get((game_id, team), ()):
+                continue
             assert total == int(totals[column]), f"game {game_id} {team} {column}: {total} vs printed {totals[column]}"
         assert int(totals["pts"]) == score_of(game, team), f"game {game_id} {team}: total vs final score"
         expected = 200 + 25 * int(game.get("ot") or 0)  # five players x 40 minutes, plus 5 x 5 per overtime
-        assert abs(sum(float(r["min"]) for r in players) - expected) < 0.1, f"game {game_id} {team}: minutes"
+        assert abs(sum(float(r["min"]) for r in players) - expected) < minutes_tolerance, f"game {game_id} {team}: minutes"
         assert sum(r["starter"] == "Yes" for r in players) == 5, f"game {game_id} {team}: starters"
         for r in players:
             n = {k: int(r[k]) for k in ("pts", "fgm", "fga", "fg3m", "fg3a", "ftm", "fta", "oreb", "reb", "ast", "stl",
                                          "blk", "tov", "pf")}
-            n["pm"] = int(r["plus_minus"])
+            n["pm"] = int(r["plus_minus"]) if r["plus_minus"] != "" else ""
             player = r["player_id"].split("|", 1)[1]
             rows.append(box_row(season, game, team, r["opponent"], player, r["number"], "", r["starter"] == "Yes",
                                 float(r["min"]), n, r["sheet_name"], int(r["blk_rec"])))

@@ -491,6 +491,9 @@ def player_records(pgs_stage, tg_stage):
             value=(key, "mean"),
         ).reset_index()
         rows["value"] = rows["value"].round(2 if RATING == "pav" else 1)
+        rows = rows[rows["value"].notna()]  # a stat the sheets do not print (Season 76 plus-minus) has no leaders
+        if rows.empty:
+            continue
         rows = rows[
             rows.apply(
                 lambda r: r["gp"] >= math.ceil(team_gp.get(r["team"], 0) * MIN_GAMES_SHARE),
@@ -717,7 +720,7 @@ def sp_trends(pgs, tg):
     return trends
 
 
-def box_scores(pgs):
+def box_scores(pgs, quarter_points=None):
     count_fields = (
         "pts", "fgm", "fga", "fg2m", "fg2a", "fg3m", "fg3a", "ftm", "fta",
         "oreb", "dreb", "reb", "ast", "tov", "stl", "blk", "pf", "fouls_drawn",
@@ -725,8 +728,15 @@ def box_scores(pgs):
     )
     count_fields += tuple(field for field in ('blocks_received', 'source_ofd') if field in pgs.columns)
     scores = {}
+    quarter_points = quarter_points or {}
     for row in pgs.itertuples(index=False):
+        # points in quarters 1-4 and overtime, where the owner's sheet has the breakdown (Season 81)
+        quarters = quarter_points.get(str(int(row.game_id)), {}).get(row.team, {})
+        points = quarters.get(str(int(row.jersey))) if pd.notna(row.jersey) else None
+        if points is None and quarters and not row.dnp:
+            points = [0, 0, 0, 0, 0]
         scores.setdefault(int(row.game_id), {}).setdefault(row.team, []).append({
+            **({"q": points} if points is not None else {}),
             "player": row.player,
             "jersey": int(row.jersey) if pd.notna(row.jersey) else None,
             "starter": bool(row.starter) if pd.notna(row.starter) else None,
@@ -1501,6 +1511,12 @@ def build_season(key):
         with open(details_path, encoding="utf-8") as f:
             box_score_details = json.load(f)
 
+    quarter_points_path = os.path.join(DATA, "quarter_points.json")
+    quarter_points = {}
+    if os.path.exists(quarter_points_path):
+        with open(quarter_points_path, encoding="utf-8") as f:
+            quarter_points = json.load(f)
+
     results = []
     stage_of = tg.set_index(["game_id", "team"])["stage"].to_dict()
     for _, g in games.sort_values(order).iterrows():
@@ -1734,7 +1750,8 @@ def build_season(key):
             weekly.append({"week": pick["week"], "dates": pick.get("dates"), "team": pick.get("team"),
                            "full_name": pick.get("full_name"), "fsa": pick.get("fsa", False), "id": None})
             continue
-        name = box_name(pick["full_name"], pick["team"])
+        # "id" settles a surname two teammates share (Ricci and Rasleigh Rivero, Juan and Javi Gomez de Liano)
+        name = pick["id"].split("|", 1)[1] if pick.get("id") else box_name(pick["full_name"], pick["team"])
         if not name:
             print(f"  ! {key}: Player of the Week {pick['full_name']} ({pick['team']}) not found in the box scores")
         player_id = f"{pick['team']}|{name}" if name else None
@@ -1835,7 +1852,7 @@ def build_season(key):
         "freshman_candidates": freshman_candidates,
         "player_of_the_week": weekly,
         "player_of_the_week_source": config.get("player_of_the_week_source"),
-        "box_scores": box_scores(pgs),
+        "box_scores": box_scores(pgs, quarter_points),
         "logs": game_logs(pgs[(pgs["stage"] != "extra") & ~pgs["dnp"]], tg, exact_time=box_score_archive or uaap_seniors),
     }
 

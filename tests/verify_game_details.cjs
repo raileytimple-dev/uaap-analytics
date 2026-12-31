@@ -31,7 +31,7 @@ for (const season of [84, 85, 86, 87, 88, 89]) {
     assert.equal(page.includes('Quarter scoring'), Boolean(sheet.quarters));
     assert(!/undefined|NaN|Printed team totals/.test(page), `S${season} G${game.game_id}`);
   }
-  assert.equal(quarters, season === 84 ? 6 : data.games.length);
+  assert.equal(quarters, season === 84 ? 60 : data.games.length);
   const standings = run('pageStandings()');
   assert(standings.includes('Box scores are available for all') && standings.includes('56 of 56 regular-season games'));
   for (const id of Object.keys(data.player_profiles)) {

@@ -118,7 +118,7 @@ class People:
 def write_game_index(catalog, loaded, people, person_ids):
     """Every player appearance and team game from the box scores, for game-level questions
     (single-game highs, Finals and playoff splits, career totals, team records)."""
-    ids, pid_of, appearances, team_games = [], {}, [], []
+    ids, pid_of, appearances, team_games, quarters = [], {}, [], [], []
     for entry in catalog:
         key = entry["season"]
         data = loaded.get(key)
@@ -140,6 +140,14 @@ def write_game_index(catalog, loaded, people, person_ids):
                                     1 if won else 0, round_or_none(log.get("min"), 1),
                                     *[log.get(k) for k in LINE_STATS[1:]], log.get("pm")])
         for game_id, sides in (data.get("box_scores") or {}).items():
+            for team, rows in sides.items():  # points by quarter (Season 81 sheets)
+                for r in rows:
+                    if r.get("q") is None:
+                        continue
+                    canonical = aliases.get(f"{team}|{r['player']}", f"{team}|{r['player']}")
+                    pid = pid_of.get((key, canonical))
+                    if pid is not None:
+                        quarters.append([pid, key, int(game_id), *r["q"]])
             game = games.get(int(game_id))
             if not game or game.get("stage") not in ("r1", "r2", "playoffs") or len(sides) != 2:
                 continue
@@ -156,6 +164,7 @@ def write_game_index(catalog, loaded, people, person_ids):
         "ids": {"fields": ["person", "season", "id", "name", "rookie"], "rows": ids},
         "appearances": {"fields": APPEARANCE_FIELDS, "rows": appearances},
         "team_games": {"fields": TEAM_GAME_FIELDS, "rows": team_games},
+        "quarters": {"fields": ["pid", "season", "game_id", "q1", "q2", "q3", "q4", "ot"], "rows": quarters},
     }, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     print(f"Wrote {GAME_OUTPUT.relative_to(ROOT).as_posix()} ({GAME_OUTPUT.stat().st_size // 1024} KB): "
           f"{len(appearances)} player games, {len(team_games)} team games")

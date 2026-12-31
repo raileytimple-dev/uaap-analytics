@@ -26,6 +26,9 @@
   `S80_R1_G17-FEUvsNU_halftime.jpg`. Game 13's user image is small (734×1024) but every cell is legible. Game 61's
   full-game sheet is the small 768×1024 image; the larger ones in that post are quarter-by-quarter sheets. Game 43
   was posted twice; the image uses the larger first post.
+- `quarter_points.json`: each player's points in Q1-Q4 and overtime for all 62 games, written by
+  `scripts/import_quarter_points.py` from `source/raw/quarter_points.txt`, typed from the right half of the sheet images
+  (site game ids). Every row adds up to the box score and every column to the printed quarter scores.
 - `fsa.csv`: foreign student-athletes in these box scores (Ikeh, Sarr, Mbala, Orizu, Ouattara, Akomo).
 
 ## Games

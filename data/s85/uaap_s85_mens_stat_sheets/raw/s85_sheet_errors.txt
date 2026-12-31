@@ -1,0 +1,9 @@
+Season 85 sheets that do not add up on their own. The CSVs keep the numbers as the sheets print them.
+
+Game 1, ADU (60-69 UST): the players' assists add up to 20, but the team total says 21.
+
+Game 13, UST (52-79 Ateneo), #23 Adama Faye: the sheet prints FG 4/8 but 2P 4/7 and 3P 0/0.
+  UST's FG total is 20/61, but 2P 15/38 + 3P 5/22 = 60 attempts. Contested 17/57 + uncontested 3/4 = 20/61
+  and paint 9/28 + perimeter 11/33 = 20/61, so the 2P column dropped one miss: Faye's 2P is most likely 4/8.
+
+Owner confirmed (2026-12-31): Faye's 2P is 4/8; the site uses it (and UST's 2P total 15/39). The CSVs keep the sheet's 4/7.

@@ -1,0 +1,33 @@
+GAME,s76-g56.jpg,58,2013-09-22,ARANETA COLISEUM,SENIORS : FINAL FOUR,UST,71,NU,62
+NOTE,file is named g56 but the sheet is GAME NO 58 (Final Four)
+Q,UST,19,20,15,17
+Q,NU,8,15,21,18
+COACH,UST,Pido Jarencio
+COACH,NU,Eric Altamirano
+P,UST,7,F,"Ferrer, Kevin",30,14,4,9,1,2,0,0,5,1,1,0,0,0,1,2,0
+P,UST,10,F,"Mariano, Aljon",33,12,0,2,4,10,4,4,7,4,2,0,0,0,5,2,2
+P,UST,9,,"Bautista, Clark",21,12,2,6,3,4,0,0,3,0,1,1,0,0,4,2,0
+P,UST,16,G,"Teng, Jeric",22,8,1,3,1,8,3,5,5,2,2,0,0,0,3,4,3
+P,UST,20,C,"Abdul, Karim",27,7,0,1,2,8,3,3,7,0,0,1,3,0,3,2,1
+P,UST,18,G,"Sheriff, Sheak",23,6,0,0,2,5,2,2,5,2,2,0,0,0,0,4,2
+P,UST,13,,"Pe, Paulo",13,6,0,0,3,4,0,0,4,3,0,0,1,0,0,2,1
+P,UST,5,,"Lo, Kim",8,2,0,0,1,1,0,0,3,2,0,0,0,0,3,4,3
+P,UST,19,,"Lao, Kent",6,2,0,0,0,1,2,2,2,1,0,1,0,0,0,1,0
+P,UST,6,,"Daquioag, Eduardo",17,2,0,2,1,2,0,0,2,0,2,0,0,0,0,2,2
+TEAM,UST,4,2,1
+TOTAL,UST,200,71,7,23,18,45,14,16,47,17,10,3,4,0,20,25,14
+EXTRA,UST,8,14,14,14,0
+P,NU,4,G,"Alolino, Joshua",31,17,2,5,2,4,7,10,7,3,3,1,0,0,2,0,0
+P,NU,15,F,"Parks, Bobby Ray",30,14,0,1,6,11,2,4,4,2,3,1,2,0,1,2,0
+P,NU,19,,"Rono, Robin",25,8,2,8,1,2,0,0,4,1,2,1,0,0,0,4,2
+P,NU,14,C,"Mbe, Emmanuel",34,8,1,2,2,6,1,4,9,3,1,0,4,0,3,1,0
+P,NU,18,F,"Villamor, Dennice",30,5,1,7,1,7,0,0,6,2,2,0,0,0,3,3,2
+P,NU,12,,"Khobuntin, Glenn",13,5,0,0,1,2,3,6,2,1,0,0,0,0,3,2,1
+P,NU,20,G,"Porter, Maurice",9,3,0,0,1,1,1,2,2,1,0,0,0,0,0,1,1
+P,NU,8,,"Alejandro, Jay",7,2,0,1,0,1,2,2,0,0,0,0,0,0,0,0,0
+P,NU,17,,"Rosario, Jeth",6,0,0,0,0,0,0,0,1,0,1,0,1,0,1,0,0
+P,NU,5,,"Javillonar, Joeffrey",6,0,0,1,0,0,0,0,2,1,0,0,0,0,1,0,0
+P,NU,9,,"Javelona, Nico",9,0,0,0,0,1,0,0,0,0,0,0,0,0,2,2,2
+TEAM,NU,2,2,1
+TOTAL,NU,200,62,6,25,14,35,16,28,39,16,12,3,7,0,17,15,8
+EXTRA,NU,6,3,13,15,0

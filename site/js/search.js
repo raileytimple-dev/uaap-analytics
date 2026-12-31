@@ -131,7 +131,15 @@ function prepareGameIndex(raw, search) {
     return { ...attach(row), person: who.person, id: who.id, name: person?.name || who.name, rookie: who.rookie };
   });
   const teamGames = rowsOf(raw.team_games).map((row) => ({ ...attach(row), margin: row.pts - row.opp_pts }));
-  return { appearances, teamGames };
+  // points by quarter (Season 79-81 sheets and Season 87-89 play-by-play), joined to the player's appearance
+  const byGame = new Map(appearances.map((r) => [`${r.season}|${r.game_id}|${r.person}`, r]));
+  const quarters = raw.quarters ? rowsOf(raw.quarters).map((row) => {
+    const who = ids[row.pid];
+    const person = who.person;
+    const seen = byGame.get(`${row.season}|${row.game_id}|${person}`);
+    return seen ? { ...seen, q1: row.q1, q2: row.q2, q3: row.q3, q4: row.q4, ot: row.ot } : null;
+  }).filter(Boolean) : [];
+  return { appearances, teamGames, quarters };
 }
 
 function prepareSearchIndex(raw) {
@@ -477,7 +485,26 @@ function parseQuestion(question) {
   q.gamesPlayed = !q.line && !q.split && !q.teamMode && !/\b(won|wins?|winning|lost|loss|losses)\b/.test(text)
     && /\b(games? played|played (?:in )?(?:the )?(?:most|fewest) games|games? appeared|appearances|gp|(?:most|fewest|career|total) games|how many games|number of games)\b/.test(text);
   const gameStage = q.stage && q.stage !== "regular";
-  if (q.streak && q.people.length <= 1 && !q.teamMode) q.intent = "streak";
+  // winning percentage of players ("highest winning percentage in their UAAP career, minimum 10 games", "Cagulangan win loss record")
+  q.winPct = !q.line && !q.split && !q.teamMode && !q.streak && q.people.length <= 1
+    && /\b(?:(?:winning|win|loss|losing)\s+(?:percentage|pct|rate|record|%)|win[- ]loss|w-l|(?:best|worst)\s+record)\b/.test(text)
+    && (q.people.length === 1 || /\b(?:players?|who|career|their|his|her|worst|best|highest|lowest)\b/.test(text));
+  // stats the box scores do not carry: technical fouls and dunks
+  q.unavailable = /\b(?:technical fouls?|techs?|techn fouls?|dunks?|slam dunks?)\b/.test(text) ? "dunks" : "";
+  // a player's points in one quarter ("most points in the 3rd quarter", "points by quarter", "Juan Gomez De Liano 4th quarter points")
+  const quarterWord = text.match(/\b(1st|2nd|3rd|4th|first|second|third|fourth)\s+(?:quarter|qtr|period)\b|\bquarter\s*([1-4])\b/);
+  q.quarterPoints = !q.unavailable && !q.teamMode && !q.split && !q.line
+    && (quarterWord || /\bby quarter\b|\bper quarter\b|\beach quarter\b|\bquarter splits?\b/.test(text)) && /\b(?:points?|pts|ppg|scor\w*|buckets?|averag\w*)\b/.test(text);
+  q.quarterAverage = /\b(?:averag\w*|avg|ppg|per game|splits?)\b/.test(text)
+    || (q.people.length === 1 && /\b(?:per quarter|by quarter|each quarter)\b/.test(text));
+  // "most points in the 4th quarter total", "... in history", "... in a season": add each player's quarter points over many games
+  q.quarterTotal = /\b(?:totals?|career|history|all[- ]time|overall|combined|tenure|altogether|in a season|per season|by season|each season|season totals?)\b/.test(text) && !/\b(?:in a game|single game|one game)\b/.test(text);
+  q.quarterBySeason = /\b(?:in a season|per season|by season|each season|season totals?)\b/.test(text);
+  q.quarterNo = quarterWord ? ({ "1st": 1, first: 1, "2nd": 2, second: 2, "3rd": 3, third: 3, "4th": 4, fourth: 4 }[quarterWord[1]] || Number(quarterWord[2])) : 0;
+  if (q.unavailable) q.intent = "unavailable";
+  else if (q.quarterPoints) q.intent = "quarterPoints";
+  else if (q.winPct) q.intent = "winPct";
+  else if (q.streak && q.people.length <= 1 && !q.teamMode) q.intent = "streak";
   else if (/\b(won|winner|winners|champion|champions|championships?|titles?)\b/.test(text) && !q.people.length && !q.stat && !q.split && !q.line) q.intent = "champions";
   else if (q.split) q.intent = "splits";
   else if (q.avgLines && q.people.length <= 1) q.intent = "seasonLine";
@@ -805,7 +832,7 @@ function answerSeasonLine(q) {
 
 // ---------- game-level answers (search-games.json) ----------
 
-const GAME_INTENTS = new Set(["streak", "statLine", "gamesPlayed", "gameHighs", "careerTotals", "stageStats", "teamStats", "playerGames", "playerStage", "splits"]);
+const GAME_INTENTS = new Set(["quarterPoints", "winPct", "streak", "statLine", "gamesPlayed", "gameHighs", "careerTotals", "stageStats", "teamStats", "playerGames", "playerStage", "splits"]);
 const STAGE_TEXT = { regular: "the regular season", r1: "the 1st round", r2: "the 2nd round", playoffs: "the playoffs",
   semifinals: "the semifinals", finals: "the Finals" };
 const STAGE_GAME = { regular: "regular-season", r1: "1st-round", r2: "2nd-round", playoffs: "playoff", semifinals: "semifinal", finals: "Finals" };
@@ -1090,7 +1117,11 @@ function gamesBetween(a, b, stage) {
   if (!first || !second) return [];
   const i = first.index.get(a.game_id), j = second.index.get(b.game_id);
   const gap = first === second ? first.slice(i + 1, j) : [...first.slice(i + 1), ...second.slice(0, j)];
-  // Undated elimination games (Season 79) could fall anywhere, so they count as in between.
+  // A season in between with no box scores (Season 78): any game there could have ended the run.
+  const lost = SEARCH.seasons.find((s) => groupOf(s) === groupOf(a.meta) && !(s.has_games ?? s.has_players)
+    && s.number > a.meta.number && s.number < b.meta.number);
+  if (lost) return [{ season: lost.key, boxed: false }];
+  // Undated elimination games (Season 76) could fall anywhere, so they count as in between.
   const undated = stage && !["regular", "r1", "r2"].includes(stage) ? []
     : [...new Set([first, second])].flatMap((list) => list.filter((g) => !g.when && g.stage !== "playoffs"));
   return [...undated, ...gap.filter((g) => g.when && inStage(g, stage))];
@@ -1321,6 +1352,269 @@ function answerGamesPlayed(q) {
       parts: stageParts(q, "gp", String), unit: "games" })
       + table("ask-gp", cols, rows.slice(0, 25), { sortable: false, scrollLabel: "Games played" }),
     related: [`${best.name} games played`, ...related].slice(0, 4),
+  });
+}
+
+// "Highest winning percentage in their UAAP career, minimum 10 games", "Cagulangan win loss record": the team's
+// result in every game the player appeared in (regular season and playoffs; seeding games excluded).
+function answerWinPct(q) {
+  const seasons = gameScopeSeasons(q);
+  const person = q.people[0];
+  if (!seasons.length) return answerUnknown(q, "That season has no box scores on file, so win-loss records are not available.");
+  const keys = new Set(seasons.map((s) => s.key));
+  const minMatch = String(q.raw || "").toLowerCase().match(/(?:min(?:imum)?(?:\s+of)?|at least|with|over)\s*(\d{1,3})\s*(?:\+\s*)?(?:games?|gp)\b/)
+    || String(q.raw || "").toLowerCase().match(/\b(\d{1,3})\s*\+?\s*games? (?:minimum|min)\b/);
+  const min = minMatch ? Math.max(1, Number(minMatch[1])) : q.stage ? 3 : 10;
+  const pool = (person ? personAppearances(q).filter((r) => keys.has(r.season)) : scopedAppearances(q, seasons))
+    .filter((r) => (!q.teams.length || q.teams.includes(r.team)) && (r.win === 0 || r.win === 1));
+  const kind = q.stage ? `${STAGE_GAME[q.stage]} games` : "games";
+  const sub = `Team result in games the player appeared in · ${q.stage ? esc(STAGE_TEXT[q.stage]) : "regular season and playoffs"} · DNPs and seeding games excluded · ${esc(gamesCoverageText(seasons))}`;
+  const related = ["Highest winning percentage minimum 10 games", "Worst winning percentage minimum 10 games", "Most games played", "Cagulangan win loss record"]
+    .filter((r) => normalizeText(r) !== normalizeText(q.raw)).slice(0, 3);
+  const pct = (w, g) => (g ? (w / g) * 100 : 0);
+  const fmt = (w, g) => `${pct(w, g).toFixed(1)}%`;
+  const tally = (rows) => {
+    const groups = new Map();
+    for (const r of rows) {
+      const id = r.person;
+      const g = groups.get(id) || { person: id, name: r.name, latest: r, w: 0, l: 0, po: [0, 0], teams: new Set(), seasons: new Set() };
+      if (r.win) g.w++; else g.l++;
+      if (r.stage === "playoffs") g.po[r.win ? 0 : 1]++;
+      g.teams.add(r.team); g.seasons.add(r.season);
+      if (seasonOrder(r.meta) > seasonOrder(g.latest.meta) || (r.season === g.latest.season && r.game_id > g.latest.game_id)) g.latest = r;
+      groups.set(id, g);
+    }
+    return [...groups.values()].map((g) => ({ ...g, gp: g.w + g.l, pct: pct(g.w, g.w + g.l), team: g.latest.team, season: g.latest.season, meta: g.latest.meta }));
+  };
+  if (person) {
+    if (!pool.length) return answerCard({ headline: `<a href="${playerUrl(person.latest)}">${esc(person.name)}</a> has no ${esc(kind)} in the box scores on file.`, sub, team: person.latest.team, related });
+    const [all] = tally(pool);
+    const bySeason = [...new Set(pool.map((r) => r.season))].map((s) => ({ s, ...tally(pool.filter((r) => r.season === s))[0], meta: pool.find((r) => r.season === s).meta }))
+      .sort((a, b) => seasonOrder(a.meta) - seasonOrder(b.meta));
+    const cols = [
+      { key: "season", label: "Season", left: true, render: (r) => `<a href="${appearanceUrl(r.latest)}">${esc(seasonTag(r.meta))}</a>` },
+      { key: "team", label: "Team", left: true, render: (r) => [...r.teams].map((t) => teamChip(t, r.season)).join(" ") },
+      { key: "w", label: "W" }, { key: "l", label: "L" }, { key: "gp", label: "GP" },
+      { key: "pct", label: "<strong>Win %</strong>", render: (r) => `<strong>${fmt(r.w, r.gp)}</strong>` },
+      { key: "po", label: "Playoffs", render: (r) => (r.po[0] + r.po[1] ? `${r.po[0]}–${r.po[1]}` : "N/A") },
+    ];
+    const f4 = all.po[0] + all.po[1] ? ` and ${all.po[0]}–${all.po[1]} in the playoffs` : "; the player did not play in a playoff game";
+    return answerCard({
+      headline: `<a href="${appearanceUrl(all.latest)}">${esc(all.name)}</a>'s teams went <strong>${all.w}–${all.l}</strong> (${fmt(all.w, all.gp)}) in the ${all.gp} ${esc(kind)} they played${f4}.`,
+      sub, team: all.team, links: [[appearanceUrl(all.latest), `${all.name} profile`]],
+      body: table("ask-winpct-player", cols, bySeason, { sortable: false, scrollLabel: "Win-loss record by season" }),
+      related: [`${all.name} games played`, ...related].slice(0, 4),
+    });
+  }
+  const rows = tally(pool).filter((r) => r.gp >= min)
+    .sort((a, b) => (q.ascending ? a.pct - b.pct : b.pct - a.pct) || b.gp - a.gp);
+  if (!rows.length) return answerCard({ headline: `No player has ${min}+ ${esc(kind)} in that scope.`, sub, related });
+  const best = rows[0];
+  const tied = rows.filter((r) => r.pct === best.pct && r.gp === best.gp).length - 1;
+  const where = esc(spanText(q, seasons));
+  const headline = `<a href="${appearanceUrl(best.latest)}">${esc(best.name)}</a> has the ${q.ascending ? "lowest" : "highest"} winning percentage ${where} (minimum ${min} ${esc(kind)}): <strong>${fmt(best.w, best.gp)}</strong>, ${best.w}–${best.l}, ${esc(seasonsText(best))} with ${esc([...best.teams].map((t) => searchTeamName(t, best.season)).join(" and "))}${tied ? `, tied with ${tied} other${tied === 1 ? "" : "s"}` : ""}.`;
+  const cols = [
+    { key: "rank", label: "#", render: (r, i) => i + 1 },
+    { key: "name", label: "Player", left: true, sticky: true, render: (r) => `<a href="${appearanceUrl(r.latest)}">${esc(r.name)}</a>` },
+    { key: "pct", label: "<strong>Win %</strong>", render: (r) => `<strong>${fmt(r.w, r.gp)}</strong>` },
+    { key: "w", label: "W" }, { key: "l", label: "L" }, { key: "gp", label: "GP" },
+    { key: "po", label: "Playoffs", render: (r) => (r.po[0] + r.po[1] ? `${r.po[0]}–${r.po[1]}` : "—") },
+    { key: "team", label: "Team", left: true, render: (r) => [...r.teams].map((t) => teamChip(t, r.season)).join(" ") },
+    { key: "season", label: "Seasons", left: true, render: (r) => esc(seasonsText(r)) },
+  ];
+  return answerCard({
+    headline, sub: `${sub} · minimum ${min} ${q.stage ? kind : "games"} (add “minimum of 20 games” to change it)`, team: best.team,
+    links: [[appearanceUrl(best.latest), `${best.name} profile`]],
+    body: answerBars(rows, q.ascending, "Win %", { name: (r) => `<a href="${appearanceUrl(r.latest)}">${esc(r.name)}</a>`,
+      detail: (r) => `${r.w}–${r.l} · ${[...r.teams].join("/")} · ${seasonsText(r)}`, value: (r) => r.pct, display: (r) => fmt(r.w, r.gp), unit: "%" })
+      + table("ask-winpct", cols, rows.slice(0, 25), { sortable: false, scrollLabel: "Winning percentage" }),
+    related: [`${best.name} win loss record`, ...related].slice(0, 4),
+  });
+}
+
+// "Lagat points per quarter", "ppg by quarter", "best 4th quarter ppg": scoring averages by quarter over the games with a breakdown
+// (regular season unless a stage is named, like the season PPG).
+function answerQuarterAverages(q, pool, sub, related) {
+  const person = q.people[0];
+  const n = q.quarterNo;
+  const label = ["", "1st", "2nd", "3rd", "4th"];
+  const rowsOf = (list) => {
+    const groups = new Map();
+    for (const r of list) {
+      const id = q.scope.explicit || person ? `${r.person}|${r.season}` : r.person;
+      const g = groups.get(id) || { person: r.person, name: r.name, latest: r, gp: 0, q: [0, 0, 0, 0, 0], pts: 0, teams: new Set(), seasons: new Set() };
+      g.gp++; g.teams.add(r.team); g.seasons.add(r.season);
+      [r.q1, r.q2, r.q3, r.q4, r.ot].forEach((v, i) => { g.q[i] += v || 0; });
+      g.pts += r.pts;
+      if (seasonOrder(r.meta) > seasonOrder(g.latest.meta) || (r.season === g.latest.season && r.game_id > g.latest.game_id)) g.latest = r;
+      groups.set(id, g);
+    }
+    return [...groups.values()].map((g) => ({ ...g, season: g.latest.season, meta: g.latest.meta, team: g.latest.team,
+      avg: g.q.map((v) => v / g.gp), ppg: g.q.reduce((a, b) => a + b, 0) / g.gp }));
+  };
+  const f = (v) => v.toFixed(1);
+  const scopeNote = q.stage ? "" : " · regular season";
+  if (person) {
+    const own = pool.filter((r) => q.stage || r.stage === "r1" || r.stage === "r2");
+    if (!own.length) return answerCard({ headline: `${esc(person.name)} has no games with a points-by-quarter breakdown${q.stage ? " in that stage" : " in the regular season"}.`, sub, related });
+    const seasons = rowsOf(own).sort((a, b) => seasonOrder(a.meta) - seasonOrder(b.meta));
+    const all = rowsOf(own.map((r) => ({ ...r, season: "all", meta: r.meta })))[0];
+    const total = { gp: own.length, q: [0, 0, 0, 0, 0] };
+    own.forEach((r) => [r.q1, r.q2, r.q3, r.q4, r.ot].forEach((v, i) => { total.q[i] += v || 0; }));
+    const avg = total.q.map((v) => v / total.gp);
+    const name = all.name;
+    const cols = [
+      { key: "season", label: "Season", left: true, render: (r) => (r.career ? "<strong>Career</strong>" : `<a href="${appearanceUrl(r.latest)}">${esc(seasonTag(r.meta))}</a>`) },
+      { key: "team", label: "Team", left: true, render: (r) => (r.career ? "" : [...r.teams].map((t) => teamChip(t, r.season)).join(" ")) },
+      { key: "gp", label: "GP" },
+      { key: "ppg", label: "<strong>PPG</strong>", render: (r) => `<strong>${f(r.ppg)}</strong>` },
+      ...[0, 1, 2, 3].map((i) => ({ key: "q" + i, label: `Q${i + 1}`, render: (r) => f(r.avg[i]) })),
+      ...(total.q[4] ? [{ key: "ot", label: "OT", render: (r) => f(r.avg[4]) }] : []),
+    ];
+    const rowsShown = [...seasons, { career: true, gp: total.gp, ppg: avg.reduce((a, b) => a + b, 0), avg }];
+    return answerCard({
+      headline: `<a href="${appearanceUrl(all.latest)}">${esc(name)}</a> scores <strong>${f(avg[0])}</strong> in the 1st quarter, <strong>${f(avg[1])}</strong> in the 2nd, <strong>${f(avg[2])}</strong> in the 3rd and <strong>${f(avg[3])}</strong> in the 4th${total.q[4] ? `, plus ${f(avg[4])} in overtime` : ""}: ${f(avg.reduce((a, b) => a + b, 0))} points per game over ${total.gp} games with a breakdown.`,
+      sub: `${sub}${scopeNote}`, team: all.team, links: [[appearanceUrl(all.latest), `${name} profile`]],
+      body: table("ask-quarter-avg-player", cols, rowsShown, { sortable: false, scrollLabel: "Points per game by quarter" }),
+      related: [`${name} games played`, ...related].slice(0, 4),
+    });
+  }
+  const list = pool.filter((r) => q.stage || r.stage === "r1" || r.stage === "r2");
+  const min = q.scope.explicit ? 8 : 10;
+  const rows = rowsOf(list).filter((r) => r.gp >= min);
+  if (!rows.length) return answerCard({ headline: `No player has ${min}+ games with a points-by-quarter breakdown in that scope.`, sub, related });
+  const key = (r) => (n ? r.avg[n - 1] : r.ppg);
+  rows.sort((a, b) => (q.ascending ? key(a) - key(b) : key(b) - key(a)) || b.gp - a.gp);
+  const best = rows[0];
+  const what = n ? `${label[n]}-quarter scoring average` : "scoring average";
+  const cols = [
+    { key: "rank", label: "#", render: (r, i) => i + 1 },
+    { key: "name", label: "Player", left: true, sticky: true, render: (r) => `<a href="${appearanceUrl(r.latest)}">${esc(r.name)}</a>` },
+    { key: "v", label: `<strong>${n ? "Q" + n : "PPG"}</strong>`, render: (r) => `<strong>${f(key(r))}</strong>` },
+    { key: "gp", label: "GP" },
+    ...[0, 1, 2, 3].filter((i) => i !== n - 1).map((i) => ({ key: "q" + i, label: `Q${i + 1}`, render: (r) => f(r.avg[i]) })),
+    { key: "ppg", label: "PPG", render: (r) => f(r.ppg) },
+    { key: "team", label: "Team", left: true, render: (r) => [...r.teams].map((t) => teamChip(t, r.season)).join(" ") },
+    { key: "season", label: "Seasons", left: true, render: (r) => esc(seasonsText(r)) },
+  ];
+  return answerCard({
+    headline: `<a href="${appearanceUrl(best.latest)}">${esc(best.name)}</a> has the ${q.ascending ? "lowest" : "highest"} ${what}: <strong>${f(key(best))}</strong> over ${best.gp} games (${esc(seasonsText(best))}, ${esc([...best.teams].join("/"))}).`,
+    sub: `${sub}${scopeNote} · minimum ${min} games with a breakdown`, team: best.team,
+    links: [[appearanceUrl(best.latest), `${best.name} profile`]],
+    body: answerBars(rows, q.ascending, n ? `${label[n]} quarter PPG` : "PPG", { name: (r) => `<a href="${appearanceUrl(r.latest)}">${esc(r.name)}</a>`,
+      detail: (r) => `${[...r.teams].join("/")} · ${seasonsText(r)} · ${r.gp} GP`, value: (r) => key(r), display: (r) => f(key(r)) })
+      + table("ask-quarter-avg", cols, rows.slice(0, 25), { sortable: false, scrollLabel: "Points per game by quarter" }),
+    related: [`${best.name} points per quarter`, ...related].slice(0, 4),
+  });
+}
+
+// A player's points in one quarter. Only some games have them (Season 79-81 sheets, Season 87-89 play-by-play), so every answer says
+// how many games it rests on.
+function answerQuarterPoints(q) {
+  const person = q.people[0];
+  const all = GAMES.quarters || [];
+  const n = q.quarterNo;
+  const keys = q.scope.explicit ? new Set(q.scope.seasons.map((s) => s.key)) : null;
+  const pool = all.filter((r) => (!keys || keys.has(r.season)) && inStage(r, q.stage) && (!q.teams.length || q.teams.includes(r.team))
+    && (!person || r.person === person.id));
+  const games = new Set(pool.map((r) => `${r.season}|${r.game_id}`)).size;
+  const seasonsUsed = [...new Set(all.map((r) => r.season))].map((s) => seasonTag(SEARCH.seasonByKey.get(s))).join(", ");
+  const sub = `Points by quarter · games with a breakdown: ${seasonsUsed}, ${new Set(all.map((r) => `${r.season}|${r.game_id}`)).size} games (official sheets for Seasons 76, 77 and 79 to 81, play-by-play for 87-89) · overtime points are not in a quarter`;
+  const related = ["Most points in the 4th quarter", "Most points in the 1st quarter", "Most points in the 3rd quarter", "Most points in a game"]
+    .filter((r) => normalizeText(r) !== normalizeText(q.raw)).slice(0, 3);
+  if (!pool.length) {
+    return answerCard({ headline: `No game with a points-by-quarter sheet matches that question.`, sub, related });
+  }
+  if (q.quarterAverage) return answerQuarterAverages(q, pool, sub, related);
+  const cols = (quarter) => [
+    { key: "rank", label: "#", render: (r, i) => i + 1 },
+    { key: "name", label: "Player", left: true, sticky: true, render: (r) => `<a href="${appearanceUrl(r)}">${esc(r.name)}</a>` },
+    ...(quarter ? [{ key: "v", label: `<strong>Q${quarter}</strong>`, render: (r) => `<strong>${r["q" + quarter]}</strong>` }] : []),
+    ...[1, 2, 3, 4].filter((k) => k !== quarter).map((k) => ({ key: "q" + k, label: `Q${k}` })),
+    { key: "ot", label: "OT", render: (r) => r.ot || "" },
+    { key: "pts", label: "PTS" },
+    { key: "team", label: "Team", left: true, render: (r) => teamChip(r.team, r.season) },
+    { key: "date", label: "Game", left: true, render: (r) => `<a href="${gameUrl(r)}">${esc(r.game?.date || "Game " + r.game_id)}</a> <span class="muted small">${esc(seasonTag(r.meta))}</span>` },
+    { key: "opp", label: "Opp", left: true, render: (r) => teamChip(r.opp, r.season) },
+  ];
+  const ordinal = ["", "1st", "2nd", "3rd", "4th"];
+  if (person) {
+    const rows = pool.slice().sort((a, b) => (n ? b["q" + n] - a["q" + n] : b.pts - a.pts));
+    const sum = (k) => rows.reduce((s, r) => s + r[k], 0);
+    const best = rows[0];
+    const headline = n
+      ? `<a href="${appearanceUrl(best)}">${esc(best.name)}</a>'s best ${ordinal[n]} quarter: <strong>${best["q" + n]} points</strong> vs ${esc(searchTeamName(best.opp, best.season))} (${esc(seasonTag(best.meta))}). Over ${rows.length} games with the breakdown, ${sum("q" + n)} of ${sum("pts")} points came in the ${ordinal[n]} quarter.`
+      : `<a href="${appearanceUrl(best)}">${esc(best.name)}</a> scored ${sum("q1")} in the 1st quarter, ${sum("q2")} in the 2nd, ${sum("q3")} in the 3rd and ${sum("q4")} in the 4th over ${rows.length} games with the breakdown.`;
+    return answerCard({ headline, sub, team: best.team, links: [[appearanceUrl(best), `${best.name} profile`]],
+      body: table("ask-quarters-player", cols(n), rows.slice(0, 25), { sortable: false, scrollLabel: "Points by quarter" }), related });
+  }
+  if (n && q.quarterTotal) {
+    const groups = new Map();
+    for (const r of pool) {
+      const id = q.quarterBySeason || q.scope.explicit ? `${r.person}|${r.season}` : r.person;
+      const g = groups.get(id) || { person: r.person, name: r.name, latest: r, gp: 0, total: 0, pts: 0, teams: new Set(), seasons: new Set() };
+      g.gp++; g.total += r["q" + n] || 0; g.pts += r.pts; g.teams.add(r.team); g.seasons.add(r.season);
+      if (seasonOrder(r.meta) > seasonOrder(g.latest.meta) || (r.season === g.latest.season && r.game_id > g.latest.game_id)) g.latest = r;
+      groups.set(id, g);
+    }
+    const rows = [...groups.values()].map((g) => ({ ...g, season: g.latest.season, meta: g.latest.meta, team: g.latest.team }))
+      .sort((a, b) => (q.ascending ? a.total - b.total : b.total - a.total) || b.gp - a.gp);
+    const best = rows[0];
+    const span = q.quarterBySeason || q.scope.explicit ? seasonTag(best.meta) : seasonsText(best);
+    const headline = `<a href="${appearanceUrl(best.latest)}">${esc(best.name)}</a> has the ${q.ascending ? "fewest" : "most"} ${ordinal[n]}-quarter points${q.quarterBySeason ? " in a season" : q.scope.explicit ? "" : " in history"}: <strong>${best.total}</strong> over ${best.gp} games with a breakdown (${esc(span)}, ${esc([...best.teams].join("/"))}).`;
+    return answerCard({ headline, sub: `${sub} · totals count only games with a breakdown, so players in partly covered seasons are undercounted`, team: best.team,
+      links: [[appearanceUrl(best.latest), `${best.name} profile`]],
+      body: answerBars(rows, q.ascending, `${ordinal[n]} quarter points`, { name: (r) => `<a href="${appearanceUrl(r.latest)}">${esc(r.name)}</a>`,
+        detail: (r) => `${[...r.teams].join("/")} · ${seasonsText(r)} · ${r.gp} GP`, value: (r) => r.total, display: (r) => String(r.total) })
+        + table("ask-quarters-total", [
+          { key: "rank", label: "#", render: (r, i) => i + 1 },
+          { key: "name", label: "Player", left: true, sticky: true, render: (r) => `<a href="${appearanceUrl(r.latest)}">${esc(r.name)}</a>` },
+          { key: "total", label: `<strong>Q${n} PTS</strong>`, render: (r) => `<strong>${r.total}</strong>` },
+          { key: "gp", label: "GP" },
+          { key: "per", label: "Per game", render: (r) => (r.total / r.gp).toFixed(1) },
+          { key: "pts", label: "Total PTS" },
+          { key: "team", label: "Team", left: true, render: (r) => [...r.teams].map((t) => teamChip(t, r.season)).join(" ") },
+          { key: "season", label: "Seasons", left: true, render: (r) => esc(seasonsText(r)) },
+        ], rows.slice(0, 25), { sortable: false, scrollLabel: "Quarter points total" }),
+      related: [`Most points in the ${ordinal[n]} quarter`, `Most points in the ${ordinal[n]} quarter in a season`, ...related].slice(0, 3) });
+  }
+  if (n) {
+    const rows = pool.slice().sort((a, b) => (q.ascending ? a["q" + n] - b["q" + n] : b["q" + n] - a["q" + n]) || b.pts - a.pts);
+    const best = rows[0];
+    const tied = rows.filter((r) => r["q" + n] === best["q" + n]).length - 1;
+    const headline = `<a href="${appearanceUrl(best)}">${esc(best.name)}</a> has the ${q.ascending ? "fewest" : "most"} points in the ${ordinal[n]} quarter: <strong>${best["q" + n]}</strong> vs ${esc(searchTeamName(best.opp, best.season))} on ${esc(best.game?.date || "")} (${esc(seasonTag(best.meta))})${tied ? `, tied with ${tied} other${tied === 1 ? "" : "s"}` : ""}.`;
+    return answerCard({ headline, sub, team: best.team, links: [[gameUrl(best), "Box score"], [appearanceUrl(best), `${best.name} profile`]],
+      body: answerBars(rows, q.ascending, `${ordinal[n]} quarter`, { name: (r) => `<a href="${appearanceUrl(r)}">${esc(r.name)}</a>`,
+        detail: (r) => `${r.team} vs ${r.opp} · ${seasonTag(r.meta)}`, value: (r) => r["q" + n], display: (r) => String(r["q" + n]) })
+        + table("ask-quarters", cols(n), rows.slice(0, 25), { sortable: false, scrollLabel: "Points in the quarter" }),
+      related });
+  }
+  // "points by quarter": the best single quarter of each
+  const bestOf = [1, 2, 3, 4].map((k) => pool.slice().sort((a, b) => b["q" + k] - a["q" + k])[0]);
+  const rows = bestOf.map((r, i) => ({ ...r, quarter: i + 1, value: r["q" + (i + 1)] }));
+  return answerCard({
+    headline: `The most points in a single quarter: ${rows.map((r) => `<strong>${r.value}</strong> in the ${ordinal[r.quarter]} (${esc(r.name)})`).join(", ")}.`,
+    sub, team: rows[0].team,
+    body: table("ask-quarters-best", [
+      { key: "quarter", label: "Quarter", left: true, render: (r) => ordinal[r.quarter] },
+      { key: "value", label: "<strong>PTS</strong>", render: (r) => `<strong>${r.value}</strong>` },
+      { key: "name", label: "Player", left: true, render: (r) => `<a href="${appearanceUrl(r)}">${esc(r.name)}</a>` },
+      { key: "team", label: "Team", left: true, render: (r) => teamChip(r.team, r.season) },
+      { key: "opp", label: "Opp", left: true, render: (r) => teamChip(r.opp, r.season) },
+      { key: "date", label: "Game", left: true, render: (r) => `<a href="${gameUrl(r)}">${esc(r.game?.date || "Game " + r.game_id)}</a>` },
+    ], rows, { sortable: false, scrollLabel: "Best quarter" }),
+    related,
+  });
+}
+
+// Technical fouls and dunks are not in any box score on file: say so and point to what the site does have.
+function answerUnavailable(q) {
+  const dunks = /dunk/.test(String(q.raw).toLowerCase());
+  const head = dunks ? "Dunks" : "Technical fouls";
+  return answerCard({
+    headline: `<strong>${esc(head)}</strong> are not searchable by player yet.`,
+    sub: `Player ${dunks ? "dunks" : "technical fouls"} are only in the play-by-play (Seasons 87-89) and the team counts printed on the Season 80-82 stat sheets; no box score lists them, so the site cannot rank them across seasons today.`,
+    related: ["Most fouls in a game", "Most career fouls", "Most blocks in a game", "Most free throws made in history"],
   });
 }
 
@@ -1874,7 +2168,7 @@ function suggestionChips() {
   return `<div class="ask-suggestions">${suggestionList().map((s) => `<a class="ask-chip" href="${askUrl(s)}">${esc(s)}</a>`).join("")}</div>`;
 }
 
-// A line under game-level answers that rest on a season with missing box scores (Season 79). Streaks and games
+// A line under game-level answers that rest on a season with missing box scores (Seasons 76 and 77). Streaks and games
 // played already say so in their own sub-line.
 function partialSeasonNote(q) {
   if (!GAME_INTENTS.has(q.intent) || ["streak", "gamesPlayed"].includes(q.intent)) return "";
@@ -1892,6 +2186,9 @@ function answerQuestion(question) {
 
 function answerFor(q) {
   switch (q.intent) {
+    case "unavailable": return answerUnavailable(q);
+    case "winPct": return answerWinPct(q);
+    case "quarterPoints": return answerQuarterPoints(q);
     case "streak": return answerStreak(q);
     case "seasonLine": return answerSeasonLine(q);
     case "statLine": return answerStatLine(q);

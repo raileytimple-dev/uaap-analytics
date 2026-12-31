@@ -1,0 +1,46 @@
+LAYOUT,imperium
+GAME,s77-g53.jpg,53,2014-09-13,Araneta Coliseum,ELIMS ROUND 2,ADMU,59,FEU,59
+NOTE,INCOMPLETE: the sheet shows a 59-59 tie after four quarters with no overtime column and 200 minutes, so this is a capture of the report at the end of regulation (screenshot at 4:24 PM). The game went to overtime; final numbers are not on this image. Referees: Ballecer M., Garcia, Alejo.
+Q,ADMU,7,11,8,33
+Q,FEU,12,13,20,14
+P,ADMU,15,1,"Ravena, Kiefer",34.50,20,5,24,1,6,4,18,9,14,5,1,5,2,5,0,1,3,-2
+P,ADMU,11,1,"Newsome, Chris",32.00,11,3,9,2,4,1,5,3,4,12,3,2,3,3,0,1,2,5
+P,ADMU,16,0,"Gotladera, Alfonso",12.67,8,3,6,0,0,3,6,2,3,6,4,1,0,2,2,1,2,-3
+P,ADMU,19,0,"Pessumal, Von",27.50,7,3,6,1,2,2,4,0,0,5,0,1,2,4,1,0,2,11
+P,ADMU,12,0,"Capacio, Gwayne",15.50,6,2,4,0,0,2,4,2,2,5,0,0,0,0,0,1,2,-6
+P,ADMU,18,1,"Babilonia, Gideon",24.83,5,2,5,0,0,2,5,1,1,6,2,0,0,0,0,1,4,2
+P,ADMU,5,0,"Tolentino, Vince",6.83,2,1,1,0,0,1,1,0,0,0,0,0,0,0,0,0,1,4
+P,ADMU,4,1,"Elorde, Nico",27.00,0,0,5,0,2,0,3,0,0,3,0,1,1,3,0,0,4,2
+P,ADMU,13,1,"Tolentino, Arvin",16.17,0,0,2,0,2,0,0,0,0,5,1,2,0,4,0,0,3,-11
+P,ADMU,21,0,"Doliguez, Clint",3.00,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,-2
+TEAM,ADMU,1,0,1
+TOTAL,ADMU,200.00,59,19,62,4,16,15,46,17,24,50,11,12,8,22,3,5,23,0
+P,FEU,12,1,"Belo, Mark",28.83,16,6,14,0,1,6,13,4,6,7,0,2,2,0,0,0,4,9
+P,FEU,16,0,"Pogoy, Roger",20.00,12,5,13,1,3,4,10,1,3,4,1,1,3,3,2,1,3,-8
+P,FEU,13,1,"Tolomia, Mike",35.17,10,3,14,1,4,2,10,3,10,6,2,5,2,5,0,0,2,0
+P,FEU,15,1,"Hargrove, Anthony",27.67,8,3,5,0,0,3,5,2,6,7,1,1,0,5,1,1,4,-5
+P,FEU,4,1,"Cruz, Carl",31.67,6,3,11,0,4,3,7,0,1,10,3,1,0,2,1,1,0,-5
+P,FEU,18,1,"Inigo, Alejandrino",27.50,3,1,2,1,2,0,0,0,0,2,0,1,0,2,0,0,2,3
+P,FEU,6,0,"Jose, Raymar",10.50,2,1,1,0,0,1,1,0,0,3,1,0,0,1,1,0,2,6
+P,FEU,7,0,"Dennison, Ron",5.83,2,1,1,0,0,1,1,0,0,0,0,0,0,2,0,0,3,3
+P,FEU,5,0,"Tamsi, Francis",8.67,0,0,2,0,2,0,0,0,2,1,1,0,0,0,0,0,0,-2
+P,FEU,20,0,"Lee Yu, Joel",3.00,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2,1
+P,FEU,17,0,"Denila, Augus",1.17,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,-2
+TEAM,FEU,1,1,1
+TOTAL,FEU,200.00,59,23,63,3,16,20,47,10,28,42,10,11,7,21,5,3,22,0
+EXTRA,ADMU,8,6,9,14,0
+EXTRA,FEU,12,15,2,17,0
+X,Off Rebs,11,10
+X,TO's,22,21
+X,Starter Pts,36,43
+X,Bench Pts,23,16
+X,Inside Pts,24,36
+X,Perimeter Pts,18,13
+X,Contested FG's,17/58,21/58
+X,Uncontested FG's,2/4,2/5
+X,Biggest Lead,0,19
+X,Deadlocks,2,2
+X,Lead Changes,0,0
+X,Jump Shots,11/44,19/53
+X,Layups/Tip-Ins,8/18,4/9
+X,Dunks,0/0,0/1

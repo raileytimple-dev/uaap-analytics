@@ -745,8 +745,12 @@ async function bindPlayerHistory(id) {
     + playerHistoryTable(rows, selected.meta.season)
     + (partial
       ? '<p class="small muted">Some seasons could not load. Reload the page to try again.</p>' : "")
+    + playerRecordMarkup(rows, seasons)
+    + playerQuarterMarkup(rows, seasons)
     + playerHighsMarkup(rows, seasons)
     + careerStatsTables(rows, seasons, partial);
+  bindPlayerRecord(panel, rows, seasons);
+  bindPlayerQuarters(panel, rows, seasons);
   bindPlayerHighs(panel);
   bindPlayerTrend(panel, trend);
   panel.removeAttribute("aria-busy");

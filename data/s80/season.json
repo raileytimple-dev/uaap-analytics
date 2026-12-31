@@ -369,7 +369,7 @@
       "full_name_source": "Same player id and name in later UAAP seasons"
     },
     "NU|J. Alejandro": {
-      "full_name": "Jayjay Alejandro",
+      "full_name": "Rodolfo Jayjay Alejandro",
       "full_name_source": "https://x.com/ompongski/status/908973036904210432"
     },
     "NU|J. Bartlett": {
@@ -608,5 +608,57 @@
   "date_sources": {
     "official_sheets": "data/s80/source/ompongski_official_sheets.csv",
     "results": "https://x.com/UAAP_Season80"
-  }
+  },
+  "player_of_the_week_source": "https://en.wikipedia.org/wiki/UAAP_Season_80_basketball_tournaments",
+  "player_of_the_week": [
+    {
+      "week": "Week 1",
+      "dates": "Ending September 17",
+      "full_name": "Thirdy Ravena",
+      "team": "ADMU"
+    },
+    {
+      "week": "Week 2",
+      "dates": "Ending September 24",
+      "full_name": "Paul Desiderio",
+      "team": "UP"
+    },
+    {
+      "week": "Week 3",
+      "dates": "Ending October 1",
+      "full_name": "Chiz Ikeh",
+      "team": "ADMU"
+    },
+    {
+      "week": "Week 4",
+      "dates": "Ending October 8",
+      "full_name": "Alvin Pasaol",
+      "team": "UE"
+    },
+    {
+      "week": "Week 5",
+      "dates": "Ending October 15",
+      "full_name": "Ricci Paolo Rivero",
+      "team": "DLSU",
+      "id": "DLSU|Ri. Rivero"
+    },
+    {
+      "week": "Week 6",
+      "dates": "Ending October 22",
+      "full_name": "Alvin Pasaol",
+      "team": "UE"
+    },
+    {
+      "week": "Week 7",
+      "dates": "Ending October 29",
+      "full_name": "Jerrick Ahanmisi",
+      "team": "ADU"
+    },
+    {
+      "week": "Week 8",
+      "dates": "Ending November 5",
+      "full_name": "Jerie Pingoy",
+      "team": "ADU"
+    }
+  ]
 }

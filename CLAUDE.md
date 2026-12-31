@@ -5,7 +5,7 @@ Guidance for Claude (and any other contributor) working in this repository.
 ## What this is
 
 **RAInalytics** is a StatMuse-style stats site for Philippine college basketball: the UAAP (Seasons 57–89,
-with full box scores for 80–82 and 84–89, and some for 79), UAAP juniors (87–88) and the NCAA men's and juniors (100–102).
+with full box scores for 79–82 and 84–89, 62 of 65 games for 77 and some for 76), UAAP juniors (87–88) and the NCAA men's and juniors (100–102).
 Visitors type questions ("Who led UAAP Season 89 in scoring?", "most assists in a Finals game", "50 40 90")
 and get a one-sentence answer with the table behind it, plus standings, leaders, player careers, team pages,
 brackets, awards and box scores.
@@ -84,6 +84,135 @@ teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `streak`
 `champions`. Each answer is `answerCard()` (headline sentence + table + related questions).
 
 ## Change log
+
+### 2026-12-31: Player of the Week for Seasons 80-82; Seasons 82, 85 and 86 source checks
+- Weekly winners (8, 11 and 8) from the Wikipedia season pages are in `player_of_the_week` of each `season.json`, with the published "week ending" date.
+  Season 81's second date is left out: the page prints September 12 but its source article is from September 17. No winners were found for Season 84.
+  A pick can carry an `id` when two teammates share a surname. The page names the Collegiate Press Corps only from Season 85 on.
+- Season 82: @ompongski has no posts from August 2019 to March 2020, so the sheet questions (games 30, 32, 36, 54, 57) stay open.
+- Seasons 85 and 86: no quarters page in the sheet images checked, so no player quarter points. Printed as on the site, though they do not add up:
+  plus-minus in Season 85 site game 43 (UST -52, not -50) and Season 86 site games 16 (NU 87, not 90) and 21 (FEU 13, not 15); Season 85 game 62
+  prints Alarcon with 6 fouls and Lucero with a free throw in 0:00.
+
+### 2026-12-31: Season 84 quarter scores, official totals and game analysis
+- The team lines of 60 official sheets (@ompongski, `data/s84/source/images/`) are typed in `data/s84/source/raw/team_sheets.txt` and read by
+  `typed_team_sheets()` in `import_game_details.py` (matched by teams and score: site ids are not the official numbers). 60 of 62 games have quarter
+  scores and analysis (was 6); official games 1 and 2 print totals only. No sheet has a full points-by-quarter page for players.
+- Checked against every player row: 19 team tables had small typos, corrected from the sheets (list in `data/s84/README.md`). The only change in points:
+  site game 54, Pagsanjan 13 (was 11) and Kyle Paranada 10 (was 12). Kept as printed: game 28 UE plus-minus, Vince Magbuhos's 6 fouls in game 9.
+- `verify_game_details.cjs` expects 60 Season 84 games with quarters (was 6).
+
+### 2026-12-31: Season 76, Finals Game 1, every game dated
+- Finals Game 1 (UST 73-72 DLSU) is imported: 8 of 63 box scores (159 rows), all playoff games. Quarter points and plus-minus for games 60-63 (63 rows).
+- All 63 games have a date and venue: the UAAP's 2nd-round schedule image, the published 1st-round schedule, and September 18 for the two games
+  postponed by Typhoon Maring. Checked against every team's round-by-round results (Wikipedia); sources in `data/s76/README.md`. So Season 76 now
+  has 1st/2nd Round standings, a standings race chart, and counts in the History page's game streaks (Seasons 76-77, then 79 on).
+- `verify_charts.cjs` now expects a standings race for 76, 77 and 79 and none for 78; `verify_search.cjs` recounts streaks with Season 76 dated.
+
+### 2026-12-31: Season 77, 62 of 65 box scores
+- 46 more official sheets (@ompongski posts, `data/s77/source/images/`) are typed in `data/s77/source/raw/s77-r1-*`, `s77-r2-*`, `s77-po-*` and imported:
+  1,455 player rows, 53 of 56 elimination games, both seeding games, all playoffs. Official games 1, 3 and 4 have no sheet, so the season stays
+  partial (`limited`: no leaders or stat titles). The 16 earlier games are unchanged. Game map, corrections and open names: `data/s77/README.md`.
+- Every game is dated, so Season 77 has 1st/2nd Round splits and streaks. Season 78 (undated, no box scores) ends every streak between 77 and 79:
+  `gamesBetween()` in `search.js` and `historyGameRuns()` in `history.js`.
+- Importer: blank plus-minus (games 7-24 print none), bench fouls on the TEAM line, `MINUTES_EXCEPTIONS`, `SCHEDULED` (dates for the three games
+  without a sheet). Quarter points for official games 9-18 (178 rows, site ids).
+- Season 79 follow-up, confirmed by the owner: Mustre, Salem, Aquino, Salim and Subido linked from Season 77 (`uaap_careers.json`); Afoakwah
+  and Tateishi (UST) marked as FSAs; Harris (UP) and White (ADMU) are not (no source).
+
+### 2026-12-31: Season 79 complete, 61 of 61 box scores with points by quarter
+- The other 38 official sheets (@ompongski posts) are transcribed in `data/s79/source/new_official_sheets.csv` (1,000 player rows) and
+  imported by `import_s79_box_scores.py`, which now requires every game, drops `limited`/`sheet_rounds`, and checks each game's round against
+  its sheet. Season 79 has leaders, ranks, stat titles, round splits and streaks (Mbala 20.6 PPG, 16.0 RPG). Notes and the game map are in
+  `data/s79/README.md` (two more bench fouls, FEU's plus-minus total in game 24, game 3's date and venue from the published schedule).
+- Quarter points for all 61 games (1,194 rows). Best single quarters are unchanged (18, 17, 21, 18). The quarters pages of games 1 and 2 leave out
+  jersey #0: Manalang's and Ravena's rows are the team's quarter score minus the printed players.
+- New ids: `UE|O. Larupay`, `ADMU|J. Escaler`, `ADMU|J. White` (same player as Season 80, #31), `UST|T. Tateishi`, `ADU|J. Ballon`.
+- Longest streaks that changed: Mbala's 30 straight 10-point games and 19 straight double-doubles (S79-80). The History page's game-by-game
+  streaks now start at Season 79 (they use every fully dated season). GOAT and roster continuity still start at Season 80.
+- Tests that expected a partial Season 79 (`verify_s79_box_scores.py`, `verify_search.cjs`, `verify_charts.cjs`) now expect a complete one;
+  the partial-season checks use Seasons 76 and 77.
+
+### 2026-12-31: points by quarter, Season 80 complete
+- All 62 Season 80 games (1,279 scorer rows, none skipped) typed from the right half of the combined sheet images into
+  `data/s80/source/raw/quarter_points.txt`, keyed by SITE game id (the comment above each game gives the official number).
+  Every row matches the box score and every column the printed quarter scores. Game 59 (Final Four, Ateneo 88-84 FEU) has overtime.
+- New best single 2nd quarter on file: 17, by Jerrick Ahanmisi (site game 6, ADU 73-71 UP) and Alvin Pasaol (site game 19, UE
+  100-106 DLSU, his 49-point game). The other quarters are unchanged: 18 (Desiderio, S81), 21 (Clemente, S81), 18 (Ravena, S81).
+- Player quarter breakdowns now cover Seasons 79 (23 games), 80, 81 and 87-89. Not covered: 82 (the owner is preparing the
+  images), 84, 85, 86 and Season 89 game 65.
+
+### 2026-12-31: two different Parks players split
+- Season 76's Bobby Ray Parks (NU #15) and Mark Parks (NU #22, Seasons 86-88) shared the id `NU|B. Parks` (Season 76 and Season 87), so the player page and
+  search merged them. Season 76's is now `NU|Bo. Parks` (`ID_OVERRIDES` in `scripts/import_s76_s77_box_scores.py`, same idea as `ADMU|Kr. Porter`);
+  Mark Parks keeps `NU|B. Parks` (S87) / `NU|M. Parks` (S86, S88) through `data/uaap_careers.json`. The search index now has them as two persons.
+  New ids that match an id in another season must be checked the same way (the player page treats an equal id in any season as the same player).
+
+### 2026-12-31: points by quarter for players (Seasons 80 and 81 complete, every Season 79 box score)
+- The official sheets' quarter pages print each player's points in Q1-Q4 (and overtime). They are either separate `_quarters` images or the
+  right-hand half of the combined sheet image. Typed into `data/s81/source/raw/quarter_points.txt` (all 62 games; the last 16 came from the `_quarters` images @ompongski posted, listed in `data/s81/source/new_images_posts.json`) and
+  `data/s79/source/raw/quarter_points.txt` (all 23 Season 79 games that have box scores; the owner's combined sheet images carry the quarter page on their right half, so they are read from there; the file uses SITE game ids, e.g. official game 28 = site game 25). The 38 Season 79 games without a box score now have sheet images in `data/s79/source/images/` (from @ompongski, `new_images_posts.json`) but are not transcribed yet. Players with 0 points are left out. Season 81 is complete (Ravena's 18 in the 4th quarter of Finals
+  Game 2 is the league's best single 4th quarter on file).
+  Season 80 (all 62 games) was added later the same day, see above.
+  `scripts/import_quarter_points.py` checks every row against the player's box-score points (by game, team, jersey), writes
+  `data/s<N>/quarter_points.json`, and `build_site_data.py` puts `q: [q1,q2,q3,q4,ot]` on those box-score rows; `build_search_index.py`
+  writes a `quarters` table in `search-games.json`.
+- Game pages show Q1-Q4 columns for those games. Search `quarterPoints` intent: "most points in the 4th quarter", "points by quarter",
+  "Juan Gomez de Liano 3rd quarter points"; the sub-line says only these games are covered. The seeding game (S81 game 57) is on its page
+  but not in search (Extra Games).
+- **Seasons 87-89 from the play-by-play** (`scripts/build_quarter_points_pbp.py`, reads `cache/s<N>/game_<id>.html`): every made shot and free
+  throw becomes points for the shooter in its period (P5+ = overtime); a game is written only when every player's total equals the box score
+  (S87 62/62, S88 62/62, S89 62/63: game 65 has no cached page). Same `quarter_points.json` format. The same pass writes
+  `data/s<N>/play_events.json` (player dunks made/attempted, technical and flagrant fouls) which no page or search reads yet.
+  The logo on an event is the team code when it matches the box score ("LA SALLE" does not); otherwise the team comes from the player's name,
+  preferring the same first initial. Seasons 85-86 caches are JS feeds, not covered.
+- Player pages: **Points by quarter** (`playerQuarterMarkup()` in `player-record.js`): regular-season PPG in Q1-Q4 and overtime per season and
+  career, over the games with a breakdown (says "N of M played" when fewer), plus a career column chart. Search: "Lagat points per quarter",
+  "Quiambao ppg by quarter season 87", "best 4th quarter ppg" (minimum 10 games, 8 within one season). Lagat S89: 20.7 PPG = 4.6 / 3.9 / 5.4 / 6.4 + 0.4 OT.
+- Technical fouls and dunks: no box score lists them by player, so search says "not searchable by player yet". They exist in `penalty_fouls`
+  (S84-89 CSVs, technical/unsportsmanlike/disqualifying), `play_events.json` (S87-89) and as team counts on Season 80-82 sheets
+  (Season 82 `analysis`). Worth wiring in next.
+
+### 2026-12-31: winning record on player pages; win-percentage search
+- New **Winning record** section on every player page (`js/pages/player-record.js`, called from `bindPlayerHistory`): the team's W-L in games
+  the player appeared in, per season and for the career: 1st round, 2nd round, regular season (both combined, with win %) and the Final Four
+  ("Playoffs" in the NCAA), plus a win % column chart with the career line. A season the team missed the Final Four shows N/A; a player who never
+  made it gets "did not make the Final Four in their entire career". Seasons 76, 77 and 79 have no round order, so the round cells show a dash.
+  Only games with a box score count. UP's Finals five (Season 84-86): Cagulangan 39-7 regular season, Diouf 35-6, Tamayo 23-5, Lucero 23-5,
+  Cansino 22-4 (no Season 85 rows on file for Cansino). Checked by `tests/verify_win_records.cjs`.
+- Search: `winPct` intent ("highest/worst winning percentage minimum 10 games", "Cagulangan win loss record", optional stage and team; default
+  minimum 10 games, 3 with a stage) and `unavailable` intent (technical fouls, dunks and a player's points by quarter are in no box score:
+  the answer says so and links alternatives).
+
+### 2026-12-31: Season 76 and 77 box scores; owner decisions on Seasons 85 and 86
+- 7 Season 76 and 16 Season 77 box scores from the owner's iPad screenshots (`scripts/import_s76_s77_box_scores.py`, typed sheets in
+  `data/s<N>/source/raw/`, maps in `data/s76/README.md` and `data/s77/README.md`). Partial, like Season 79: no stat titles or search
+  leaders, and search says so (`Seasons 79, 77, 76 left out`). Season 76 has no plus-minus (only game 60) or starter marks beyond the printed positions.
+- Season 77 was converted from the score-only "published standings" layout to the Season 76/79 layout (`games.csv`, ids 57-65 for the
+  playoffs; old file `data/s77/source/published_season.json`). Re-running `import_published_standings.py` would undo that.
+  Its standings qualification text ("twice-to-beat") is gone, as in Season 76; `tests/verify_historical_matchups.cjs` no longer lists 77.
+- Players: ids follow the later seasons (Jeron Teng runs 76-79, Jay-Jay Alejandro 76-80). Alejandro's Season 77 sheet prints "Rodolfo", joined to
+  `NU|J. Alejandro` because Wikipedia calls that player Jay-Jay; Kris Porter is `ADMU|Kr. Porter`; Russel Escoto is `FEU|Ru. Escoto`.
+  FSAs from the owner's list (`fsa.csv`: Abdul, Mbe, Hargrove in 76; Abdul, Aroga, Hargrove, Mammie in 77; none for ADMU, DLSU, UP; ADU's Sewa is in no sheet on file). Rodolfo "Jayjay" Alejandro is the one name in Seasons 76-80.
+- `build_site_data.py` leaves a stat with no values out of the leader lists. `s77-up-admu` (UP 69-70 ADMU) is dated Sept 3, 2014 by the owner.
+- Owner decisions: Faye (Season 85 game 14, official 13) 2P 4/8 (`fg2a` 8, and `TOTAL_CORRECTIONS` in `import_game_details.py`); no backtick in
+  "LA Andres"; Season 85 game 6 DLSU #11 "Zach Estacio" is Penny Estacio (`DLSU|P. Estacio`).
+
+### 2026-12-31: Seasons 85 and 86 checked against the official sheets; Season 76 and 77 sheets transcribed
+- Season 86: the owner's CSVs (`data/s86/uaap_s86_mens_stat_sheets/`, from @ompongski's sheets) match the site in all 62 games
+  except three LiveStats cells, now fixed in `data/s86/player_game_stats.csv` (site game ids): game 3 Cansino 0/2 FT (was
+  credited to Pablo), game 8 one 2-pt make from Remogat to Cruz-Dumont (11 and 5 points), game 9 Eli Ramos 22:13.
+- Season 85: the 124 sheet images were typed into `data/s85/uaap_s85_mens_stat_sheets/` (same three CSVs as Season 86,
+  1,571 player rows; `raw/s85/` holds the typed sheets, `raw/s85_sheet_errors.txt` the two sheets that do not add up).
+  `source_url` is blank (the images do not carry the post links). Every player row in all 62 games matches the site.
+  Official game 13 (Ateneo–UST): Faye's 2P is printed 4/7 but is most likely 4/8; left as printed for the owner.
+- `import_game_details.py` falls back to those sheet CSVs for Season 85-86 games with no archived LiveStats page: Season 85
+  Finals Games 1 and 3 (site games 60, 62) now have official team totals and game analysis (source "Official sheet").
+- Season 76: playoff game leaders (games 57-60, 62, 63) filled in `data/s76/game_leaders.json` from the sheets
+  (no sheet for Finals Game 1). Season 77 playoff game 3: Ateneo's rebound leader is Gotladera 8 (was Newsome 7).
+- Typed Season 76/77 sheets are in `data/s<N>/source/raw/` (not imported as box scores). `s76-gadu-admu.jpg` and
+  `s76-overall rank.jpg` are Season 77 pages; `s77-feu-nu-4.jpg` is a PCCL game, `s77-g18.jpg` juniors, `s77-g53.jpg`
+  the end of regulation of an overtime game and `s77-feu-nu.jpg` a copy of `s77-feu-nu-3.jpg`.
 
 ### 2026-12-30: NCAA juniors Season 102 complete
 - The last seven games (semifinals, third place, Finals: Perpetual beat JRU 2-0) were added with

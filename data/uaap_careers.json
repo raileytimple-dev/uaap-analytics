@@ -527,7 +527,7 @@
       89
     ],
     "ids": {
-      "86": "UP|L. `Andres",
+      "86": "UP|L. Andres",
       "88": "UP|J. Andres"
     },
     "history_only": true
@@ -2013,5 +2013,79 @@
     "history_only": true,
     "note": "Same FEU player (#7): Season 82 sheets print JD Dulatre (a rookie), Season 84 D. Dulatre (2nd year; the Season 84 roster prints Anaclito \"DJ\" Dulatre Jr.). The owner confirmed one player and asked for one name (December 2026).",
     "full_name": "Anaclito \"JD\" Dulatre"
+  },
+  {
+    "id": "ADU|T. Mustre",
+    "played": [
+      77,
+      79,
+      80
+    ],
+    "ids": {
+      "77": "DLSU|T. Mustre"
+    },
+    "history_only": true,
+    "source": "The owner confirmed one player (December 31, 2026): Season 77 La Salle #12 (printed Terence Mustre), Seasons 79-80 Adamson.",
+    "full_name": "Terrence Mustre"
+  },
+  {
+    "id": "NU|M. Salem",
+    "played": [
+      76,
+      77,
+      79,
+      80
+    ],
+    "ids": {
+      "76": "DLSU|M. Salem",
+      "77": "DLSU|M. Salem"
+    },
+    "history_only": true,
+    "source": "The owner confirmed one player (December 31, 2026): Seasons 76-77 La Salle #11, Seasons 79-80 NU #11.",
+    "full_name": "Matt Salem"
+  },
+  {
+    "id": "NU|M. Aquino",
+    "played": [
+      77,
+      79,
+      80,
+      81
+    ],
+    "ids": {
+      "77": "ADU|M. Aquino"
+    },
+    "history_only": true,
+    "source": "The owner confirmed one player (December 31, 2026): Season 77 Adamson #13, Seasons 79-81 NU #13.",
+    "full_name": "Matthew Aquino"
+  },
+  {
+    "id": "NU|M. Salim",
+    "played": [
+      77,
+      79,
+      81
+    ],
+    "ids": {
+      "77": "NU|A. Salim"
+    },
+    "history_only": true,
+    "source": "The owner confirmed one player (December 31, 2026): Season 77 NU #14 (printed Al Salim), Seasons 79 and 81 NU.",
+    "full_name": "Mohammad Al-Yousouf Salim"
+  },
+  {
+    "id": "UST|R. Subido",
+    "played": [
+      77,
+      79,
+      81,
+      82
+    ],
+    "ids": {
+      "77": "UST|H. Subido"
+    },
+    "history_only": true,
+    "source": "The owner confirmed one player (December 31, 2026): Season 77 UST #17 (printed Henri Subido), Seasons 79, 81 and 82 UST.",
+    "full_name": "Renzo Subido"
   }
 ]

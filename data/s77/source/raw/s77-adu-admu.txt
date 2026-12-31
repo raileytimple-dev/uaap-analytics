@@ -1,0 +1,61 @@
+GAME,s76-gadu-admu.jpg,,2014-09-06,MOA Arena,UAAP Season 77 - ELIMS ROUND 2,ADMU,67,ADU,52
+NOTE,this sheet is SEASON 77 (2014), not Season 76: "Competition: UAAP Season 77 - ELIMS ROUND 2", Date 09/06/2014; it belongs in data/s77
+NOTE,newer report layout (game_stat page): S column marks starters with *, minutes in decimal, FG/3P/2P/FT made/attempts, REB TOT/OFF, AST STL TO, Blocks For/Rec, Fouls, +/-; lines P2/TEAM2/TOTAL2 use: pts,fgm,fga,3pm,3pa,2pm,2pa,ftm,fta,reb_tot,reb_off,ast,stl,to,blk_for,blk_rec,pf,pm (P2 adds starter 1/0 before the name); no game number printed
+Q,ADMU,10,13,18,26
+Q,ADU,4,12,15,21
+P2,ADMU,15,1,"Ravena, Kiefer",36.17,16,4,14,2,5,2,9,6,10,7,0,4,1,1,0,0,1,17
+P2,ADMU,11,1,"Newsome, Chris",31.50,12,5,10,0,1,5,9,2,5,10,5,6,1,4,0,2,3,15
+P2,ADMU,19,1,"Pessumal, Von",27.33,8,3,9,2,7,1,2,0,0,9,5,0,1,4,0,0,2,4
+P2,ADMU,4,1,"Elorde, Nico",27.83,6,0,4,0,2,0,2,6,6,2,1,4,1,5,0,0,3,14
+P2,ADMU,13,1,"Tolentino, Arvin",17.00,6,3,9,0,4,3,5,0,0,4,0,1,2,0,0,0,3,3
+P2,ADMU,16,0,"Gotladera, Alfonso",16.00,6,2,2,0,0,2,2,2,2,3,1,0,0,2,1,0,1,10
+P2,ADMU,12,0,"Capacio, Gwayne",14.00,6,2,4,1,2,1,2,1,2,0,0,0,0,1,1,0,2,9
+P2,ADMU,7,0,"Asistio, Anton",7.83,3,1,5,1,5,0,0,0,0,1,0,0,0,0,0,0,1,-6
+P2,ADMU,21,0,"Doliguez, Clint",6.67,2,0,0,0,0,0,0,2,2,0,0,0,1,0,0,0,2,8
+P2,ADMU,14,0,"Porter, Kris",3.33,2,0,0,0,0,0,0,2,2,2,1,0,0,1,1,0,0,0
+P2,ADMU,18,0,"Babilonia, Gideon",6.67,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0
+P2,ADMU,6,0,"Ravena, Thirdy",4.67,0,0,1,0,1,0,0,0,0,1,1,2,0,1,0,0,0,-2
+P2,ADMU,17,0,"Apacible, John",1.00,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,3
+TEAM2,ADMU,1,0,0
+TOTAL2,ADMU,200.00,67,20,58,6,27,14,31,21,29,42,14,17,7,19,3,2,18,75
+P2,ADU,6,1,"Trollano, Celedonio",31.50,20,7,20,1,7,6,13,5,7,5,1,0,0,6,2,1,3,-3
+P2,ADU,17,1,"Rios, Jansen",29.33,9,3,9,1,3,2,6,2,4,8,3,0,0,3,0,0,4,-18
+P2,ADU,10,0,"Nalos, Joseph",15.67,6,1,4,0,2,1,2,4,4,2,0,2,1,2,0,0,2,-7
+P2,ADU,12,0,"Ochea, Dawn",22.83,4,1,4,0,1,1,3,2,4,10,7,0,0,1,0,1,3,-1
+P2,ADU,13,1,"Aquino, Matthew",12.67,4,2,3,0,1,2,2,0,0,0,0,0,0,0,0,0,0,-3
+P2,ADU,7,1,"Monteclaro, Ryan",11.67,4,2,4,0,0,2,4,0,0,2,1,1,0,2,0,1,1,-4
+P2,ADU,19,0,"Garcia, Chris",11.50,3,1,1,1,1,0,0,0,2,4,1,1,0,3,0,0,2,-5
+P2,ADU,14,0,"Villanueva, Ivan",10.50,2,1,5,0,1,1,4,0,1,0,0,0,0,0,0,0,1,-10
+P2,ADU,16,1,"Barrera, Alexis",19.67,0,0,4,0,0,0,4,0,0,4,1,2,0,2,0,0,3,-6
+P2,ADU,9,0,"Pedrosa, Jessie",13.50,0,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,3,-11
+P2,ADU,5,0,"Inigo, Alex",12.67,0,0,1,0,1,0,0,0,0,2,0,0,0,2,0,0,1,-4
+P2,ADU,4,0,"Polican, William",8.50,0,0,2,0,1,0,1,0,0,1,0,1,2,1,0,0,2,-3
+TEAM2,ADU,3,1,1
+TOTAL2,ADU,200.00,52,18,57,3,18,15,39,13,22,41,15,7,3,25,2,3,25,-75
+X,label,ADMU,ADU
+X,Fast Break Att,5,3
+X,Fast Break Pts,2,4
+X,Off Rebs,14,15
+X,2nd Ch. Pts,3,6
+X,TO's,19,25
+X,Pts Off TO's,17,11
+X,Starter Pts,48,37
+X,Bench Pts,19,15
+X,Inside Pts,22,24
+X,Perimeter Pts,24,15
+X,Contested FG's,14/48,13/46
+X,Uncontested FG's,6/10,5/11
+X,Biggest Lead,21,0
+X,Deadlocks,1,1
+X,Lead Changes,0,0
+X,Jump Shots,9/37,7/33
+X,Layups/Tip-Ins,11/21,11/24
+X,Dunks,0/0,0/0
+X,Poss,76.46,78.08
+X,Pace,77.27,77.27
+X,ORTG,86.71,67.30
+X,eFG,39.66%,34.21%
+X,FTR,36.21%,22.81%
+X,TOV,21.17%,27.27%
+X,ORB,35.00%,34.88%
+X,DRB,65.12%,65.00%

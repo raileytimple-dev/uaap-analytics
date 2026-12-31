@@ -1,11 +1,5 @@
 {
   "complete": true,
-  "limited": true,
-  "rounds": [
-    14
-  ],
-  "elim_label": "Regular Season",
-  "elimination_order_unknown": true,
   "source": "Published historical UAAP results",
   "sources": [
     "https://en.wikipedia.org/wiki/UAAP_Season_79_basketball_tournaments"
@@ -56,7 +50,7 @@
       }
     ]
   },
-  "note": "All elimination and playoff scores are available. Box scores cover 22 of the 56 elimination games and 1 of the 5 Final Four and Finals games. 27 of 61 games have dates. Dates for the other 34 elimination games, round-by-round order, complete rosters and the other box scores still need source records.",
+  "note": "Official UAAP game-statistics sheets cover all 56 elimination games and all 5 Final Four and Finals games (1602 listed appearances), from @ompongski's posts and images supplied by the site owner. Every game is dated, so the season has first- and second-round splits and streaks. The sheets list only players who played; complete rosters still need source records.",
   "official_elimination_order": [
     {
       "rank": 1,
@@ -108,7 +102,7 @@
     }
   ],
   "official_elimination_order_source": "https://en.wikipedia.org/wiki/UAAP_Season_79_basketball_tournaments",
-  "box_score_source": "Official UAAP game-statistics sheets supplied by the user (data/s79/source/user_official_sheets.csv, images in data/s79/source/images/) and one posted by @ompongski (data/s79/source/ompongski_official_sheets.csv)",
+  "box_score_source": "Official UAAP game-statistics sheets supplied by the user (data/s79/source/user_official_sheets.csv, images in data/s79/source/images/) and posted by @ompongski (data/s79/source/new_official_sheets.csv, ompongski_official_sheets.csv)",
   "profile_overrides": {
     "ADMU|A. Asistio": {
       "full_name": "Antonio Asistio",
@@ -134,6 +128,10 @@
       "full_name": "Isaac Go",
       "full_name_source": "Same player id and name in later UAAP seasons"
     },
+    "ADMU|J. Escaler": {
+      "full_name": "Jose Escaler",
+      "full_name_source": "https://x.com/ompongski/status/790141965530648576"
+    },
     "ADMU|J. Mendoza": {
       "full_name": "Jose Lorenzo \"Jolo\" Mendoza",
       "full_name_source": "Same player id and name in later UAAP seasons"
@@ -141,6 +139,10 @@
     "ADMU|J. Nieto": {
       "full_name": "Matt Nieto",
       "full_name_source": "Linked career in data/uaap_careers.json"
+    },
+    "ADMU|J. White": {
+      "full_name": "Jawuan White",
+      "full_name_source": "Same player id and name in later UAAP seasons"
     },
     "ADMU|Kr. Porter": {
       "full_name": "Kris Porter",
@@ -190,6 +192,10 @@
       "full_name": "Jerrick Ahanmisi",
       "full_name_source": "Same player id and name in later UAAP seasons"
     },
+    "ADU|J. Ballon": {
+      "full_name": "Jonathan Ballon",
+      "full_name_source": "https://x.com/ompongski/status/783578757961510912"
+    },
     "ADU|J. Espeleta": {
       "full_name": "Jonathan Espeleta",
       "full_name_source": "Same player id and name in later UAAP seasons"
@@ -224,7 +230,7 @@
     },
     "ADU|T. Mustre": {
       "full_name": "Terrence Mustre",
-      "full_name_source": "Same player id and name in later UAAP seasons"
+      "full_name_source": "Linked career in data/uaap_careers.json"
     },
     "DLSU|A. Caracut": {
       "full_name": "Andrei Caracut",
@@ -367,7 +373,7 @@
       "full_name_source": "Same player id and name in later UAAP seasons"
     },
     "NU|J. Alejandro": {
-      "full_name": "Jayjay Alejandro",
+      "full_name": "Rodolfo Jayjay Alejandro",
       "full_name_source": "Same player id and name in later UAAP seasons"
     },
     "NU|J. Diputado": {
@@ -388,7 +394,7 @@
     },
     "NU|M. Aquino": {
       "full_name": "Matthew Aquino",
-      "full_name_source": "Same player id and name in later UAAP seasons"
+      "full_name_source": "Linked career in data/uaap_careers.json"
     },
     "NU|M. Pate": {
       "full_name": "Michael Pate",
@@ -396,11 +402,11 @@
     },
     "NU|M. Salem": {
       "full_name": "Matt Salem",
-      "full_name_source": "Same player id and name in later UAAP seasons"
+      "full_name_source": "Linked career in data/uaap_careers.json"
     },
     "NU|M. Salim": {
       "full_name": "Mohammad Al-Yousouf Salim",
-      "full_name_source": "Same player id and name in later UAAP seasons"
+      "full_name_source": "Linked career in data/uaap_careers.json"
     },
     "NU|N. Abatayo": {
       "full_name": "Nico Abatayo",
@@ -445,6 +451,10 @@
     "UE|N. Abanto": {
       "full_name": "Nick Abanto",
       "full_name_source": "Same player id and name in later UAAP seasons"
+    },
+    "UE|O. Larupay": {
+      "full_name": "Omar Larupay",
+      "full_name_source": "https://x.com/ompongski/status/773441024953880576"
     },
     "UE|P. Manalang": {
       "full_name": "Phillip Manalang",
@@ -580,7 +590,11 @@
     },
     "UST|R. Subido": {
       "full_name": "Renzo Subido",
-      "full_name_source": "Same player id and name in later UAAP seasons"
+      "full_name_source": "Linked career in data/uaap_careers.json"
+    },
+    "UST|T. Tateishi": {
+      "full_name": "Tsutomu Tateishi",
+      "full_name_source": "https://x.com/ompongski/status/782165963856683008"
     },
     "UST|W. Afoakwah": {
       "full_name": "William Afoakwah",
@@ -594,29 +608,5 @@
       "full_name": "Zach Huang",
       "full_name_source": "Same player id and name in later UAAP seasons"
     }
-  },
-  "sheet_rounds": {
-    "20": "r1",
-    "56": "r2",
-    "29": "r2",
-    "31": "r2",
-    "19": "r1",
-    "18": "r1",
-    "21": "r1",
-    "39": "r2",
-    "52": "r2",
-    "27": "r1",
-    "13": "r1",
-    "49": "r1",
-    "47": "r2",
-    "1": "r1",
-    "2": "r1",
-    "44": "r2",
-    "36": "r2",
-    "48": "r2",
-    "53": "r2",
-    "16": "r2",
-    "3": "r1",
-    "25": "r1"
   }
 }

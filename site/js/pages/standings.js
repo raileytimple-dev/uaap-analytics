@@ -229,12 +229,16 @@ function pageGame(id) {
   const gameRows = Object.values(DATA.box_scores?.[id] || {}).flat();
   const hasBlocksReceived = gameRows.some(p => p.blocks_received != null);
   const hasOFD = gameRows.some(p => p.source_ofd != null);
+  const hasQuarterPoints = gameRows.some(p => p.q);
   const cols = [
     { key: "player", label: "Player", left: true, sticky: true, render: (p) =>
       playerLink(p) + (p.starter ? ' <span class="small muted" title="Starter">★</span>' : "") },
     { key: "jersey", label: "#" },
     { key: "seconds", label: "MIN", render: (p) => p.dnp ? "DNP" : formatTime(p.seconds) },
     count("pts", "PTS"),
+    ...(hasQuarterPoints ? [...[0, 1, 2, 3].map((i) => ({ key: "q" + (i + 1), label: "Q" + (i + 1), title: "Points in quarter " + (i + 1),
+      render: (p) => p.dnp || !p.q ? "—" : p.q[i] })), ...(gameRows.some((p) => p.q?.[4]) ? [{ key: "qot", label: "OT", title: "Points in overtime",
+      render: (p) => p.dnp || !p.q ? "—" : p.q[4] }] : [])] : []),
     shooting("fg", "FG"), shooting("fg2", "2PT"), shooting("fg3", "3PT"), shooting("ft", "FT"),
     count("oreb", "OREB"), count("dreb", "DREB"), count("reb", "REB"), count("ast", "AST"),
     count("stl", "STL"), count("blk", "BLK"),
@@ -276,7 +280,7 @@ function pageGame(id) {
     const rows = (DATA.box_scores?.[id]?.[team] || []).map((p) => ({ ...p, id: `${team}|${p.player}` }));
     const totals = sheet?.totals?.[team];
     const totalsLabel = sheet?.totals_source ? "Team totals" : "Printed team totals";
-    const totalCols = cols.filter((col) => col.key !== "jersey" && (col.key !== "fouls_drawn" || totals?.fouls_drawn != null)
+    const totalCols = cols.filter((col) => col.key !== "jersey" && !/^q(\d|ot)$/.test(col.key) && (col.key !== "fouls_drawn" || totals?.fouls_drawn != null)
       && (col.key !== "plus_minus" || totals?.plus_minus != null)).map((col) =>
       col.key === "player" ? { ...col, render: () => totalsLabel } : col);
     return `<h2>${esc(teamName(team))}</h2>
@@ -310,6 +314,8 @@ function pageGame(id) {
       ? "Team totals are added up from the player rows, so they leave out team rebounds and team turnovers."
       : "Team totals are the official figures. Rebounds, turnovers and fouls can include team or bench entries not charged to a player.",
     sheet.source_discrepancies?.length ? "Some official totals differ from the player rows; both are shown as published." : "",
+    sheet.totals_source === "Official sheet" ? (sheet.quarters ? "Quarter scores, team totals and game analysis: official stat sheet."
+      : "Team totals: official stat sheet.") : "",
   ].filter(Boolean).join(" ");
 
   return `

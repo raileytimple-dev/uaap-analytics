@@ -1266,5 +1266,56 @@
     "mode": "verified_high_school",
     "description": "Season 82 true rookies came straight from high school. Transferees such as Kobe Paras and Rhenz Abando, and one-and-done players, are not rookies. Rookies here are the players a 2019 report or roster identifies as one.",
     "source": "https://tribune.net.ph/2019/11/07/top-uaap-rookies"
-  }
+  },
+  "player_of_the_week_source": "https://en.wikipedia.org/wiki/UAAP_Season_82_basketball_tournaments",
+  "player_of_the_week": [
+    {
+      "week": "Week 1",
+      "dates": "Ending September 8",
+      "full_name": "Rhenz Abando",
+      "team": "UST"
+    },
+    {
+      "week": "Week 2",
+      "dates": "Ending September 15",
+      "full_name": "Rey Suerte",
+      "team": "UE"
+    },
+    {
+      "week": "Week 3",
+      "dates": "Ending September 22",
+      "full_name": "Kobe Paras",
+      "team": "UP"
+    },
+    {
+      "week": "Week 4",
+      "dates": "Ending September 29",
+      "full_name": "Kakou Ange Franck Williams Kouame",
+      "team": "ADMU"
+    },
+    {
+      "week": "Week 5",
+      "dates": "Ending October 6",
+      "full_name": "Justine Baltazar",
+      "team": "DLSU"
+    },
+    {
+      "week": "Week 6",
+      "dates": "Ending October 20",
+      "full_name": "CJ Cansino",
+      "team": "UST"
+    },
+    {
+      "week": "Week 7",
+      "dates": "Ending October 27",
+      "full_name": "Jun Manzo",
+      "team": "UP"
+    },
+    {
+      "week": "Week 8",
+      "dates": "Ending November 3",
+      "full_name": "Samjosef \"SJ\" Belangel",
+      "team": "ADMU"
+    }
+  ]
 }

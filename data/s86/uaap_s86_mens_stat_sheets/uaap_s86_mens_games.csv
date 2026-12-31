@@ -1,0 +1,63 @@
+season,game_no,date,time,venue,stage,team_a,team_a_pts,team_b,team_b_pts,winner,overtimes,source_url
+86,1,2023-09-30,14:00,MOA,Elims,UE,80,UST,70,UE,0,https://x.com/ompongski/status/1708037374473908443
+86,2,2023-09-30,16:00,MOA,Elims,ATENEO,64,NU,77,NU,0,https://x.com/ompongski/status/1708080540124147827
+86,3,2023-10-01,14:00,MOA,Elims,LA SALLE,87,FEU,76,LA SALLE,0,https://x.com/ompongski/status/1708411337238520291
+86,4,2023-10-01,16:00,MOA,Elims,UP,68,ADU,51,UP,0,https://x.com/ompongski/status/1708440441094566226
+86,5,2023-10-04,10:00,MOA,Elims,UP,84,UE,69,UP,0,https://x.com/ompongski/status/1709418532344398009
+86,6,2023-10-04,12:00,MOA,Elims,NU,71,FEU,65,NU,0,https://x.com/ompongski/status/1709457857576685573
+86,7,2023-10-04,14:00,MOA,Elims,ADU,79,UST,76,ADU,1,https://x.com/ompongski/status/1709498392978837607
+86,8,2023-10-04,18:00,MOA,Elims,ATENEO,77,LA SALLE,72,ATENEO,0,https://x.com/ompongski/status/1709550085829485049
+86,9,2023-10-07,11:00,Araneta Coliseum,Elims,ADU,74,ATENEO,71,ADU,1,https://x.com/ompongski/status/1710527415196549549
+86,10,2023-10-07,13:00,Araneta Coliseum,Elims,NU,60,UP,78,UP,0,https://x.com/ompongski/status/1710562520975782324
+86,11,2023-10-07,15:00,Araneta Coliseum,Elims,UST,71,LA SALLE,91,LA SALLE,0,https://x.com/ompongski/status/1710598238867505515
+86,12,2023-10-07,17:00,Araneta Coliseum,Elims,FEU,58,UE,65,UE,0,https://x.com/ompongski/status/1710640077918073164
+86,13,2023-10-11,11:00,MOA,Elims,UP,80,FEU,76,UP,1,https://x.com/ompongski/status/1711976679827296297
+86,14,2023-10-11,13:00,MOA,Elims,UE,69,ATENEO,76,ATENEO,0,https://x.com/ompongski/status/1712013018660471181
+86,15,2023-10-11,15:00,MOA,Elims,UST,69,NU,87,NU,0,https://x.com/ompongski/status/1712057676610654319
+86,16,2023-10-11,17:00,MOA,Elims,LA SALLE,71,ADU,58,LA SALLE,0,https://x.com/ompongski/status/1712093185378504805
+86,17,2023-10-14,14:00,MOA,Elims,ATENEO,61,FEU,66,FEU,1,https://x.com/ompongski/status/1713105433978962417
+86,18,2023-10-14,16:00,MOA,Elims,UP,110,UST,79,UP,0,https://x.com/ompongski/status/1713143962993938916
+86,19,2023-10-15,14:00,MOA,Elims,NU,80,LA SALLE,77,NU,1,https://x.com/ompongski/status/1713473221176263039
+86,20,2023-10-15,16:00,MOA,Elims,ADU,72,UE,65,ADU,0,https://x.com/ompongski/status/1713508433306243075
+86,21,2023-10-18,10:00,MOA,Elims,UST,77,ATENEO,97,ATENEO,0,https://x.com/ompongski/status/1714495800104059099
+86,22,2023-10-18,12:00,MOA,Elims,UE,49,NU,68,NU,0,https://x.com/ompongski/status/1714532769597137394
+86,23,2023-10-18,14:00,MOA,Elims,FEU,49,ADU,46,FEU,0,https://x.com/ompongski/status/1714568852892520912
+86,24,2023-10-18,18:00,MOA,Elims,LA SALLE,64,UP,67,UP,0,https://x.com/ompongski/status/1714620378939875779
+86,25,2023-10-21,12:00,UST Gym,Elims,NU,69,ADU,66,NU,0,https://x.com/ompongski/status/1715610276408721411
+86,26,2023-10-21,16:00,UST Gym,Elims,LA SALLE,83,UE,75,LA SALLE,0,https://x.com/ompongski/status/1715674484181790767
+86,27,2023-10-22,13:00,MOA,Elims,FEU,62,UST,68,UST,0,https://x.com/ompongski/status/1715990744480288806
+86,28,2023-10-22,16:00,MOA,Elims,ATENEO,99,UP,89,ATENEO,1,https://x.com/ompongski/status/1716040994091884788
+86,29,2023-10-25,11:00,MOA,Elims,UST,69,LA SALLE,100,LA SALLE,0,https://x.com/ompongski/status/1717043342104748470
+86,30,2023-10-25,13:00,MOA,Elims,NU,64,UE,61,NU,0,https://x.com/ompongski/status/1717083000117272857
+86,31,2023-10-25,16:00,MOA,Elims,ATENEO,59,FEU,62,FEU,0,https://x.com/ompongski/status/1717126309850358069
+86,32,2023-10-25,18:00,MOA,Elims,UP,77,ADU,51,UP,0,https://x.com/ompongski/status/1717161876243841473
+86,33,2023-10-28,14:00,MOA,Elims,UE,86,UST,73,UE,0,https://x.com/ompongski/status/1718175171931193574
+86,34,2023-10-28,16:00,MOA,Elims,NU,78,LA SALLE,88,LA SALLE,0,https://x.com/ompongski/status/1718210969581867417
+86,35,2023-10-29,14:00,Araneta Coliseum,Elims,ADU,63,FEU,54,ADU,0,https://x.com/ompongski/status/1718539551583723678
+86,36,2023-10-29,18:00,Araneta Coliseum,Elims,UP,65,ATENEO,60,UP,0,https://x.com/ompongski/status/1718603658336882888
+86,37,2023-11-04,14:00,MOA,Elims,ADU,61,UST,53,ADU,0,https://x.com/ompongski/status/1720719544615158131
+86,38,2023-11-04,16:00,MOA,Elims,NU,65,ATENEO,61,NU,0,https://x.com/ompongski/status/1720751672987897929
+86,39,2023-11-05,14:00,MOA,Elims,UE,87,FEU,86,UE,1,https://x.com/ompongski/status/1721086463646093451
+86,40,2023-11-05,18:00,MOA,Elims,UP,79,LA SALLE,88,LA SALLE,0,https://x.com/ompongski/status/1721141687622492166
+86,41,2023-11-08,11:00,Araneta Coliseum,Elims,ATENEO,67,UST,59,ATENEO,0,https://x.com/ompongski/status/1722118432546844799
+86,42,2023-11-08,13:00,Araneta Coliseum,Elims,UP,79,UE,72,UP,0,https://x.com/ompongski/status/1722160990144631199
+86,43,2023-11-08,16:00,Araneta Coliseum,Elims,NU,68,FEU,57,NU,0,https://x.com/ompongski/status/1722194618014732554
+86,44,2023-11-08,18:00,Araneta Coliseum,Elims,LA SALLE,69,ADU,57,LA SALLE,0,https://x.com/ompongski/status/1722231561419194603
+86,45,2023-11-11,14:00,Araneta Coliseum,Elims,UP,81,FEU,64,UP,0,https://x.com/ompongski/status/1723250138423177251
+86,46,2023-11-11,16:00,Araneta Coliseum,Elims,NU,76,UST,65,NU,0,https://x.com/ompongski/status/1723284814605017237
+86,47,2023-11-12,14:00,Araneta Coliseum,Elims,ATENEO,62,ADU,58,ATENEO,0,https://x.com/ompongski/status/1723621117993320641
+86,48,2023-11-12,16:00,Araneta Coliseum,Elims,LA SALLE,86,UE,76,LA SALLE,0,https://x.com/ompongski/status/1723656723540619587
+86,49,2023-11-15,11:00,MOA,Elims,UE,74,ATENEO,80,ATENEO,0,https://x.com/ompongski/status/1724654301816271020
+86,50,2023-11-15,13:00,MOA,Elims,UP,86,UST,61,UP,0,https://x.com/ompongski/status/1724703548909453350
+86,51,2023-11-15,16:00,MOA,Elims,LA SALLE,80,FEU,70,LA SALLE,0,https://x.com/ompongski/status/1724737234614767636
+86,52,2023-11-15,18:00,MOA,Elims,NU,62,ADU,68,ADU,0,https://x.com/ompongski/status/1724769883567837209
+86,53,2023-11-18,14:00,Araneta Coliseum,Elims,FEU,53,UST,57,UST,0,https://x.com/ompongski/status/1725787470095376407
+86,54,2023-11-18,18:00,Araneta Coliseum,Elims,ATENEO,69,LA SALLE,72,LA SALLE,0,https://x.com/ompongski/status/1725853276179169301
+86,55,2023-11-19,14:00,MOA,Elims,ADU,63,UE,61,ADU,0,https://x.com/ompongski/status/1726153063784989148
+86,56,2023-11-19,16:00,MOA,Elims,UP,79,NU,57,UP,0,https://x.com/ompongski/status/1726189940386726027
+86,57,2023-11-22,14:00,MOA,Playoff for #4,ATENEO,70,ADU,48,ATENEO,0,https://x.com/ompongski/status/1727244845738315986
+86,58,2023-11-25,14:00,Araneta Coliseum,Final Four,UP,57,ATENEO,46,UP,0,https://x.com/ompongski/status/1728335133818916908
+86,59,2023-11-25,18:00,Araneta Coliseum,Final Four,LA SALLE,97,NU,73,LA SALLE,0,https://x.com/ompongski/status/1728386175982039144
+86,60,2023-11-29,18:00,MOA,Finals G1,UP,97,LA SALLE,67,UP,0,https://x.com/ompongski/status/1729839677820039233
+86,61,2023-12-03,16:00,Araneta Coliseum,Finals G2,LA SALLE,82,UP,60,LA SALLE,0,https://x.com/ompongski/status/1731262564032766113
+86,62,2023-12-06,18:00,Araneta Coliseum,Finals G3,UP,69,LA SALLE,73,LA SALLE,0,https://x.com/ompongski/status/1732383717283471605

@@ -27,9 +27,9 @@ function trend(season, id) {
 // Season 83 was not held: Season 82 to Season 84 is not a gap.
 assert.deepEqual(trend(85, 'ADMU|A. Kouame'), [
   { season: 81, partial: false, gap: false }, { season: 82, partial: false, gap: false }, { season: 84, partial: false, gap: false }, { season: 85, partial: false, gap: false }]);
-// Seasons 80-82 have every box score; Season 79 has only some, so its point is hollow.
+// Seasons 79-82 have every box score, so no point is hollow.
 assert.deepEqual(trend(82, 'DLSU|A. Melecio'), [
-  { season: 79, partial: true, gap: false },
+  { season: 79, partial: false, gap: false },
   { season: 80, partial: false, gap: false }, { season: 81, partial: false, gap: false }, { season: 82, partial: false, gap: false }]);
 // One season of games draws no chart.
 assert.equal(evaluate('playerTrendMarkup([{ row: { season: 89 } }])'), '');
@@ -72,7 +72,7 @@ assert.equal(evaluate('marginText(-18)'), '−18');
 assert.equal(evaluate('marginText(25)'), '+25');
 
 // Standings race: only for fully dated elimination rounds that match every team's W-L.
-for (const key of ['80', '81', '82', '84', '85', '86', '87', '88', '89']) {
+for (const key of ['76', '77', '79', '80', '81', '82', '84', '85', '86', '87', '88', '89']) {
   context.fx = byKey(key);
   const race = plain('standingsRace(fx, "season")');
   assert.ok(race, `Season ${key} has a standings race`);
@@ -83,7 +83,7 @@ for (const key of ['80', '81', '82', '84', '85', '86', '87', '88', '89']) {
   }
   assert.deepEqual(race.map((l) => l.key), byKey(key).stages.season.standings.map((r) => r.team), 'race lines follow the standings order');
 }
-for (const key of ['57', '64', '79']) {  // incomplete games, or undated
+for (const key of ['57', '64', '78']) {  // incomplete games, or undated
   context.fx = byKey(key);
   assert.equal(evaluate('standingsRace(fx, "season")'), null, `Season ${key} has no standings race`);
 }

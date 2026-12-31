@@ -603,5 +603,74 @@
   },
   "date_sources": {
     "schedule": "https://philippinebasketballteam.com/uaap/uaap-season-81-2018-schedule-standings-scores-update/"
-  }
+  },
+  "player_of_the_week_source": "https://en.wikipedia.org/wiki/UAAP_Season_81_basketball_tournaments",
+  "player_of_the_week": [
+    {
+      "week": "Week 1",
+      "dates": "Ending September 9",
+      "full_name": "Jerrick Ahanmisi",
+      "team": "ADU"
+    },
+    {
+      "week": "Week 2",
+      "full_name": "Renzo Subido",
+      "team": "UST"
+    },
+    {
+      "week": "Week 3",
+      "dates": "Ending September 23",
+      "full_name": "Justine Baltazar",
+      "team": "DLSU"
+    },
+    {
+      "week": "Week 4",
+      "dates": "Ending September 30",
+      "full_name": "Sean Manganti",
+      "team": "ADU"
+    },
+    {
+      "week": "Week 5",
+      "dates": "Ending October 8",
+      "full_name": "Wendell Comboy",
+      "team": "FEU"
+    },
+    {
+      "week": "Week 6",
+      "dates": "Ending October 15",
+      "full_name": "CJ Cansino",
+      "team": "UST"
+    },
+    {
+      "week": "Week 7",
+      "dates": "Ending October 22",
+      "full_name": "Kakou Ange Franck Williams Kouame",
+      "team": "ADMU"
+    },
+    {
+      "week": "Week 8",
+      "dates": "Ending October 29",
+      "full_name": "CJ Cansino",
+      "team": "UST"
+    },
+    {
+      "week": "Week 9",
+      "dates": "Ending November 5",
+      "full_name": "Aljun Melecio",
+      "team": "DLSU"
+    },
+    {
+      "week": "Week 10",
+      "dates": "Ending November 12",
+      "full_name": "Bright Akhuetie",
+      "team": "UP"
+    },
+    {
+      "week": "Week 11",
+      "dates": "Ending November 19",
+      "full_name": "Juan Gomez de Liano",
+      "team": "UP",
+      "id": "UP|Ju. Gomez de Liano"
+    }
+  ]
 }

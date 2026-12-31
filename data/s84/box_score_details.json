@@ -2,49 +2,50 @@
  "1": {
   "totals": {
    "ADU": {
-    "pts": 69,
-    "fgm": 25,
-    "fga": 60,
+    "seconds": 12000,
     "fg2m": 19,
     "fg2a": 35,
     "fg3m": 6,
     "fg3a": 25,
     "ftm": 13,
     "fta": 28,
-    "oreb": 12,
-    "dreb": 32,
-    "reb": 44,
+    "fgm": 25,
+    "fga": 60,
+    "oreb": 16,
+    "dreb": 31,
+    "reb": 47,
     "ast": 7,
-    "tov": 13,
+    "tov": 14,
     "stl": 2,
     "blk": 7,
-    "pf": 19,
-    "seconds": 11993,
+    "pf": 17,
+    "pts": 69,
     "fouls_drawn": 23
    },
    "NU": {
-    "pts": 71,
-    "fgm": 28,
-    "fga": 85,
+    "seconds": 12000,
     "fg2m": 22,
     "fg2a": 60,
     "fg3m": 6,
     "fg3a": 25,
     "ftm": 9,
     "fta": 17,
-    "oreb": 24,
-    "dreb": 26,
+    "fgm": 28,
+    "fga": 85,
+    "oreb": 25,
+    "dreb": 25,
     "reb": 50,
     "ast": 12,
-    "tov": 4,
+    "tov": 5,
     "stl": 5,
     "blk": 3,
     "pf": 25,
-    "seconds": 11992,
+    "pts": 71,
     "fouls_drawn": 16
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "ADU": {
     "starter_points": 52,
@@ -58,73 +59,118 @@
   "analysis_source": "player rows"
  },
  "2": {
+  "quarters": {
+   "ADMU": [
+    26,
+    20,
+    25,
+    19
+   ],
+   "UP": [
+    18,
+    17,
+    19,
+    27
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "ADMU": {
-    "pts": 90,
-    "fgm": 36,
-    "fga": 80,
+    "seconds": 12000,
     "fg2m": 26,
     "fg2a": 44,
     "fg3m": 10,
     "fg3a": 36,
     "ftm": 8,
     "fta": 17,
-    "oreb": 20,
+    "fgm": 36,
+    "fga": 80,
+    "oreb": 21,
     "dreb": 24,
-    "reb": 44,
+    "reb": 45,
     "ast": 17,
     "tov": 15,
     "stl": 5,
     "blk": 1,
-    "pf": 29,
-    "seconds": 11994
+    "pf": 30,
+    "fouls_drawn": 18,
+    "pts": 90
    },
    "UP": {
-    "pts": 81,
-    "fgm": 24,
-    "fga": 60,
+    "seconds": 12000,
     "fg2m": 17,
     "fg2a": 37,
     "fg3m": 7,
     "fg3a": 23,
     "ftm": 26,
     "fta": 43,
-    "oreb": 14,
-    "dreb": 25,
-    "reb": 39,
+    "fgm": 24,
+    "fga": 60,
+    "oreb": 15,
+    "dreb": 26,
+    "reb": 41,
     "ast": 8,
     "tov": 16,
     "stl": 8,
     "blk": 3,
     "pf": 18,
-    "seconds": 11994
+    "fouls_drawn": 28,
+    "pts": 81
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "ADMU": {
-    "starter_points": 58,
-    "bench_points": 32
+    "points_off_turnovers": 8,
+    "points_in_paint": 36,
+    "second_chance_points": 12,
+    "fast_break_points": 4,
+    "bench_points": 32,
+    "offensive_rebounds": 21,
+    "turnovers": 15,
+    "starter_points": 58
    },
    "UP": {
-    "starter_points": 43,
-    "bench_points": 38
+    "points_off_turnovers": 4,
+    "points_in_paint": 28,
+    "second_chance_points": 20,
+    "fast_break_points": 8,
+    "bench_points": 38,
+    "offensive_rebounds": 15,
+    "turnovers": 16,
+    "starter_points": 43
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "3": {
+  "quarters": {
+   "DLSU": [
+    22,
+    25,
+    13,
+    11
+   ],
+   "UE": [
+    15,
+    16,
+    18,
+    17
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "DLSU": {
-    "pts": 71,
-    "fgm": 30,
-    "fga": 67,
+    "seconds": 12000,
     "fg2m": 28,
     "fg2a": 53,
     "fg3m": 2,
     "fg3a": 14,
     "ftm": 9,
     "fta": 17,
+    "fgm": 30,
+    "fga": 67,
     "oreb": 15,
     "dreb": 28,
     "reb": 43,
@@ -133,56 +179,69 @@
     "stl": 12,
     "blk": 5,
     "pf": 17,
-    "seconds": 11995,
-    "fouls_drawn": 17
+    "fouls_drawn": 17,
+    "pts": 71
    },
    "UE": {
-    "pts": 66,
-    "fgm": 23,
-    "fga": 63,
+    "seconds": 12000,
     "fg2m": 13,
     "fg2a": 29,
     "fg3m": 10,
     "fg3a": 34,
     "ftm": 10,
     "fta": 22,
-    "oreb": 16,
-    "dreb": 24,
-    "reb": 40,
+    "fgm": 23,
+    "fga": 63,
+    "oreb": 17,
+    "dreb": 25,
+    "reb": 42,
     "ast": 16,
-    "tov": 17,
-    "stl": 9,
+    "tov": 20,
+    "stl": 8,
     "blk": 1,
     "pf": 17,
-    "seconds": 11994,
-    "fouls_drawn": 17
+    "fouls_drawn": 17,
+    "pts": 66
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "DLSU": {
-    "starter_points": 59,
-    "bench_points": 12
+    "points_off_turnovers": 16,
+    "points_in_paint": 48,
+    "second_chance_points": 12,
+    "fast_break_points": 18,
+    "bench_points": 12,
+    "offensive_rebounds": 15,
+    "turnovers": 19,
+    "starter_points": 59
    },
    "UE": {
-    "starter_points": 39,
-    "bench_points": 27
+    "points_off_turnovers": 16,
+    "points_in_paint": 20,
+    "second_chance_points": 12,
+    "fast_break_points": 12,
+    "bench_points": 27,
+    "offensive_rebounds": 17,
+    "turnovers": 20,
+    "starter_points": 39
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "4": {
   "totals": {
    "FEU": {
-    "pts": 76,
-    "fgm": 29,
-    "fga": 67,
+    "seconds": 12000,
     "fg2m": 20,
     "fg2a": 37,
     "fg3m": 9,
     "fg3a": 30,
     "ftm": 9,
     "fta": 17,
+    "fgm": 29,
+    "fga": 67,
     "oreb": 17,
     "dreb": 40,
     "reb": 57,
@@ -191,30 +250,31 @@
     "stl": 10,
     "blk": 2,
     "pf": 11,
-    "seconds": 11993
+    "pts": 76
    },
    "UST": {
-    "pts": 51,
-    "fgm": 20,
-    "fga": 74,
+    "seconds": 12000,
     "fg2m": 12,
     "fg2a": 40,
     "fg3m": 8,
     "fg3a": 34,
     "ftm": 3,
     "fta": 7,
+    "fgm": 20,
+    "fga": 74,
     "oreb": 15,
     "dreb": 25,
     "reb": 40,
     "ast": 11,
-    "tov": 13,
+    "tov": 14,
     "stl": 7,
     "blk": 0,
     "pf": 15,
-    "seconds": 11996
+    "pts": 51
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "FEU": {
     "starter_points": 22,
@@ -228,133 +288,208 @@
   "analysis_source": "player rows"
  },
  "5": {
+  "quarters": {
+   "ADU": [
+    32,
+    18,
+    26,
+    6
+   ],
+   "UE": [
+    12,
+    20,
+    10,
+    24
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "ADU": {
-    "pts": 82,
-    "fgm": 28,
-    "fga": 59,
+    "seconds": 12000,
     "fg2m": 18,
     "fg2a": 28,
     "fg3m": 10,
     "fg3a": 31,
     "ftm": 16,
     "fta": 30,
+    "fgm": 28,
+    "fga": 59,
     "oreb": 11,
     "dreb": 37,
     "reb": 48,
     "ast": 15,
-    "tov": 16,
+    "tov": 17,
     "stl": 8,
     "blk": 4,
     "pf": 21,
-    "seconds": 11995,
-    "fouls_drawn": 20
+    "fouls_drawn": 20,
+    "plus_minus": 16,
+    "pts": 82
    },
    "UE": {
-    "pts": 66,
-    "fgm": 27,
-    "fga": 73,
+    "seconds": 12000,
     "fg2m": 22,
     "fg2a": 49,
     "fg3m": 5,
     "fg3a": 24,
     "ftm": 7,
     "fta": 16,
+    "fgm": 27,
+    "fga": 73,
     "oreb": 12,
-    "dreb": 25,
-    "reb": 37,
+    "dreb": 26,
+    "reb": 38,
     "ast": 12,
     "tov": 10,
     "stl": 9,
     "blk": 3,
     "pf": 20,
-    "seconds": 11995,
-    "fouls_drawn": 21
+    "fouls_drawn": 21,
+    "plus_minus": -16,
+    "pts": 66
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "ADU": {
-    "starter_points": 46,
-    "bench_points": 36
+    "points_off_turnovers": 5,
+    "points_in_paint": 32,
+    "second_chance_points": 8,
+    "fast_break_points": 4,
+    "bench_points": 36,
+    "offensive_rebounds": 11,
+    "turnovers": 17,
+    "starter_points": 46
    },
    "UE": {
-    "starter_points": 34,
-    "bench_points": 32
+    "points_off_turnovers": 6,
+    "points_in_paint": 36,
+    "second_chance_points": 8,
+    "fast_break_points": 6,
+    "bench_points": 32,
+    "offensive_rebounds": 12,
+    "turnovers": 10,
+    "starter_points": 34
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "6": {
+  "quarters": {
+   "ADMU": [
+    18,
+    24,
+    25,
+    12
+   ],
+   "FEU": [
+    17,
+    15,
+    19,
+    19
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "ADMU": {
-    "pts": 79,
-    "fgm": 30,
-    "fga": 76,
+    "seconds": 12000,
     "fg2m": 20,
     "fg2a": 49,
     "fg3m": 10,
     "fg3a": 27,
     "ftm": 9,
     "fta": 11,
+    "fgm": 30,
+    "fga": 76,
     "oreb": 14,
-    "dreb": 27,
-    "reb": 41,
+    "dreb": 28,
+    "reb": 42,
     "ast": 21,
     "tov": 14,
     "stl": 6,
     "blk": 3,
     "pf": 18,
-    "seconds": 11994,
-    "fouls_drawn": 16
+    "fouls_drawn": 16,
+    "plus_minus": 9,
+    "pts": 79
    },
    "FEU": {
-    "pts": 70,
-    "fgm": 25,
-    "fga": 69,
+    "seconds": 12000,
     "fg2m": 21,
     "fg2a": 46,
     "fg3m": 4,
     "fg3a": 23,
     "ftm": 16,
     "fta": 23,
+    "fgm": 25,
+    "fga": 69,
     "oreb": 19,
-    "dreb": 29,
-    "reb": 48,
+    "dreb": 30,
+    "reb": 49,
     "ast": 9,
     "tov": 19,
     "stl": 9,
     "blk": 3,
-    "pf": 16,
-    "seconds": 11995,
-    "fouls_drawn": 18
+    "pf": 17,
+    "fouls_drawn": 18,
+    "plus_minus": -9,
+    "pts": 70
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "ADMU": {
-    "starter_points": 48,
-    "bench_points": 31
+    "points_off_turnovers": 10,
+    "points_in_paint": 28,
+    "second_chance_points": 1,
+    "fast_break_points": 2,
+    "bench_points": 31,
+    "offensive_rebounds": 14,
+    "turnovers": 14,
+    "starter_points": 48
    },
    "FEU": {
-    "starter_points": 54,
-    "bench_points": 16
+    "points_off_turnovers": 12,
+    "points_in_paint": 38,
+    "second_chance_points": 11,
+    "fast_break_points": 10,
+    "bench_points": 16,
+    "offensive_rebounds": 19,
+    "turnovers": 19,
+    "starter_points": 54
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "7": {
+  "quarters": {
+   "DLSU": [
+    19,
+    10,
+    13,
+    17
+   ],
+   "NU": [
+    16,
+    14,
+    13,
+    12
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "DLSU": {
-    "pts": 59,
-    "fgm": 21,
-    "fga": 68,
+    "seconds": 12000,
     "fg2m": 13,
     "fg2a": 44,
     "fg3m": 8,
     "fg3a": 24,
     "ftm": 9,
     "fta": 14,
+    "fgm": 21,
+    "fga": 68,
     "oreb": 16,
     "dreb": 28,
     "reb": 44,
@@ -363,367 +498,580 @@
     "stl": 13,
     "blk": 3,
     "pf": 17,
-    "seconds": 11990,
-    "fouls_drawn": 13
+    "fouls_drawn": 13,
+    "plus_minus": 4,
+    "pts": 59
    },
    "NU": {
-    "pts": 55,
-    "fgm": 23,
-    "fga": 59,
+    "seconds": 12000,
     "fg2m": 19,
     "fg2a": 45,
     "fg3m": 4,
     "fg3a": 14,
     "ftm": 5,
     "fta": 18,
-    "oreb": 12,
-    "dreb": 33,
-    "reb": 45,
+    "fgm": 23,
+    "fga": 59,
+    "oreb": 14,
+    "dreb": 34,
+    "reb": 48,
     "ast": 12,
     "tov": 20,
     "stl": 6,
     "blk": 3,
     "pf": 13,
-    "seconds": 11993,
-    "fouls_drawn": 17
+    "fouls_drawn": 17,
+    "plus_minus": -4,
+    "pts": 55
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "DLSU": {
-    "starter_points": 30,
-    "bench_points": 29
+    "points_off_turnovers": 12,
+    "points_in_paint": 22,
+    "second_chance_points": 13,
+    "fast_break_points": 9,
+    "bench_points": 29,
+    "offensive_rebounds": 16,
+    "turnovers": 15,
+    "starter_points": 30
    },
    "NU": {
-    "starter_points": 39,
-    "bench_points": 16
+    "points_off_turnovers": 6,
+    "points_in_paint": 22,
+    "second_chance_points": 3,
+    "fast_break_points": 7,
+    "bench_points": 16,
+    "offensive_rebounds": 14,
+    "turnovers": 20,
+    "starter_points": 39
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "8": {
+  "quarters": {
+   "UP": [
+    16,
+    26,
+    36,
+    20
+   ],
+   "UST": [
+    25,
+    23,
+    15,
+    19
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "UP": {
-    "pts": 98,
-    "fgm": 37,
-    "fga": 79,
+    "seconds": 11995,
     "fg2m": 32,
     "fg2a": 50,
     "fg3m": 5,
     "fg3a": 29,
     "ftm": 19,
     "fta": 30,
-    "oreb": 19,
+    "fgm": 37,
+    "fga": 79,
+    "oreb": 21,
     "dreb": 27,
-    "reb": 46,
+    "reb": 48,
     "ast": 21,
     "tov": 19,
     "stl": 16,
     "blk": 3,
-    "pf": 20,
-    "seconds": 11989,
-    "fouls_drawn": 27
+    "pf": 22,
+    "fouls_drawn": 25,
+    "plus_minus": 16,
+    "pts": 98
    },
    "UST": {
-    "pts": 82,
-    "fgm": 29,
-    "fga": 74,
+    "seconds": 12000,
     "fg2m": 19,
     "fg2a": 38,
     "fg3m": 10,
     "fg3a": 36,
     "ftm": 14,
     "fta": 22,
-    "oreb": 16,
+    "fgm": 29,
+    "fga": 74,
+    "oreb": 18,
     "dreb": 23,
-    "reb": 39,
+    "reb": 41,
     "ast": 12,
-    "tov": 26,
+    "tov": 29,
     "stl": 7,
     "blk": 1,
     "pf": 26,
-    "seconds": 11993,
-    "fouls_drawn": 22
+    "fouls_drawn": 22,
+    "plus_minus": -16,
+    "pts": 82
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "UP": {
-    "starter_points": 60,
-    "bench_points": 38
+    "points_off_turnovers": 14,
+    "points_in_paint": 56,
+    "second_chance_points": 22,
+    "fast_break_points": 11,
+    "bench_points": 38,
+    "offensive_rebounds": 21,
+    "turnovers": 19,
+    "starter_points": 60
    },
    "UST": {
-    "starter_points": 56,
-    "bench_points": 26
+    "points_off_turnovers": 2,
+    "points_in_paint": 30,
+    "second_chance_points": 6,
+    "fast_break_points": 4,
+    "bench_points": 26,
+    "offensive_rebounds": 18,
+    "turnovers": 29,
+    "starter_points": 56
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "9": {
+  "quarters": {
+   "ADU": [
+    8,
+    16,
+    10,
+    13
+   ],
+   "ADMU": [
+    17,
+    19,
+    18,
+    24
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "ADU": {
-    "pts": 47,
-    "fgm": 19,
-    "fga": 64,
+    "seconds": 12000,
     "fg2m": 16,
     "fg2a": 47,
     "fg3m": 3,
-    "fg3a": 17,
+    "fg3a": 18,
     "ftm": 6,
     "fta": 10,
-    "oreb": 12,
-    "dreb": 22,
-    "reb": 34,
+    "fgm": 19,
+    "fga": 65,
+    "oreb": 13,
+    "dreb": 23,
+    "reb": 36,
     "ast": 9,
     "tov": 20,
     "stl": 6,
     "blk": 2,
-    "pf": 19,
-    "seconds": 11993,
-    "fouls_drawn": 15
+    "pf": 21,
+    "fouls_drawn": 15,
+    "plus_minus": -31,
+    "pts": 47
    },
    "ADMU": {
-    "pts": 78,
-    "fgm": 28,
-    "fga": 59,
+    "seconds": 12000,
     "fg2m": 17,
     "fg2a": 31,
     "fg3m": 11,
     "fg3a": 28,
     "ftm": 11,
     "fta": 19,
+    "fgm": 28,
+    "fga": 59,
     "oreb": 10,
-    "dreb": 30,
-    "reb": 40,
+    "dreb": 31,
+    "reb": 41,
     "ast": 23,
-    "tov": 16,
+    "tov": 19,
     "stl": 10,
     "blk": 2,
     "pf": 16,
-    "seconds": 11994,
-    "fouls_drawn": 20
+    "fouls_drawn": 20,
+    "plus_minus": 31,
+    "pts": 78
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "ADU": {
+    "points_off_turnovers": 18,
+    "points_in_paint": 22,
+    "second_chance_points": 12,
+    "fast_break_points": 4,
+    "bench_points": 21,
+    "biggest_lead": 0,
+    "perimeter_points": 19,
+    "contested_fg": "13/57",
+    "uncontested_fg": "6/8",
     "starter_points": 26,
-    "bench_points": 21
+    "offensive_rebounds": 13,
+    "turnovers": 20
    },
    "ADMU": {
+    "points_off_turnovers": 20,
+    "points_in_paint": 30,
+    "second_chance_points": 10,
+    "fast_break_points": 11,
+    "bench_points": 47,
+    "biggest_lead": 35,
+    "perimeter_points": 37,
+    "contested_fg": "21/51",
+    "uncontested_fg": "7/8",
     "starter_points": 31,
-    "bench_points": 47
+    "offensive_rebounds": 10,
+    "turnovers": 19
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "10": {
+  "quarters": {
+   "DLSU": [
+    19,
+    13,
+    26,
+    17
+   ],
+   "FEU": [
+    18,
+    14,
+    18,
+    15
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "DLSU": {
-    "pts": 75,
-    "fgm": 28,
-    "fga": 68,
+    "seconds": 12000,
     "fg2m": 18,
     "fg2a": 45,
     "fg3m": 10,
     "fg3a": 23,
     "ftm": 9,
     "fta": 22,
+    "fgm": 28,
+    "fga": 68,
     "oreb": 17,
     "dreb": 31,
     "reb": 48,
     "ast": 18,
-    "tov": 15,
+    "tov": 17,
     "stl": 8,
     "blk": 5,
     "pf": 16,
-    "seconds": 11995,
-    "fouls_drawn": 17
+    "fouls_drawn": 17,
+    "plus_minus": 10,
+    "pts": 75
    },
    "FEU": {
-    "pts": 65,
-    "fgm": 24,
-    "fga": 68,
+    "seconds": 12000,
     "fg2m": 18,
     "fg2a": 50,
     "fg3m": 6,
     "fg3a": 18,
     "ftm": 11,
     "fta": 18,
-    "oreb": 14,
+    "fgm": 24,
+    "fga": 68,
+    "oreb": 15,
     "dreb": 29,
-    "reb": 43,
+    "reb": 44,
     "ast": 15,
-    "tov": 16,
+    "tov": 17,
     "stl": 9,
     "blk": 1,
     "pf": 17,
-    "seconds": 11994,
-    "fouls_drawn": 16
+    "fouls_drawn": 16,
+    "plus_minus": -10,
+    "pts": 65
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "DLSU": {
+    "points_off_turnovers": 8,
+    "points_in_paint": 28,
+    "second_chance_points": 14,
+    "fast_break_points": 6,
+    "bench_points": 33,
+    "biggest_lead": 12,
+    "perimeter_points": 38,
+    "contested_fg": "23/62",
+    "uncontested_fg": "5/6",
     "starter_points": 42,
-    "bench_points": 33
+    "offensive_rebounds": 17,
+    "turnovers": 17
    },
    "FEU": {
+    "points_off_turnovers": 13,
+    "points_in_paint": 32,
+    "second_chance_points": 12,
+    "fast_break_points": 7,
+    "bench_points": 20,
+    "biggest_lead": 4,
+    "perimeter_points": 22,
+    "contested_fg": "20/63",
+    "uncontested_fg": "4/5",
     "starter_points": 45,
-    "bench_points": 20
+    "offensive_rebounds": 15,
+    "turnovers": 17
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "11": {
+  "quarters": {
+   "NU": [
+    25,
+    14,
+    14,
+    17
+   ],
+   "UP": [
+    20,
+    22,
+    13,
+    25
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "NU": {
-    "pts": 70,
-    "fgm": 29,
-    "fga": 76,
+    "seconds": 12000,
     "fg2m": 24,
     "fg2a": 49,
     "fg3m": 5,
     "fg3a": 27,
     "ftm": 7,
     "fta": 12,
+    "fgm": 29,
+    "fga": 76,
     "oreb": 16,
-    "dreb": 22,
-    "reb": 38,
+    "dreb": 23,
+    "reb": 39,
     "ast": 17,
-    "tov": 16,
-    "stl": 14,
+    "tov": 19,
+    "stl": 15,
     "blk": 2,
     "pf": 22,
-    "seconds": 11994,
-    "fouls_drawn": 16
+    "fouls_drawn": 15,
+    "plus_minus": -10,
+    "pts": 70
    },
    "UP": {
-    "pts": 80,
-    "fgm": 29,
-    "fga": 64,
+    "seconds": 12000,
     "fg2m": 22,
     "fg2a": 35,
     "fg3m": 7,
     "fg3a": 29,
     "ftm": 15,
     "fta": 22,
-    "oreb": 10,
-    "dreb": 33,
-    "reb": 43,
+    "fgm": 29,
+    "fga": 64,
+    "oreb": 13,
+    "dreb": 32,
+    "reb": 45,
     "ast": 24,
-    "tov": 23,
+    "tov": 24,
     "stl": 6,
     "blk": 2,
-    "pf": 17,
-    "seconds": 11995,
-    "fouls_drawn": 24
+    "pf": 16,
+    "fouls_drawn": 22,
+    "plus_minus": 10,
+    "pts": 80
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "NU": {
+    "points_off_turnovers": 15,
+    "points_in_paint": 44,
+    "second_chance_points": 11,
+    "fast_break_points": 13,
+    "bench_points": 32,
+    "biggest_lead": 6,
+    "perimeter_points": 19,
+    "contested_fg": "20/67",
+    "uncontested_fg": "9/9",
     "starter_points": 38,
-    "bench_points": 32
+    "offensive_rebounds": 16,
+    "turnovers": 19
    },
    "UP": {
+    "points_off_turnovers": 11,
+    "points_in_paint": 36,
+    "second_chance_points": 16,
+    "fast_break_points": 18,
+    "bench_points": 29,
+    "biggest_lead": 13,
+    "perimeter_points": 29,
+    "contested_fg": "17/52",
+    "uncontested_fg": "12/12",
     "starter_points": 51,
-    "bench_points": 29
+    "offensive_rebounds": 13,
+    "turnovers": 24
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "12": {
+  "quarters": {
+   "UE": [
+    24,
+    15,
+    14,
+    9
+   ],
+   "UST": [
+    25,
+    11,
+    14,
+    24
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "UE": {
-    "pts": 62,
-    "fgm": 27,
-    "fga": 73,
+    "seconds": 12000,
     "fg2m": 22,
     "fg2a": 46,
     "fg3m": 5,
     "fg3a": 27,
     "ftm": 3,
     "fta": 5,
-    "oreb": 11,
-    "dreb": 23,
+    "fgm": 27,
+    "fga": 73,
+    "oreb": 13,
+    "dreb": 21,
     "reb": 34,
     "ast": 13,
-    "tov": 11,
+    "tov": 15,
     "stl": 10,
     "blk": 4,
     "pf": 20,
-    "seconds": 11995,
-    "fouls_drawn": 12
+    "fouls_drawn": 12,
+    "plus_minus": -12,
+    "pts": 62
    },
    "UST": {
-    "pts": 74,
-    "fgm": 23,
-    "fga": 56,
+    "seconds": 12000,
     "fg2m": 14,
     "fg2a": 28,
     "fg3m": 9,
     "fg3a": 28,
     "ftm": 19,
     "fta": 25,
-    "oreb": 8,
-    "dreb": 31,
-    "reb": 39,
+    "fgm": 23,
+    "fga": 56,
+    "oreb": 11,
+    "dreb": 33,
+    "reb": 44,
     "ast": 17,
-    "tov": 19,
+    "tov": 20,
     "stl": 4,
     "blk": 5,
     "pf": 12,
-    "seconds": 11994,
-    "fouls_drawn": 20
+    "fouls_drawn": 20,
+    "plus_minus": 12,
+    "pts": 74
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "UE": {
+    "points_off_turnovers": 12,
+    "points_in_paint": 34,
+    "second_chance_points": 4,
+    "fast_break_points": 2,
+    "bench_points": 32,
+    "biggest_lead": 6,
+    "perimeter_points": 25,
+    "contested_fg": "24/68",
+    "uncontested_fg": "3/5",
     "starter_points": 30,
-    "bench_points": 32
+    "offensive_rebounds": 13,
+    "turnovers": 15
    },
    "UST": {
+    "points_off_turnovers": 11,
+    "points_in_paint": 22,
+    "second_chance_points": 11,
+    "fast_break_points": 6,
+    "bench_points": 34,
+    "biggest_lead": 12,
+    "perimeter_points": 33,
+    "contested_fg": "16/46",
+    "uncontested_fg": "7/10",
     "starter_points": 40,
-    "bench_points": 34
+    "offensive_rebounds": 11,
+    "turnovers": 20
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "13": {
+  "quarters": {
+   "ADU": [
+    16,
+    25,
+    17,
+    14
+   ],
+   "UST": [
+    19,
+    26,
+    19,
+    15
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "ADU": {
-    "pts": 72,
-    "fgm": 26,
-    "fga": 68,
+    "seconds": 12000,
     "fg2m": 21,
     "fg2a": 42,
     "fg3m": 5,
     "fg3a": 26,
     "ftm": 15,
     "fta": 23,
-    "oreb": 11,
+    "fgm": 26,
+    "fga": 68,
+    "oreb": 12,
     "dreb": 28,
-    "reb": 39,
+    "reb": 40,
     "ast": 14,
     "tov": 13,
     "stl": 11,
     "blk": 1,
     "pf": 19,
-    "seconds": 11995,
-    "fouls_drawn": 20
+    "fouls_drawn": 20,
+    "plus_minus": -7,
+    "pts": 72
    },
    "UST": {
-    "pts": 79,
-    "fgm": 28,
-    "fga": 68,
+    "seconds": 12000,
     "fg2m": 14,
     "fg2a": 26,
     "fg3m": 14,
     "fg3a": 42,
     "ftm": 9,
     "fta": 14,
+    "fgm": 28,
+    "fga": 68,
     "oreb": 13,
     "dreb": 33,
     "reb": 46,
@@ -732,172 +1080,286 @@
     "stl": 4,
     "blk": 0,
     "pf": 20,
-    "seconds": 11995,
-    "fouls_drawn": 19
+    "fouls_drawn": 19,
+    "plus_minus": 7,
+    "pts": 79
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "ADU": {
+    "points_off_turnovers": 15,
+    "points_in_paint": 38,
+    "second_chance_points": 6,
+    "fast_break_points": 11,
+    "bench_points": 38,
+    "biggest_lead": 3,
+    "perimeter_points": 19,
+    "contested_fg": "19/61",
+    "uncontested_fg": "7/7",
     "starter_points": 34,
-    "bench_points": 38
+    "offensive_rebounds": 12,
+    "turnovers": 13
    },
    "UST": {
+    "points_off_turnovers": 7,
+    "points_in_paint": 20,
+    "second_chance_points": 9,
+    "fast_break_points": 2,
+    "bench_points": 39,
+    "biggest_lead": 9,
+    "perimeter_points": 50,
+    "contested_fg": "23/62",
+    "uncontested_fg": "5/6",
     "starter_points": 40,
-    "bench_points": 39
+    "offensive_rebounds": 13,
+    "turnovers": 15
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "14": {
+  "quarters": {
+   "ADMU": [
+    16,
+    19,
+    23,
+    16
+   ],
+   "DLSU": [
+    11,
+    21,
+    13,
+    12
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "ADMU": {
-    "pts": 74,
-    "fgm": 31,
-    "fga": 74,
+    "seconds": 12000,
     "fg2m": 24,
     "fg2a": 50,
     "fg3m": 7,
     "fg3a": 24,
     "ftm": 5,
     "fta": 8,
+    "fgm": 31,
+    "fga": 74,
     "oreb": 19,
-    "dreb": 24,
-    "reb": 43,
+    "dreb": 27,
+    "reb": 46,
     "ast": 15,
-    "tov": 14,
+    "tov": 17,
     "stl": 9,
     "blk": 2,
-    "pf": 17,
-    "seconds": 11994,
-    "fouls_drawn": 11
+    "pf": 18,
+    "fouls_drawn": 11,
+    "plus_minus": 17,
+    "pts": 74
    },
    "DLSU": {
-    "pts": 57,
-    "fgm": 22,
-    "fga": 72,
+    "seconds": 12000,
     "fg2m": 17,
     "fg2a": 48,
     "fg3m": 5,
     "fg3a": 24,
     "ftm": 8,
     "fta": 16,
-    "oreb": 20,
+    "fgm": 22,
+    "fga": 72,
+    "oreb": 21,
     "dreb": 23,
-    "reb": 43,
+    "reb": 44,
     "ast": 12,
     "tov": 16,
     "stl": 8,
     "blk": 5,
     "pf": 11,
-    "seconds": 11997,
-    "fouls_drawn": 17
+    "fouls_drawn": 17,
+    "plus_minus": -17,
+    "pts": 57
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "ADMU": {
+    "points_off_turnovers": 15,
+    "points_in_paint": 46,
+    "second_chance_points": 14,
+    "fast_break_points": 16,
+    "bench_points": 33,
+    "biggest_lead": 17,
+    "perimeter_points": 23,
+    "contested_fg": "21/64",
+    "uncontested_fg": "10/10",
     "starter_points": 41,
-    "bench_points": 33
+    "offensive_rebounds": 19,
+    "turnovers": 17
    },
    "DLSU": {
+    "points_off_turnovers": 5,
+    "points_in_paint": 28,
+    "second_chance_points": 10,
+    "fast_break_points": 6,
+    "bench_points": 34,
+    "biggest_lead": 2,
+    "perimeter_points": 21,
+    "contested_fg": "20/70",
+    "uncontested_fg": "2/2",
     "starter_points": 23,
-    "bench_points": 34
+    "offensive_rebounds": 21,
+    "turnovers": 16
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "15": {
+  "quarters": {
+   "FEU": [
+    18,
+    15,
+    25,
+    10
+   ],
+   "NU": [
+    14,
+    18,
+    17,
+    24
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "FEU": {
-    "pts": 68,
-    "fgm": 24,
-    "fga": 65,
+    "seconds": 12000,
     "fg2m": 16,
     "fg2a": 35,
     "fg3m": 8,
     "fg3a": 30,
     "ftm": 12,
     "fta": 18,
-    "oreb": 13,
+    "fgm": 24,
+    "fga": 65,
+    "oreb": 14,
     "dreb": 24,
-    "reb": 37,
+    "reb": 38,
     "ast": 7,
-    "tov": 14,
+    "tov": 15,
     "stl": 4,
     "blk": 0,
     "pf": 27,
-    "seconds": 11994,
-    "fouls_drawn": 19
+    "fouls_drawn": 19,
+    "plus_minus": -5,
+    "pts": 68
    },
    "NU": {
-    "pts": 73,
-    "fgm": 23,
-    "fga": 54,
+    "seconds": 12000,
     "fg2m": 17,
     "fg2a": 33,
     "fg3m": 6,
     "fg3a": 21,
     "ftm": 21,
     "fta": 36,
+    "fgm": 23,
+    "fga": 54,
     "oreb": 15,
-    "dreb": 28,
-    "reb": 43,
+    "dreb": 32,
+    "reb": 47,
     "ast": 16,
-    "tov": 12,
+    "tov": 13,
     "stl": 6,
     "blk": 4,
     "pf": 19,
-    "seconds": 11992,
-    "fouls_drawn": 27
+    "fouls_drawn": 27,
+    "plus_minus": 5,
+    "pts": 73
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "FEU": {
+    "points_off_turnovers": 14,
+    "points_in_paint": 24,
+    "second_chance_points": 6,
+    "fast_break_points": 2,
+    "bench_points": 11,
+    "biggest_lead": 12,
+    "perimeter_points": 32,
+    "contested_fg": "14/54",
+    "uncontested_fg": "10/11",
     "starter_points": 57,
-    "bench_points": 11
+    "offensive_rebounds": 14,
+    "turnovers": 15
    },
    "NU": {
+    "points_off_turnovers": 11,
+    "points_in_paint": 34,
+    "second_chance_points": 8,
+    "fast_break_points": 7,
+    "bench_points": 40,
+    "biggest_lead": 5,
+    "perimeter_points": 18,
+    "contested_fg": "14/44",
+    "uncontested_fg": "9/10",
     "starter_points": 33,
-    "bench_points": 40
+    "offensive_rebounds": 15,
+    "turnovers": 13
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "16": {
+  "quarters": {
+   "UE": [
+    14,
+    18,
+    13,
+    21
+   ],
+   "UP": [
+    31,
+    19,
+    21,
+    10
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "UE": {
-    "pts": 66,
-    "fgm": 20,
-    "fga": 64,
+    "seconds": 12000,
     "fg2m": 11,
     "fg2a": 31,
     "fg3m": 9,
     "fg3a": 33,
     "ftm": 17,
     "fta": 21,
-    "oreb": 16,
+    "fgm": 20,
+    "fga": 64,
+    "oreb": 17,
     "dreb": 22,
-    "reb": 38,
+    "reb": 39,
     "ast": 9,
-    "tov": 18,
+    "tov": 21,
     "stl": 11,
     "blk": 3,
     "pf": 21,
-    "seconds": 11993,
-    "fouls_drawn": 17
+    "fouls_drawn": 17,
+    "plus_minus": -15,
+    "pts": 66
    },
    "UP": {
-    "pts": 81,
-    "fgm": 27,
-    "fga": 57,
+    "seconds": 12000,
     "fg2m": 20,
     "fg2a": 34,
     "fg3m": 7,
     "fg3a": 23,
     "ftm": 20,
     "fta": 27,
+    "fgm": 27,
+    "fga": 57,
     "oreb": 11,
     "dreb": 25,
     "reb": 36,
@@ -906,209 +1368,360 @@
     "stl": 9,
     "blk": 7,
     "pf": 17,
-    "seconds": 11994,
-    "fouls_drawn": 21
+    "fouls_drawn": 21,
+    "plus_minus": 15,
+    "pts": 81
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "UE": {
+    "points_off_turnovers": 10,
+    "points_in_paint": 14,
+    "second_chance_points": 4,
+    "fast_break_points": 8,
+    "bench_points": 31,
+    "biggest_lead": 0,
+    "perimeter_points": 35,
+    "contested_fg": "12/55",
+    "uncontested_fg": "8/9",
     "starter_points": 35,
-    "bench_points": 31
+    "offensive_rebounds": 17,
+    "turnovers": 21
    },
    "UP": {
+    "points_off_turnovers": 19,
+    "points_in_paint": 30,
+    "second_chance_points": 10,
+    "fast_break_points": 14,
+    "bench_points": 34,
+    "biggest_lead": 30,
+    "perimeter_points": 31,
+    "contested_fg": "15/45",
+    "uncontested_fg": "12/12",
     "starter_points": 47,
-    "bench_points": 34
+    "offensive_rebounds": 11,
+    "turnovers": 19
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "17": {
+  "quarters": {
+   "ADU": [
+    22,
+    17,
+    14,
+    18
+   ],
+   "UP": [
+    13,
+    26,
+    16,
+    18
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "ADU": {
-    "pts": 71,
-    "fgm": 29,
-    "fga": 68,
+    "seconds": 12000,
     "fg2m": 23,
     "fg2a": 48,
     "fg3m": 6,
     "fg3a": 20,
     "ftm": 7,
     "fta": 11,
-    "oreb": 10,
+    "fgm": 29,
+    "fga": 68,
+    "oreb": 11,
     "dreb": 29,
-    "reb": 39,
+    "reb": 40,
     "ast": 10,
     "tov": 15,
     "stl": 12,
     "blk": 1,
     "pf": 19,
-    "seconds": 11995,
-    "fouls_drawn": 14
+    "fouls_drawn": 14,
+    "plus_minus": -2,
+    "pts": 71
    },
    "UP": {
-    "pts": 73,
-    "fgm": 28,
-    "fga": 67,
+    "seconds": 12000,
     "fg2m": 22,
     "fg2a": 42,
     "fg3m": 6,
     "fg3a": 25,
     "ftm": 11,
     "fta": 17,
+    "fgm": 28,
+    "fga": 67,
     "oreb": 14,
-    "dreb": 29,
-    "reb": 43,
+    "dreb": 30,
+    "reb": 44,
     "ast": 15,
-    "tov": 15,
+    "tov": 16,
     "stl": 11,
     "blk": 3,
     "pf": 14,
-    "seconds": 11994,
-    "fouls_drawn": 19
+    "fouls_drawn": 19,
+    "plus_minus": 2,
+    "pts": 73
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "ADU": {
+    "points_off_turnovers": 8,
+    "points_in_paint": 36,
+    "second_chance_points": 8,
+    "fast_break_points": 6,
+    "bench_points": 53,
+    "biggest_lead": 11,
+    "perimeter_points": 28,
+    "contested_fg": "22/60",
+    "uncontested_fg": "7/8",
     "starter_points": 18,
-    "bench_points": 53
+    "offensive_rebounds": 11,
+    "turnovers": 15
    },
    "UP": {
+    "points_off_turnovers": 19,
+    "points_in_paint": 32,
+    "second_chance_points": 8,
+    "fast_break_points": 14,
+    "bench_points": 27,
+    "biggest_lead": 7,
+    "perimeter_points": 30,
+    "contested_fg": "24/62",
+    "uncontested_fg": "4/5",
     "starter_points": 46,
-    "bench_points": 27
+    "offensive_rebounds": 14,
+    "turnovers": 16
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "18": {
+  "quarters": {
+   "ADMU": [
+    20,
+    21,
+    17,
+    16
+   ],
+   "NU": [
+    14,
+    19,
+    17,
+    14
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "ADMU": {
-    "pts": 74,
-    "fgm": 30,
-    "fga": 65,
+    "seconds": 12000,
     "fg2m": 21,
     "fg2a": 36,
     "fg3m": 9,
     "fg3a": 29,
     "ftm": 5,
     "fta": 11,
+    "fgm": 30,
+    "fga": 65,
     "oreb": 14,
-    "dreb": 27,
-    "reb": 41,
+    "dreb": 28,
+    "reb": 42,
     "ast": 17,
-    "tov": 18,
+    "tov": 19,
     "stl": 9,
     "blk": 8,
     "pf": 12,
-    "seconds": 11994,
-    "fouls_drawn": 21
+    "fouls_drawn": 21,
+    "plus_minus": 10,
+    "pts": 74
    },
    "NU": {
-    "pts": 64,
-    "fgm": 25,
-    "fga": 63,
+    "seconds": 12000,
     "fg2m": 20,
     "fg2a": 43,
     "fg3m": 5,
     "fg3a": 20,
     "ftm": 9,
     "fta": 9,
-    "oreb": 8,
+    "fgm": 25,
+    "fga": 63,
+    "oreb": 10,
     "dreb": 23,
-    "reb": 31,
+    "reb": 33,
     "ast": 13,
     "tov": 21,
     "stl": 10,
     "blk": 2,
     "pf": 21,
-    "seconds": 11995,
-    "fouls_drawn": 12
+    "fouls_drawn": 12,
+    "plus_minus": -10,
+    "pts": 64
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "ADMU": {
+    "points_off_turnovers": 4,
+    "points_in_paint": 40,
+    "second_chance_points": 6,
+    "fast_break_points": 4,
+    "bench_points": 30,
+    "biggest_lead": 11,
+    "perimeter_points": 29,
+    "contested_fg": "25/60",
+    "uncontested_fg": "5/5",
     "starter_points": 44,
-    "bench_points": 30
+    "offensive_rebounds": 14,
+    "turnovers": 19
    },
    "NU": {
+    "points_off_turnovers": 13,
+    "points_in_paint": 38,
+    "second_chance_points": 2,
+    "fast_break_points": 15,
+    "bench_points": 49,
+    "biggest_lead": 0,
+    "perimeter_points": 17,
+    "contested_fg": "19/55",
+    "uncontested_fg": "6/8",
     "starter_points": 15,
-    "bench_points": 49
+    "offensive_rebounds": 10,
+    "turnovers": 21
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "19": {
+  "quarters": {
+   "DLSU": [
+    23,
+    19,
+    19,
+    14
+   ],
+   "UST": [
+    16,
+    11,
+    17,
+    22
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "DLSU": {
-    "pts": 75,
-    "fgm": 31,
-    "fga": 71,
+    "seconds": 12000,
     "fg2m": 24,
     "fg2a": 50,
     "fg3m": 7,
     "fg3a": 21,
     "ftm": 6,
     "fta": 8,
-    "oreb": 17,
-    "dreb": 27,
-    "reb": 44,
+    "fgm": 31,
+    "fga": 71,
+    "oreb": 18,
+    "dreb": 28,
+    "reb": 46,
     "ast": 12,
     "tov": 13,
     "stl": 11,
     "blk": 4,
     "pf": 20,
-    "seconds": 11995,
-    "fouls_drawn": 14
+    "fouls_drawn": 14,
+    "plus_minus": 9,
+    "pts": 75
    },
    "UST": {
-    "pts": 66,
-    "fgm": 24,
-    "fga": 57,
+    "seconds": 12000,
     "fg2m": 16,
     "fg2a": 34,
     "fg3m": 8,
     "fg3a": 23,
     "ftm": 10,
     "fta": 22,
-    "oreb": 11,
+    "fgm": 24,
+    "fga": 57,
+    "oreb": 12,
     "dreb": 21,
-    "reb": 32,
+    "reb": 33,
     "ast": 6,
     "tov": 17,
     "stl": 3,
     "blk": 1,
     "pf": 14,
-    "seconds": 11993,
-    "fouls_drawn": 20
+    "fouls_drawn": 20,
+    "plus_minus": -9,
+    "pts": 66
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "DLSU": {
+    "points_off_turnovers": 13,
+    "points_in_paint": 44,
+    "second_chance_points": 19,
+    "fast_break_points": 5,
+    "bench_points": 34,
+    "biggest_lead": 19,
+    "perimeter_points": 25,
+    "contested_fg": "20/59",
+    "uncontested_fg": "11/12",
     "starter_points": 41,
-    "bench_points": 34
+    "offensive_rebounds": 18,
+    "turnovers": 13
    },
    "UST": {
+    "points_off_turnovers": 8,
+    "points_in_paint": 24,
+    "second_chance_points": 9,
+    "fast_break_points": 4,
+    "bench_points": 38,
+    "biggest_lead": 3,
+    "perimeter_points": 32,
+    "contested_fg": "18/48",
+    "uncontested_fg": "6/9",
     "starter_points": 28,
-    "bench_points": 38
+    "offensive_rebounds": 12,
+    "turnovers": 17
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "20": {
+  "quarters": {
+   "FEU": [
+    20,
+    20,
+    17,
+    31
+   ],
+   "UE": [
+    6,
+    16,
+    23,
+    29
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "FEU": {
-    "pts": 88,
-    "fgm": 32,
-    "fga": 78,
+    "seconds": 12000,
     "fg2m": 19,
     "fg2a": 41,
     "fg3m": 13,
     "fg3a": 37,
     "ftm": 11,
     "fta": 16,
+    "fgm": 32,
+    "fga": 78,
     "oreb": 23,
     "dreb": 37,
     "reb": 60,
@@ -1117,193 +1730,308 @@
     "stl": 2,
     "blk": 3,
     "pf": 21,
-    "seconds": 11994,
-    "fouls_drawn": 11
+    "fouls_drawn": 11,
+    "plus_minus": 14,
+    "pts": 88
    },
    "UE": {
-    "pts": 74,
-    "fgm": 22,
-    "fga": 68,
+    "seconds": 12000,
     "fg2m": 13,
     "fg2a": 38,
     "fg3m": 9,
     "fg3a": 30,
     "ftm": 21,
     "fta": 25,
-    "oreb": 9,
-    "dreb": 24,
-    "reb": 33,
+    "fgm": 22,
+    "fga": 68,
+    "oreb": 11,
+    "dreb": 25,
+    "reb": 36,
     "ast": 16,
     "tov": 5,
     "stl": 5,
     "blk": 0,
     "pf": 11,
-    "seconds": 11992,
-    "fouls_drawn": 21
+    "fouls_drawn": 21,
+    "plus_minus": -14,
+    "pts": 74
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "FEU": {
+    "points_off_turnovers": 5,
+    "points_in_paint": 34,
+    "second_chance_points": 18,
+    "fast_break_points": 13,
+    "bench_points": 29,
+    "biggest_lead": 23,
+    "perimeter_points": 43,
+    "contested_fg": "24/67",
+    "uncontested_fg": "8/11",
     "starter_points": 59,
-    "bench_points": 29
+    "offensive_rebounds": 23,
+    "turnovers": 11
    },
    "UE": {
+    "points_off_turnovers": 11,
+    "points_in_paint": 18,
+    "second_chance_points": 2,
+    "fast_break_points": 6,
+    "bench_points": 47,
+    "biggest_lead": 0,
+    "perimeter_points": 35,
+    "contested_fg": "20/64",
+    "uncontested_fg": "2/4",
     "starter_points": 27,
-    "bench_points": 47
+    "offensive_rebounds": 11,
+    "turnovers": 5
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "21": {
+  "quarters": {
+   "ADU": [
+    9,
+    19,
+    15,
+    22
+   ],
+   "FEU": [
+    13,
+    13,
+    20,
+    20
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "ADU": {
-    "pts": 65,
-    "fgm": 23,
-    "fga": 64,
+    "seconds": 12000,
     "fg2m": 17,
     "fg2a": 37,
     "fg3m": 6,
     "fg3a": 27,
     "ftm": 13,
     "fta": 17,
+    "fgm": 23,
+    "fga": 64,
     "oreb": 12,
-    "dreb": 29,
-    "reb": 41,
+    "dreb": 30,
+    "reb": 42,
     "ast": 13,
     "tov": 16,
     "stl": 4,
     "blk": 2,
     "pf": 22,
-    "seconds": 11994,
-    "fouls_drawn": 20
+    "fouls_drawn": 20,
+    "plus_minus": -1,
+    "pts": 65
    },
    "FEU": {
-    "pts": 66,
-    "fgm": 19,
-    "fga": 59,
+    "seconds": 12000,
     "fg2m": 13,
     "fg2a": 37,
     "fg3m": 6,
     "fg3a": 22,
     "ftm": 22,
     "fta": 31,
+    "fgm": 19,
+    "fga": 59,
     "oreb": 13,
     "dreb": 31,
     "reb": 44,
     "ast": 8,
-    "tov": 13,
+    "tov": 14,
     "stl": 4,
     "blk": 2,
     "pf": 20,
-    "seconds": 11994,
-    "fouls_drawn": 22
+    "fouls_drawn": 22,
+    "plus_minus": 1,
+    "pts": 66
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "ADU": {
+    "points_off_turnovers": 2,
+    "points_in_paint": 34,
+    "second_chance_points": 10,
+    "fast_break_points": 2,
+    "bench_points": 27,
+    "biggest_lead": 8,
+    "perimeter_points": 18,
+    "contested_fg": "21/60",
+    "uncontested_fg": "2/4",
     "starter_points": 38,
-    "bench_points": 27
+    "offensive_rebounds": 12,
+    "turnovers": 16
    },
    "FEU": {
+    "points_off_turnovers": 10,
+    "points_in_paint": 14,
+    "second_chance_points": 9,
+    "fast_break_points": 5,
+    "bench_points": 24,
+    "biggest_lead": 11,
+    "perimeter_points": 30,
+    "contested_fg": "14/53",
+    "uncontested_fg": "5/6",
     "starter_points": 42,
-    "bench_points": 24
+    "offensive_rebounds": 13,
+    "turnovers": 14
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "22": {
+  "quarters": {
+   "ADMU": [
+    15,
+    24,
+    26,
+    29
+   ],
+   "UE": [
+    15,
+    24,
+    16,
+    17
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "ADMU": {
-    "pts": 94,
-    "fgm": 32,
-    "fga": 72,
+    "seconds": 12000,
     "fg2m": 23,
     "fg2a": 40,
     "fg3m": 9,
     "fg3a": 32,
     "ftm": 21,
     "fta": 34,
+    "fgm": 32,
+    "fga": 72,
     "oreb": 22,
-    "dreb": 37,
-    "reb": 59,
+    "dreb": 38,
+    "reb": 60,
     "ast": 19,
     "tov": 16,
     "stl": 3,
     "blk": 6,
     "pf": 12,
-    "seconds": 11994,
-    "fouls_drawn": 25
+    "fouls_drawn": 25,
+    "plus_minus": 22,
+    "pts": 94
    },
    "UE": {
-    "pts": 72,
-    "fgm": 28,
-    "fga": 79,
+    "seconds": 12000,
     "fg2m": 15,
     "fg2a": 43,
     "fg3m": 13,
     "fg3a": 36,
     "ftm": 3,
     "fta": 6,
+    "fgm": 28,
+    "fga": 79,
     "oreb": 13,
-    "dreb": 22,
-    "reb": 35,
+    "dreb": 24,
+    "reb": 37,
     "ast": 10,
     "tov": 11,
     "stl": 7,
     "blk": 2,
     "pf": 25,
-    "seconds": 11992,
-    "fouls_drawn": 12
+    "fouls_drawn": 12,
+    "plus_minus": -22,
+    "pts": 72
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "ADMU": {
+    "points_off_turnovers": 0,
+    "points_in_paint": 42,
+    "second_chance_points": 17,
+    "fast_break_points": 8,
+    "bench_points": 45,
+    "biggest_lead": 26,
+    "perimeter_points": 31,
+    "contested_fg": "22/61",
+    "uncontested_fg": "10/11",
     "starter_points": 49,
-    "bench_points": 45
+    "offensive_rebounds": 22,
+    "turnovers": 16
    },
    "UE": {
+    "points_off_turnovers": 15,
+    "points_in_paint": 22,
+    "second_chance_points": 4,
+    "fast_break_points": 12,
+    "bench_points": 37,
+    "biggest_lead": 5,
+    "perimeter_points": 47,
+    "contested_fg": "22/73",
+    "uncontested_fg": "6/6",
     "starter_points": 35,
-    "bench_points": 37
+    "offensive_rebounds": 13,
+    "turnovers": 11
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "23": {
+  "quarters": {
+   "DLSU": [
+    17,
+    18,
+    13,
+    11
+   ],
+   "UP": [
+    17,
+    15,
+    11,
+    18
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "DLSU": {
-    "pts": 59,
-    "fgm": 22,
-    "fga": 69,
+    "seconds": 12000,
     "fg2m": 18,
     "fg2a": 51,
     "fg3m": 4,
     "fg3a": 18,
     "ftm": 11,
     "fta": 21,
+    "fgm": 22,
+    "fga": 69,
     "oreb": 14,
-    "dreb": 28,
-    "reb": 42,
+    "dreb": 29,
+    "reb": 43,
     "ast": 11,
-    "tov": 16,
+    "tov": 19,
     "stl": 11,
     "blk": 6,
     "pf": 13,
-    "seconds": 11994,
-    "fouls_drawn": 15
+    "fouls_drawn": 15,
+    "plus_minus": -2,
+    "pts": 59
    },
    "UP": {
-    "pts": 61,
-    "fgm": 23,
-    "fga": 78,
+    "seconds": 12000,
     "fg2m": 15,
     "fg2a": 45,
     "fg3m": 8,
     "fg3a": 33,
     "ftm": 7,
     "fta": 12,
+    "fgm": 23,
+    "fga": 78,
     "oreb": 24,
     "dreb": 32,
     "reb": 56,
@@ -1312,56 +2040,94 @@
     "stl": 7,
     "blk": 1,
     "pf": 15,
-    "seconds": 11996,
-    "fouls_drawn": 13
+    "fouls_drawn": 13,
+    "plus_minus": 2,
+    "pts": 61
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "DLSU": {
+    "points_off_turnovers": 13,
+    "points_in_paint": 22,
+    "second_chance_points": 11,
+    "fast_break_points": 8,
+    "bench_points": 21,
+    "biggest_lead": 7,
+    "perimeter_points": 26,
+    "contested_fg": "15/62",
+    "uncontested_fg": "7/7",
     "starter_points": 38,
-    "bench_points": 21
+    "offensive_rebounds": 14,
+    "turnovers": 19
    },
    "UP": {
+    "points_off_turnovers": 15,
+    "points_in_paint": 28,
+    "second_chance_points": 10,
+    "fast_break_points": 7,
+    "bench_points": 19,
+    "biggest_lead": 3,
+    "perimeter_points": 26,
+    "contested_fg": "16/69",
+    "uncontested_fg": "7/9",
     "starter_points": 42,
-    "bench_points": 19
+    "offensive_rebounds": 24,
+    "turnovers": 23
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "24": {
+  "quarters": {
+   "NU": [
+    16,
+    19,
+    25,
+    22
+   ],
+   "UST": [
+    13,
+    18,
+    9,
+    11
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "NU": {
-    "pts": 82,
-    "fgm": 35,
-    "fga": 74,
+    "seconds": 12000,
     "fg2m": 29,
     "fg2a": 54,
     "fg3m": 6,
     "fg3a": 20,
     "ftm": 6,
     "fta": 9,
+    "fgm": 35,
+    "fga": 74,
     "oreb": 16,
-    "dreb": 37,
-    "reb": 53,
+    "dreb": 38,
+    "reb": 54,
     "ast": 16,
-    "tov": 16,
+    "tov": 17,
     "stl": 9,
     "blk": 7,
     "pf": 21,
-    "seconds": 11992,
-    "fouls_drawn": 12
+    "fouls_drawn": 12,
+    "plus_minus": 31,
+    "pts": 82
    },
    "UST": {
-    "pts": 51,
-    "fgm": 19,
-    "fga": 72,
+    "seconds": 12000,
     "fg2m": 13,
     "fg2a": 38,
     "fg3m": 6,
     "fg3a": 34,
     "ftm": 7,
     "fta": 17,
+    "fgm": 19,
+    "fga": 72,
     "oreb": 19,
     "dreb": 22,
     "reb": 41,
@@ -1370,114 +2136,190 @@
     "stl": 7,
     "blk": 4,
     "pf": 13,
-    "seconds": 11991,
-    "fouls_drawn": 21
+    "fouls_drawn": 21,
+    "plus_minus": -31,
+    "pts": 51
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "NU": {
+    "points_off_turnovers": 13,
+    "points_in_paint": 56,
+    "second_chance_points": 8,
+    "fast_break_points": 14,
+    "bench_points": 51,
+    "biggest_lead": 31,
+    "perimeter_points": 20,
+    "contested_fg": "25/63",
+    "uncontested_fg": "10/11",
     "starter_points": 31,
-    "bench_points": 51
+    "offensive_rebounds": 16,
+    "turnovers": 17
    },
    "UST": {
+    "points_off_turnovers": 10,
+    "points_in_paint": 22,
+    "second_chance_points": 4,
+    "fast_break_points": 8,
+    "bench_points": 33,
+    "biggest_lead": 5,
+    "perimeter_points": 22,
+    "contested_fg": "15/66",
+    "uncontested_fg": "4/6",
     "starter_points": 18,
-    "bench_points": 33
+    "offensive_rebounds": 19,
+    "turnovers": 15
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "25": {
+  "quarters": {
+   "ADU": [
+    15,
+    11,
+    16,
+    16
+   ],
+   "DLSU": [
+    15,
+    15,
+    15,
+    16
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "ADU": {
-    "pts": 58,
-    "fgm": 20,
-    "fga": 60,
+    "seconds": 12000,
     "fg2m": 14,
     "fg2a": 31,
     "fg3m": 6,
     "fg3a": 29,
     "ftm": 12,
     "fta": 17,
-    "oreb": 9,
-    "dreb": 30,
-    "reb": 39,
+    "fgm": 20,
+    "fga": 60,
+    "oreb": 11,
+    "dreb": 31,
+    "reb": 42,
     "ast": 13,
-    "tov": 14,
+    "tov": 18,
     "stl": 4,
     "blk": 6,
     "pf": 16,
-    "seconds": 11994,
-    "fouls_drawn": 15
+    "fouls_drawn": 15,
+    "plus_minus": -3,
+    "pts": 58
    },
    "DLSU": {
-    "pts": 61,
-    "fgm": 22,
-    "fga": 65,
+    "seconds": 12000,
     "fg2m": 16,
     "fg2a": 47,
     "fg3m": 6,
     "fg3a": 18,
     "ftm": 11,
     "fta": 15,
+    "fgm": 22,
+    "fga": 65,
     "oreb": 11,
     "dreb": 28,
     "reb": 39,
     "ast": 9,
-    "tov": 11,
+    "tov": 12,
     "stl": 5,
     "blk": 7,
     "pf": 15,
-    "seconds": 11997,
-    "fouls_drawn": 16
+    "fouls_drawn": 16,
+    "plus_minus": 3,
+    "pts": 61
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "ADU": {
+    "points_off_turnovers": 9,
+    "points_in_paint": 28,
+    "second_chance_points": 2,
+    "fast_break_points": 2,
+    "bench_points": 17,
+    "biggest_lead": 6,
+    "perimeter_points": 18,
+    "contested_fg": "15/52",
+    "uncontested_fg": "5/8",
     "starter_points": 41,
-    "bench_points": 17
+    "offensive_rebounds": 11,
+    "turnovers": 18
    },
    "DLSU": {
+    "points_off_turnovers": 7,
+    "points_in_paint": 22,
+    "second_chance_points": 11,
+    "fast_break_points": 2,
+    "bench_points": 19,
+    "biggest_lead": 10,
+    "perimeter_points": 28,
+    "contested_fg": "16/58",
+    "uncontested_fg": "6/7",
     "starter_points": 42,
-    "bench_points": 19
+    "offensive_rebounds": 11,
+    "turnovers": 12
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "26": {
+  "quarters": {
+   "ADMU": [
+    27,
+    23,
+    24,
+    17
+   ],
+   "UST": [
+    19,
+    15,
+    24,
+    22
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "ADMU": {
-    "pts": 91,
-    "fgm": 32,
-    "fga": 75,
+    "seconds": 12000,
     "fg2m": 19,
     "fg2a": 39,
     "fg3m": 13,
     "fg3a": 36,
     "ftm": 14,
     "fta": 26,
+    "fgm": 32,
+    "fga": 75,
     "oreb": 23,
-    "dreb": 28,
-    "reb": 51,
+    "dreb": 31,
+    "reb": 54,
     "ast": 19,
     "tov": 14,
     "stl": 7,
     "blk": 3,
     "pf": 23,
-    "seconds": 11994,
-    "fouls_drawn": 24
+    "fouls_drawn": 24,
+    "plus_minus": 11,
+    "pts": 91
    },
    "UST": {
-    "pts": 80,
-    "fgm": 29,
-    "fga": 71,
+    "seconds": 12000,
     "fg2m": 17,
     "fg2a": 34,
     "fg3m": 12,
     "fg3a": 37,
     "ftm": 10,
     "fta": 23,
+    "fgm": 29,
+    "fga": 71,
     "oreb": 19,
     "dreb": 27,
     "reb": 46,
@@ -1485,57 +2327,95 @@
     "tov": 16,
     "stl": 5,
     "blk": 0,
-    "pf": 26,
-    "seconds": 11996,
-    "fouls_drawn": 23
+    "pf": 27,
+    "fouls_drawn": 23,
+    "plus_minus": -11,
+    "pts": 80
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "ADMU": {
+    "points_off_turnovers": 12,
+    "points_in_paint": 34,
+    "second_chance_points": 8,
+    "fast_break_points": 9,
+    "bench_points": 56,
+    "biggest_lead": 24,
+    "perimeter_points": 43,
+    "contested_fg": "26/69",
+    "uncontested_fg": "6/6",
     "starter_points": 35,
-    "bench_points": 56
+    "offensive_rebounds": 23,
+    "turnovers": 14
    },
    "UST": {
+    "points_off_turnovers": 13,
+    "points_in_paint": 28,
+    "second_chance_points": 10,
+    "fast_break_points": 10,
+    "bench_points": 33,
+    "biggest_lead": 3,
+    "perimeter_points": 42,
+    "contested_fg": "22/64",
+    "uncontested_fg": "7/7",
     "starter_points": 47,
-    "bench_points": 33
+    "offensive_rebounds": 19,
+    "turnovers": 16
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "27": {
+  "quarters": {
+   "FEU": [
+    18,
+    14,
+    18,
+    26
+   ],
+   "UP": [
+    14,
+    17,
+    27,
+    25
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "FEU": {
-    "pts": 76,
-    "fgm": 28,
-    "fga": 69,
+    "seconds": 12000,
     "fg2m": 20,
     "fg2a": 50,
     "fg3m": 8,
     "fg3a": 19,
     "ftm": 12,
     "fta": 19,
-    "oreb": 17,
-    "dreb": 27,
-    "reb": 44,
+    "fgm": 28,
+    "fga": 69,
+    "oreb": 18,
+    "dreb": 28,
+    "reb": 46,
     "ast": 12,
-    "tov": 14,
+    "tov": 15,
     "stl": 6,
     "blk": 2,
     "pf": 11,
-    "seconds": 11995,
-    "fouls_drawn": 15
+    "fouls_drawn": 15,
+    "plus_minus": -7,
+    "pts": 76
    },
    "UP": {
-    "pts": 83,
-    "fgm": 33,
-    "fga": 76,
+    "seconds": 12000,
     "fg2m": 23,
     "fg2a": 45,
     "fg3m": 10,
     "fg3a": 31,
     "ftm": 7,
     "fta": 10,
+    "fgm": 33,
+    "fga": 76,
     "oreb": 15,
     "dreb": 25,
     "reb": 40,
@@ -1544,93 +2424,168 @@
     "stl": 5,
     "blk": 7,
     "pf": 15,
-    "seconds": 11993,
-    "fouls_drawn": 11
+    "fouls_drawn": 11,
+    "plus_minus": 7,
+    "pts": 83
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "FEU": {
+    "points_off_turnovers": 8,
+    "points_in_paint": 28,
+    "second_chance_points": 10,
+    "fast_break_points": 2,
+    "bench_points": 20,
+    "biggest_lead": 6,
+    "perimeter_points": 36,
+    "contested_fg": "26/66",
+    "uncontested_fg": "2/3",
     "starter_points": 56,
-    "bench_points": 20
+    "offensive_rebounds": 18,
+    "turnovers": 15
    },
    "UP": {
+    "points_off_turnovers": 8,
+    "points_in_paint": 42,
+    "second_chance_points": 16,
+    "fast_break_points": 6,
+    "bench_points": 33,
+    "biggest_lead": 9,
+    "perimeter_points": 34,
+    "contested_fg": "28/69",
+    "uncontested_fg": "5/7",
     "starter_points": 50,
-    "bench_points": 33
+    "offensive_rebounds": 15,
+    "turnovers": 11
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "28": {
+  "quarters": {
+   "NU": [
+    22,
+    22,
+    24,
+    9
+   ],
+   "UE": [
+    9,
+    12,
+    18,
+    22
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "NU": {
-    "pts": 77,
-    "fgm": 29,
-    "fga": 68,
+    "seconds": 12000,
     "fg2m": 21,
     "fg2a": 40,
     "fg3m": 8,
     "fg3a": 28,
     "ftm": 11,
     "fta": 17,
-    "oreb": 20,
+    "fgm": 29,
+    "fga": 68,
+    "oreb": 21,
     "dreb": 36,
-    "reb": 56,
+    "reb": 57,
     "ast": 20,
-    "tov": 21,
+    "tov": 22,
     "stl": 6,
     "blk": 5,
     "pf": 19,
-    "seconds": 11995,
-    "fouls_drawn": 17
+    "fouls_drawn": 17,
+    "plus_minus": 16,
+    "pts": 77
    },
    "UE": {
-    "pts": 61,
-    "fgm": 22,
-    "fga": 73,
+    "seconds": 12000,
     "fg2m": 18,
     "fg2a": 44,
     "fg3m": 4,
     "fg3a": 29,
     "ftm": 13,
     "fta": 23,
-    "oreb": 18,
-    "dreb": 17,
-    "reb": 35,
+    "fgm": 22,
+    "fga": 73,
+    "oreb": 19,
+    "dreb": 18,
+    "reb": 37,
     "ast": 12,
     "tov": 12,
     "stl": 11,
     "blk": 3,
     "pf": 17,
-    "seconds": 11994,
-    "fouls_drawn": 19
+    "fouls_drawn": 19,
+    "plus_minus": -16,
+    "pts": 61
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "NU": {
+    "points_off_turnovers": 19,
+    "points_in_paint": 42,
+    "second_chance_points": 10,
+    "fast_break_points": 14,
+    "bench_points": 50,
+    "biggest_lead": 30,
+    "perimeter_points": 24,
+    "contested_fg": "19/58",
+    "uncontested_fg": "10/10",
     "starter_points": 27,
-    "bench_points": 50
+    "offensive_rebounds": 21,
+    "turnovers": 22
    },
    "UE": {
+    "points_off_turnovers": 12,
+    "points_in_paint": 28,
+    "second_chance_points": 24,
+    "fast_break_points": 5,
+    "bench_points": 42,
+    "biggest_lead": 0,
+    "perimeter_points": 20,
+    "contested_fg": "13/64",
+    "uncontested_fg": "9/9",
     "starter_points": 19,
-    "bench_points": 42
+    "offensive_rebounds": 19,
+    "turnovers": 12
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "29": {
+  "quarters": {
+   "DLSU": [
+    18,
+    14,
+    15,
+    21
+   ],
+   "ADMU": [
+    21,
+    14,
+    25,
+    15
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "DLSU": {
-    "pts": 68,
-    "fgm": 25,
-    "fga": 72,
+    "seconds": 12000,
     "fg2m": 20,
     "fg2a": 54,
     "fg3m": 5,
     "fg3a": 18,
     "ftm": 13,
     "fta": 19,
+    "fgm": 25,
+    "fga": 72,
     "oreb": 20,
     "dreb": 24,
     "reb": 44,
@@ -1639,77 +2594,116 @@
     "stl": 13,
     "blk": 2,
     "pf": 18,
-    "seconds": 11997,
-    "fouls_drawn": 18
+    "fouls_drawn": 18,
+    "plus_minus": -7,
+    "pts": 68
    },
    "ADMU": {
-    "pts": 75,
-    "fgm": 27,
-    "fga": 64,
+    "seconds": 12000,
     "fg2m": 18,
     "fg2a": 39,
     "fg3m": 9,
     "fg3a": 25,
     "ftm": 12,
     "fta": 17,
+    "fgm": 27,
+    "fga": 64,
     "oreb": 15,
-    "dreb": 28,
-    "reb": 43,
+    "dreb": 30,
+    "reb": 45,
     "ast": 16,
-    "tov": 19,
+    "tov": 20,
     "stl": 5,
     "blk": 4,
     "pf": 18,
-    "seconds": 11995,
-    "fouls_drawn": 18
+    "fouls_drawn": 18,
+    "plus_minus": 7,
+    "pts": 75
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "DLSU": {
+    "points_off_turnovers": 14,
+    "points_in_paint": 28,
+    "second_chance_points": 7,
+    "fast_break_points": 16,
+    "bench_points": 27,
+    "biggest_lead": 2,
+    "perimeter_points": 27,
+    "contested_fg": "21/67",
+    "uncontested_fg": "4/5",
     "starter_points": 41,
-    "bench_points": 27
+    "offensive_rebounds": 20,
+    "turnovers": 17
    },
    "ADMU": {
+    "points_off_turnovers": 10,
+    "points_in_paint": 28,
+    "second_chance_points": 7,
+    "fast_break_points": 17,
+    "bench_points": 31,
+    "biggest_lead": 17,
+    "perimeter_points": 35,
+    "contested_fg": "20/57",
+    "uncontested_fg": "7/7",
     "starter_points": 44,
-    "bench_points": 31
+    "offensive_rebounds": 15,
+    "turnovers": 20
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "30": {
+  "quarters": {
+   "FEU": [
+    12,
+    22,
+    16,
+    13
+   ],
+   "ADU": [
+    21,
+    17,
+    12,
+    14
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "FEU": {
-    "pts": 63,
-    "fgm": 19,
-    "fga": 63,
+    "seconds": 12000,
     "fg2m": 17,
     "fg2a": 44,
     "fg3m": 2,
     "fg3a": 19,
     "ftm": 23,
     "fta": 28,
+    "fgm": 19,
+    "fga": 63,
     "oreb": 18,
     "dreb": 31,
     "reb": 49,
     "ast": 11,
-    "tov": 11,
+    "tov": 13,
     "stl": 7,
     "blk": 2,
     "pf": 8,
-    "seconds": 11996,
-    "fouls_drawn": 20
+    "fouls_drawn": 20,
+    "plus_minus": -1,
+    "pts": 63
    },
    "ADU": {
-    "pts": 64,
-    "fgm": 27,
-    "fga": 66,
+    "seconds": 12000,
     "fg2m": 19,
     "fg2a": 34,
     "fg3m": 8,
     "fg3a": 32,
     "ftm": 2,
     "fta": 4,
+    "fgm": 27,
+    "fga": 66,
     "oreb": 9,
     "dreb": 28,
     "reb": 37,
@@ -1717,36 +2711,73 @@
     "tov": 12,
     "stl": 4,
     "blk": 2,
-    "pf": 20,
-    "seconds": 11995,
-    "fouls_drawn": 8
+    "pf": 21,
+    "fouls_drawn": 8,
+    "plus_minus": 1,
+    "pts": 64
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "FEU": {
+    "points_off_turnovers": 15,
+    "points_in_paint": 32,
+    "second_chance_points": 2,
+    "fast_break_points": 17,
+    "bench_points": 15,
+    "biggest_lead": 3,
+    "perimeter_points": 8,
+    "contested_fg": "12/56",
+    "uncontested_fg": "7/7",
     "starter_points": 48,
-    "bench_points": 15
+    "offensive_rebounds": 18,
+    "turnovers": 13
    },
    "ADU": {
+    "points_off_turnovers": 6,
+    "points_in_paint": 32,
+    "second_chance_points": 8,
+    "fast_break_points": 0,
+    "bench_points": 30,
+    "biggest_lead": 14,
+    "perimeter_points": 30,
+    "contested_fg": "22/61",
+    "uncontested_fg": "5/5",
     "starter_points": 34,
-    "bench_points": 30
+    "offensive_rebounds": 9,
+    "turnovers": 12
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "31": {
+  "quarters": {
+   "UP": [
+    26,
+    16,
+    20,
+    22
+   ],
+   "NU": [
+    14,
+    21,
+    23,
+    18
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "UP": {
-    "pts": 84,
-    "fgm": 30,
-    "fga": 66,
+    "seconds": 12000,
     "fg2m": 24,
     "fg2a": 44,
     "fg3m": 6,
     "fg3a": 22,
     "ftm": 18,
     "fta": 25,
+    "fgm": 30,
+    "fga": 66,
     "oreb": 15,
     "dreb": 28,
     "reb": 43,
@@ -1755,135 +2786,212 @@
     "stl": 10,
     "blk": 4,
     "pf": 17,
-    "seconds": 11994,
-    "fouls_drawn": 20
+    "fouls_drawn": 20,
+    "plus_minus": 8,
+    "pts": 84
    },
    "NU": {
-    "pts": 76,
-    "fgm": 26,
-    "fga": 71,
+    "seconds": 12000,
     "fg2m": 15,
     "fg2a": 42,
     "fg3m": 11,
     "fg3a": 29,
     "ftm": 13,
     "fta": 22,
-    "oreb": 18,
-    "dreb": 28,
+    "fgm": 26,
+    "fga": 71,
+    "oreb": 21,
+    "dreb": 25,
     "reb": 46,
     "ast": 22,
     "tov": 19,
     "stl": 9,
     "blk": 0,
     "pf": 20,
-    "seconds": 11995,
-    "fouls_drawn": 17
+    "fouls_drawn": 17,
+    "plus_minus": -8,
+    "pts": 76
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "UP": {
+    "points_off_turnovers": 17,
+    "points_in_paint": 44,
+    "second_chance_points": 19,
+    "fast_break_points": 10,
+    "bench_points": 24,
+    "biggest_lead": 15,
+    "perimeter_points": 22,
+    "contested_fg": "23/56",
+    "uncontested_fg": "7/10",
     "starter_points": 60,
-    "bench_points": 24
+    "offensive_rebounds": 15,
+    "turnovers": 18
    },
    "NU": {
+    "points_off_turnovers": 16,
+    "points_in_paint": 30,
+    "second_chance_points": 8,
+    "fast_break_points": 13,
+    "bench_points": 35,
+    "biggest_lead": 1,
+    "perimeter_points": 33,
+    "contested_fg": "19/61",
+    "uncontested_fg": "7/10",
     "starter_points": 41,
-    "bench_points": 35
+    "offensive_rebounds": 21,
+    "turnovers": 19
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "32": {
+  "quarters": {
+   "UST": [
+    11,
+    17,
+    26,
+    18
+   ],
+   "UE": [
+    21,
+    9,
+    21,
+    10
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "UST": {
-    "pts": 72,
-    "fgm": 27,
-    "fga": 69,
+    "seconds": 12000,
     "fg2m": 19,
     "fg2a": 41,
     "fg3m": 8,
     "fg3a": 28,
     "ftm": 10,
     "fta": 15,
-    "oreb": 19,
-    "dreb": 34,
-    "reb": 53,
+    "fgm": 27,
+    "fga": 69,
+    "oreb": 20,
+    "dreb": 35,
+    "reb": 55,
     "ast": 15,
-    "tov": 18,
+    "tov": 19,
     "stl": 4,
     "blk": 3,
     "pf": 12,
-    "seconds": 11993,
-    "fouls_drawn": 21
+    "fouls_drawn": 21,
+    "plus_minus": 11,
+    "pts": 72
    },
    "UE": {
-    "pts": 61,
-    "fgm": 22,
-    "fga": 72,
+    "seconds": 12000,
     "fg2m": 10,
     "fg2a": 24,
     "fg3m": 12,
     "fg3a": 48,
     "ftm": 5,
     "fta": 11,
-    "oreb": 16,
-    "dreb": 27,
+    "fgm": 22,
+    "fga": 72,
+    "oreb": 18,
+    "dreb": 25,
     "reb": 43,
     "ast": 13,
-    "tov": 12,
+    "tov": 13,
     "stl": 10,
     "blk": 2,
     "pf": 21,
-    "seconds": 11996,
-    "fouls_drawn": 12
+    "fouls_drawn": 12,
+    "plus_minus": -11,
+    "pts": 61
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "UST": {
+    "points_off_turnovers": 12,
+    "points_in_paint": 32,
+    "second_chance_points": 8,
+    "fast_break_points": 2,
+    "bench_points": 36,
+    "biggest_lead": 11,
+    "perimeter_points": 30,
+    "contested_fg": "23/63",
+    "uncontested_fg": "4/6",
     "starter_points": 36,
-    "bench_points": 36
+    "offensive_rebounds": 20,
+    "turnovers": 19
    },
    "UE": {
+    "points_off_turnovers": 3,
+    "points_in_paint": 14,
+    "second_chance_points": 17,
+    "fast_break_points": 4,
+    "bench_points": 13,
+    "biggest_lead": 10,
+    "perimeter_points": 42,
+    "contested_fg": "14/63",
+    "uncontested_fg": "8/9",
     "starter_points": 48,
-    "bench_points": 13
+    "offensive_rebounds": 18,
+    "turnovers": 13
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "33": {
+  "quarters": {
+   "NU": [
+    11,
+    17,
+    17,
+    10
+   ],
+   "ADU": [
+    17,
+    14,
+    10,
+    21
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "NU": {
-    "pts": 55,
-    "fgm": 21,
-    "fga": 68,
+    "seconds": 12000,
     "fg2m": 15,
     "fg2a": 41,
     "fg3m": 6,
     "fg3a": 27,
     "ftm": 7,
     "fta": 16,
+    "fgm": 21,
+    "fga": 68,
     "oreb": 16,
-    "dreb": 24,
-    "reb": 40,
+    "dreb": 25,
+    "reb": 41,
     "ast": 11,
     "tov": 18,
     "stl": 13,
     "blk": 3,
     "pf": 22,
-    "seconds": 11992,
-    "fouls_drawn": 17
+    "fouls_drawn": 17,
+    "plus_minus": -7,
+    "pts": 55
    },
    "ADU": {
-    "pts": 62,
-    "fgm": 20,
-    "fga": 50,
+    "seconds": 12000,
     "fg2m": 14,
     "fg2a": 30,
     "fg3m": 6,
     "fg3a": 20,
     "ftm": 16,
     "fta": 26,
+    "fgm": 20,
+    "fga": 50,
     "oreb": 8,
     "dreb": 33,
     "reb": 41,
@@ -1892,35 +3000,72 @@
     "stl": 10,
     "blk": 8,
     "pf": 17,
-    "seconds": 11995,
-    "fouls_drawn": 22
+    "fouls_drawn": 22,
+    "plus_minus": 7,
+    "pts": 62
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "NU": {
+    "points_off_turnovers": 14,
+    "points_in_paint": 28,
+    "second_chance_points": 9,
+    "fast_break_points": 6,
+    "bench_points": 34,
+    "biggest_lead": 6,
+    "perimeter_points": 20,
+    "contested_fg": "18/64",
+    "uncontested_fg": "3/4",
     "starter_points": 21,
-    "bench_points": 34
+    "offensive_rebounds": 16,
+    "turnovers": 18
    },
    "ADU": {
+    "points_off_turnovers": 14,
+    "points_in_paint": 24,
+    "second_chance_points": 2,
+    "fast_break_points": 6,
+    "bench_points": 13,
+    "biggest_lead": 9,
+    "perimeter_points": 22,
+    "contested_fg": "19/48",
+    "uncontested_fg": "1/2",
     "starter_points": 49,
-    "bench_points": 13
+    "offensive_rebounds": 8,
+    "turnovers": 20
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "34": {
+  "quarters": {
+   "UE": [
+    17,
+    3,
+    24,
+    19
+   ],
+   "ADMU": [
+    20,
+    18,
+    18,
+    20
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "UE": {
-    "pts": 63,
-    "fgm": 25,
-    "fga": 67,
+    "seconds": 12000,
     "fg2m": 19,
     "fg2a": 44,
     "fg3m": 6,
     "fg3a": 23,
     "ftm": 7,
     "fta": 11,
+    "fgm": 25,
+    "fga": 67,
     "oreb": 14,
     "dreb": 32,
     "reb": 46,
@@ -1929,346 +3074,576 @@
     "stl": 7,
     "blk": 3,
     "pf": 19,
-    "seconds": 11993,
-    "fouls_drawn": 16
+    "fouls_drawn": 16,
+    "plus_minus": -13,
+    "pts": 63
    },
    "ADMU": {
-    "pts": 76,
-    "fgm": 29,
-    "fga": 79,
+    "seconds": 12000,
     "fg2m": 18,
     "fg2a": 41,
     "fg3m": 11,
     "fg3a": 38,
     "ftm": 7,
     "fta": 10,
+    "fgm": 29,
+    "fga": 79,
     "oreb": 18,
-    "dreb": 29,
-    "reb": 47,
+    "dreb": 30,
+    "reb": 48,
     "ast": 26,
     "tov": 10,
     "stl": 8,
     "blk": 3,
     "pf": 16,
-    "seconds": 11994,
-    "fouls_drawn": 19
+    "fouls_drawn": 19,
+    "plus_minus": 13,
+    "pts": 76
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "UE": {
+    "points_off_turnovers": 8,
+    "points_in_paint": 24,
+    "second_chance_points": 9,
+    "fast_break_points": 13,
+    "bench_points": 32,
+    "biggest_lead": 2,
+    "perimeter_points": 32,
+    "contested_fg": "15/56",
+    "uncontested_fg": "10/11",
     "starter_points": 31,
-    "bench_points": 32
+    "offensive_rebounds": 14,
+    "turnovers": 17
    },
    "ADMU": {
+    "points_off_turnovers": 11,
+    "points_in_paint": 28,
+    "second_chance_points": 7,
+    "fast_break_points": 9,
+    "bench_points": 19,
+    "biggest_lead": 23,
+    "perimeter_points": 41,
+    "contested_fg": "24/73",
+    "uncontested_fg": "5/6",
     "starter_points": 57,
-    "bench_points": 19
+    "offensive_rebounds": 18,
+    "turnovers": 10
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "35": {
+  "quarters": {
+   "UP": [
+    16,
+    18,
+    23,
+    16
+   ],
+   "FEU": [
+    17,
+    20,
+    17,
+    16
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "UP": {
-    "pts": 73,
-    "fgm": 29,
-    "fga": 66,
+    "seconds": 12000,
     "fg2m": 21,
     "fg2a": 40,
     "fg3m": 8,
     "fg3a": 26,
     "ftm": 7,
     "fta": 18,
-    "oreb": 9,
+    "fgm": 29,
+    "fga": 66,
+    "oreb": 13,
     "dreb": 31,
-    "reb": 40,
+    "reb": 44,
     "ast": 21,
     "tov": 18,
     "stl": 3,
     "blk": 7,
     "pf": 22,
-    "seconds": 11995,
-    "fouls_drawn": 17
+    "fouls_drawn": 17,
+    "plus_minus": 3,
+    "pts": 73
    },
    "FEU": {
-    "pts": 70,
-    "fgm": 22,
-    "fga": 66,
+    "seconds": 12000,
     "fg2m": 16,
     "fg2a": 44,
     "fg3m": 6,
     "fg3a": 22,
     "ftm": 20,
     "fta": 29,
-    "oreb": 14,
+    "fgm": 22,
+    "fga": 66,
+    "oreb": 15,
     "dreb": 25,
-    "reb": 39,
+    "reb": 40,
     "ast": 8,
-    "tov": 11,
+    "tov": 13,
     "stl": 10,
     "blk": 3,
-    "pf": 17,
-    "seconds": 11996,
-    "fouls_drawn": 22
+    "pf": 18,
+    "fouls_drawn": 22,
+    "plus_minus": -3,
+    "pts": 70
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "UP": {
+    "points_off_turnovers": 13,
+    "points_in_paint": 32,
+    "second_chance_points": 3,
+    "fast_break_points": 18,
+    "bench_points": 30,
+    "biggest_lead": 6,
+    "perimeter_points": 34,
+    "contested_fg": "23/58",
+    "uncontested_fg": "6/8",
     "starter_points": 43,
-    "bench_points": 30
+    "offensive_rebounds": 13,
+    "turnovers": 18
    },
    "FEU": {
+    "points_off_turnovers": 18,
+    "points_in_paint": 24,
+    "second_chance_points": 12,
+    "fast_break_points": 8,
+    "bench_points": 24,
+    "biggest_lead": 6,
+    "perimeter_points": 26,
+    "contested_fg": "16/58",
+    "uncontested_fg": "6/8",
     "starter_points": 46,
-    "bench_points": 24
+    "offensive_rebounds": 15,
+    "turnovers": 13
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "36": {
+  "quarters": {
+   "UST": [
+    21,
+    25,
+    15,
+    22
+   ],
+   "DLSU": [
+    36,
+    22,
+    28,
+    26
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "UST": {
-    "pts": 83,
-    "fgm": 26,
-    "fga": 73,
+    "seconds": 12000,
     "fg2m": 16,
     "fg2a": 36,
     "fg3m": 10,
     "fg3a": 37,
     "ftm": 21,
     "fta": 26,
-    "oreb": 15,
+    "fgm": 26,
+    "fga": 73,
+    "oreb": 17,
     "dreb": 24,
-    "reb": 39,
+    "reb": 41,
     "ast": 16,
-    "tov": 21,
+    "tov": 22,
     "stl": 6,
     "blk": 4,
-    "pf": 23,
-    "seconds": 11993,
-    "fouls_drawn": 22
+    "pf": 25,
+    "fouls_drawn": 22,
+    "plus_minus": -29,
+    "pts": 83
    },
    "DLSU": {
-    "pts": 112,
-    "fgm": 42,
-    "fga": 72,
+    "seconds": 12000,
     "fg2m": 33,
     "fg2a": 49,
     "fg3m": 9,
     "fg3a": 23,
     "ftm": 19,
     "fta": 29,
+    "fgm": 42,
+    "fga": 72,
     "oreb": 11,
     "dreb": 32,
     "reb": 43,
     "ast": 25,
     "tov": 16,
-    "stl": 12,
+    "stl": 13,
     "blk": 2,
     "pf": 22,
-    "seconds": 11995,
-    "fouls_drawn": 23
+    "fouls_drawn": 23,
+    "plus_minus": 29,
+    "pts": 112
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "UST": {
+    "points_off_turnovers": 9,
+    "points_in_paint": 26,
+    "second_chance_points": 15,
+    "fast_break_points": 6,
+    "bench_points": 50,
+    "biggest_lead": 0,
+    "perimeter_points": 36,
+    "contested_fg": "22/68",
+    "uncontested_fg": "4/5",
     "starter_points": 33,
-    "bench_points": 50
+    "offensive_rebounds": 17,
+    "turnovers": 22
    },
    "DLSU": {
+    "points_off_turnovers": 21,
+    "points_in_paint": 40,
+    "second_chance_points": 6,
+    "fast_break_points": 8,
+    "bench_points": 55,
+    "biggest_lead": 32,
+    "perimeter_points": 53,
+    "contested_fg": "32/60",
+    "uncontested_fg": "10/12",
     "starter_points": 57,
-    "bench_points": 55
+    "offensive_rebounds": 11,
+    "turnovers": 16
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "37": {
+  "quarters": {
+   "NU": [
+    15,
+    18,
+    16,
+    8
+   ],
+   "FEU": [
+    14,
+    8,
+    18,
+    19
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "NU": {
-    "pts": 57,
-    "fgm": 21,
-    "fga": 57,
+    "seconds": 12000,
     "fg2m": 16,
     "fg2a": 33,
     "fg3m": 5,
     "fg3a": 24,
     "ftm": 10,
     "fta": 10,
-    "oreb": 10,
+    "fgm": 21,
+    "fga": 57,
+    "oreb": 11,
     "dreb": 31,
-    "reb": 41,
+    "reb": 42,
     "ast": 16,
-    "tov": 16,
+    "tov": 19,
     "stl": 7,
     "blk": 6,
     "pf": 20,
-    "seconds": 11993,
-    "fouls_drawn": 13
+    "fouls_drawn": 13,
+    "plus_minus": -2,
+    "pts": 57
    },
    "FEU": {
-    "pts": 59,
-    "fgm": 18,
-    "fga": 61,
+    "seconds": 12000,
     "fg2m": 12,
     "fg2a": 39,
     "fg3m": 6,
     "fg3a": 22,
     "ftm": 17,
     "fta": 26,
-    "oreb": 15,
-    "dreb": 20,
-    "reb": 35,
+    "fgm": 18,
+    "fga": 61,
+    "oreb": 16,
+    "dreb": 23,
+    "reb": 39,
     "ast": 12,
-    "tov": 14,
+    "tov": 15,
     "stl": 11,
     "blk": 3,
     "pf": 13,
-    "seconds": 11994,
-    "fouls_drawn": 20
+    "fouls_drawn": 20,
+    "plus_minus": 2,
+    "pts": 59
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "NU": {
+    "points_off_turnovers": 14,
+    "points_in_paint": 28,
+    "second_chance_points": 7,
+    "fast_break_points": 12,
+    "bench_points": 19,
+    "biggest_lead": 14,
+    "perimeter_points": 19,
+    "contested_fg": "12/46",
+    "uncontested_fg": "9/11",
     "starter_points": 38,
-    "bench_points": 19
+    "offensive_rebounds": 11,
+    "turnovers": 19
    },
    "FEU": {
+    "points_off_turnovers": 16,
+    "points_in_paint": 22,
+    "second_chance_points": 8,
+    "fast_break_points": 1,
+    "bench_points": 19,
+    "biggest_lead": 2,
+    "perimeter_points": 20,
+    "contested_fg": "14/56",
+    "uncontested_fg": "4/5",
     "starter_points": 40,
-    "bench_points": 19
+    "offensive_rebounds": 16,
+    "turnovers": 15
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "38": {
+  "quarters": {
+   "UE": [
+    20,
+    12,
+    25,
+    12,
+    13
+   ],
+   "DLSU": [
+    9,
+    23,
+    16,
+    21,
+    16
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "UE": {
-    "pts": 82,
-    "fgm": 30,
-    "fga": 69,
+    "seconds": 13500,
     "fg2m": 18,
     "fg2a": 35,
     "fg3m": 12,
     "fg3a": 34,
     "ftm": 10,
     "fta": 21,
+    "fgm": 30,
+    "fga": 69,
     "oreb": 12,
-    "dreb": 28,
-    "reb": 40,
+    "dreb": 29,
+    "reb": 41,
     "ast": 15,
-    "tov": 25,
+    "tov": 27,
     "stl": 9,
     "blk": 6,
     "pf": 30,
-    "seconds": 13494,
-    "fouls_drawn": 18
+    "fouls_drawn": 18,
+    "plus_minus": -3,
+    "pts": 82
    },
    "DLSU": {
-    "pts": 85,
-    "fgm": 29,
-    "fga": 88,
+    "seconds": 13500,
     "fg2m": 25,
     "fg2a": 60,
     "fg3m": 4,
     "fg3a": 28,
     "ftm": 23,
     "fta": 40,
-    "oreb": 37,
+    "fgm": 29,
+    "fga": 88,
+    "oreb": 39,
     "dreb": 29,
-    "reb": 66,
+    "reb": 68,
     "ast": 16,
     "tov": 21,
     "stl": 11,
     "blk": 3,
     "pf": 18,
-    "seconds": 13495,
-    "fouls_drawn": 30
+    "fouls_drawn": 30,
+    "plus_minus": 3,
+    "pts": 85
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "UE": {
+    "points_off_turnovers": 11,
+    "points_in_paint": 30,
+    "second_chance_points": 7,
+    "fast_break_points": 8,
+    "bench_points": 27,
+    "biggest_lead": 15,
+    "perimeter_points": 42,
+    "contested_fg": "22/60",
+    "uncontested_fg": "8/9",
     "starter_points": 55,
-    "bench_points": 27
+    "offensive_rebounds": 12,
+    "turnovers": 27
    },
    "DLSU": {
+    "points_off_turnovers": 23,
+    "points_in_paint": 40,
+    "second_chance_points": 36,
+    "fast_break_points": 12,
+    "bench_points": 35,
+    "biggest_lead": 5,
+    "perimeter_points": 22,
+    "contested_fg": "24/82",
+    "uncontested_fg": "5/6",
     "starter_points": 50,
-    "bench_points": 35
+    "offensive_rebounds": 39,
+    "turnovers": 21
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "39": {
+  "quarters": {
+   "UP": [
+    12,
+    16,
+    16,
+    14
+   ],
+   "ADU": [
+    20,
+    16,
+    11,
+    19
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "UP": {
-    "pts": 58,
-    "fgm": 20,
-    "fga": 65,
+    "seconds": 12000,
     "fg2m": 17,
     "fg2a": 37,
     "fg3m": 3,
     "fg3a": 28,
     "ftm": 15,
     "fta": 28,
+    "fgm": 20,
+    "fga": 65,
     "oreb": 12,
     "dreb": 32,
     "reb": 44,
     "ast": 8,
-    "tov": 18,
+    "tov": 20,
     "stl": 13,
     "blk": 4,
-    "pf": 19,
-    "seconds": 11994,
-    "fouls_drawn": 21
+    "pf": 20,
+    "fouls_drawn": 21,
+    "plus_minus": -8,
+    "pts": 58
    },
    "ADU": {
-    "pts": 66,
-    "fgm": 23,
-    "fga": 60,
+    "seconds": 12000,
     "fg2m": 15,
     "fg2a": 32,
     "fg3m": 8,
     "fg3a": 28,
     "ftm": 12,
     "fta": 14,
+    "fgm": 23,
+    "fga": 60,
     "oreb": 6,
-    "dreb": 33,
-    "reb": 39,
+    "dreb": 35,
+    "reb": 41,
     "ast": 13,
     "tov": 23,
     "stl": 10,
     "blk": 5,
-    "pf": 22,
-    "seconds": 11995,
-    "fouls_drawn": 19
+    "pf": 23,
+    "fouls_drawn": 19,
+    "plus_minus": 8,
+    "pts": 66
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "UP": {
+    "points_off_turnovers": 17,
+    "points_in_paint": 30,
+    "second_chance_points": 6,
+    "fast_break_points": 11,
+    "biggest_lead": 0,
+    "perimeter_points": 13,
+    "contested_fg": "14/57",
+    "uncontested_fg": "6/8",
+    "offensive_rebounds": 12,
+    "turnovers": 20,
     "starter_points": 43,
     "bench_points": 15
    },
    "ADU": {
+    "points_off_turnovers": 12,
+    "points_in_paint": 26,
+    "second_chance_points": 8,
+    "fast_break_points": 10,
+    "biggest_lead": 17,
+    "perimeter_points": 28,
+    "contested_fg": "17/54",
+    "uncontested_fg": "6/6",
+    "offensive_rebounds": 6,
+    "turnovers": 23,
     "starter_points": 50,
     "bench_points": 16
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "40": {
+  "quarters": {
+   "UST": [
+    8,
+    13,
+    15,
+    15
+   ],
+   "ADMU": [
+    22,
+    24,
+    34,
+    21
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "UST": {
-    "pts": 51,
-    "fgm": 20,
-    "fga": 70,
+    "seconds": 12000,
     "fg2m": 18,
     "fg2a": 45,
     "fg3m": 2,
     "fg3a": 25,
     "ftm": 9,
     "fta": 12,
+    "fgm": 20,
+    "fga": 70,
     "oreb": 12,
     "dreb": 20,
     "reb": 32,
@@ -2277,114 +3652,190 @@
     "stl": 9,
     "blk": 0,
     "pf": 23,
-    "seconds": 11993,
-    "fouls_drawn": 18
+    "fouls_drawn": 18,
+    "plus_minus": -50,
+    "pts": 51
    },
    "ADMU": {
-    "pts": 101,
-    "fgm": 38,
-    "fga": 66,
+    "seconds": 12000,
     "fg2m": 27,
     "fg2a": 43,
     "fg3m": 11,
     "fg3a": 23,
     "ftm": 14,
     "fta": 24,
+    "fgm": 38,
+    "fga": 66,
     "oreb": 10,
-    "dreb": 38,
-    "reb": 48,
+    "dreb": 39,
+    "reb": 49,
     "ast": 27,
     "tov": 19,
     "stl": 12,
     "blk": 8,
-    "pf": 18,
-    "seconds": 11994,
-    "fouls_drawn": 23
+    "pf": 19,
+    "fouls_drawn": 23,
+    "plus_minus": 50,
+    "pts": 101
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "UST": {
+    "points_off_turnovers": 13,
+    "points_in_paint": 30,
+    "second_chance_points": 2,
+    "fast_break_points": 8,
+    "bench_points": 11,
+    "biggest_lead": 0,
+    "perimeter_points": 12,
+    "contested_fg": "18/68",
+    "uncontested_fg": "2/2",
     "starter_points": 40,
-    "bench_points": 11
+    "offensive_rebounds": 12,
+    "turnovers": 20
    },
    "ADMU": {
+    "points_off_turnovers": 13,
+    "points_in_paint": 42,
+    "second_chance_points": 11,
+    "fast_break_points": 11,
+    "bench_points": 40,
+    "biggest_lead": 53,
+    "perimeter_points": 45,
+    "contested_fg": "24/52",
+    "uncontested_fg": "14/14",
     "starter_points": 61,
-    "bench_points": 40
+    "offensive_rebounds": 10,
+    "turnovers": 19
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "41": {
+  "quarters": {
+   "NU": [
+    12,
+    24,
+    13,
+    26
+   ],
+   "ADMU": [
+    29,
+    32,
+    17,
+    11
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "NU": {
-    "pts": 75,
-    "fgm": 31,
-    "fga": 65,
+    "seconds": 12000,
     "fg2m": 27,
     "fg2a": 50,
     "fg3m": 4,
     "fg3a": 15,
     "ftm": 9,
     "fta": 14,
+    "fgm": 31,
+    "fga": 65,
     "oreb": 12,
     "dreb": 27,
     "reb": 39,
     "ast": 17,
-    "tov": 16,
+    "tov": 17,
     "stl": 7,
     "blk": 8,
     "pf": 20,
-    "seconds": 11994,
-    "fouls_drawn": 15
+    "fouls_drawn": 15,
+    "plus_minus": -14,
+    "pts": 75
    },
    "ADMU": {
-    "pts": 89,
-    "fgm": 32,
-    "fga": 68,
+    "seconds": 12000,
     "fg2m": 19,
     "fg2a": 35,
     "fg3m": 13,
     "fg3a": 33,
     "ftm": 12,
     "fta": 20,
-    "oreb": 12,
-    "dreb": 23,
-    "reb": 35,
+    "fgm": 32,
+    "fga": 68,
+    "oreb": 14,
+    "dreb": 25,
+    "reb": 39,
     "ast": 26,
-    "tov": 11,
+    "tov": 12,
     "stl": 10,
     "blk": 4,
     "pf": 15,
-    "seconds": 11995,
-    "fouls_drawn": 20
+    "fouls_drawn": 20,
+    "plus_minus": 14,
+    "pts": 89
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "NU": {
+    "points_off_turnovers": 12,
+    "points_in_paint": 48,
+    "second_chance_points": 12,
+    "fast_break_points": 15,
+    "bench_points": 43,
+    "biggest_lead": 0,
+    "perimeter_points": 18,
+    "contested_fg": "26/59",
+    "uncontested_fg": "5/6",
     "starter_points": 32,
-    "bench_points": 43
+    "offensive_rebounds": 12,
+    "turnovers": 17
    },
    "ADMU": {
+    "points_off_turnovers": 21,
+    "points_in_paint": 32,
+    "second_chance_points": 6,
+    "fast_break_points": 10,
+    "bench_points": 33,
+    "biggest_lead": 33,
+    "perimeter_points": 45,
+    "contested_fg": "28/63",
+    "uncontested_fg": "4/5",
     "starter_points": 56,
-    "bench_points": 33
+    "offensive_rebounds": 14,
+    "turnovers": 12
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "42": {
+  "quarters": {
+   "UE": [
+    7,
+    19,
+    14,
+    21
+   ],
+   "FEU": [
+    24,
+    29,
+    20,
+    18
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "UE": {
-    "pts": 61,
-    "fgm": 23,
-    "fga": 70,
+    "seconds": 12000,
     "fg2m": 15,
     "fg2a": 36,
     "fg3m": 8,
     "fg3a": 34,
     "ftm": 7,
     "fta": 14,
+    "fgm": 23,
+    "fga": 70,
     "oreb": 8,
     "dreb": 19,
     "reb": 27,
@@ -2393,77 +3844,116 @@
     "stl": 13,
     "blk": 2,
     "pf": 13,
-    "seconds": 11991,
-    "fouls_drawn": 15
+    "fouls_drawn": 15,
+    "plus_minus": -30,
+    "pts": 61
    },
    "FEU": {
-    "pts": 91,
-    "fgm": 34,
-    "fga": 69,
+    "seconds": 12000,
     "fg2m": 18,
     "fg2a": 32,
     "fg3m": 16,
     "fg3a": 37,
     "ftm": 7,
     "fta": 9,
+    "fgm": 34,
+    "fga": 69,
     "oreb": 16,
-    "dreb": 42,
-    "reb": 58,
+    "dreb": 43,
+    "reb": 59,
     "ast": 28,
-    "tov": 19,
+    "tov": 20,
     "stl": 7,
     "blk": 1,
     "pf": 15,
-    "seconds": 11994,
-    "fouls_drawn": 13
+    "fouls_drawn": 13,
+    "plus_minus": 30,
+    "pts": 91
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "UE": {
+    "points_off_turnovers": 16,
+    "points_in_paint": 22,
+    "second_chance_points": 1,
+    "fast_break_points": 11,
+    "bench_points": 48,
+    "biggest_lead": 0,
+    "perimeter_points": 32,
+    "contested_fg": "20/64",
+    "uncontested_fg": "3/6",
     "starter_points": 13,
-    "bench_points": 48
+    "offensive_rebounds": 8,
+    "turnovers": 11
    },
    "FEU": {
+    "points_off_turnovers": 9,
+    "points_in_paint": 28,
+    "second_chance_points": 19,
+    "fast_break_points": 18,
+    "bench_points": 59,
+    "biggest_lead": 39,
+    "perimeter_points": 56,
+    "contested_fg": "30/64",
+    "uncontested_fg": "4/5",
     "starter_points": 32,
-    "bench_points": 59
+    "offensive_rebounds": 16,
+    "turnovers": 20
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "43": {
+  "quarters": {
+   "UP": [
+    18,
+    24,
+    14,
+    16
+   ],
+   "DLSU": [
+    17,
+    14,
+    18,
+    20
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "UP": {
-    "pts": 72,
-    "fgm": 29,
-    "fga": 69,
+    "seconds": 12000,
     "fg2m": 22,
     "fg2a": 47,
     "fg3m": 7,
     "fg3a": 22,
     "ftm": 7,
     "fta": 16,
-    "oreb": 13,
+    "fgm": 29,
+    "fga": 69,
+    "oreb": 14,
     "dreb": 39,
-    "reb": 52,
+    "reb": 53,
     "ast": 23,
-    "tov": 19,
+    "tov": 20,
     "stl": 9,
     "blk": 3,
     "pf": 17,
-    "seconds": 11995,
-    "fouls_drawn": 14
+    "fouls_drawn": 14,
+    "plus_minus": 3,
+    "pts": 72
    },
    "DLSU": {
-    "pts": 69,
-    "fgm": 26,
-    "fga": 85,
+    "seconds": 12000,
     "fg2m": 21,
     "fg2a": 62,
     "fg3m": 5,
     "fg3a": 23,
     "ftm": 12,
     "fta": 21,
+    "fgm": 26,
+    "fga": 85,
     "oreb": 24,
     "dreb": 26,
     "reb": 50,
@@ -2472,35 +3962,72 @@
     "stl": 10,
     "blk": 8,
     "pf": 14,
-    "seconds": 11996,
-    "fouls_drawn": 17
+    "fouls_drawn": 17,
+    "plus_minus": -3,
+    "pts": 69
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "UP": {
+    "points_off_turnovers": 13,
+    "points_in_paint": 40,
+    "second_chance_points": 18,
+    "fast_break_points": 19,
+    "bench_points": 19,
+    "biggest_lead": 16,
+    "perimeter_points": 25,
+    "contested_fg": "23/61",
+    "uncontested_fg": "6/8",
     "starter_points": 53,
-    "bench_points": 19
+    "offensive_rebounds": 14,
+    "turnovers": 20
    },
    "DLSU": {
+    "points_off_turnovers": 16,
+    "points_in_paint": 28,
+    "second_chance_points": 18,
+    "fast_break_points": 8,
+    "bench_points": 30,
+    "biggest_lead": 3,
+    "perimeter_points": 29,
+    "contested_fg": "16/74",
+    "uncontested_fg": "10/11",
     "starter_points": 39,
-    "bench_points": 30
+    "offensive_rebounds": 24,
+    "turnovers": 12
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "44": {
+  "quarters": {
+   "UST": [
+    21,
+    19,
+    12,
+    17
+   ],
+   "ADU": [
+    22,
+    19,
+    25,
+    14
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "UST": {
-    "pts": 69,
-    "fgm": 21,
-    "fga": 63,
+    "seconds": 12000,
     "fg2m": 13,
     "fg2a": 31,
     "fg3m": 8,
     "fg3a": 32,
     "ftm": 19,
     "fta": 30,
+    "fgm": 21,
+    "fga": 63,
     "oreb": 13,
     "dreb": 23,
     "reb": 36,
@@ -2509,56 +4036,94 @@
     "stl": 6,
     "blk": 5,
     "pf": 31,
-    "seconds": 11993,
-    "fouls_drawn": 24
+    "fouls_drawn": 24,
+    "plus_minus": -11,
+    "pts": 69
    },
    "ADU": {
-    "pts": 80,
-    "fgm": 25,
-    "fga": 54,
+    "seconds": 12000,
     "fg2m": 20,
     "fg2a": 33,
     "fg3m": 5,
     "fg3a": 21,
     "ftm": 25,
     "fta": 36,
+    "fgm": 25,
+    "fga": 54,
     "oreb": 11,
-    "dreb": 33,
-    "reb": 44,
+    "dreb": 34,
+    "reb": 45,
     "ast": 10,
     "tov": 20,
     "stl": 11,
     "blk": 5,
     "pf": 24,
-    "seconds": 11993,
-    "fouls_drawn": 30
+    "fouls_drawn": 30,
+    "plus_minus": 11,
+    "pts": 80
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "UST": {
+    "points_off_turnovers": 22,
+    "points_in_paint": 18,
+    "second_chance_points": 11,
+    "fast_break_points": 5,
+    "bench_points": 38,
+    "biggest_lead": 1,
+    "perimeter_points": 32,
+    "contested_fg": "17/56",
+    "uncontested_fg": "4/7",
     "starter_points": 31,
-    "bench_points": 38
+    "offensive_rebounds": 13,
+    "turnovers": 16
    },
    "ADU": {
+    "points_off_turnovers": 15,
+    "points_in_paint": 34,
+    "second_chance_points": 12,
+    "fast_break_points": 7,
+    "bench_points": 29,
+    "biggest_lead": 23,
+    "perimeter_points": 21,
+    "contested_fg": "20/48",
+    "uncontested_fg": "5/6",
     "starter_points": 51,
-    "bench_points": 29
+    "offensive_rebounds": 11,
+    "turnovers": 20
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "45": {
+  "quarters": {
+   "ADMU": [
+    20,
+    20,
+    25,
+    26
+   ],
+   "ADU": [
+    17,
+    7,
+    17,
+    16
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "ADMU": {
-    "pts": 91,
-    "fgm": 35,
-    "fga": 74,
+    "seconds": 12000,
     "fg2m": 28,
     "fg2a": 50,
     "fg3m": 7,
     "fg3a": 24,
     "ftm": 14,
     "fta": 20,
+    "fgm": 35,
+    "fga": 74,
     "oreb": 16,
     "dreb": 22,
     "reb": 38,
@@ -2566,115 +4131,191 @@
     "tov": 7,
     "stl": 15,
     "blk": 0,
-    "pf": 18,
-    "seconds": 11994,
-    "fouls_drawn": 18
+    "pf": 19,
+    "fouls_drawn": 18,
+    "plus_minus": 34,
+    "pts": 91
    },
    "ADU": {
-    "pts": 57,
-    "fgm": 20,
-    "fga": 46,
+    "seconds": 12000,
     "fg2m": 15,
     "fg2a": 21,
     "fg3m": 5,
     "fg3a": 25,
     "ftm": 12,
     "fta": 17,
+    "fgm": 20,
+    "fga": 46,
     "oreb": 6,
-    "dreb": 26,
-    "reb": 32,
+    "dreb": 27,
+    "reb": 33,
     "ast": 11,
     "tov": 24,
     "stl": 5,
     "blk": 2,
     "pf": 18,
-    "seconds": 11994,
-    "fouls_drawn": 18
+    "fouls_drawn": 18,
+    "plus_minus": -34,
+    "pts": 57
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "ADMU": {
+    "points_off_turnovers": 28,
+    "points_in_paint": 38,
+    "second_chance_points": 15,
+    "fast_break_points": 13,
+    "bench_points": 50,
+    "biggest_lead": 34,
+    "perimeter_points": 39,
+    "contested_fg": "28/65",
+    "uncontested_fg": "7/9",
     "starter_points": 41,
-    "bench_points": 50
+    "offensive_rebounds": 16,
+    "turnovers": 7
    },
    "ADU": {
+    "points_off_turnovers": 4,
+    "points_in_paint": 26,
+    "second_chance_points": 6,
+    "fast_break_points": 8,
+    "bench_points": 22,
+    "biggest_lead": 3,
+    "perimeter_points": 19,
+    "contested_fg": "13/34",
+    "uncontested_fg": "7/12",
     "starter_points": 35,
-    "bench_points": 22
+    "offensive_rebounds": 6,
+    "turnovers": 24
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "46": {
+  "quarters": {
+   "FEU": [
+    25,
+    17,
+    5,
+    20
+   ],
+   "DLSU": [
+    15,
+    14,
+    20,
+    13
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "FEU": {
-    "pts": 67,
-    "fgm": 24,
-    "fga": 60,
+    "seconds": 12000,
     "fg2m": 11,
     "fg2a": 33,
     "fg3m": 13,
     "fg3a": 27,
     "ftm": 6,
     "fta": 8,
-    "oreb": 8,
-    "dreb": 31,
-    "reb": 39,
+    "fgm": 24,
+    "fga": 60,
+    "oreb": 10,
+    "dreb": 32,
+    "reb": 42,
     "ast": 15,
-    "tov": 10,
+    "tov": 12,
     "stl": 5,
     "blk": 0,
     "pf": 14,
-    "seconds": 11995,
-    "fouls_drawn": 12
+    "fouls_drawn": 12,
+    "plus_minus": 5,
+    "pts": 67
    },
    "DLSU": {
-    "pts": 62,
-    "fgm": 24,
-    "fga": 72,
+    "seconds": 12000,
     "fg2m": 19,
     "fg2a": 43,
     "fg3m": 5,
     "fg3a": 29,
     "ftm": 9,
     "fta": 13,
+    "fgm": 24,
+    "fga": 72,
     "oreb": 17,
-    "dreb": 26,
-    "reb": 43,
+    "dreb": 27,
+    "reb": 44,
     "ast": 19,
     "tov": 6,
     "stl": 4,
     "blk": 4,
     "pf": 12,
-    "seconds": 11993,
-    "fouls_drawn": 14
+    "fouls_drawn": 14,
+    "plus_minus": -5,
+    "pts": 62
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "FEU": {
+    "points_off_turnovers": 3,
+    "points_in_paint": 10,
+    "second_chance_points": 12,
+    "fast_break_points": 0,
+    "bench_points": 38,
+    "biggest_lead": 16,
+    "perimeter_points": 51,
+    "contested_fg": "15/49",
+    "uncontested_fg": "9/11",
     "starter_points": 29,
-    "bench_points": 38
+    "offensive_rebounds": 10,
+    "turnovers": 12
    },
    "DLSU": {
+    "points_off_turnovers": 9,
+    "points_in_paint": 24,
+    "second_chance_points": 16,
+    "fast_break_points": 4,
+    "bench_points": 18,
+    "biggest_lead": 2,
+    "perimeter_points": 29,
+    "contested_fg": "17/61",
+    "uncontested_fg": "7/11",
     "starter_points": 44,
-    "bench_points": 18
+    "offensive_rebounds": 17,
+    "turnovers": 6
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "47": {
+  "quarters": {
+   "UP": [
+    18,
+    26,
+    15,
+    22
+   ],
+   "UE": [
+    8,
+    18,
+    18,
+    24
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "UP": {
-    "pts": 81,
-    "fgm": 30,
-    "fga": 79,
+    "seconds": 12000,
     "fg2m": 20,
     "fg2a": 43,
     "fg3m": 10,
     "fg3a": 36,
     "ftm": 11,
     "fta": 15,
+    "fgm": 30,
+    "fga": 79,
     "oreb": 17,
     "dreb": 40,
     "reb": 57,
@@ -2683,230 +4324,382 @@
     "stl": 6,
     "blk": 7,
     "pf": 14,
-    "seconds": 11994,
-    "fouls_drawn": 17
+    "fouls_drawn": 17,
+    "plus_minus": 13,
+    "pts": 81
    },
    "UE": {
-    "pts": 68,
-    "fgm": 28,
-    "fga": 78,
+    "seconds": 12000,
     "fg2m": 21,
     "fg2a": 49,
     "fg3m": 7,
     "fg3a": 29,
     "ftm": 5,
     "fta": 10,
-    "oreb": 12,
+    "fgm": 28,
+    "fga": 78,
+    "oreb": 13,
     "dreb": 34,
-    "reb": 46,
+    "reb": 47,
     "ast": 19,
     "tov": 13,
     "stl": 8,
     "blk": 1,
     "pf": 17,
-    "seconds": 11996,
-    "fouls_drawn": 14
+    "fouls_drawn": 14,
+    "plus_minus": -13,
+    "pts": 68
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "UP": {
+    "points_off_turnovers": 15,
+    "points_in_paint": 38,
+    "second_chance_points": 17,
+    "fast_break_points": 19,
+    "bench_points": 47,
+    "biggest_lead": 20,
+    "perimeter_points": 32,
+    "contested_fg": "20/66",
+    "uncontested_fg": "10/13",
     "starter_points": 34,
-    "bench_points": 47
+    "offensive_rebounds": 17,
+    "turnovers": 17
    },
    "UE": {
+    "points_off_turnovers": 14,
+    "points_in_paint": 32,
+    "second_chance_points": 6,
+    "fast_break_points": 9,
+    "bench_points": 32,
+    "biggest_lead": 2,
+    "perimeter_points": 31,
+    "contested_fg": "14/61",
+    "uncontested_fg": "14/17",
     "starter_points": 36,
-    "bench_points": 32
+    "offensive_rebounds": 13,
+    "turnovers": 13
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "48": {
+  "quarters": {
+   "UST": [
+    12,
+    12,
+    11,
+    25
+   ],
+   "NU": [
+    17,
+    19,
+    18,
+    19
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "UST": {
-    "pts": 60,
-    "fgm": 22,
-    "fga": 67,
+    "seconds": 12000,
     "fg2m": 18,
     "fg2a": 37,
     "fg3m": 4,
     "fg3a": 30,
     "ftm": 12,
     "fta": 23,
-    "oreb": 12,
+    "fgm": 22,
+    "fga": 67,
+    "oreb": 14,
     "dreb": 30,
-    "reb": 42,
+    "reb": 44,
     "ast": 8,
     "tov": 13,
     "stl": 5,
     "blk": 4,
-    "pf": 16,
-    "seconds": 11994,
-    "fouls_drawn": 20
+    "pf": 18,
+    "fouls_drawn": 20,
+    "plus_minus": -13,
+    "pts": 60
    },
    "NU": {
-    "pts": 73,
-    "fgm": 27,
-    "fga": 71,
+    "seconds": 12000,
     "fg2m": 16,
     "fg2a": 38,
     "fg3m": 11,
     "fg3a": 33,
     "ftm": 8,
     "fta": 17,
+    "fgm": 27,
+    "fga": 71,
     "oreb": 17,
     "dreb": 38,
     "reb": 55,
     "ast": 15,
-    "tov": 14,
+    "tov": 17,
     "stl": 8,
     "blk": 2,
     "pf": 20,
-    "seconds": 11991,
-    "fouls_drawn": 16
+    "fouls_drawn": 16,
+    "plus_minus": 13,
+    "pts": 73
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "UST": {
+    "points_off_turnovers": 8,
+    "points_in_paint": 32,
+    "second_chance_points": 12,
+    "fast_break_points": 8,
+    "bench_points": 29,
+    "biggest_lead": 0,
+    "perimeter_points": 16,
+    "contested_fg": "19/63",
+    "uncontested_fg": "3/4",
     "starter_points": 31,
-    "bench_points": 29
+    "offensive_rebounds": 14,
+    "turnovers": 13
    },
    "NU": {
+    "points_off_turnovers": 3,
+    "points_in_paint": 32,
+    "second_chance_points": 9,
+    "fast_break_points": 26,
+    "bench_points": 43,
+    "biggest_lead": 25,
+    "perimeter_points": 33,
+    "contested_fg": "20/64",
+    "uncontested_fg": "7/7",
     "starter_points": 30,
-    "bench_points": 43
+    "offensive_rebounds": 17,
+    "turnovers": 17
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "49": {
+  "quarters": {
+   "DLSU": [
+    12,
+    15,
+    16,
+    21
+   ],
+   "ADU": [
+    13,
+    13,
+    17,
+    8
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "DLSU": {
-    "pts": 64,
-    "fgm": 23,
-    "fga": 65,
+    "seconds": 12000,
     "fg2m": 21,
     "fg2a": 49,
     "fg3m": 2,
     "fg3a": 16,
     "ftm": 16,
     "fta": 29,
-    "oreb": 13,
+    "fgm": 23,
+    "fga": 65,
+    "oreb": 14,
     "dreb": 27,
-    "reb": 40,
+    "reb": 41,
     "ast": 10,
-    "tov": 10,
+    "tov": 11,
     "stl": 12,
     "blk": 8,
     "pf": 16,
-    "seconds": 11995,
-    "fouls_drawn": 24
+    "fouls_drawn": 24,
+    "plus_minus": 13,
+    "pts": 64
    },
    "ADU": {
-    "pts": 51,
-    "fgm": 15,
-    "fga": 58,
+    "seconds": 12000,
     "fg2m": 7,
     "fg2a": 29,
     "fg3m": 8,
     "fg3a": 29,
     "ftm": 13,
     "fta": 18,
-    "oreb": 15,
+    "fgm": 15,
+    "fga": 58,
+    "oreb": 16,
     "dreb": 30,
-    "reb": 45,
+    "reb": 46,
     "ast": 12,
-    "tov": 25,
+    "tov": 26,
     "stl": 6,
     "blk": 3,
     "pf": 24,
-    "seconds": 11995,
-    "fouls_drawn": 16
+    "fouls_drawn": 16,
+    "plus_minus": -13,
+    "pts": 51
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "DLSU": {
+    "points_off_turnovers": 21,
+    "points_in_paint": 32,
+    "second_chance_points": 0,
+    "fast_break_points": 12,
+    "bench_points": 22,
+    "biggest_lead": 14,
+    "perimeter_points": 16,
+    "contested_fg": "21/62",
+    "uncontested_fg": "2/3",
     "starter_points": 42,
-    "bench_points": 22
+    "offensive_rebounds": 14,
+    "turnovers": 11
    },
    "ADU": {
+    "points_off_turnovers": 3,
+    "points_in_paint": 14,
+    "second_chance_points": 8,
+    "fast_break_points": 3,
+    "bench_points": 22,
+    "biggest_lead": 4,
+    "perimeter_points": 24,
+    "contested_fg": "14/56",
+    "uncontested_fg": "1/2",
     "starter_points": 29,
-    "bench_points": 22
+    "offensive_rebounds": 16,
+    "turnovers": 26
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "50": {
+  "quarters": {
+   "FEU": [
+    11,
+    12,
+    11,
+    19
+   ],
+   "ADMU": [
+    17,
+    16,
+    18,
+    19
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "FEU": {
-    "pts": 53,
-    "fgm": 17,
-    "fga": 68,
+    "seconds": 12000,
     "fg2m": 12,
     "fg2a": 45,
     "fg3m": 5,
     "fg3a": 23,
     "ftm": 14,
     "fta": 18,
-    "oreb": 16,
+    "fgm": 17,
+    "fga": 68,
+    "oreb": 17,
     "dreb": 30,
-    "reb": 46,
+    "reb": 47,
     "ast": 10,
     "tov": 17,
     "stl": 8,
     "blk": 0,
     "pf": 12,
-    "seconds": 11993,
-    "fouls_drawn": 23
+    "fouls_drawn": 23,
+    "plus_minus": -17,
+    "pts": 53
    },
    "ADMU": {
-    "pts": 70,
-    "fgm": 29,
-    "fga": 67,
+    "seconds": 12000,
     "fg2m": 21,
     "fg2a": 37,
     "fg3m": 8,
     "fg3a": 30,
     "ftm": 4,
     "fta": 7,
+    "fgm": 29,
+    "fga": 67,
     "oreb": 9,
-    "dreb": 32,
-    "reb": 41,
+    "dreb": 34,
+    "reb": 43,
     "ast": 14,
     "tov": 13,
     "stl": 11,
     "blk": 6,
     "pf": 23,
-    "seconds": 11994,
-    "fouls_drawn": 12
+    "fouls_drawn": 12,
+    "plus_minus": 17,
+    "pts": 70
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "FEU": {
+    "points_off_turnovers": 6,
+    "points_in_paint": 18,
+    "second_chance_points": 4,
+    "fast_break_points": 13,
+    "bench_points": 26,
+    "biggest_lead": 5,
+    "perimeter_points": 21,
+    "contested_fg": "12/63",
+    "uncontested_fg": "5/5",
     "starter_points": 27,
-    "bench_points": 26
+    "offensive_rebounds": 17,
+    "turnovers": 17
    },
    "ADMU": {
+    "points_off_turnovers": 13,
+    "points_in_paint": 34,
+    "second_chance_points": 4,
+    "fast_break_points": 8,
+    "bench_points": 33,
+    "biggest_lead": 20,
+    "perimeter_points": 32,
+    "contested_fg": "22/58",
+    "uncontested_fg": "7/9",
     "starter_points": 37,
-    "bench_points": 33
+    "offensive_rebounds": 9,
+    "turnovers": 13
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "51": {
+  "quarters": {
+   "UE": [
+    20,
+    16,
+    22,
+    23
+   ],
+   "NU": [
+    21,
+    31,
+    25,
+    23
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "UE": {
-    "pts": 81,
-    "fgm": 31,
-    "fga": 77,
+    "seconds": 12000,
     "fg2m": 22,
     "fg2a": 45,
     "fg3m": 9,
     "fg3a": 32,
     "ftm": 10,
     "fta": 16,
+    "fgm": 31,
+    "fga": 77,
     "oreb": 15,
     "dreb": 23,
     "reb": 38,
@@ -2915,230 +4708,382 @@
     "stl": 10,
     "blk": 2,
     "pf": 17,
-    "seconds": 11994,
-    "fouls_drawn": 17
+    "fouls_drawn": 17,
+    "plus_minus": -19,
+    "pts": 81
    },
    "NU": {
-    "pts": 100,
-    "fgm": 40,
-    "fga": 72,
+    "seconds": 12000,
     "fg2m": 34,
     "fg2a": 55,
     "fg3m": 6,
     "fg3a": 17,
     "ftm": 14,
     "fta": 19,
+    "fgm": 40,
+    "fga": 72,
     "oreb": 12,
-    "dreb": 33,
-    "reb": 45,
+    "dreb": 34,
+    "reb": 46,
     "ast": 18,
-    "tov": 15,
+    "tov": 16,
     "stl": 12,
     "blk": 4,
     "pf": 17,
-    "seconds": 11993,
-    "fouls_drawn": 17
+    "fouls_drawn": 17,
+    "plus_minus": 19,
+    "pts": 100
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "UE": {
+    "points_off_turnovers": 22,
+    "points_in_paint": 44,
+    "second_chance_points": 12,
+    "fast_break_points": 15,
+    "bench_points": 36,
+    "biggest_lead": 3,
+    "perimeter_points": 27,
+    "contested_fg": "18/61",
+    "uncontested_fg": "13/16",
     "starter_points": 45,
-    "bench_points": 36
+    "offensive_rebounds": 15,
+    "turnovers": 16
    },
    "NU": {
+    "points_off_turnovers": 17,
+    "points_in_paint": 60,
+    "second_chance_points": 18,
+    "fast_break_points": 32,
+    "bench_points": 61,
+    "biggest_lead": 22,
+    "perimeter_points": 26,
+    "contested_fg": "29/60",
+    "uncontested_fg": "11/12",
     "starter_points": 39,
-    "bench_points": 61
+    "offensive_rebounds": 12,
+    "turnovers": 16
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "52": {
+  "quarters": {
+   "UST": [
+    11,
+    22,
+    20,
+    14
+   ],
+   "UP": [
+    26,
+    27,
+    20,
+    23
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "UST": {
-    "pts": 67,
-    "fgm": 24,
-    "fga": 76,
+    "seconds": 12000,
     "fg2m": 11,
     "fg2a": 28,
     "fg3m": 13,
     "fg3a": 48,
     "ftm": 6,
     "fta": 7,
+    "fgm": 24,
+    "fga": 76,
     "oreb": 13,
     "dreb": 34,
     "reb": 47,
     "ast": 17,
-    "tov": 25,
+    "tov": 26,
     "stl": 9,
     "blk": 1,
     "pf": 21,
-    "seconds": 11992,
-    "fouls_drawn": 13
+    "fouls_drawn": 13,
+    "plus_minus": -29,
+    "pts": 67
    },
    "UP": {
-    "pts": 96,
-    "fgm": 36,
-    "fga": 83,
+    "seconds": 12000,
     "fg2m": 26,
     "fg2a": 46,
     "fg3m": 10,
     "fg3a": 37,
     "ftm": 14,
     "fta": 24,
-    "oreb": 17,
+    "fgm": 36,
+    "fga": 83,
+    "oreb": 18,
     "dreb": 38,
-    "reb": 55,
+    "reb": 56,
     "ast": 28,
     "tov": 15,
     "stl": 18,
     "blk": 2,
     "pf": 13,
-    "seconds": 11992,
-    "fouls_drawn": 21
+    "fouls_drawn": 21,
+    "plus_minus": 29,
+    "pts": 96
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "UST": {
+    "points_off_turnovers": 4,
+    "points_in_paint": 16,
+    "second_chance_points": 9,
+    "fast_break_points": 6,
+    "bench_points": 49,
+    "biggest_lead": 0,
+    "perimeter_points": 45,
+    "contested_fg": "18/70",
+    "uncontested_fg": "6/6",
     "starter_points": 18,
-    "bench_points": 49
+    "offensive_rebounds": 13,
+    "turnovers": 26
    },
    "UP": {
+    "points_off_turnovers": 25,
+    "points_in_paint": 40,
+    "second_chance_points": 11,
+    "fast_break_points": 31,
+    "bench_points": 50,
+    "biggest_lead": 33,
+    "perimeter_points": 42,
+    "contested_fg": "29/75",
+    "uncontested_fg": "7/8",
     "starter_points": 46,
-    "bench_points": 50
+    "offensive_rebounds": 18,
+    "turnovers": 15
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "53": {
+  "quarters": {
+   "NU": [
+    11,
+    14,
+    23,
+    17
+   ],
+   "DLSU": [
+    15,
+    22,
+    17,
+    22
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "NU": {
-    "pts": 65,
-    "fgm": 23,
-    "fga": 67,
+    "seconds": 12000,
     "fg2m": 20,
     "fg2a": 47,
     "fg3m": 3,
     "fg3a": 20,
     "ftm": 16,
     "fta": 27,
+    "fgm": 23,
+    "fga": 67,
     "oreb": 19,
-    "dreb": 25,
-    "reb": 44,
+    "dreb": 27,
+    "reb": 46,
     "ast": 14,
-    "tov": 15,
+    "tov": 16,
     "stl": 13,
     "blk": 2,
     "pf": 20,
-    "seconds": 11994,
-    "fouls_drawn": 17
+    "fouls_drawn": 17,
+    "plus_minus": -11,
+    "pts": 65
    },
    "DLSU": {
-    "pts": 76,
-    "fgm": 27,
-    "fga": 66,
+    "seconds": 12000,
     "fg2m": 18,
     "fg2a": 36,
     "fg3m": 9,
     "fg3a": 30,
     "ftm": 13,
     "fta": 22,
+    "fgm": 27,
+    "fga": 66,
     "oreb": 16,
-    "dreb": 28,
-    "reb": 44,
+    "dreb": 29,
+    "reb": 45,
     "ast": 23,
-    "tov": 18,
+    "tov": 19,
     "stl": 8,
     "blk": 4,
     "pf": 17,
-    "seconds": 11995,
-    "fouls_drawn": 20
+    "fouls_drawn": 20,
+    "plus_minus": 11,
+    "pts": 76
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "NU": {
+    "points_off_turnovers": 13,
+    "points_in_paint": 38,
+    "second_chance_points": 13,
+    "fast_break_points": 20,
+    "bench_points": 48,
+    "biggest_lead": 1,
+    "perimeter_points": 11,
+    "contested_fg": "20/64",
+    "uncontested_fg": "3/3",
     "starter_points": 17,
-    "bench_points": 48
+    "offensive_rebounds": 19,
+    "turnovers": 16
    },
    "DLSU": {
+    "points_off_turnovers": 10,
+    "points_in_paint": 28,
+    "second_chance_points": 12,
+    "fast_break_points": 21,
+    "bench_points": 25,
+    "biggest_lead": 15,
+    "perimeter_points": 35,
+    "contested_fg": "19/54",
+    "uncontested_fg": "8/12",
     "starter_points": 51,
-    "bench_points": 25
+    "offensive_rebounds": 16,
+    "turnovers": 19
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "54": {
+  "quarters": {
+   "UE": [
+    16,
+    6,
+    20,
+    11
+   ],
+   "ADU": [
+    15,
+    15,
+    17,
+    18
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "UE": {
-    "pts": 53,
-    "fgm": 18,
-    "fga": 64,
+    "seconds": 12000,
     "fg2m": 15,
     "fg2a": 41,
     "fg3m": 3,
     "fg3a": 23,
     "ftm": 14,
     "fta": 19,
+    "fgm": 18,
+    "fga": 64,
     "oreb": 8,
     "dreb": 30,
     "reb": 38,
     "ast": 7,
-    "tov": 9,
+    "tov": 11,
     "stl": 7,
     "blk": 5,
     "pf": 14,
-    "seconds": 11992,
-    "fouls_drawn": 17
+    "fouls_drawn": 16,
+    "plus_minus": -12,
+    "pts": 53
    },
    "ADU": {
-    "pts": 65,
-    "fgm": 24,
-    "fga": 70,
+    "seconds": 12000,
     "fg2m": 14,
     "fg2a": 37,
     "fg3m": 10,
     "fg3a": 33,
     "ftm": 7,
     "fta": 11,
-    "oreb": 16,
+    "fgm": 24,
+    "fga": 70,
+    "oreb": 17,
     "dreb": 42,
-    "reb": 58,
+    "reb": 59,
     "ast": 19,
-    "tov": 15,
+    "tov": 16,
     "stl": 5,
     "blk": 8,
     "pf": 16,
-    "seconds": 11995,
-    "fouls_drawn": 14
+    "fouls_drawn": 14,
+    "plus_minus": 12,
+    "pts": 65
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "UE": {
-    "starter_points": 30,
-    "bench_points": 23
+    "points_off_turnovers": 5,
+    "points_in_paint": 24,
+    "second_chance_points": 8,
+    "fast_break_points": 7,
+    "bench_points": 21,
+    "biggest_lead": 4,
+    "perimeter_points": 15,
+    "contested_fg": "9/55",
+    "uncontested_fg": "9/9",
+    "starter_points": 32,
+    "offensive_rebounds": 8,
+    "turnovers": 11
    },
    "ADU": {
+    "points_off_turnovers": 6,
+    "points_in_paint": 24,
+    "second_chance_points": 11,
+    "fast_break_points": 7,
+    "bench_points": 36,
+    "biggest_lead": 15,
+    "perimeter_points": 34,
+    "contested_fg": "21/66",
+    "uncontested_fg": "3/4",
     "starter_points": 29,
-    "bench_points": 36
+    "offensive_rebounds": 17,
+    "turnovers": 16
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "55": {
+  "quarters": {
+   "UP": [
+    27,
+    23,
+    20,
+    14
+   ],
+   "ADMU": [
+    13,
+    31,
+    23,
+    16
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "UP": {
-    "pts": 84,
-    "fgm": 27,
-    "fga": 65,
+    "seconds": 12000,
     "fg2m": 20,
     "fg2a": 34,
     "fg3m": 7,
     "fg3a": 31,
     "ftm": 23,
     "fta": 30,
+    "fgm": 27,
+    "fga": 65,
     "oreb": 15,
     "dreb": 25,
     "reb": 40,
@@ -3147,19 +5092,20 @@
     "stl": 6,
     "blk": 2,
     "pf": 16,
-    "seconds": 11995,
-    "fouls_drawn": 19
+    "fouls_drawn": 19,
+    "plus_minus": 1,
+    "pts": 84
    },
    "ADMU": {
-    "pts": 83,
-    "fgm": 34,
-    "fga": 71,
+    "seconds": 12000,
     "fg2m": 28,
     "fg2a": 52,
     "fg3m": 6,
     "fg3a": 19,
     "ftm": 9,
     "fta": 16,
+    "fgm": 34,
+    "fga": 71,
     "oreb": 16,
     "dreb": 27,
     "reb": 43,
@@ -3167,57 +5113,95 @@
     "tov": 10,
     "stl": 7,
     "blk": 4,
-    "pf": 20,
-    "seconds": 11993,
-    "fouls_drawn": 16
+    "pf": 21,
+    "fouls_drawn": 16,
+    "plus_minus": -1,
+    "pts": 83
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "UP": {
+    "points_off_turnovers": 15,
+    "points_in_paint": 34,
+    "second_chance_points": 15,
+    "fast_break_points": 17,
+    "bench_points": 23,
+    "biggest_lead": 18,
+    "perimeter_points": 27,
+    "contested_fg": "23/60",
+    "uncontested_fg": "4/5",
     "starter_points": 61,
-    "bench_points": 23
+    "offensive_rebounds": 15,
+    "turnovers": 11
    },
    "ADMU": {
+    "points_off_turnovers": 8,
+    "points_in_paint": 46,
+    "second_chance_points": 19,
+    "fast_break_points": 7,
+    "bench_points": 16,
+    "biggest_lead": 4,
+    "perimeter_points": 28,
+    "contested_fg": "21/57",
+    "uncontested_fg": "13/14",
     "starter_points": 67,
-    "bench_points": 16
+    "offensive_rebounds": 16,
+    "turnovers": 10
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "56": {
+  "quarters": {
+   "UST": [
+    15,
+    19,
+    13,
+    18
+   ],
+   "FEU": [
+    22,
+    27,
+    35,
+    25
+   ]
+  },
+  "quarters_source": "Official sheet",
   "totals": {
    "UST": {
-    "pts": 65,
-    "fgm": 20,
-    "fga": 66,
+    "seconds": 12000,
     "fg2m": 14,
     "fg2a": 35,
     "fg3m": 6,
     "fg3a": 31,
     "ftm": 19,
     "fta": 28,
+    "fgm": 20,
+    "fga": 66,
     "oreb": 15,
     "dreb": 24,
     "reb": 39,
     "ast": 10,
-    "tov": 17,
+    "tov": 18,
     "stl": 7,
     "blk": 4,
-    "pf": 19,
-    "seconds": 11992,
-    "fouls_drawn": 19
+    "pf": 20,
+    "fouls_drawn": 19,
+    "plus_minus": -44,
+    "pts": 65
    },
    "FEU": {
-    "pts": 109,
-    "fgm": 41,
-    "fga": 79,
+    "seconds": 12000,
     "fg2m": 28,
     "fg2a": 47,
     "fg3m": 13,
     "fg3a": 32,
     "ftm": 14,
     "fta": 21,
+    "fgm": 41,
+    "fga": 79,
     "oreb": 18,
     "dreb": 38,
     "reb": 56,
@@ -3226,22 +5210,44 @@
     "stl": 8,
     "blk": 4,
     "pf": 19,
-    "seconds": 11992,
-    "fouls_drawn": 19
+    "fouls_drawn": 19,
+    "plus_minus": 44,
+    "pts": 109
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "UST": {
+    "points_off_turnovers": 8,
+    "points_in_paint": 22,
+    "second_chance_points": 10,
+    "fast_break_points": 10,
+    "bench_points": 24,
+    "biggest_lead": 0,
+    "perimeter_points": 24,
+    "contested_fg": "16/61",
+    "uncontested_fg": "4/5",
     "starter_points": 41,
-    "bench_points": 24
+    "offensive_rebounds": 15,
+    "turnovers": 18
    },
    "FEU": {
+    "points_off_turnovers": 18,
+    "points_in_paint": 48,
+    "second_chance_points": 25,
+    "fast_break_points": 12,
+    "bench_points": 72,
+    "biggest_lead": 44,
+    "perimeter_points": 47,
+    "contested_fg": "28/65",
+    "uncontested_fg": "13/14",
     "starter_points": 37,
-    "bench_points": 72
+    "offensive_rebounds": 18,
+    "turnovers": 13
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "57": {
   "quarters": {
@@ -3258,63 +5264,86 @@
     24
    ]
   },
-  "quarters_source": "Wikipedia",
+  "quarters_source": "Official sheet",
   "totals": {
    "ADMU": {
-    "pts": 85,
-    "fgm": 34,
-    "fga": 72,
+    "seconds": 12000,
     "fg2m": 25,
     "fg2a": 41,
     "fg3m": 9,
     "fg3a": 31,
     "ftm": 8,
     "fta": 11,
-    "oreb": 18,
-    "dreb": 26,
-    "reb": 44,
+    "fgm": 34,
+    "fga": 72,
+    "oreb": 19,
+    "dreb": 27,
+    "reb": 46,
     "ast": 24,
-    "tov": 9,
+    "tov": 11,
     "stl": 7,
     "blk": 6,
-    "pf": 11,
-    "seconds": 11994,
-    "fouls_drawn": 17
+    "pf": 12,
+    "fouls_drawn": 17,
+    "plus_minus": 13,
+    "pts": 85
    },
    "FEU": {
-    "pts": 72,
-    "fgm": 28,
-    "fga": 69,
+    "seconds": 12000,
     "fg2m": 21,
     "fg2a": 46,
     "fg3m": 7,
     "fg3a": 23,
     "ftm": 9,
     "fta": 14,
-    "oreb": 16,
+    "fgm": 28,
+    "fga": 69,
+    "oreb": 17,
     "dreb": 21,
-    "reb": 37,
+    "reb": 38,
     "ast": 14,
-    "tov": 11,
+    "tov": 12,
     "stl": 8,
     "blk": 0,
     "pf": 17,
-    "seconds": 11995,
-    "fouls_drawn": 11
+    "fouls_drawn": 11,
+    "plus_minus": -13,
+    "pts": 72
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "ADMU": {
+    "points_off_turnovers": 9,
+    "points_in_paint": 44,
+    "second_chance_points": 22,
+    "fast_break_points": 4,
+    "bench_points": 32,
+    "biggest_lead": 22,
+    "perimeter_points": 33,
+    "contested_fg": "27/63",
+    "uncontested_fg": "7/9",
     "starter_points": 53,
-    "bench_points": 32
+    "offensive_rebounds": 19,
+    "turnovers": 11
    },
    "FEU": {
+    "points_off_turnovers": 9,
+    "points_in_paint": 32,
+    "second_chance_points": 9,
+    "fast_break_points": 11,
+    "bench_points": 28,
+    "biggest_lead": 6,
+    "perimeter_points": 31,
+    "contested_fg": "20/61",
+    "uncontested_fg": "8/8",
     "starter_points": 44,
-    "bench_points": 28
+    "offensive_rebounds": 17,
+    "turnovers": 12
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "58": {
   "quarters": {
@@ -3331,63 +5360,86 @@
     17
    ]
   },
-  "quarters_source": "Wikipedia",
+  "quarters_source": "Official sheet",
   "totals": {
    "UP": {
-    "pts": 80,
-    "fgm": 24,
-    "fga": 83,
+    "seconds": 12000,
     "fg2m": 18,
     "fg2a": 49,
     "fg3m": 6,
     "fg3a": 34,
     "ftm": 26,
     "fta": 30,
+    "fgm": 24,
+    "fga": 83,
     "oreb": 24,
     "dreb": 27,
     "reb": 51,
     "ast": 16,
-    "tov": 9,
+    "tov": 11,
     "stl": 7,
     "blk": 11,
     "pf": 18,
-    "seconds": 11994,
-    "fouls_drawn": 24
+    "fouls_drawn": 24,
+    "plus_minus": -3,
+    "pts": 80
    },
    "DLSU": {
-    "pts": 83,
-    "fgm": 32,
-    "fga": 81,
+    "seconds": 12000,
     "fg2m": 23,
     "fg2a": 56,
     "fg3m": 9,
     "fg3a": 25,
     "ftm": 10,
     "fta": 20,
-    "oreb": 23,
-    "dreb": 35,
-    "reb": 58,
+    "fgm": 32,
+    "fga": 81,
+    "oreb": 24,
+    "dreb": 36,
+    "reb": 60,
     "ast": 18,
-    "tov": 13,
+    "tov": 15,
     "stl": 9,
     "blk": 7,
     "pf": 24,
-    "seconds": 11995,
-    "fouls_drawn": 18
+    "fouls_drawn": 18,
+    "plus_minus": 3,
+    "pts": 83
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "UP": {
+    "points_off_turnovers": 19,
+    "points_in_paint": 34,
+    "second_chance_points": 18,
+    "fast_break_points": 12,
+    "biggest_lead": 2,
+    "perimeter_points": 20,
+    "contested_fg": "17/75",
+    "uncontested_fg": "7/8",
+    "offensive_rebounds": 24,
+    "turnovers": 11,
     "starter_points": 53,
     "bench_points": 27
    },
    "DLSU": {
+    "points_off_turnovers": 12,
+    "points_in_paint": 30,
+    "second_chance_points": 25,
+    "fast_break_points": 10,
+    "biggest_lead": 22,
+    "perimeter_points": 43,
+    "contested_fg": "23/72",
+    "uncontested_fg": "9/9",
+    "offensive_rebounds": 24,
+    "turnovers": 15,
     "starter_points": 58,
     "bench_points": 25
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "59": {
   "quarters": {
@@ -3404,63 +5456,86 @@
     10
    ]
   },
-  "quarters_source": "Wikipedia",
+  "quarters_source": "Official sheet",
   "totals": {
    "UP": {
-    "pts": 78,
-    "fgm": 24,
-    "fga": 73,
+    "seconds": 12000,
     "fg2m": 15,
     "fg2a": 44,
     "fg3m": 9,
     "fg3a": 29,
     "ftm": 21,
     "fta": 29,
+    "fgm": 24,
+    "fga": 73,
     "oreb": 20,
-    "dreb": 27,
-    "reb": 47,
+    "dreb": 29,
+    "reb": 49,
     "ast": 12,
-    "tov": 16,
+    "tov": 17,
     "stl": 16,
     "blk": 3,
     "pf": 20,
-    "seconds": 11997,
-    "fouls_drawn": 22
+    "fouls_drawn": 22,
+    "plus_minus": 4,
+    "pts": 78
    },
    "DLSU": {
-    "pts": 74,
-    "fgm": 27,
-    "fga": 73,
+    "seconds": 12000,
     "fg2m": 21,
     "fg2a": 46,
     "fg3m": 6,
     "fg3a": 27,
     "ftm": 14,
     "fta": 20,
+    "fgm": 27,
+    "fga": 73,
     "oreb": 18,
-    "dreb": 28,
-    "reb": 46,
+    "dreb": 29,
+    "reb": 47,
     "ast": 14,
-    "tov": 19,
+    "tov": 20,
     "stl": 12,
     "blk": 4,
-    "pf": 23,
-    "seconds": 11996,
-    "fouls_drawn": 19
+    "pf": 24,
+    "fouls_drawn": 19,
+    "plus_minus": -4,
+    "pts": 74
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "UP": {
+    "points_off_turnovers": 24,
+    "points_in_paint": 28,
+    "second_chance_points": 19,
+    "fast_break_points": 13,
+    "bench_points": 26,
+    "biggest_lead": 4,
+    "perimeter_points": 29,
+    "contested_fg": "16/64",
+    "uncontested_fg": "8/9",
     "starter_points": 52,
-    "bench_points": 26
+    "offensive_rebounds": 20,
+    "turnovers": 17
    },
    "DLSU": {
+    "points_off_turnovers": 11,
+    "points_in_paint": 34,
+    "second_chance_points": 18,
+    "fast_break_points": 8,
+    "bench_points": 19,
+    "biggest_lead": 14,
+    "perimeter_points": 26,
+    "contested_fg": "20/66",
+    "uncontested_fg": "7/7",
     "starter_points": 55,
-    "bench_points": 19
+    "offensive_rebounds": 18,
+    "turnovers": 20
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "60": {
   "quarters": {
@@ -3479,63 +5554,86 @@
     11
    ]
   },
-  "quarters_source": "Wikipedia",
+  "quarters_source": "Official sheet",
   "totals": {
    "ADMU": {
-    "pts": 74,
-    "fgm": 28,
-    "fga": 69,
+    "seconds": 13500,
     "fg2m": 21,
     "fg2a": 48,
     "fg3m": 7,
     "fg3a": 21,
     "ftm": 11,
     "fta": 25,
+    "fgm": 28,
+    "fga": 69,
     "oreb": 24,
     "dreb": 26,
     "reb": 50,
     "ast": 21,
-    "tov": 21,
+    "tov": 26,
     "stl": 13,
     "blk": 6,
-    "pf": 21,
-    "seconds": 13495,
-    "fouls_drawn": 22
+    "pf": 22,
+    "fouls_drawn": 22,
+    "plus_minus": -7,
+    "pts": 74
    },
    "UP": {
-    "pts": 81,
-    "fgm": 28,
-    "fga": 83,
+    "seconds": 13500,
     "fg2m": 23,
     "fg2a": 61,
     "fg3m": 5,
     "fg3a": 22,
     "ftm": 20,
     "fta": 24,
+    "fgm": 28,
+    "fga": 83,
     "oreb": 29,
     "dreb": 22,
     "reb": 51,
     "ast": 16,
-    "tov": 18,
+    "tov": 19,
     "stl": 16,
     "blk": 7,
     "pf": 22,
-    "seconds": 13495,
-    "fouls_drawn": 21
+    "fouls_drawn": 21,
+    "plus_minus": 7,
+    "pts": 81
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "ADMU": {
+    "points_off_turnovers": 14,
+    "points_in_paint": 36,
+    "second_chance_points": 11,
+    "fast_break_points": 10,
+    "bench_points": 13,
+    "biggest_lead": 12,
+    "perimeter_points": 27,
+    "contested_fg": "22/63",
+    "uncontested_fg": "6/6",
     "starter_points": 61,
-    "bench_points": 13
+    "offensive_rebounds": 24,
+    "turnovers": 26
    },
    "UP": {
+    "points_off_turnovers": 26,
+    "points_in_paint": 44,
+    "second_chance_points": 22,
+    "fast_break_points": 19,
+    "bench_points": 25,
+    "biggest_lead": 7,
+    "perimeter_points": 17,
+    "contested_fg": "20/75",
+    "uncontested_fg": "8/8",
     "starter_points": 56,
-    "bench_points": 25
+    "offensive_rebounds": 29,
+    "turnovers": 19
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "61": {
   "quarters": {
@@ -3552,39 +5650,40 @@
     21
    ]
   },
-  "quarters_source": "Wikipedia",
+  "quarters_source": "Official sheet",
   "totals": {
    "ADMU": {
-    "pts": 69,
-    "fgm": 27,
-    "fga": 71,
+    "seconds": 12000,
     "fg2m": 23,
     "fg2a": 50,
     "fg3m": 4,
     "fg3a": 21,
     "ftm": 11,
     "fta": 20,
+    "fgm": 27,
+    "fga": 71,
     "oreb": 18,
-    "dreb": 30,
-    "reb": 48,
+    "dreb": 31,
+    "reb": 49,
     "ast": 12,
     "tov": 16,
     "stl": 12,
     "blk": 10,
     "pf": 18,
-    "seconds": 11996,
-    "fouls_drawn": 18
+    "fouls_drawn": 18,
+    "plus_minus": 3,
+    "pts": 69
    },
    "UP": {
-    "pts": 66,
-    "fgm": 24,
-    "fga": 67,
+    "seconds": 12000,
     "fg2m": 17,
     "fg2a": 43,
     "fg3m": 7,
     "fg3a": 24,
     "ftm": 11,
     "fta": 16,
+    "fgm": 24,
+    "fga": 67,
     "oreb": 15,
     "dreb": 27,
     "reb": 42,
@@ -3593,22 +5692,44 @@
     "stl": 12,
     "blk": 5,
     "pf": 18,
-    "seconds": 11996,
-    "fouls_drawn": 18
+    "fouls_drawn": 18,
+    "plus_minus": -3,
+    "pts": 66
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "ADMU": {
+    "points_off_turnovers": 20,
+    "points_in_paint": 42,
+    "second_chance_points": 16,
+    "fast_break_points": 15,
+    "bench_points": 32,
+    "biggest_lead": 15,
+    "perimeter_points": 16,
+    "contested_fg": "24/65",
+    "uncontested_fg": "3/6",
     "starter_points": 37,
-    "bench_points": 32
+    "offensive_rebounds": 18,
+    "turnovers": 16
    },
    "UP": {
+    "points_off_turnovers": 11,
+    "points_in_paint": 32,
+    "second_chance_points": 8,
+    "fast_break_points": 6,
+    "bench_points": 13,
+    "biggest_lead": 1,
+    "perimeter_points": 23,
+    "contested_fg": "24/65",
+    "uncontested_fg": "0/2",
     "starter_points": 53,
-    "bench_points": 13
+    "offensive_rebounds": 15,
+    "turnovers": 20
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  },
  "62": {
   "quarters": {
@@ -3627,62 +5748,85 @@
     13
    ]
   },
-  "quarters_source": "Wikipedia",
+  "quarters_source": "Official sheet",
   "totals": {
    "ADMU": {
-    "pts": 69,
-    "fgm": 23,
-    "fga": 56,
+    "seconds": 13500,
     "fg2m": 15,
     "fg2a": 35,
     "fg3m": 8,
     "fg3a": 21,
     "ftm": 15,
     "fta": 22,
-    "oreb": 5,
-    "dreb": 39,
-    "reb": 44,
+    "fgm": 23,
+    "fga": 56,
+    "oreb": 6,
+    "dreb": 41,
+    "reb": 47,
     "ast": 18,
-    "tov": 22,
+    "tov": 25,
     "stl": 7,
     "blk": 4,
-    "pf": 14,
-    "seconds": 13496,
-    "fouls_drawn": 19
+    "pf": 15,
+    "fouls_drawn": 19,
+    "plus_minus": -3,
+    "pts": 69
    },
    "UP": {
-    "pts": 72,
-    "fgm": 27,
-    "fga": 83,
+    "seconds": 13500,
     "fg2m": 19,
     "fg2a": 56,
     "fg3m": 8,
     "fg3a": 27,
     "ftm": 10,
     "fta": 11,
-    "oreb": 13,
+    "fgm": 27,
+    "fga": 83,
+    "oreb": 14,
     "dreb": 27,
-    "reb": 40,
+    "reb": 41,
     "ast": 14,
-    "tov": 14,
+    "tov": 15,
     "stl": 14,
     "blk": 2,
     "pf": 19,
-    "seconds": 13496,
-    "fouls_drawn": 14
+    "fouls_drawn": 14,
+    "plus_minus": 3,
+    "pts": 72
    }
   },
-  "totals_source": "player rows",
+  "totals_source": "Official sheet",
+  "source_discrepancies": [],
   "analysis": {
    "ADMU": {
+    "points_off_turnovers": 17,
+    "points_in_paint": 28,
+    "second_chance_points": 4,
+    "fast_break_points": 11,
+    "bench_points": 23,
+    "biggest_lead": 5,
+    "perimeter_points": 26,
+    "contested_fg": "19/50",
+    "uncontested_fg": "4/6",
     "starter_points": 46,
-    "bench_points": 23
+    "offensive_rebounds": 6,
+    "turnovers": 25
    },
    "UP": {
+    "points_off_turnovers": 22,
+    "points_in_paint": 34,
+    "second_chance_points": 17,
+    "fast_break_points": 14,
+    "bench_points": 22,
+    "biggest_lead": 9,
+    "perimeter_points": 28,
+    "contested_fg": "21/73",
+    "uncontested_fg": "6/10",
     "starter_points": 50,
-    "bench_points": 22
+    "offensive_rebounds": 14,
+    "turnovers": 15
    }
   },
-  "analysis_source": "player rows"
+  "analysis_source": "Official sheet"
  }
 }

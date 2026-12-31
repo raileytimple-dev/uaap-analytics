@@ -1,0 +1,69 @@
+# Season 76 points by quarter, from the "_quarters" pages in data/s76/source/images/ (site ids 60-63 = official numbers).
+# TEAM jersey q1 q2 q3 q4 [ot]; players with 0 points are left out.
+game 60
+UST 16 4 5 6 4
+UST 7 0 4 7 7
+UST 10 1 2 2 7
+UST 9 8 0 0 0
+UST 18 0 0 2 4
+UST 20 2 0 2 2
+UST 6 3 0 0 0
+UST 5 0 0 0 2
+UST 13 0 1 0 0
+UST 19 1 0 0 0
+NU 15 4 7 4 0
+NU 14 2 4 4 0
+NU 4 0 8 0 2
+NU 9 0 0 0 9
+NU 18 1 0 5 2
+NU 17 0 0 4 2
+NU 19 0 0 1 5
+NU 12 3 0 0 0
+NU 5 0 2 0 0
+game 61
+UST 7 12 2 0 6
+UST 20 7 2 4 6
+UST 16 0 9 1 7
+UST 18 2 0 2 2
+UST 6 2 0 2 0
+UST 9 0 0 3 0
+UST 10 0 0 0 2
+UST 19 0 2 0 0
+DLSU 17 7 3 7 3
+DLSU 21 3 5 0 7
+DLSU 7 0 6 5 2
+DLSU 10 0 0 6 5
+DLSU 18 3 2 1 1
+DLSU 19 0 2 2 0
+DLSU 6 0 0 2 0
+game 62
+DLSU 21 7 5 3 4
+DLSU 6 2 5 7 2
+DLSU 7 5 0 4 4
+DLSU 17 2 6 3 0
+DLSU 19 5 2 2 0
+DLSU 10 0 0 4 3
+DLSU 18 0 2 0 0
+UST 16 8 7 9 4
+UST 20 0 3 2 8
+UST 10 0 5 4 0
+UST 18 4 2 0 0
+UST 7 0 2 2 2
+UST 9 0 0 3 3
+UST 5 0 2 0 0
+game 63
+DLSU 21 6 0 6 12 1
+DLSU 17 2 5 5 0 4
+DLSU 10 3 2 4 4 0
+DLSU 7 5 1 5 0 0
+DLSU 18 0 0 3 1 0
+DLSU 6 0 0 0 1 0
+DLSU 19 0 0 0 0 1
+UST 20 6 8 6 6 0
+UST 16 7 6 4 5 2
+UST 7 3 0 0 2 2
+UST 9 0 0 4 0 0
+UST 10 1 0 0 2 0
+UST 18 0 0 2 0 0
+UST 19 0 0 0 2 0
+UST 13 1 0 0 0 0

@@ -1,11 +1,6 @@
 {
   "complete": true,
   "limited": true,
-  "rounds": [
-    14
-  ],
-  "elim_label": "Regular Season",
-  "elimination_order_unknown": true,
   "source": "Published historical UAAP results",
   "sources": [
     "https://en.wikipedia.org/wiki/UAAP_Season_76_basketball_tournaments"
@@ -47,7 +42,7 @@
       }
     ]
   },
-  "note": "All elimination and playoff scores are available. Elimination dates, round-by-round order, complete rosters, player box scores and SP breakdowns still need source records.",
+  "note": "All scores, dates and venues are available. Box scores cover 1 of the 56 elimination games, 6 of the 6 Final Four and Finals games and 1 seeding game. No sheet is on file for the other 55 elimination games.",
   "playoffs": {
     "final": "f",
     "rounds": [
@@ -175,5 +170,232 @@
       "l": 14
     }
   ],
-  "official_elimination_order_source": "https://en.wikipedia.org/wiki/UAAP_Season_76_basketball_tournaments"
+  "official_elimination_order_source": "https://en.wikipedia.org/wiki/UAAP_Season_76_basketball_tournaments",
+  "box_score_source": "Official UAAP game-statistics reports supplied by the user as screenshots (data/s76/*.jpg, typed in data/s76/source/raw/)",
+  "profile_overrides": {
+    "ADMU|C. Newsome": {
+      "full_name": "Chris Newsome",
+      "full_name_source": "Same player id in Season 77"
+    },
+    "ADMU|F. Golla": {
+      "full_name": "Frank Golla",
+      "full_name_source": "Printed on the official sheet (game 36)"
+    },
+    "ADMU|G. Capacio": {
+      "full_name": "Gwayne Capacio",
+      "full_name_source": "Same player id in Season 77"
+    },
+    "ADMU|J. Erram": {
+      "full_name": "JP Erram",
+      "full_name_source": "Printed on the official sheet (game 36)"
+    },
+    "ADMU|J. Tiongson": {
+      "full_name": "Juami Tiongson",
+      "full_name_source": "Printed on the official sheet (game 36)"
+    },
+    "ADMU|K. Ravena": {
+      "full_name": "Kiefer Ravena",
+      "full_name_source": "Same player id in Season 77"
+    },
+    "ADMU|M. Tolentino": {
+      "full_name": "Manuel Tolentino",
+      "full_name_source": "Printed on the official sheet (game 36)"
+    },
+    "ADMU|N. Elorde": {
+      "full_name": "Nico Elorde",
+      "full_name_source": "Same player id in Season 77"
+    },
+    "ADMU|R. Buenafe": {
+      "full_name": "Ryan Buenafe",
+      "full_name_source": "Printed on the official sheet (game 36)"
+    },
+    "ADMU|V. Pessumal": {
+      "full_name": "Von Pessumal",
+      "full_name_source": "Same player id in Season 77"
+    },
+    "DLSU|A. Van Opstal": {
+      "full_name": "Arnold Van Opstal",
+      "full_name_source": "Same player id in Season 77"
+    },
+    "DLSU|A. Vosotros": {
+      "full_name": "Almond Vosotros",
+      "full_name_source": "Same player id in Season 77"
+    },
+    "DLSU|G. Reyes": {
+      "full_name": "Gab Reyes",
+      "full_name_source": "Printed on the official sheet (game 61)"
+    },
+    "DLSU|J. Perkins": {
+      "full_name": "Jason Perkins",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "DLSU|J. Tampus": {
+      "full_name": "Jarelan Tampus",
+      "full_name_source": "Printed on the official sheet (game 57)"
+    },
+    "DLSU|J. Teng": {
+      "full_name": "Jeron Teng",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "DLSU|K. Montalbo": {
+      "full_name": "Kirell Montalbo",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "DLSU|L. De La Paz": {
+      "full_name": "Luigi De La Paz",
+      "full_name_source": "Printed on the official sheet (game 57)"
+    },
+    "DLSU|L. Revilla": {
+      "full_name": "LA Revilla",
+      "full_name_source": "Printed on the official sheet (game 57)"
+    },
+    "DLSU|M. Salem": {
+      "full_name": "Matt Salem",
+      "full_name_source": "Linked career in data/uaap_careers.json"
+    },
+    "DLSU|N. Torres": {
+      "full_name": "Norbert Torres",
+      "full_name_source": "Same player id in Season 77"
+    },
+    "DLSU|T. Torres": {
+      "full_name": "Thomas Torres",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "FEU|A. Hargrove": {
+      "full_name": "Anthony Hargrove",
+      "full_name_source": "Same player id in Season 77"
+    },
+    "FEU|A. Inigo": {
+      "full_name": "Alejandrino Inigo",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "FEU|C. Cruz": {
+      "full_name": "Carl Cruz",
+      "full_name_source": "Same player id in Season 77"
+    },
+    "FEU|C. Sentcheu": {
+      "full_name": "Christian Sentcheu",
+      "full_name_source": "Printed on the official sheet (game 57)"
+    },
+    "FEU|G. Mendoza": {
+      "full_name": "Gryann Mendoza",
+      "full_name_source": "Printed on the official sheet (game 57)"
+    },
+    "FEU|M. Belo": {
+      "full_name": "Mark Belo",
+      "full_name_source": "Same player id in Season 77"
+    },
+    "FEU|M. Tolomia": {
+      "full_name": "Mike Tolomia",
+      "full_name_source": "Same player id in Season 77"
+    },
+    "FEU|R. Garcia": {
+      "full_name": "RR Garcia",
+      "full_name_source": "Printed on the official sheet (game 57)"
+    },
+    "FEU|R. Jose": {
+      "full_name": "Raymar Jose",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "FEU|R. Pogoy": {
+      "full_name": "Roger Pogoy",
+      "full_name_source": "Same player id in Season 77"
+    },
+    "FEU|T. Romeo": {
+      "full_name": "Terrence Romeo",
+      "full_name_source": "Printed on the official sheet (game 57)"
+    },
+    "NU|Bo. Parks": {
+      "full_name": "Bobby Ray Parks",
+      "full_name_source": "Printed on the official sheet (game 58)"
+    },
+    "NU|D. Villamor": {
+      "full_name": "Dennice Villamor",
+      "full_name_source": "Printed on the official sheet (game 58)"
+    },
+    "NU|E. Mbe": {
+      "full_name": "Emmanuel Mbe",
+      "full_name_source": "Printed on the official sheet (game 58)"
+    },
+    "NU|G. Khobuntin": {
+      "full_name": "Glenn Khobuntin",
+      "full_name_source": "Same player id in Season 77"
+    },
+    "NU|J. Alejandro": {
+      "full_name": "Rodolfo Jayjay Alejandro",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "NU|J. Alolino": {
+      "full_name": "Joshua Alolino",
+      "full_name_source": "Printed on the official sheet (game 58)"
+    },
+    "NU|J. Javillonar": {
+      "full_name": "Joeffrey Javillonar",
+      "full_name_source": "Printed on the official sheet (game 58)"
+    },
+    "NU|J. Rosario": {
+      "full_name": "Jeth Rosario",
+      "full_name_source": "Same player id in Season 77"
+    },
+    "NU|K. Neypes": {
+      "full_name": "Kyle Neypes",
+      "full_name_source": "Same player id in Season 77"
+    },
+    "NU|M. Porter": {
+      "full_name": "Maurice Porter",
+      "full_name_source": "Printed on the official sheet (game 58)"
+    },
+    "NU|N. Javelona": {
+      "full_name": "Nico Javelona",
+      "full_name_source": "Same player id in Season 77"
+    },
+    "NU|R. Rono": {
+      "full_name": "Robin Rono",
+      "full_name_source": "Printed on the official sheet (game 58)"
+    },
+    "UST|A. Mariano": {
+      "full_name": "Aljon Mariano",
+      "full_name_source": "Same player id in Season 77"
+    },
+    "UST|C. Bautista": {
+      "full_name": "Clark Bautista",
+      "full_name_source": "Printed on the official sheet (game 36)"
+    },
+    "UST|E. Daquioag": {
+      "full_name": "Ed Daquioag",
+      "full_name_source": "Same player id in Season 77"
+    },
+    "UST|J. Teng": {
+      "full_name": "Jeric Teng",
+      "full_name_source": "Printed on the official sheet (game 36)"
+    },
+    "UST|K. Abdul": {
+      "full_name": "Karim Abdul",
+      "full_name_source": "Same player id in Season 77"
+    },
+    "UST|K. Ferrer": {
+      "full_name": "Kevin Ferrer",
+      "full_name_source": "Same player id in Season 77"
+    },
+    "UST|K. Lao": {
+      "full_name": "Kent Lao",
+      "full_name_source": "Same player id in Season 79"
+    },
+    "UST|K. Lo": {
+      "full_name": "Kim Lo",
+      "full_name_source": "Same player id in Season 77"
+    },
+    "UST|P. Pe": {
+      "full_name": "Paolo Pe",
+      "full_name_source": "Same player id in Season 77"
+    },
+    "UST|R. Hainga": {
+      "full_name": "Roberto Hainga",
+      "full_name_source": "Printed on the official sheet (game 60)"
+    },
+    "UST|S. Sheriff": {
+      "full_name": "Sheak Sheriff",
+      "full_name_source": "Same player id in Season 77"
+    }
+  }
 }
