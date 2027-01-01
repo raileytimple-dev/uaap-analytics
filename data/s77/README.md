@@ -33,8 +33,7 @@ Terrence Mustre (DLSU, then ADU), Matt Salem (DLSU, then NU), Matthew Aquino (AD
 Renzo Subido (UST, printed "Henri").
 
 Not linked, for the owner to confirm: Arvin Tolentino (ADMU, then FEU in Season 80), John Apacible (ADMU #17, then UE #17 in Season 82), Gwayne
-Capacio (ADMU, then "Gabrielle Capacio" at DLSU in Season 80), and same team, surname and jersey with another first name in Season 79: UP's Angelo /
-Christopher Vito (#15), Dave / Christian Moralde (#8), Henry / Renzar Asilum (#14), UST's Sheak / Jon Sheriff (#6).
+Capacio (ADMU, then "Gabrielle Capacio" at DLSU in Season 80), (joined 2027-01-02, owner's approval, one name each: Christopher Vito, Christian Moralde, Renzar Asilum, Jon Sheriff).
 
 ## Not imported (typed in `source/raw/`, see the note in each file)
 

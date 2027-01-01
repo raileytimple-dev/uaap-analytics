@@ -85,6 +85,14 @@ teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `streak`
 
 ## Change log
 
+### 2027-01-02: five split players joined; Season 80 ROY research
+- Owner approved joining same-team, same-surname players with another first name: UP's Vito (#15), Moralde (#8), Asilum (#14), UST's Sheriff (#6; Season 76 jersey #18)
+  and NU's Javillonar, each under the later season's name (Christopher Vito, Christian Moralde, Renzar Asilum, Jon Sheriff, Jeoffrey Javillonar): entries in
+  `uaap_careers.json`, names in `uaap_player_names.json`. The index has 1,665 players (was 1,670). The Rivero/Tolentino pairs and other look-alikes are still open.
+- Season 80 ROY: the owner's research settles 22 more records (`NO_LINK` in `seed_s77_s85_award_eligibility.py`): 19 Ineligible in total with the earlier ones, 5 Eligible, and Joson, Cullar and Flores
+  Unverified (the research marks Cullar "verified" but its own reason says his graduation year and prior college could not be confirmed). It gave publications, not links,
+  so those records have an empty `source_url` and medium confidence; add links when found. The seed script takes seasons as arguments (`... 80`).
+
 ### 2027-01-02: accumulated SP and career span in search; official ROY shown
 - `spTotals` intent (`answerSpTotals()` in `search.js`): "most SP accumulated", "total SP in history", "most SP accumulated in a season",
   "Quiambao accumulated sp", "most SP accumulated 1st round". SP is added up (not per game) and split into 1st round, 2nd round and playoffs with the

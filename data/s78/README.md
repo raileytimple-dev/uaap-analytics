@@ -86,8 +86,7 @@ playoff-only.
 
 Not linked, for the owner to confirm:
 
-- Another first name, same team and jersey: UP's Christopher (S78-79) / Angelo Vito (S77) #15, Christian (S78-79) / Dave Moralde (S77) #8, Henry (S77-78) / Renzar Asilum (S79) #14,
-  UST's Sheak (S76-78) / Jon Sheriff (S79) #6. Season 76's Manuel Tolentino (ADMU #14) may be Vince Tolentino.
+- Joined 2027-01-02 (owner): Vito, Moralde, Asilum, Sheriff (same team and jersey, another first name) and NU's Javillonar ("Joeffrey" S76 / "Jeoffrey" S78), each under the later name. Season 76's Manuel Tolentino (ADMU #14) may be Vince Tolentino.
 
 Season 78 was a score-only "published standings" season, converted on 2027-01-01 (old file: `source/published_season.json`). Do not run
 `import_published_standings.py`; it would undo this.
