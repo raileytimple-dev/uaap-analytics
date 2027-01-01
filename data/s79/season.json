@@ -740,21 +740,6 @@
       "search_query": "\"Aljun Melecio\" UAAP Season 79 De La Salle Green Archers Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
     },
     {
-      "player_id": "UST|J. Sheriff",
-      "season": 79,
-      "award_type": "roy",
-      "eligibility_status": "Unverified",
-      "reason_code": "awaiting_historical_review",
-      "explanation": "This player's first linked UAAP senior box-score appearance is in this season. That alone does not establish ROY eligibility; prior college, Team B, transfer, residency and disciplinary history still require evidence.",
-      "source_url": "",
-      "source_publication": "",
-      "evidence_excerpt": "",
-      "verification_confidence": "low",
-      "verification_date": "2027-01-01",
-      "manual_override": false,
-      "search_query": "\"Jon Sheriff\" UAAP Season 79 UST Growling Tigers Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
-    },
-    {
       "player_id": "DLSU|J. Baltazar",
       "season": 79,
       "award_type": "roy",
@@ -798,21 +783,6 @@
       "verification_date": "2027-01-01",
       "manual_override": false,
       "search_query": "\"Rasleigh Rivero\" UAAP Season 79 De La Salle Green Archers Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
-    },
-    {
-      "player_id": "DLSU|Ri. Rivero",
-      "season": 79,
-      "award_type": "roy",
-      "eligibility_status": "Unverified",
-      "reason_code": "awaiting_historical_review",
-      "explanation": "The roster lists this player as first-year. That alone does not establish ROY eligibility; prior college, Team B, transfer, residency and disciplinary history still require evidence.",
-      "source_url": "",
-      "source_publication": "",
-      "evidence_excerpt": "",
-      "verification_confidence": "low",
-      "verification_date": "2027-01-01",
-      "manual_override": false,
-      "search_query": "\"Ricci Paolo Rivero\" UAAP Season 79 De La Salle Green Archers Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
     },
     {
       "player_id": "UST|W. Afoakwah",
@@ -1130,21 +1100,6 @@
       "search_query": "\"Joshua Sinclair\" UAAP Season 79 NU Bulldogs Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
     },
     {
-      "player_id": "UP|R. Asilum",
-      "season": 79,
-      "award_type": "roy",
-      "eligibility_status": "Unverified",
-      "reason_code": "awaiting_historical_review",
-      "explanation": "This player's first linked UAAP senior box-score appearance is in this season. That alone does not establish ROY eligibility; prior college, Team B, transfer, residency and disciplinary history still require evidence.",
-      "source_url": "",
-      "source_publication": "",
-      "evidence_excerpt": "",
-      "verification_confidence": "low",
-      "verification_date": "2027-01-01",
-      "manual_override": false,
-      "search_query": "\"Renzar Asilum\" UAAP Season 79 UP Fighting Maroons Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
-    },
-    {
       "player_id": "NU|C. Diputado",
       "season": 79,
       "award_type": "roy",
@@ -1323,27 +1278,12 @@
       "verification_date": "2027-01-01",
       "manual_override": false,
       "search_query": "\"Omar Larupay\" UAAP Season 79 UE Red Warriors Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
-    },
-    {
-      "player_id": "ADU|A. Barrere",
-      "season": 79,
-      "award_type": "roy",
-      "eligibility_status": "Unverified",
-      "reason_code": "awaiting_historical_review",
-      "explanation": "This player's first linked UAAP senior box-score appearance is in this season. That alone does not establish ROY eligibility; prior college, Team B, transfer, residency and disciplinary history still require evidence.",
-      "source_url": "",
-      "source_publication": "",
-      "evidence_excerpt": "",
-      "verification_confidence": "low",
-      "verification_date": "2027-01-01",
-      "manual_override": false,
-      "search_query": "\"Alexis Barrere\" UAAP Season 79 Adamson Soaring Falcons Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
     }
   ],
   "award_eligibility_rules": {
     "season": 79,
     "basis": "The contemporary ROY rule required direct entry from high school; a first UAAP appearance alone did not prove eligibility. Apply documented season-specific exceptions.",
     "roy_rule_source": "https://www.dugout.ph/2015/11/caracut-takes-rookie-of-year-award.html",
-    "last_reviewed": "2027-01-01"
+    "last_reviewed": "2027-01-02"
   }
 }

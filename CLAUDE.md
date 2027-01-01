@@ -86,7 +86,7 @@ teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `streak`
 ## Change log
 
 ### 2027-01-02: Seasons 87-89 ROY researched; second-season players removed; transfer and participation notes
-- Owner's instruction for Seasons 77-89: research every listed player with links, newest season first (one season per run: 89, 88, 87 done; **Seasons 77-86 still to do**). When the evidence is not clear the
+- Owner's instruction for Seasons 77-89: research every listed player with links, newest season first (one season per run: 89, 88, 87 done; **Seasons 77-86 mostly still to do** (Season 84 researched for its best-documented players; second-season players removed from 78, 79, 84, 85: Nalos, Moralde, Javillonar, Vito, Sheriff, Rivero, Asilum, Barrere, Santos, Herrera, Escandor, Mallilin, and six Season 85 players who played Season 84)). When the evidence is not clear the
   record stays **Unverified** with the missing evidence stated (`awaiting_evidence`, confidence low); Ineligible when a source shows prior college, a transfer or a one-and-done career.
 - A player in a second or later season in the program is not a ROY candidate at all and is removed from the list (Gonzales S80; S89 Palanca, Sabroso, Cortez, Sharma, Edding, Alfanta, Mascarinas,
   Serrano, De Luna; S88 Coronel, Perez; S87 Jimenez). Transfers and one-and-dones in their first UAAP season stay, marked Ineligible.

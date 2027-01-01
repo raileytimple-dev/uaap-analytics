@@ -713,21 +713,6 @@
       "search_query": "\"Papi Sarr\" UAAP Season 78 Adamson Soaring Falcons Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
     },
     {
-      "player_id": "ADU|J. Nalos",
-      "season": 78,
-      "award_type": "roy",
-      "eligibility_status": "Ineligible",
-      "reason_code": "documented_award_disqualification",
-      "explanation": "Nalos was a college transfer and was excluded from the true-freshman ROY race.",
-      "source_url": "https://www.dugout.ph/2015/11/caracut-takes-rookie-of-year-award.html",
-      "source_publication": "Dugout Philippines",
-      "evidence_excerpt": "Nalos was a college transfer and was excluded from the true-freshman ROY race.",
-      "verification_confidence": "high",
-      "verification_date": "2027-01-01",
-      "manual_override": false,
-      "search_query": "\"Joseph Nalos\" UAAP Season 78 Adamson Soaring Falcons Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
-    },
-    {
       "player_id": "UE|E. Batiller",
       "season": 78,
       "award_type": "roy",
@@ -1041,36 +1026,6 @@
       "verification_date": "2027-01-01",
       "manual_override": false,
       "search_query": "\"Kevin De Castro\" UAAP Season 78 NU Bulldogs Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
-    },
-    {
-      "player_id": "UP|C. Moralde",
-      "season": 78,
-      "award_type": "roy",
-      "eligibility_status": "Unverified",
-      "reason_code": "awaiting_historical_review",
-      "explanation": "This player's first linked UAAP senior box-score appearance is in this season. That alone does not establish ROY eligibility; prior college, Team B, transfer, residency and disciplinary history still require evidence.",
-      "source_url": "",
-      "source_publication": "",
-      "evidence_excerpt": "",
-      "verification_confidence": "low",
-      "verification_date": "2027-01-01",
-      "manual_override": false,
-      "search_query": "\"Christian Moralde\" UAAP Season 78 UP Fighting Maroons Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
-    },
-    {
-      "player_id": "NU|J. Javillonar",
-      "season": 78,
-      "award_type": "roy",
-      "eligibility_status": "Unverified",
-      "reason_code": "awaiting_historical_review",
-      "explanation": "This player's first linked UAAP senior box-score appearance is in this season. That alone does not establish ROY eligibility; prior college, Team B, transfer, residency and disciplinary history still require evidence.",
-      "source_url": "",
-      "source_publication": "",
-      "evidence_excerpt": "",
-      "verification_confidence": "low",
-      "verification_date": "2027-01-01",
-      "manual_override": false,
-      "search_query": "\"Jeoffrey Javillonar\" UAAP Season 78 NU Bulldogs Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
     },
     {
       "player_id": "ADMU|I. Go",
@@ -1418,21 +1373,6 @@
       "search_query": "\"Kevin Ebona\" UAAP Season 78 FEU Tamaraws Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
     },
     {
-      "player_id": "UP|C. Vito",
-      "season": 78,
-      "award_type": "roy",
-      "eligibility_status": "Unverified",
-      "reason_code": "awaiting_historical_review",
-      "explanation": "This player's first linked UAAP senior box-score appearance is in this season. That alone does not establish ROY eligibility; prior college, Team B, transfer, residency and disciplinary history still require evidence.",
-      "source_url": "",
-      "source_publication": "",
-      "evidence_excerpt": "",
-      "verification_confidence": "low",
-      "verification_date": "2027-01-01",
-      "manual_override": false,
-      "search_query": "\"Christopher Vito\" UAAP Season 78 UP Fighting Maroons Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
-    },
-    {
       "player_id": "UST|Z. Huang",
       "season": 78,
       "award_type": "roy",
@@ -1707,6 +1647,6 @@
     "season": 78,
     "basis": "The contemporary ROY rule required direct entry from high school; a first UAAP appearance alone did not prove eligibility. Apply documented season-specific exceptions.",
     "roy_rule_source": "https://www.dugout.ph/2015/11/caracut-takes-rookie-of-year-award.html",
-    "last_reviewed": "2027-01-01"
+    "last_reviewed": "2027-01-02"
   }
 }

@@ -525,21 +525,6 @@
       "search_query": "\"Omar John\" UAAP Season 85 NU Bulldogs Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
     },
     {
-      "player_id": "FEU|C. Anonuevo",
-      "season": 85,
-      "award_type": "roy",
-      "eligibility_status": "Unverified",
-      "reason_code": "awaiting_historical_review",
-      "explanation": "This player's first linked UAAP senior box-score appearance is in this season. That alone does not establish ROY eligibility; prior college, Team B, transfer, residency and disciplinary history still require evidence.",
-      "source_url": "",
-      "source_publication": "",
-      "evidence_excerpt": "",
-      "verification_confidence": "low",
-      "verification_date": "2027-01-01",
-      "manual_override": false,
-      "search_query": "\"Chiolo A?onuevo\" UAAP Season 85 FEU Tamaraws Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
-    },
-    {
       "player_id": "UE|J. Stevens",
       "season": 85,
       "award_type": "roy",
@@ -630,21 +615,6 @@
       "search_query": "\"Cyril Rey Gonzales\" UAAP Season 85 UP Fighting Maroons Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
     },
     {
-      "player_id": "ADMU|V. Gomez",
-      "season": 85,
-      "award_type": "roy",
-      "eligibility_status": "Unverified",
-      "reason_code": "awaiting_historical_review",
-      "explanation": "This player's first linked UAAP senior box-score appearance is in this season. That alone does not establish ROY eligibility; prior college, Team B, transfer, residency and disciplinary history still require evidence.",
-      "source_url": "",
-      "source_publication": "",
-      "evidence_excerpt": "",
-      "verification_confidence": "low",
-      "verification_date": "2027-01-01",
-      "manual_override": false,
-      "search_query": "\"Vince John Gabriel \"Gab\" Gomez\" UAAP Season 85 Ateneo Blue Eagles Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
-    },
-    {
       "player_id": "FEU|K. Bautista",
       "season": 85,
       "award_type": "roy",
@@ -688,21 +658,6 @@
       "verification_date": "2027-01-01",
       "manual_override": false,
       "search_query": "\"Ivan Lazarte\" UAAP Season 85 UST Growling Tigers Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
-    },
-    {
-      "player_id": "UP|M. Ramos",
-      "season": 85,
-      "award_type": "roy",
-      "eligibility_status": "Unverified",
-      "reason_code": "awaiting_historical_review",
-      "explanation": "This player's first linked UAAP senior box-score appearance is in this season. That alone does not establish ROY eligibility; prior college, Team B, transfer, residency and disciplinary history still require evidence.",
-      "source_url": "",
-      "source_publication": "",
-      "evidence_excerpt": "",
-      "verification_confidence": "low",
-      "verification_date": "2027-01-01",
-      "manual_override": false,
-      "search_query": "\"Miguel Gabriel \"Brix\" Ramos\" UAAP Season 85 UP Fighting Maroons Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
     },
     {
       "player_id": "DLSU|A. Buensalida",
@@ -990,21 +945,6 @@
       "search_query": "\"Kenji Trey Duremdes\" UAAP Season 85 UST Growling Tigers Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
     },
     {
-      "player_id": "ADU|M. Barasi Jr.",
-      "season": 85,
-      "award_type": "roy",
-      "eligibility_status": "Unverified",
-      "reason_code": "awaiting_historical_review",
-      "explanation": "This player's first linked UAAP senior box-score appearance is in this season. That alone does not establish ROY eligibility; prior college, Team B, transfer, residency and disciplinary history still require evidence.",
-      "source_url": "",
-      "source_publication": "",
-      "evidence_excerpt": "",
-      "verification_confidence": "low",
-      "verification_date": "2027-01-01",
-      "manual_override": false,
-      "search_query": "\"Mario Barasi Jr.\" UAAP Season 85 Adamson Soaring Falcons Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
-    },
-    {
       "player_id": "UST|E. Laure",
       "season": 85,
       "award_type": "roy",
@@ -1033,21 +973,6 @@
       "verification_date": "2027-01-01",
       "manual_override": false,
       "search_query": "\"Aeron Marvin Bagunu\" UAAP Season 85 FEU Tamaraws Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
-    },
-    {
-      "player_id": "UE|G. Abatayo",
-      "season": 85,
-      "award_type": "roy",
-      "eligibility_status": "Unverified",
-      "reason_code": "awaiting_historical_review",
-      "explanation": "This player's first linked UAAP senior box-score appearance is in this season. That alone does not establish ROY eligibility; prior college, Team B, transfer, residency and disciplinary history still require evidence.",
-      "source_url": "",
-      "source_publication": "",
-      "evidence_excerpt": "",
-      "verification_confidence": "low",
-      "verification_date": "2027-01-01",
-      "manual_override": false,
-      "search_query": "\"Ryzel Guillan Abatayo\" UAAP Season 85 UE Red Warriors Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
     },
     {
       "player_id": "FEU|M. Ona",
@@ -1183,27 +1108,12 @@
       "verification_date": "2027-01-01",
       "manual_override": false,
       "search_query": "\"Kendall Xavier Valentin\" UAAP Season 85 UST Growling Tigers Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
-    },
-    {
-      "player_id": "UST|R. Gesalam",
-      "season": 85,
-      "award_type": "roy",
-      "eligibility_status": "Unverified",
-      "reason_code": "awaiting_historical_review",
-      "explanation": "This player's first linked UAAP senior box-score appearance is in this season. That alone does not establish ROY eligibility; prior college, Team B, transfer, residency and disciplinary history still require evidence.",
-      "source_url": "",
-      "source_publication": "",
-      "evidence_excerpt": "",
-      "verification_confidence": "low",
-      "verification_date": "2027-01-01",
-      "manual_override": false,
-      "search_query": "\"Jonathan Ralf “JJ” Gesalem\" UAAP Season 85 UST Growling Tigers Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
     }
   ],
   "award_eligibility_rules": {
     "season": 85,
     "basis": "Season 85's published award report identifies Quiambao, Baclaan and Stevens in the ROY race. Other entrants need case-specific review, including enrollment timing after the pandemic interruption.",
     "roy_rule_source": "https://tiebreakertimes.com.ph/tbt/malick-diouf-becomes-fourth-fighting-maroon-crowned-mvp/258125",
-    "last_reviewed": "2027-01-01"
+    "last_reviewed": "2027-01-02"
   }
 }
