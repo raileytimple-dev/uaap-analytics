@@ -724,7 +724,7 @@ function pageAwards() {
         render: (p) => {
           const entry = awardEligibility(p.id, "roy");
           if (!entry) return '<span class="muted">Unverified</span>';
-          return `<button type="button" class="status-tag eligibility-trigger${entry.eligibility_status === "Unverified" ? " status-pending" : entry.eligibility_status === "Ineligible" ? " status-blocked" : ""}" data-eligibility-id="${esc(p.id)}" data-eligibility-award="roy">${esc(entry.eligibility_status)}</button>`;
+          return `<button type="button" class="status-tag eligibility-trigger${entry.eligibility_status === "Unverified" ? " status-pending" : entry.eligibility_status === "Ineligible" ? " status-blocked" : entry.eligibility_status === "Eligible" ? " status-eligible" : ""}" data-eligibility-id="${esc(p.id)}" data-eligibility-award="roy">${esc(entry.eligibility_status)}</button>`;
         } }] : award.candidateKey ? [{ key: "eligibility", label: "Eligibility evidence", left: true, render: candidateStatus }] : []),
     { key: "gp", label: "GP" },
     { key: "wins", label: "W", title: "Team wins in games he played", render: (p) => p.totals.wins },
@@ -878,7 +878,7 @@ function bindAwardToggle() {
     const source = isRoy ? entry.source_url : entry.source;
     dialog.innerHTML = `<div class="eligibility-dialog-head"><h2 id="eligibility-dialog-title">${esc(name)}</h2><button type="button" class="eligibility-dialog-close" aria-label="Close eligibility explanation">×</button></div>
       <p class="small muted">${title}</p>
-      ${isRoy ? `<p><span class="status-tag${entry.eligibility_status === "Ineligible" ? " status-blocked" : entry.eligibility_status === "Unverified" ? " status-pending" : ""}">${esc(entry.eligibility_status)}</span></p>` : ""}
+      ${isRoy ? `<p><span class="status-tag${entry.eligibility_status === "Ineligible" ? " status-blocked" : entry.eligibility_status === "Unverified" ? " status-pending" : entry.eligibility_status === "Eligible" ? " status-eligible" : ""}">${esc(entry.eligibility_status)}</span></p>` : ""}
       <p>${esc(explanation || "No explanation recorded.")}</p>
       ${source ? `<p class="small"><a href="${esc(source)}" target="_blank" rel="noopener">${esc(entry.source_publication || entry.source_label || "Supporting source")}</a>${entry.rule_source_url ? ` · <a href="${esc(entry.rule_source_url)}" target="_blank" rel="noopener">Award rule</a>` : ""}</p>` : '<p class="small muted">No supporting source recorded.</p>'}`;
     dialog.querySelector(".eligibility-dialog-close").onclick = () => dialog.close();

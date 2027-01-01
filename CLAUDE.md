@@ -85,6 +85,14 @@ teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `streak`
 
 ## Change log
 
+### 2027-01-02: green Eligible tags; Season 81 and 82 ROY research
+- Eligible ROY status is green (`.status-eligible`, tokens `--win`/`--win-soft`) in the Awards table and the eligibility dialog. Owner marked Season 80 Joson, Cullar and Flores Eligible
+  (`owner_confirmed_eligible`); Gomez de Liano, Mallillin, Tibayan, Romero and Kwawukumey already were.
+- Season 81 (31 players) and Season 82 (4 players) research is in `NO_LINK` in `seed_s77_s85_award_eligibility.py` (publications, no links; medium confidence). Season 82: only findings
+  changed records (Abando and Neil Tolentino Ineligible, Oczon Unverified, Douanga's note); "could not confirm / identify" rows and existing sourced Eligible records were left alone.
+  Season 82 "likely eligible" (Torres, Chiu) stay Eligible from their documented-rookie records. Season 81 Daves: the research's asterisk is unexplained. A player already linked to an
+  earlier season (Gonzales) stays in the review when researched (`NO_LINK` ids are always candidates).
+
 ### 2027-01-02: Gonzales joined; split-player scan
 - Owner: UE's Joshua Gonzales (Season 78, #5) and La Salle's Christian Gonzales (Season 80, #45) are one player, joined as Christian Gonzales (`uaap_careers.json`, `uaap_player_names.json`); 1,664 players in the index.
 - `reports/uaap-possible-split-players-s76-s89.md` lists the rest of a scan of Seasons 76-89 for one player under two ids (same surname across a season gap, similar spellings, same team and jersey). The owner then joined Mallillin (spelled Mallilin as in Season 84), Barrera/Barrere, Alolino and Paolo = Ricci Paolo Rivero, unified Garcia's name (already one player) and ruled Manuel and Vince Tolentino different; 1,660 players in the index.

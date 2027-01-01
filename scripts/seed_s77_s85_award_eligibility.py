@@ -85,7 +85,7 @@ NO_LINK = {
         "FEU|J. Parker": ("Ineligible", "previous_collegiate_experience", "Previously played collegiate basketball for Southwestern University in the CESAFI.", "Philstar"),
         "UP|J. Manzo": ("Ineligible", "collegiate_transferee", "Transferred from the University of the Visayas in 2016 after playing collegiate basketball.", "Tiebreaker Times"),
         "UE|M. Maloles": ("Ineligible", "previous_collegiate_experience", "Previously played for Rizal Technological University in the NAASCU in 2015.", "Servinio's Sports Etc. (+1 more source)"),
-        "NU|E. Joson": ("Unverified", "graduation_year_unconfirmed", "Previously attended Ateneo High School and Traill International School in Thailand. The exact high school graduation year remains unconfirmed; likely eligible.", "bleachersbrew.blogspot.com (+1 more source)"),
+        "NU|E. Joson": ("Eligible", "owner_confirmed_eligible", "Previously attended Ateneo High School and Traill International School in Thailand. The research could not confirm the exact graduation year (likely eligible); the owner marked him Eligible on 2027-01-02.", "bleachersbrew.blogspot.com (+1 more source)"),
         "ADMU|G. Mamuyac": ("Ineligible", "previous_team_b_experience", "Graduated from Ateneo High School in 2016 and spent one year with Ateneo Team B (Glory Be).", "Tiebreaker Times"),
         "ADU|K. Lojera": ("Ineligible", "previous_collegiate_experience", "Previously played collegiate basketball for Foothill College in California, USA.", "Tiebreaker Times"),
         "ADMU|T. Tio": ("Ineligible", "not_first_year_class", "Part of the 2016 recruiting class from Xavier School. Sat out Season 79 due to citizenship issues and was already a sophomore in Season 80.", "Tiebreaker Times"),
@@ -98,13 +98,52 @@ NO_LINK = {
         "NU|J. Tibayan": ("Eligible", "direct_from_high_school", "Recruited directly from Chiang Kai Shek College's high school basketball program in 2017.", "Tiebreaker Times"),
         "UE|C. Conner": ("Ineligible", "earlier_graduating_class", "Was already a high school senior at John F. Kennedy High School in Guam in January 2016, indicating that he belonged to an earlier graduating class.", "Guam Sports Network"),
         "ADU|K. Zaldivar": ("Ineligible", "previous_collegiate_experience", "Former Adamson Baby Falcon who was already playing for Adamson's collegiate team in the 2016 Fr. Martin Cup.", "Philstar"),
-        # the research marks this one "verified" but its own reason says graduation year and prior college could not be confirmed
-        "UE|J. Cullar": ("Unverified", "graduation_year_unconfirmed", "Previously played club basketball in Italy, including for Tiber Basket Roma in 2015. His high school graduation year and previous college enrollment could not be confirmed.", "basketballtalents.blogspot.com"),
+        # the research marked Cullar unconfirmed; the owner overrode it to Eligible
+        "UE|J. Cullar": ("Eligible", "owner_confirmed_eligible", "Previously played club basketball in Italy, including for Tiber Basket Roma in 2015. The research could not confirm his graduation year or prior college enrollment; the owner marked him Eligible on 2027-01-02.", "basketballtalents.blogspot.com"),
         "UP|R. Ricafort": ("Ineligible", "previous_collegiate_experience", "Previously attended other colleges and completed one year of residency at UP. He was also involved in an age-eligibility dispute before being allowed to play through a court ruling.", "ABS-CBN Sports (+1 more source)"),
         "UST|J. Soriano": ("Ineligible", "extended_hiatus_after_high_school", "Former UST Tiger Cubs captain who took a two-year hiatus to serve as a religious missionary before returning to collegiate basketball.", "VSports"),
-        "NU|T. Flores": ("Unverified", "graduation_year_unconfirmed", "Former UV Baby Lancer who was already associated with NU in March 2016. However, his graduation year and possible Team B stint could not be confirmed.", "The Freeman (+1 more source)"),
+        "NU|T. Flores": ("Eligible", "owner_confirmed_eligible", "Former UV Baby Lancer who was already associated with NU in March 2016. The research could not confirm his graduation year or a possible Team B stint; the owner marked him Eligible on 2027-01-02.", "The Freeman (+1 more source)"),
         "UST|M. Romero": ("Eligible", "direct_from_high_school", "Played for the De La Salle Zobel Junior Archers in Season 79, including January 2017, before joining UST in Season 80.", "Dugout Philippines"),
         "UST|G. Kwawukumey": ("Eligible", "direct_from_high_school", "Played high school basketball at Vaughan Secondary School in Canada, participated in the 2017 NBTC, and joined UST in July 2017.", "From Naismith to Nash (+2 more sources)"),
+    },
+    81: {
+        "NU|J. Clemente": ("Unverified", "graduation_year_unconfirmed", "Played for NU Team B while still in high school after exhausting his juniors eligibility. The exact graduation date is unconfirmed.", "Tiebreaker Times"),
+        "ADU|J. Lastimosa": ("Unverified", "graduation_year_unconfirmed", "Previously attended Asian College-Dumaguete. Reports mention leaving in 2016, but his graduation date and previous collegiate status remain unclear.", "Tiebreaker Times"),
+        "ADMU|W. Navarro": ("Ineligible", "previous_collegiate_experience", "Previously played collegiate basketball for San Beda before transferring to Ateneo.", "Tiebreaker Times"),
+        "DLSU|F. Serrano": ("Unverified", "graduation_year_unconfirmed", "Former Adamson high school standout recruited in 2018. The exact high school graduation date is unconfirmed.", "Tiebreaker Times"),
+        "ADU|V. Magbuhos": ("Unverified", "graduation_year_unconfirmed", "Came from Italy and committed to Adamson in 2017. His high school graduation date is unconfirmed.", "Wikipedia"),
+        "DLSU|B. Bates": ("Unverified", "education_history_unclear", "Australian recruit who was already in the Philippines in 2017. His earlier educational background remains unclear.", "Rick Olivares"),
+        "UST|G. Mahinay": ("Unverified", "rookie_status_unconfirmed", "Former San Beda Red Cub who joined Lyceum's collegiate roster before transferring to UST. He did not play an NCAA seniors game, but his ROY status is unconfirmed.", "VSports"),
+        "ADMU|M. Daves": ("Eligible", "direct_from_high_school", "Finished his secondary education in Canada in 2018 before joining Ateneo. (The research marks this Eligible with an asterisk it does not explain.)", "Tiebreaker Times"),
+        "DLSU|J. Manuel": ("Eligible", "direct_from_high_school", "Recruited directly from Ateneo High School in 2018.", "Tiebreaker Times"),
+        "ADMU|S. Belangel": ("Eligible", "direct_from_high_school", "Promoted directly from the Ateneo Blue Eaglets in 2018.", "Tiebreaker Times"),
+        "FEU|L. Gonzales": ("Eligible", "direct_from_high_school", "Promoted directly from the FEU Baby Tamaraws following Season 80.", "Tiebreaker Times"),
+        "UP|D. Murrell": ("Ineligible", "previous_collegiate_experience", "Previously played collegiate basketball for Cypress College in the United States.", "The POST"),
+        "ADU|C. Catapusan": ("Ineligible", "previous_collegiate_experience", "Previously played for the University of San Carlos Warriors in the CESAFI collegiate division in 2016.", "SunStar"),
+        "UST|J. Marcos": ("Eligible", "direct_from_high_school", "Recruited from the La Salle Green Hills Greenies in 2018.", "VSports"),
+        "ADU|J. Colonia": ("Eligible", "direct_from_high_school", "Played for Sacred Heart School-Ateneo de Cebu during the 2017-18 high school season before joining Adamson.", "CESAFI"),
+        "UST|J. Zamora": ("Ineligible", "previous_collegiate_experience", "Collegiate transferee from Arellano University; listed as a second-year player.", "Wikipedia"),
+        "ADU|E. Mojica": ("Ineligible", "previous_collegiate_experience", "Previously played collegiate basketball for De La Salle University-Dasmarinas.", "Heraldo Filipino"),
+        "UST|T. Agustin": ("Eligible", "direct_from_high_school", "Recruited directly from the JRU Light Bombers in 2018.", "VSports"),
+        "UST|N. Consejo": ("Unverified", "graduation_year_unconfirmed", "Former DLSZ Junior Archer. Listed as a first-year player, but the exact high school graduation date is unconfirmed.", "Wikipedia"),
+        "UST|I. Bataller": ("Eligible", "direct_from_high_school", "Played for the Arellano Braves in NCAA Season 93 juniors before joining UST.", "Servinio's Sports Etc."),
+        "DLSU|M. Corteza": ("Unverified", "graduation_year_unconfirmed", "Recruited in 2016 and spent time as a La Salle practice player before his Season 81 debut. The graduation date is unconfirmed.", "Panay News"),
+        "UP|W. Gozum": ("Eligible", "direct_from_high_school", "Recruited directly from the Mapua Red Robins; NCAA Season 93 Juniors MVP.", "Tiebreaker Times"),
+        "UE|J. Strait": ("Ineligible", "previous_collegiate_experience", "Previously played for UST in UAAP Season 79.", "Balita"),
+        "UE|A. Beltran": ("Unverified", "graduation_year_unconfirmed", "Previously played for Holy Child School of Davao. His graduation date and later educational history are unconfirmed.", "SunStar"),
+        "UE|R. Gallardo": ("Ineligible", "previous_collegiate_experience", "Previously played collegiate basketball for Perpetual Help in the NCAA.", "Philstar"),
+        "UP|J. Spencer": ("Unverified", "graduation_year_unconfirmed", "Recruited from Australia's Rowville Secondary College basketball program. His graduation date is unconfirmed.", "Department for Education"),
+        "NU|J. Galinato": ("Eligible", "direct_from_high_school", "Recruited directly from Chiang Kai Shek College's high school program in 2018.", "Tiebreaker Times"),
+        "UE|J. Antiporda": ("Unverified", "graduation_year_unconfirmed", "Former Chiang Kai Shek high school player. The exact graduation date is unconfirmed.", "Rick Olivares"),
+        "NU|M. Malonzo": ("Eligible", "direct_from_high_school", "Promoted from the NU Bullpups following Season 80.", "Balita"),
+        "UE|C. Lacap": ("Eligible", "direct_from_high_school", "Played for the Mapua Red Robins in the 2017 NCAA juniors finals before joining UE.", "Balita"),
+        "UE|L. Guion": ("Ineligible", "returning_collegiate_player", "Returning UE collegiate player, already listed in the Season 77 lineup.", "Tiebreaker Times"),
+    },
+    82: {
+        "ADU|L. Douanga": ("Unverified", "possible_prior_team_b", "He had already played for Adamson Team B the previous season. Team B alone does not prove a ruling, but it raises the question of whether he came straight from high school; likely ineligible.", "Philstar"),
+        "UST|R. Abando": ("Ineligible", "previous_collegiate_experience", "He had played two years at the Philippine College of Science and Technology before UST. (Earlier reporting called him a ROY contender; the owner's research rules him Ineligible.)", "Tiebreaker Times"),
+        "UE|N. Tolentino": ("Ineligible", "previous_collegiate_experience", "He had already begun his collegiate career at La Salle in 2018 before appearing for UE.", "Tiebreaker Times"),
+        "NU|M. Oczon": ("Unverified", "possible_sit_out_year", "He was a Bullpups product, but NU had him sit out his first year while he focused on Gilas Youth, so his straight-from-high-school status is unclear; likely ineligible.", "Tiebreaker Times"),
     },
 }
 
@@ -135,7 +174,7 @@ for season_no in SEASONS:
     profiles = site.get("player_profiles", {})
     player_ids = {player["id"] for player in players}
     original_reviews = {(entry["player_id"], entry["award_type"]): entry for entry in config.get("award_eligibility", [])}
-    candidates = set(DECISIONS.get(season_no, {})) & player_ids
+    candidates = (set(DECISIONS.get(season_no, {})) | set(NO_LINK.get(season_no, {}))) & player_ids
     candidates.update(pid for pid in config.get("rookie_candidates", {}) if pid in player_ids)
     for player in players:
         pid = player["id"]
@@ -183,10 +222,12 @@ for season_no in SEASONS:
                           source_url=url, source_publication=publication(url), evidence_excerpt=excerpt,
                           verification_confidence="high")
         research = NO_LINK.get(season_no, {}).get(pid)
-        if research and not decision:
+        if research and (not decision or decision[0] == "Unverified"):
             status, code, explanation, publication_name = research
             record.update(eligibility_status=status, reason_code=code, explanation=explanation, source_url="",
                           source_publication=publication_name, evidence_excerpt=explanation, verification_confidence="medium")
+            if decision and decision[3]:
+                record.update(source_url=decision[3], source_publication=publication(decision[3]))
         old = original_reviews.get((pid, "roy"))
         if old and old.get("manual_override"):
             record.update(old)

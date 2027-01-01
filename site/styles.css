@@ -471,6 +471,7 @@ th.left .table-sort { justify-content: flex-start; }
 .status-out { display: inline-flex; align-items: center; gap: 4px; background: var(--loss-soft); color: var(--loss); }
 .status-out .icon { width: 12px; height: 12px; stroke-width: 3; }
 .status-blocked { background: var(--loss-soft); color: var(--loss); margin-left: 4px; }
+.status-eligible { background: var(--win-soft); color: var(--win); }
 tbody tr.row-eliminated { --row-surface: color-mix(in srgb, var(--loss-soft) 70%, var(--surface)); }
 tbody tr.row-eliminated > td:first-child { box-shadow: inset 3px 0 0 var(--loss); color: var(--loss); font-weight: 700; }
 tbody tr.row-eliminated .team-label { opacity: .78; }

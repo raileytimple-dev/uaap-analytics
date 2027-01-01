@@ -23,7 +23,8 @@ for (const season of [77, 78, 79, 80, 81, 82, 84, 85, 86, 87, 88, 89]) {
   assert.match(html, /class="status-tag eligibility-trigger/);
   if (season !== 77) assert.match(html, /ROY ineligible/);
   assert.doesNotMatch(html, /eligibility-inline/);
-  assert.match(html, /Unverified/);
+  // Unverified candidates may all sit outside the listed ranks once reviewed; Eligible ones are green.
+  assert.match(html, /Unverified/.test(html) ? /Unverified/ : /status-eligible/);
   // Unresolved candidates hold the calculated pick; only the UAAP's official winner may be shown.
   const shown = JSON.parse(run('JSON.stringify(awardWinners({ ...awardSet().rookie, key: "rookie" }, awardRanking({ ...awardSet().rookie, key: "rookie" })).map((p) => p.id))'));
   assert.deepEqual(shown, [context.fixture.awards.roy.id],
