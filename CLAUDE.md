@@ -85,6 +85,10 @@ teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `streak`
 
 ## Change log
 
+### 2027-01-02: Gonzales joined; split-player scan
+- Owner: UE's Joshua Gonzales (Season 78, #5) and La Salle's Christian Gonzales (Season 80, #45) are one player, joined as Christian Gonzales (`uaap_careers.json`, `uaap_player_names.json`); 1,664 players in the index.
+- `reports/uaap-possible-split-players-s76-s89.md` lists the rest of a scan of Seasons 76-89 for one player under two ids (same surname across a season gap, similar spellings, same team and jersey). Six cases look likely (Garcia #19, Mallillin, Barrera/Barrere, Alolino, Paolo Rivero, Manuel Tolentino) and wait for the owner.
+
 ### 2027-01-02: five split players joined; Season 80 ROY research
 - Owner approved joining same-team, same-surname players with another first name: UP's Vito (#15), Moralde (#8), Asilum (#14), UST's Sheriff (#6; Season 76 jersey #18)
   and NU's Javillonar, each under the later season's name (Christopher Vito, Christian Moralde, Renzar Asilum, Jon Sheriff, Jeoffrey Javillonar): entries in

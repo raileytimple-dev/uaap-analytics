@@ -2278,5 +2278,18 @@
     "history_only": true,
     "note": "Same player: same team, surname and jersey, only the first name differs between seasons; the owner confirmed and asked for one name (January 2027).",
     "full_name": "Jeoffrey Javillonar"
+  },
+  {
+    "id": "DLSU|C. Gonzales",
+    "played": [
+      78,
+      80
+    ],
+    "ids": {
+      "78": "UE|J. Gonzales"
+    },
+    "history_only": true,
+    "note": "Same player: UE in Season 78 (the official sheet prints Joshua Gonzales, #5), La Salle in Season 80 (Christian Gonzales, #45); the owner confirmed and asked for one name (January 2027).",
+    "full_name": "Christian Gonzales"
   }
 ]
