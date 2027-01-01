@@ -28,8 +28,46 @@ R = [
  rec("DLSU|E. Galman", "Eligible", "direct_from_high_school", "Perpetual Help Junior Altas' leading scorer who committed to La Salle for Season 84.", "https://www.dailyguardian.com.ph/blog/la-salle-continues-off-season-blockbuster-acquisitions", "Daily Guardian"),
  rec("UE|O. Catacutan", "Ineligible", "collegiate_transferee", "Guard from NAASCU champions St. Clare College of Caloocan who had to sit out a year before playing for UE in Season 84.", "https://tiebreakertimes.com.ph/tbt/ue-gets-saranganis-orin-catacutan-one-done-brian-enriquez/186506", "Tiebreaker Times", transfer="Transferred to UE from St. Clare College of Caloocan (NAASCU) for Season 84.", note="Sat out a year before playing."),
  rec("FEU|A. Sandagon", "Ineligible", "collegiate_transferee", "Described in Spin.ph's Season 84 FEU preview as a transferee, with Kevin Guibao, as distinct from the rookies. His previous school is not named.", "https://www.spin.ph/basketball/uaap-men/uaap-preview-can-the-l-jay-rj-combo-take-feu-to-new-heights-a2437-20220321", "Spin.ph", transfer="Transferee to FEU for Season 84 (previous school not named)."),
- rec("UE|C. Escamis", "Unverified", "awaiting_evidence", "Unverified: described as a juniors star who had been out about three years with a knee injury before returning. The injury explains his absence and is not itself an eligibility ruling; his high school graduation year and any college play were not found.", "https://www.spin.ph/basketball/uaap-men/uaap-preview-can-the-young-ue-squad-play-this-year-s-spoilers-a2437-20220322", "Spin.ph", note="Out about three years with a knee injury (Spin.ph, Season 84 preview)."),
+ rec("UE|C. Escamis", "Unverified", "awaiting_evidence", "Unverified: described as a juniors star who had been out about three years with a knee injury before returning. The injury explains his absence and is not itself an eligibility ruling; the Season 84 roster lists Mapua HS with no year; his graduation year and any college play were not found.", "https://www.spin.ph/basketball/uaap-men/uaap-preview-can-the-young-ue-squad-play-this-year-s-spoilers-a2437-20220322", "Spin.ph", note="Out about three years with a knee injury (Spin.ph, Season 84 preview)."),
 ]
+
+# Roster facts: Pinoy Basketball Miscellany, UAAP Season 84 men's basketball rosters (Yr and School columns).
+ROSTER = "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-84-mens-basketball-rosters.html"
+PUB = "Pinoy Basketball Miscellany (Season 84 rosters)"
+_ids = [e["player_id"] for e in json.loads((ROOT / "data/s84/season.json").read_text(encoding="utf-8"))["award_eligibility"]]
+def _id(team, surname):
+    m = [i for i in _ids if i.startswith(team + "|") and i.endswith(surname)]
+    assert len(m) == 1, (team, surname, m)
+    return m[0]
+def ok(team, sn, school):
+    R.append(rec(_id(team, sn), "Eligible", "direct_from_high_school", f"The Season 84 roster lists him in year 1 from {school}, with no college or transfer noted.", ROSTER, PUB))
+def inel(team, sn, school, tr):
+    R.append(rec(_id(team, sn), "Ineligible", "collegiate_transferee", f"The Season 84 roster lists {school}.", ROSTER, PUB, transfer=tr))
+def unv(team, sn, why, note=""):
+    R.append(rec(_id(team, sn), "Unverified", "awaiting_evidence", "Unverified: " + why, ROSTER, PUB, note=note))
+for t, sn, sc in [("ADU","Manzano","Hua Siong College (HS)"),("FEU","onuevo","FEU HS"),("UST","Manalang","NU HS"),("FEU","Sajonia","Sta. Clarita IS / FEU HS"),
+  ("ADU","Peromingan","FEU HS"),("UE","K. Paranada","Montgomery Senior HS (CA)"),("UST","Manaytay","SHS-Ateneo de Cebu"),("ADMU","Berjay","Ateneo HS"),
+  ("DLSU","Turco","Holy Cross HS"),("NU","Enriquez","NU HS"),("UST","Mantua","FEU HS"),("UST","Gomez de Liano","UP HS"),("ADU","Jaymalin","Ateneo HS"),
+  ("UST","Canoy","West Negros University IS"),("UST","Garing","Lyceum HS"),("UST","Samudio","Mapua HS"),("ADU","Fuentabella","SHS-Ateneo de Cebu"),
+  ("UST","Yongco","Saint Jude Catholic School"),("UST","Gesalem","SHS-Ateneo de Cebu"),("UE","Pascual","San Beda HS"),("UP","Eusebio","Bishop McNally (Canada)")]:
+    ok(t, sn, sc)
+inel("DLSU","Winston","Birmingham HS / trans from California, City College of San Francisco and Central Michigan (US)","Transferred to La Salle from City College of San Francisco and Central Michigan (US colleges).")
+inel("DLSU","B. Phillips","Fairfield HS / trans from University of Miami (US)","Transferred to La Salle from the University of Miami (US).")
+inel("ADU","Calisay","Southern Samar National Comprehensive HS / trans from TIP","Transferred to Adamson from TIP.")
+inel("FEU","Coquia","'trans from Diliman' (UP Diliman)","Transferred to FEU from UP Diliman.")
+unv("ADU","Barasi","the roster shows year 1, FEU HS and 'trans from Perpetual', without saying whether Perpetual was college or high school.")
+unv("FEU","Gravera","the roster shows year 1 and 'trans from Cebu' only; the school and level are not named.")
+unv("UP","Ramos","the roster shows year 1, San Agustin HS and 'trans from UE / trans from Ateneo', without saying whether those were college or high school moves.")
+unv("UE","Villanueva","the roster shows Bani National HS and 'trans from Letran', with no year; it does not say whether Letran was college or high school.")
+unv("DLSU","Nwankwo","the roster shows year 1 from Nigeria only; no school is named.")
+unv("ADMU","G. Gomez","the roster shows year 1 from Italy only; no school is named.")
+unv("UE","Guevarra","the roster shows year 1 but no school.")
+unv("UE","Tulabut","the roster shows Adamson HS but no year.")
+unv("UE","Abatayo","the roster shows San Jose-Recoletos HS but no year.")
+unv("UST","R. Pangilinan","the roster shows Ateneo HS but no year.")
+unv("UE","Jann Cruz","the roster has no year or school for him.")
+unv("UE","D. Chan","the roster has no year or school for him.")
+unv("FEU","J. Li","the roster has no year or school for him.")
 out = {"season": 84, "reviewed": "2027-01-02", "records": R, "removed": old.get("removed", {})}
 path.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print(len(R), "records,", len(out["removed"]), "removed")
