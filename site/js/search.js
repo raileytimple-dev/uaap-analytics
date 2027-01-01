@@ -1445,26 +1445,23 @@ function answerWinPct(q) {
 // "Players who played 5+ years", "spent 3+ seasons": career length across S77-S89
 function answerCareerLength(q) {
   const yearsNeeded = q.careerYears || 5;
-  const byPerson = new Map();
   const minSeason = 77, maxSeason = 89;
-  for (const season of SEARCH.seasons) {
-    if (season.number < minSeason || season.number > maxSeason) continue;
-    const s = SEARCH.seasons_data[season.key];
-    if (!s || !s.players) continue;
-    for (const p of s.players) {
-      if (!byPerson.has(p.id)) {
-        byPerson.set(p.id, { id: p.id, name: p.full_name, person: p.person, seasons: [], latest: p });
-      }
-      byPerson.get(p.id).seasons.push(season.number);
-      byPerson.get(p.id).latest = p;
-    }
-  }
-  const rows = [...byPerson.values()]
-    .filter((p) => p.seasons.length >= yearsNeeded)
-    .map((p) => {
-      const span = Math.max(...p.seasons) - Math.min(...p.seasons) + 1;
-      return { ...p, yearsActive: p.seasons.length, span, minSeason: Math.min(...p.seasons), maxSeason: Math.max(...p.seasons) };
+  const rows = SEARCH.people
+    .map((person) => {
+      const seasons = person.rows
+        .filter((r) => r.season >= minSeason && r.season <= maxSeason)
+        .map((r) => r.season);
+      const uniqueSeasons = [...new Set(seasons)];
+      return uniqueSeasons.length >= yearsNeeded ? { person, uniqueSeasons } : null;
     })
+    .filter(Boolean)
+    .map(({ person, uniqueSeasons }) => ({
+      id: person.id, name: person.name, latest: person.latest,
+      yearsActive: uniqueSeasons.length,
+      span: Math.max(...uniqueSeasons) - Math.min(...uniqueSeasons) + 1,
+      minSeason: Math.min(...uniqueSeasons),
+      maxSeason: Math.max(...uniqueSeasons)
+    }))
     .sort((a, b) => (b.yearsActive - a.yearsActive) || (b.span - a.span) || (a.minSeason - b.minSeason))
     .slice(0, 50);
   if (!rows.length) {
