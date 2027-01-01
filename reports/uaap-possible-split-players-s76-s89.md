@@ -10,20 +10,21 @@ worth a decision. Nothing here is joined until the owner says so (spelling and n
 - **Christian Gonzales**: UE #5 in Season 78 (sheet prints "Joshua Gonzales") and La Salle #45 in Season 80 (`DLSU|C. Gonzales`). Joined, one name.
   The index has 1,664 players (was 1,665). His Season 80 ROY record (Ineligible, seven games for UE in Season 78) now matches his linked career.
 
-## Likely the same player: please confirm
+## Joined 2027-01-02 (owner: same player), one name each, the later season's
 
-| Case | Evidence | Rows |
-| --- | --- | --- |
-| Chris / Cristian Garcia | same surname, **same jersey #19**, transfer | S77–78 ADU #19 Chris Garcia; S80 UST #19 Cristian Garcia |
-| Troy Mallillin | same team, first name Troy, one-letter spelling drift, jersey changed | S80–82 ADMU #28 Troy Mallillin; S84 ADMU #14 John Troy Mallilin (6'3) |
-| Alexis Barrera / Barrere | same team, **same jersey #16**, same first name | S77 ADU #16 Alexis Barrera; S79 ADU #16 Alexis Barrere |
-| Alolino | same team, **same jersey #4**, another first name | S76 NU #4 Joshua Alolino; S77–78 NU #4 Angelo Alolino |
-| Paolo / Ricci Paolo Rivero | first name Paolo, La Salle, jersey changes | S77–78 DLSU Paolo Rivero (#19, #9); S79–80 DLSU #6 and S82–84 UP #25 Ricci Paolo Rivero |
-| Manuel / Vince Tolentino | both ADMU, Season 76 jersey #14 | S76 ADMU #14 Manuel Tolentino; S77–80 ADMU #5 Vince Tolentino (already noted in the Season 77–78 READMEs) |
+- **Cristian Garcia**: ADU #19 Chris (S77-78) and UST #19 (S80) were already one player through the profile links; only the name differed.
+- **John Troy Mallilin** (ADMU): Troy Mallillin (S80, S82) and S84. The surname spelling follows Season 84; say if you prefer "Mallillin".
+- **Alexis Barrere** (ADU #16): Barrera in S77, Barrere in S79.
+- **Angelo Alolino** (NU #4): Joshua in S76, Angelo in S77-78.
+- **Ricci Paolo Rivero**: Paolo Rivero (DLSU, S77-78) is Ricci Paolo Rivero (S79-80 DLSU, S82-84 UP). Rasleigh Rivero (DLSU #9, S79-80) stays a separate player.
+
+## Owner: different people
+
+- **Manuel Tolentino** (ADMU #14, S76) and **Vince Tolentino** (ADMU #5, S77-80).
 
 ## Different first name or team, same surname: probably different people
 
-- **Rivero**: Rasleigh Rivero (DLSU #9, S79–80) took Paolo Rivero's #9 of Season 78. Could be the same person as Paolo, or a brother.
+- **Rivero**: Rasleigh Rivero (DLSU #9, S79–80) took Paolo Rivero's #9 of Season 78; kept separate from Ricci Paolo.
 - **Ebona**: Kevin Ebona (FEU #9, S78) and Barkley Ebona (FEU #8, S79–82).
 - **Manalang**: Phillip Manalang (UE, S78–82) and Paul Matthew Manalang (UST, S84–86).
 - **Manuel**: Jose Manuel (UP #6, S78–79) and Joaquin "Joaqui" Manuel (DLSU #6, S81–86). Same jersey number, different team and first name.

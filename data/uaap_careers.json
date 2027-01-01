@@ -1264,6 +1264,8 @@
     "id": "UP|R. Rivero",
     "full_name": "Ricci Paolo Rivero",
     "played": [
+      77,
+      78,
       79,
       80,
       82,
@@ -1271,9 +1273,12 @@
     ],
     "ids": {
       "79": "DLSU|Ri. Rivero",
-      "80": "DLSU|Ri. Rivero"
+      "80": "DLSU|Ri. Rivero",
+      "77": "DLSU|P. Rivero",
+      "78": "DLSU|P. Rivero"
     },
-    "history_only": true
+    "history_only": true,
+    "note": "Ricci Paolo Rivero: Season 77-78 sheets print Paolo Rivero (DLSU); owner confirmed one player (January 2027)."
   },
   {
     "id": "UP|N. Webb",
@@ -2291,5 +2296,47 @@
     "history_only": true,
     "note": "Same player: UE in Season 78 (the official sheet prints Joshua Gonzales, #5), La Salle in Season 80 (Christian Gonzales, #45); the owner confirmed and asked for one name (January 2027).",
     "full_name": "Christian Gonzales"
+  },
+  {
+    "id": "ADMU|T. Mallilin",
+    "played": [
+      80,
+      82,
+      84
+    ],
+    "ids": {
+      "80": "ADMU|T. Mallillin",
+      "82": "ADMU|T. Mallillin"
+    },
+    "history_only": true,
+    "note": "Same Ateneo player: Troy Mallillin in Seasons 80-82, John Troy Mallilin in Season 84; Same player (owner confirmed, January 2027); one name, the later season's.",
+    "full_name": "John Troy Mallilin"
+  },
+  {
+    "id": "ADU|A. Barrere",
+    "played": [
+      77,
+      79
+    ],
+    "ids": {
+      "77": "ADU|A. Barrera"
+    },
+    "history_only": true,
+    "note": "Same Adamson #16: printed Barrera in Season 77, Barrere in Season 79; Same player (owner confirmed, January 2027); one name, the later season's.",
+    "full_name": "Alexis Barrere"
+  },
+  {
+    "id": "NU|A. Alolino",
+    "played": [
+      76,
+      77,
+      78
+    ],
+    "ids": {
+      "76": "NU|J. Alolino"
+    },
+    "history_only": true,
+    "note": "Same NU #4: printed Joshua in Season 76, Angelo in Seasons 77-78; Same player (owner confirmed, January 2027); one name, the later season's.",
+    "full_name": "Angelo Alolino"
   }
 ]

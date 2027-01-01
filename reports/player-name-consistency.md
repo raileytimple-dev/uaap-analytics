@@ -5,7 +5,7 @@ full names (nicknames, missing accents, typos copied from the official sheets). 
 every spelling and shows the newest one. To make a spelling consistent, correct it in
 `data/ncaa_player_names.json` (NCAA) or `data/uaap_player_names.json` (UAAP) and rebuild.
 
-31 players.
+30 players.
 
 | Newest name | Name by season |
 | --- | --- |
@@ -14,7 +14,6 @@ every spelling and shows the newest one. To make a spelling consistent, correct 
 | Anfernee Estacio | ncaa100m SBU: Penny Estacio; ncaa101m SBU: Anfernee Estacio; ncaa102m SBU: Anfernee Estacio |
 | Axl Manuel | ncaa100m UPHSD: Axl Jon Manuel; ncaa102m LPU: Axl Manuel |
 | Carlos Escalambre | 78 ADU: Jose Carlo Escalambre; 80 UST: Carlos Escalambre |
-| Cristian Garcia | 77 ADU: Chris Garcia; 78 ADU: Chris Garcia; 80 UST: Cristian Garcia |
 | Daniel Celzo | ncaa100m SBU: Joe Celzo; ncaa101m SBU: Daniel Celzo |
 | Edward Ryan III | ncaa100m MU: Edward Ryan III; ncaa101m MU: Edward Ryan; ncaa102m MU: Edward Ryan III |
 | Gabriel Cometa | ncaa100m CSB: Gab Cometa; ncaa101m CSB: Gabriel Cometa |
