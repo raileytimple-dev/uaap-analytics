@@ -85,6 +85,34 @@ teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `streak`
 
 ## Change log
 
+### 2027-01-01: MVP and rookie races for Seasons 76-80; partial coverage for 76-78
+- Seasons 76-78 are forced into the full Awards/Leaders UI (the earlier `limited = False` override) but were still missing the
+  partial-season data the limited branch emits. The full-mode stage builder now sets `stats_coverage` (`available`/`total`/`complete`),
+  empties `ranks`, and attaches `available_ranks`/`available_qualified`/`available_team_gp` plus covered-game `player_records`,
+  `high_game_records` and `top_game_scores` whenever a stage has missing box scores. S76 = 1 of 56 regular games, S77/S78 = 53 of 56.
+  `build_search_index.py` therefore marks them `stats_complete: false` again and the partial-season search expectations hold.
+- `spRanking()` in `site/js/pages/award-race.js` now filters on `playerStatsQualified(p, stage)` (the uploaded-game qualification for
+  partial seasons), not `p.qualified`, so the MVP/ROY/FSA/Mythical races render for S76-80 from the games on file. `pageAwards()` shows
+  `statsCoverageNotice("season")` and a "Provisional numbers from N of M box-scored games" line for partial seasons; the eligibility block
+  can supply its own race blurb via `rookie_eligibility.who`.
+- Rookie races for S76-80: Year 1 players from the Pinoy Basketball Miscellany season rosters (YR column + previous school) are in
+  `data/uaap_documented_years.json` (76: 5, 77: 43, 78: 49, 79: 36, 80: 24 matched ids) and each `data/s<N>/season.json` carries a
+  `rookie_eligibility` block citing the roster URL. College transfers and returning players are excluded even when the roster prints YR 1
+  (Newsome/Perkins S76; Sargent/Tratter S77; Escalambre/Torralba/Trinidad/Ebona/Arong S78; Manganti/Mbala/Pate and a mislabeled Kyles Lao
+  S79; Tero/Santillan/Gonzales/Bartlett/Manzo/Ramirez/Capacio S80). Official ROY ids resolve for S77 A. Tolentino, S78 Caracut, S79 Melecio
+  and S80 Ju. Gomez de Liano; S76 ROY Kyles Lao has no box-score row, so the S76 regular-season rookie race has only Vince Tolentino.
+- Season 78 absence notes render on player pages via `season_notes."78"` in neighbouring-season overrides: Thirdy Ravena (academic
+  ineligibility/Team B), Anton Asistio (Team B) and Clint Doliguez (left off the roster). The owner's note that Kib Montalbo's absence was
+  *not* an ACL injury conflicts with Rappler/Spin/SunStar reporting of a 2015 Filoil ACL tear; no injury reason is shown until the owner
+  rules (conflict documented in `data/s78/README.md`).
+- Cache-bust: `award-race.js` and `awards.js` carry a fresh `?v=20270101-*` tag in `site/index.html`. All 24 `verify_*.cjs` and 4 `verify_*.py` checks pass.
+
+### 2027-01-01: Season 82 sheet images; no player quarter points for Seasons 82, 85 and 86
+- The owner's 60 Season 82 images (`data/s82/*.jpg`) are main stat pages: team scores by quarter only, no quarters page for players. The cached Season 85-86
+  pages (`cache/s85`, `cache/s86`) hold box scores and team analysis, no play-by-play. Season 84 has none either (`data/s84/README.md`).
+- Games 54 and 57 re-read in full: nine typing errors fixed (`data/s82/BOX_SCORE_NOTES.md`); game 57 FEU's plus-minus now adds up. `box_score_audit.json` still
+  lists column totals that differ from the player rows in most games; many may be typing errors, not sheet errors, so check them against the images.
+
 ### 2027-01-01: Season 78, 58 of 61 box scores
 - Official sheets posted on X by @ompongski, @abscbnsports and @ImperiumDotPh (`data/s78/source/images/`, links in `new_images_posts.json`) are typed in
   `data/s78/source/raw/` and imported by `import_s76_s77_box_scores.py`, which first converts the score-only season (`convert()`): 1,425 player rows, 53 of 56
@@ -93,8 +121,8 @@ teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `streak`
 - Every game is dated: 1st/2nd Round splits, standings race and streaks run unbroken from Season 76 (Season 78 used to end every streak).
 - Quarter points for Finals Games 1 and 2 only, from the sheets posted after each quarter: Kevin Ferrer's 24 in the 3rd quarter of Game 2 is the best
   single quarter on file (was 21).
-- Joined to neighbouring seasons by team, surname and jersey; transfers (Cani, Pingoy, Arvin Tolentino, Apacible, Sta Ana, Garcia) are not linked. The joins,
-  the open names and UP's Kone (not marked as an FSA) are in `data/s78/README.md` for the owner to confirm.
+- Joined to neighbouring seasons by team, surname and jersey. Owner approved eight transfer links (Cani, Pingoy, Arvin Tolentino, Apacible, Sta Ana, Garcia,
+  Capacio, Escalambre) and confirmed UP's Kone as an FSA. The joins and the names still open are in `data/s78/README.md`.
 - Tests that used Season 78 as the empty season now use Season 75; `verify_search.cjs` recounts streaks from every team's schedule.
 
 ### 2026-12-31: Player of the Week for Seasons 80-82; Seasons 82, 85 and 86 source checks

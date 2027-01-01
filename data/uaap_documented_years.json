@@ -1,9 +1,641 @@
 {
-  "_note": "Sourced UAAP year levels for seasons whose profiles come from box-score sheets (Seasons 80-82), keyed by season and player id. Merged into the season's player profiles by build_site_data.py. Use \"year\": \"1st year\" (2nd, 3rd ...) with year_source, or \"year\": \"One-and-done\" with one_and_done_source.",
+  "_note": "Sourced UAAP year levels for seasons whose profiles come from box-score sheets (Seasons 76-82), keyed by season and player id. Merged into the season's player profiles by build_site_data.py. Use \"year\": \"1st year\" (2nd, 3rd ...) with year_source, or \"year\": \"One-and-done\" with one_and_done_source. Seasons 76-80 list the Year 1 players from the Pinoy Basketball Miscellany season rosters (the YR column); college transfers (e.g. Newsome, Perkins, Sargent, Tratter, Mbala, Manganti, Bartlett, Manzo) and players with prior UAAP box scores (Kyles Lao in S79, Gabe Capacio in S80 per the owner-approved career link) are left out of the rookie race even where the roster prints YR 1.",
+  "76": {
+    "ADMU|M. Tolentino": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/07/uaap-season-76-mens-basketball-rosters.html"
+    },
+    "DLSU|K. Montalbo": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/07/uaap-season-76-mens-basketball-rosters.html"
+    },
+    "DLSU|G. Reyes": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/07/uaap-season-76-mens-basketball-rosters.html"
+    },
+    "DLSU|M. Salem": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/07/uaap-season-76-mens-basketball-rosters.html"
+    },
+    "NU|J. Alejandro": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/07/uaap-season-76-mens-basketball-rosters.html"
+    }
+  },
+  "77": {
+    "ADU|W. Polican": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "ADU|K. Baytan": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "ADU|J. Pedrosa": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "ADU|M. Aquino": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "ADU|I. Villanueva": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "ADU|R. Gumtang": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "ADU|A. Barrera": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "ADU|H. Butron": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "ADU|C. Garcia": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "ADMU|T. Ravena": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "ADMU|J. Javellosa": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "ADMU|A. Tolentino": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "ADMU|J. Apacible": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "ADMU|C. Doliguez": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "DLSU|P. Rivero": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "DLSU|T. Mustre": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "FEU|F. Tamsi": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "FEU|J. David": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "FEU|A. Denila": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "FEU|R. Ugsang": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "FEU|R. Escoto": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "NU|J. Diputado": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "NU|R. Tansingco": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "NU|R. Atangan": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "NU|A. Salim": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "NU|D. Yu": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "UE|R. De Leon": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "UE|P. Varilla": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "UE|E. Palma": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "UE|S. Cudal": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "UE|C. Derige": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "UE|E. Charcos": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "UE|M. Arafat": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "UP|J. Lim": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "UP|V. Bederi": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "UP|A. Vito": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "UP|N. Gonzales": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "UP|D. Moralde": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "UST|R. Basibas": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "UST|L. Dela Cruz": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "UST|H. Subido": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "UST|R. Sablan": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    },
+    "UST|A. Gayosa": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html"
+    }
+  },
+  "78": {
+    "ADU|F. Tungcab": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "ADU|A. Margallo": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "ADU|G. Fernandez": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "ADU|K. Miranda": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "ADU|H. Ng": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "ADU|N. Capote": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "ADU|K. Bernardo": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "ADU|P. Sarr": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "ADU|S. Camacho": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "ADMU|J. Nieto": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "ADMU|M. Nieto": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "ADMU|A. Black": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "ADMU|I. Go": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "ADMU|A. Wong": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "ADMU|J. Pingoy": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "ADMU|H. Cani": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "ADMU|C. Ikeh": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "DLSU|L. Navarro": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "DLSU|A. Caracut": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "DLSU|D. Pascual": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "DLSU|J. Go": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "DLSU|G. Gob": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "FEU|S. Holmqvist": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "FEU|K. Holmqvist": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "NU|R. Morido": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "NU|R. Lastimosa": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "NU|N. Abatayo": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "NU|K. De Castro": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "NU|T. Rangel": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "UE|R. Penuela": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "UE|J. Gonzales": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "UE|S. Gagate": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "UE|J. Varilla": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "UE|E. Batiller": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "UE|J. Sta Ana": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "UE|P. Manalang": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "UE|N. Abanto": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "UE|F. Yu": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "UP|N. Webb": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "UP|D. Longa": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "UP|C. Kone": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "UP|F. Jaboneta": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "UP|J. Prado": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "UST|D. Lee": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "UST|O. Abdurasad": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "UST|R. Caunan": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "UST|Z. Huang": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "UST|M. Bonleon": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    },
+    "UST|J. Arana": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html"
+    }
+  },
+  "79": {
+    "ADU|R. Manalang": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "ADU|J. Ahanmisi": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "ADU|N. Paranada": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "ADU|F. Pasturan": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "ADU|J. Espeleta": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "ADU|J. Ballon": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "ADMU|J. Escaler": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "ADMU|J. Mendoza": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "ADMU|S. Ildefonso": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "ADMU|R. Verano": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "ADMU|J. White": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "DLSU|Ri. Rivero": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "DLSU|M. Dyke": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "DLSU|B. Paraiso": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "DLSU|A. Melecio": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "DLSU|J. Baltazar": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "FEU|J. Nunag": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "FEU|B. Bienes": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "FEU|S. Roxas": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "FEU|K. Tuffin": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "NU|J. Sinclair": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "NU|J. Gallego": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "NU|K. Go": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "NU|C. Mosqueda": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "NU|C. Diputado": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "UE|A. Armenion": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "UE|O. Larupay": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "UE|R. Acuno": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "UE|W. Bartolome": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "UE|A. Pasaol": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "UP|J. Espanola": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "UP|P. Romero": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "UP|Ja. Gomez de Liano": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "UST|W. De Guzman": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "UST|W. Afoakwah": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    },
+    "UST|T. Tateishi": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html"
+    }
+  },
   "80": {
+    "ADU|K. Zaldivar": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html"
+    },
+    "ADMU|B. Andrade": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html"
+    },
+    "ADMU|G. Mamuyac": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html"
+    },
+    "ADMU|T. Tio": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html"
+    },
+    "ADMU|T. Mallillin": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html"
+    },
+    "FEU|A. Stockton": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html"
+    },
+    "FEU|J. Parker": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html"
+    },
+    "NU|E. Joson": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html"
+    },
+    "NU|I. Gaye": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html"
+    },
+    "NU|J. Tibayan": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html"
+    },
+    "NU|T. Flores": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html"
+    },
+    "UE|C. Conner": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html"
+    },
+    "UE|M. Maloles": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html"
+    },
+    "UE|Je. Cruz": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html"
+    },
+    "UE|A. Toribio": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html"
+    },
+    "UE|J. Cullar": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html"
+    },
     "UP|Ju. Gomez de Liano": {
       "year": "1st year",
       "year_source": "https://news.abs-cbn.com/sports/11/29/17/uaap-top-rookie-award-just-the-beginning-for-ups-juan-gomez-de-liao"
+    },
+    "UP|R. Ricafort": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html"
+    },
+    "UP|L. Battad": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html"
+    },
+    "UP|I. Ouattara": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html"
+    },
+    "UST|M. Romero": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html"
+    },
+    "UST|G. Kwawukumey": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html"
+    },
+    "UST|L. Lorenzana": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html"
+    },
+    "UST|J. Soriano": {
+      "year": "1st year",
+      "year_source": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html"
     }
   },
   "81": {

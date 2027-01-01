@@ -397,5 +397,10 @@
       "full_name": "Sheak Sheriff",
       "full_name_source": "Same player id in Season 77"
     }
+  },
+  "rookie_eligibility": {
+    "who": "First-year players on the sourced season rosters; college transfers and returning players are excluded.",
+    "description": "Rookies are the Year 1 players on the compiled 2013 season roster, excluding college transfers and players with prior UAAP experience. Only one regular-season game has a box score on file, so the MVP and rookie races cover just that game; official Rookie of the Year Kyles Jefferson Lao has no box-score row on file.",
+    "source": "https://pinoybasketballmiscellany.blogspot.com/2025/07/uaap-season-76-mens-basketball-rosters.html"
   }
 }

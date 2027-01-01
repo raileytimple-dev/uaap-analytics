@@ -1,7 +1,13 @@
 # UAAP Season 78 (2015) men's basketball: data notes
 
-Box scores for 58 of 61 games: 53 of 56 elimination games and all 5 Final Four and Finals games. The season stays partial (no leaders,
-ranks or stat titles) because official games 23, 24 and 45 have no full sheet on file.
+Box scores for 58 of 61 games: 53 of 56 elimination games and all 5 Final Four and Finals games. Official games 23, 24 and 45 have no
+full sheet on file, so the built season stage carries `stats_coverage = {available: 53, total: 56, complete: false}`. Stat titles stay
+hidden and the season is left out of the complete-season search leader boards, but the Awards and Leaders pages now show provisional SP
+races and `available_ranks` computed from the 53 uploaded games; qualification uses 50% of each team's uploaded games (the same rule
+as the limited archive seasons).
+
+The ROY race follows the true-freshman rule. Papi Sarr (Team B elevation), Chibueze Ikeh (two-year Team B residency), Edson Batiller and Joseph Nalos (college transfers) are shown as ROY-ineligible. Andrei Caracut is the official winner. Sources and player-level reasons are in `season.json`.
+
 
 - `source/raw/s78-*.txt`: the official "Official Game Statistics" sheets, typed from images posted on X by @ompongski (the UAAP's
   statistician), @abscbnsports, @ImperiumDotPh (the stats provider) and one fan (game 28). Images: `source/images/`, post links:
@@ -25,7 +31,7 @@ ranks or stat titles) because official games 23, 24 and 45 have no full sheet on
 - Printed plus-minus totals that are not five times the margin, kept as printed: games 1, 3, 4, 5, 10, 11, 13, 15, 17, 18, 20, 22, 25, 26, 31, 33, 38, 39, 42, 44, 46, 47, 48, 55.
 - Blocks made and blocks received that disagree between the teams, kept as printed: games 9, 13, 19, 25, 34, 39, 48.
 - Team technical fouls (game, team, count): 1 (UE 5, UP 2); 2 (UST 1, ADU 1); 3 (NU 1); 4 (FEU 2); 7 (ADMU 1); 9 (UP 1); 11 (ADU 1); 12 (NU 1); 13 (ADMU 1); 14 (NU 1, UST 1); 15 (ADU 5); 16 (UP 4); 17 (UE 1); 19 (UP 2); 20 (ADMU 1); 21 (DLSU 1, UE 1); 25 (UP 3, ADU 4); 28 (FEU 2); 29 (UP 2, ADU 2); 31 (FEU 1, ADMU 1); 32 (DLSU 1); 33 (DLSU 1, UE 1); 34 (UP 1); 35 (ADMU 2, ADU 2); 37 (UE 2, UP 1); 38 (FEU 1, DLSU 1); 39 (ADU 1); 40 (ADMU 1, UST 1); 43 (NU 1); 47 (UST 1); 49 (ADU 1); 52 (DLSU 2, ADMU 1); 54 (UP 1); 56 (NU 1); 59 (FEU 1); 60 (FEU 2); 61 (UST 1).
-- Foreign student-athletes: Ikeh, Sarr, Orizu, Aroga (as in Season 79) and Abdul (as in Season 77). UP's Cheick Kone is not marked: no source found.
+- Foreign student-athletes: Ikeh, Sarr, Orizu, Aroga (as in Season 79) and Abdul (as in Season 77), and UP's Cheick Kone (confirmed by the owner, January 1, 2027).
 
 ## Names joined to the neighbouring seasons (same team and surname)
 
@@ -34,10 +40,52 @@ Manuel = Vince Tolentino (ADMU #5), Piero = Dominic Longa (UP #10; "Pio" in Seas
 Marvin = Dean Marvin Lee (UST #9). Other jersey: Andres = Paul Desiderio (UP #17; @pauldesiderio17's line matches the sheet), Matthew = Matt Nieto (ADMU #6, twin of Mike).
 Spelling: Trater = Tratter (DLSU).
 
+Transfers linked in `data/uaap_careers.json` (owner approved, January 1, 2027): Hubert Cani (ADMU to FEU), Jerie Pingoy (ADMU to ADU), Arvin Tolentino (ADMU to FEU),
+John Apacible (ADMU to UE), Jordan Sta Ana (UE to UST), Cristian/Chris Garcia (ADU to UST), Gwayne/Gabrielle Capacio (ADMU to DLSU), Jose Carlo/Carlos Escalambre (ADU to UST).
+The last three keep each season's printed first name.
+
+Owner roster corrections (January 1, 2027): Hubert Cani was at Ateneo in Season 78 and transferred to FEU in Season 79. Anton Asistio and Thirdy Ravena were
+relegated to Ateneo's Team B in Season 78. Kib Montalbo's Season 78 absence was not because of a torn ACL. Ateneo's Kris Porter is the older brother of
+Kristian Porter, who later played at UST. John Apacible at UE is the same player who appeared for Ateneo in Seasons 77 and 78.
+
+**Montalbo ACL conflict, left open:** the owner's correction above says Kib Montalbo's Season 78 absence was *not* because of a torn ACL,
+but public reporting is explicit that he tore his ACL in DLSU's 2015 Filoil preseason game against UE and missed all of Season 78
+([Rappler](https://rappler.com/sports/university/uaap/dlsu/144753-montalbo-acl-injury-blessing),
+[Spin.ph](https://www.spin.ph/basketball/kib-montalbo-la-salle-roger-montalbo-university-of-the-east-2015-filoil-flying-v-hanes-premier-cup),
+[SunStar](https://sunstar.com.ph/more-articles/montalbo-gets-collegiate-basketball-recognition),
+[Manila Times](https://manilatimes.net/2016/09/26/sports/la-salles-montalbo-bags-pow-plum/288041)). The box scores confirm only that he has
+zero Season 78 rows (he appears in S76, S77, S79 and S80). No injury reason is shown on his player page until the owner rules on the conflict.
+
+Season 78 absence notes now appear on the player pages as `season_notes."78"` in the neighbouring season's `profile_overrides`:
+Thirdy Ravena (academic ineligibility, relegated to Team B; [Rappler](https://rappler.com/sports/uaap/95399-thirdy-ravena-ineligible)),
+Anton Asistio (sent down to Team B from the 16-man roster; [Rappler](https://rappler.com/sports/uaap/anton-asistio-team-b-to-champion-completes-ateneo-blue-eagles-journey))
+and Clint Doliguez (left off the roster; listed among Ateneo's losses in the
+[S78 preview](https://tiebreakertimes.com.ph/tbt/ateneo-blue-eagles-uaap-s78-starter-pack/34738)).
+
+## Rookie years and the Seasons 76-80 rookie races
+
+The Awards page rookie race for Seasons 76-80 uses the Year 1 rows of the Pinoy Basketball Miscellany season rosters (a 2025 transcription
+with a YR column and previous school):
+[S76](https://pinoybasketballmiscellany.blogspot.com/2025/07/uaap-season-76-mens-basketball-rosters.html),
+[S77](https://pinoybasketballmiscellany.blogspot.com/2025/08/uaap-season-77-mens-basketball-rosters.html),
+[S78](https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-78-mens-basketball-rosters.html),
+[S79](https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-79-mens-basketball-rosters.html),
+[S80](https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html). The year entries are in
+`data/uaap_documented_years.json` and each season's `rookie_eligibility` block cites the same URL. Year 1 players matched to box-score ids:
+S76 5 (only one is in the single uploaded regular-season game), S77 43, S78 49, S79 36, S80 24.
+
+College transfers and returning players are not marked as rookies even where the roster prints YR 1: S76 Newsome and Perkins (US colleges)
+and Rosario (TIP); S77 Sargent (Phoenix College) and Tratter (DeAnza); S78 Escalambre (trans from UP), Torralba (EAC/Texas-Pan American),
+Trinidad (Orange Coast College), Ebona (CIT) and Arong (USPF); S79 Manganti (Maine-Presque Isle), Mbala (Southwestern residency) and Pate
+(St. Benilde), plus Kyles Lao (prior S77 box score; the blog's S79 YR 1 is an error); S80 Tero, Santillan, Gonzales (St. Clare/UV),
+Bartlett (NU), Manzo (UV), Ramirez (Humber College) and Gabe Capacio (the owner-approved Capacio career link puts him at Ateneo S76-78).
+The official ROY ids resolve for S77 Arvin Tolentino, S78 Andrei Caracut, S79 Aljun Melecio and S80 Juan Gomez de Liano. S76 winner
+Kyles Jefferson Lao has no Season 76 box-score row (all UP games are missing), so his award stays an unlinked official name and the S76
+regular-season rookie race contains only Vince Tolentino; the other four S76 rookies on file (Montalbo, Reyes, Salem, Alejandro) are
+playoff-only.
+
 Not linked, for the owner to confirm:
 
-- Transfers with the same name: Hubert Cani (ADMU, then FEU), Jerie Pingoy (ADMU, then ADU), Arvin Tolentino (ADMU, then FEU), John Apacible (ADMU, then UE), Jordan Sta Ana
-  (UE, then UST), Cristian Garcia (ADU, then UST), Jose Carlo Escalambre (ADU; "C. Escalambre" at UST in Season 80).
 - Another first name, same team and jersey: UP's Christopher (S78-79) / Angelo Vito (S77) #15, Christian (S78-79) / Dave Moralde (S77) #8, Henry (S77-78) / Renzar Asilum (S79) #14,
   UST's Sheak (S76-78) / Jon Sheriff (S79) #6. Season 76's Manuel Tolentino (ADMU #14) may be Vince Tolentino.
 

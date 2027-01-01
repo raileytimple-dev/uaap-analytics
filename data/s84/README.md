@@ -2,6 +2,9 @@
 
 62 games, all with box scores, dates and venues.
 
+The Season 84 ROY cohort covered freshmen from the 2020-21 and 2021-22 academic years. Zav Lucero, Evan Nelle and Malick Diouf are labeled ROY-ineligible in the race; eligibility-source details are in `season.json`.
+
+
 ## Sources
 - `source/images/`: official sheets posted by @ompongski (post links in `source/new_images_posts.json`), 67 images for 62 games.
   - Official games 3-62: full sheet with quarter scores, Team/Coach and Totals rows and game analysis. Games 3 and 4 print no plus-minus; games 3-8

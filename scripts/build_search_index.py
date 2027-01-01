@@ -89,6 +89,10 @@ def is_rookie(data, pid):
     if data["meta"].get("league") == "NCAA":
         entry = candidates.get(pid)
         return bool(entry and (entry.get("confirmed") or not entry.get("evidence")))
+    if data.get("award_eligibility"):
+        return any(entry.get("player_id") == pid and entry.get("award_type") == "roy"
+                   and entry.get("eligibility_status") == "Eligible"
+                   for entry in data["award_eligibility"])
     if eligibility.get("mode") == "verified_high_school":
         return (candidates.get(pid) or {}).get("confirmed") is True and not excluded
     profile = (data.get("player_profiles") or {}).get(pid) or {}

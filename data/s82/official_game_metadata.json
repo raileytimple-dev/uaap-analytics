@@ -4639,17 +4639,7 @@
       "technical_fouls": {
         "UST": 0,
         "FEU": 1
-      },
-      "source_exceptions": [
-        {
-          "team": "FEU",
-          "field": "plus_minus",
-          "player_rows_plus_team": -40,
-          "printed_total": -10,
-          "expected_sum": -50,
-          "note": "G57 FEU's listed player plus/minus values sum to -40 rather than five times its -10 final margin (-50). Printed player values are preserved without adjustment."
-        }
-      ]
+      }
     },
     {
       "game_id": 58,

@@ -417,7 +417,9 @@ function ncaaDefenseTrend(p) {
 }
 
 function awardRanking(award) {
-  if (!award.metric) return spRanking(award.pick, "season");
+  if (!award.metric) return spRanking((p) => award.pick(p)
+    || Boolean(award.key && awardDisqualification(p.id, award.key))
+    || Boolean(award.key === "rookie" && DATA.award_eligibility?.length && awardEligibility(p.id, "roy")), "season");
   const players = DATA.stages.season.players;
   const rows = award.metric === "defense" ? ncaaDefenseRows(players)
     : ncaaMipRows(players, ncaaAwardBaseline?.stages.season.players || []);
@@ -663,7 +665,15 @@ function pageAwards() {
   const AW = awardSet();
   if (!AW[awardView]) awardView = "mvp";
   const award = AW[awardView];
+  award.key = awardView;
   const ranked = awardRanking(award);
+  if (awardView === "rookie" && DATA.award_eligibility?.length) {
+    let eligibleRank = 0;
+    ranked.forEach((p) => {
+      p.eligibleRank = awardEligibility(p.id, "roy")?.eligibility_status === "Eligible"
+        && !awardDisqualification(p.id, "rookie") ? ++eligibleRank : null;
+    });
+  }
   const rt = RT();
   const publishedAwardSp = usesPublishedAwardSp();
   const official = officialAwards();
@@ -696,7 +706,9 @@ function pageAwards() {
   </div>`;
 
   const cols = [
-    { key: "rank", label: "#", render: (p) => `<strong>${p.awardRank}</strong>` },
+    { key: "rank", label: awardView === "rookie" && DATA.award_eligibility?.length ? "SP #" : "#", render: (p) => `<strong>${p.awardRank}</strong>` },
+    ...(awardView === "rookie" && DATA.award_eligibility?.length
+      ? [{ key: "eligibleRank", label: "Eligible #", render: (p) => p.eligibleRank || '<span class="muted">—</span>' }] : []),
     { key: "player", label: "Player", left: true, sticky: true, sortValue: playerLabel,
       render: (p) => `<a href="${href("player/" + encodeURIComponent(p.id), "season")}" title="${esc(fullName(p))}">${esc(playerLabel(p))}</a>`
         + (isRookie(p) && awardView !== "rookie" ? ' <span class="badge badge-rookie" title="Rookie">R</span>' : "")
@@ -708,7 +720,12 @@ function pageAwards() {
         + (award.canWin && !award.waiting && !(isJuniors() && officialWinnerIds.size) && !award.canWin(p) ? ' <span class="status-tag status-blocked" title="Team did not reach the NCAA semifinals">MVP ineligible</span>' : "")
         + (blocked(p) ? ' <span class="status-tag status-blocked" title="Only one FSA can make the Mythical Team">FSA limit</span>' : "") },
     { key: "team", label: "Team", left: true, render: (p) => teamLink(p.team) },
-    ...(award.candidateKey ? [{ key: "eligibility", label: "Eligibility evidence", left: true, render: candidateStatus }] : []),
+    ...(awardView === "rookie" && DATA.award_eligibility?.length ? [{ key: "eligibility", label: "Eligibility status", left: true,
+        render: (p) => {
+          const entry = awardEligibility(p.id, "roy");
+          if (!entry) return '<span class="muted">Unverified</span>';
+          return `<button type="button" class="status-tag eligibility-trigger${entry.eligibility_status === "Unverified" ? " status-pending" : entry.eligibility_status === "Ineligible" ? " status-blocked" : ""}" data-eligibility-id="${esc(p.id)}" data-eligibility-award="roy">${esc(entry.eligibility_status)}</button>`;
+        } }] : award.candidateKey ? [{ key: "eligibility", label: "Eligibility evidence", left: true, render: candidateStatus }] : []),
     { key: "gp", label: "GP" },
     { key: "wins", label: "W", title: "Team wins in games he played", render: (p) => p.totals.wins },
     { key: "sp", label: rt.label, title: `${rt.name} per game`, render: (p) =>
@@ -745,19 +762,19 @@ function pageAwards() {
     : awardView === "freshman" ? [DATA.awards?.foy]
     : [DATA.awards?.[awardView]];
   const officialWinnerIds = new Set((officialWinners || []).filter(Boolean).map((p) => p.id));
-  const winners = officialWinnerIds.size
+  const winners = officialWinnerIds.size && !(awardView === "rookie" && DATA.award_eligibility?.length)
     ? ranked.filter((p) => officialWinnerIds.has(p.id))
     : awardWinners(award, ranked);
   const winnerIds = new Set(winners.map((p) => p.id));
   const inLine = (p) => winnerIds.has(p.id);
   const cutoff = winners.length ? winners[winners.length - 1].sp : Infinity;
   // an FSA who scored enough to make the team but is shut out by the one-FSA cap
-  const blocked = (p) => award.fsaSlot && p.fsa && !awardDisqualification(p.id) && !inLine(p) && p.sp >= cutoff;
+  const blocked = (p) => award.fsaSlot && p.fsa && !awardDisqualification(p.id, awardView) && !inLine(p) && p.sp >= cutoff;
   const disqualifications = ranked.flatMap((p) => {
-    const entry = awardDisqualification(p.id);
+    const entry = awardDisqualification(p.id, awardView);
     return entry ? [`<p class="small muted">${esc(entry.reason)} <a href="${esc(entry.source)}">${esc(entry.source_label || "Commissioner’s explanation")}</a></p>`] : [];
   });
-  const pendingRookies = awardView === "rookie" && DATA.rookie_eligibility?.mode === "verified_high_school"
+  const pendingRookies = awardView === "rookie" && !DATA.award_eligibility?.length && DATA.rookie_eligibility?.mode === "verified_high_school"
     ? Object.entries(DATA.rookie_candidates || {}).filter(([, entry]) => !entry.confirmed) : [];
   const pendingRookieList = pendingRookies.length ? `<details class="card"><summary>Newcomers awaiting eligibility evidence · ${pendingRookies.length}</summary>
     <p class="muted small">These players are excluded from the rookie race until their high-school pathway and prior league experience are verified.</p>
@@ -780,14 +797,19 @@ function pageAwards() {
         return `<li>${officialPlayerName(p || { id, full_name: entry.name }, "season")} · ${esc(id.split("|")[0])} · ${gp} group-stage games${entry.source ? ` · <a href="${esc(entry.source)}">Eligibility source</a>` : ""}</li>`;
       }).join("")}</ul>
     </details>` : "";
+  const rookieCoverage = DATA.stages.season?.stats_coverage;
   return `
     <h1>${seasonName()} Awards</h1>
+    <dialog class="eligibility-dialog" id="eligibility-dialog" aria-labelledby="eligibility-dialog-title"></dialog>
+    ${partialBoxScoreStats("season") ? statsCoverageNotice("season") : ""}
     ${isNcaa() ? official : ""}
     ${!isNcaa() ? playersOfTheWeek() : ""}
     ${isNcaa() && officialAwardsPublished ? "" : `<h2>${esc(rt.name)} race${rt.estimated && !publishedAwardSp ? " (estimated)" : ""}</h2>
     <p class="muted">${isNcaa()
       ? `The NCAA picks its MVP and Mythical Five by ${esc(rt.name)} (${rt.label}) per game. PAVs use box-score totals, wins and recorded technical/flagrant fouls (see “How PAVs are counted”).`
-      : esc(rt.check || "Every award is decided by UAAP Statistical Points (SPs) per game.")} ${DATA.meta.complete || stageComplete
+      : esc(rt.check || "Every award is decided by UAAP Statistical Points (SPs) per game.")} ${partialBoxScoreStats("season") && rookieCoverage
+      ? `Provisional numbers from ${rookieCoverage.available} of ${rookieCoverage.total} box-scored ${esc(stageLabel("season").toLowerCase())} games; qualification uses 50% of each team's uploaded games.`
+      : DATA.meta.complete || stageComplete
       ? `Final ${esc(stageLabel("season").toLowerCase())} numbers (${DATA.meta.elim_games || 14} games).`
       : `Projected from the ${esc(stageLabel("season").toLowerCase())} so far.`}</p>
     <div class="award-grid">
@@ -795,12 +817,13 @@ function pageAwards() {
     </div>`}
 
     <h2 id="award-race">${esc(award.race)}</h2>
+    ${awardView === "rookie" && DATA.award_eligibility?.length ? `<p class="card limited-note" role="status">Season ${DATA.meta.season} ROY race is ${awardEligibilityRecords().some((entry) => entry.eligibility_status === "Unverified") ? "provisional while eligibility remains unverified" : "based on verified eligibility"}. Official historical winners are listed separately.</p>` : ""}
     ${freshmanCountNote}
     <div class="filters">${toggle}
       <span class="muted small">${award.metric || award.candidateKey ? esc(award.who) : award.canWin ? "All qualified players are ranked by PAV. Only semifinalists can win MVP." : esc(award.who) + (publishedAwardSp ? " · Official scores use the published totals. Game-by-game breakdowns use documented fouls." : award.mustLeadOverall || award.fsaSlot ? "" : ` · ${award.size === 1 ? "the leader wins" : `top ${award.size} make the team`}`)}</span></div>
     ${awardTrendChart(award, ranked)}
     ${table("award-race", raceCols, ranked, { sortable: false, scrollLabel: award.race, empty: awardRaceEmpty(award),
-      rowClass: (p) => (inLine(p) ? "row-award" : blocked(p) || awardDisqualification(p.id) ? "row-blocked" : "") })}
+      rowClass: (p) => (inLine(p) ? "row-award" : blocked(p) || awardDisqualification(p.id, awardView) ? "row-blocked" : "") })}
     ${disqualifications.join("")}
     ${unrankedFreshmanList}
 
@@ -821,6 +844,7 @@ function pageAwards() {
     <p class="note">Players must appear in at least ${R.min_games_share * 100}% of their team’s group-stage games to qualify.
       ${isNcaa() ? (isNcaa102() ? "For NCAA Season 102 MVP, the player’s team must also have reached the semifinals." : "")
         : isJuniors() ? "Juniors statistics are kept separate from seniors and U16."
+        : DATA.award_eligibility?.length ? "ROY eligibility is shown beside each player in the rookie race."
         : rookieEligibility ? `${esc(rookieEligibility.description)} <a href="${esc(rookieEligibility.source)}">Eligibility evidence</a>`
           : `Rookies are players listed as 1st year.${R.sp_penalty_points ? " Player foul deductions use available LiveStats play-by-play and documented rulings." : ""}`}
       ${isNcaa() || isJuniors() ? "" : "One-and-done and two-and-through players are ineligible for Rookie of the Year."}</p>
@@ -841,4 +865,24 @@ function bindAwardToggle() {
     render();
     if (fromCard) document.getElementById("award-race")?.scrollIntoView({ behavior: "smooth", block: "start" });
   }));
+  const dialog = document.getElementById("eligibility-dialog");
+  document.querySelectorAll("[data-eligibility-id]").forEach((button) => (button.onclick = () => {
+    const id = button.dataset.eligibilityId;
+    const isRoy = button.dataset.eligibilityAward === "roy";
+    const entry = isRoy ? awardEligibility(id, "roy") : awardDisqualification(id, button.dataset.eligibilityAward);
+    if (!entry || !dialog) return;
+    const person = DATA.stages.season.players.find((player) => player.id === id);
+    const name = person ? playerFullName(person, DATA) : DATA.player_profiles?.[id]?.full_name || id;
+    const title = isRoy ? "Rookie of the Year eligibility" : "Award eligibility";
+    const explanation = isRoy ? entry.explanation : entry.reason;
+    const source = isRoy ? entry.source_url : entry.source;
+    dialog.innerHTML = `<div class="eligibility-dialog-head"><h2 id="eligibility-dialog-title">${esc(name)}</h2><button type="button" class="eligibility-dialog-close" aria-label="Close eligibility explanation">×</button></div>
+      <p class="small muted">${title}</p>
+      ${isRoy ? `<p><span class="status-tag${entry.eligibility_status === "Ineligible" ? " status-blocked" : entry.eligibility_status === "Unverified" ? " status-pending" : ""}">${esc(entry.eligibility_status)}</span></p>` : ""}
+      <p>${esc(explanation || "No explanation recorded.")}</p>
+      ${source ? `<p class="small"><a href="${esc(source)}" target="_blank" rel="noopener">${esc(entry.source_publication || entry.source_label || "Supporting source")}</a>${entry.rule_source_url ? ` · <a href="${esc(entry.rule_source_url)}" target="_blank" rel="noopener">Award rule</a>` : ""}</p>` : '<p class="small muted">No supporting source recorded.</p>'}`;
+    dialog.querySelector(".eligibility-dialog-close").onclick = () => dialog.close();
+    dialog.showModal();
+  }));
+  if (dialog) dialog.onclick = (event) => { if (event.target === dialog) dialog.close(); };
 }

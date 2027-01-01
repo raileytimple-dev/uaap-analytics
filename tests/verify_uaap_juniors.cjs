@@ -45,5 +45,5 @@ assert.equal(run('isRookie({id:"FEU|E. Gish"})'), true);
 assert.equal(run('isRookie({id:"ADMU|K. Alas"})'), true);
 assert.equal(run('isRookie({id:"FEU|M. Shelton"})'), false);
 assert.equal(run('isRookie({id:"NU|R. Jumamoy"})'), false);
-assert.ok(run('awardView = "rookie"; pageAwards()').includes('Eligibility evidence'));
+assert.ok(run('awardView = "rookie"; pageAwards()').includes('Eligibility status'));
 console.log('UAAP juniors: complete schedules, pages, histories, division separation and senior rookie rules passed.');

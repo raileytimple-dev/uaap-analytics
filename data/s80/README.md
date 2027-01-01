@@ -116,6 +116,11 @@
 - **Elimination round: 56 of 56 games. Playoffs: 6 of 6.** Season 80 is complete, so it has statistical titles,
   league ranks and search leader answers like Seasons 82 and 84–89, besides player pages, game logs, career highs
   and game-level search. Only players who played appear (the sheets list no DNPs).
+- The official Season 80 ROY was UP's Juan Gómez de Liaño. Issa Gaye is labeled ROY-ineligible because he
+  spent prior seasons in NU Team B waiting behind Alfred Aroga; Ibrahim Ouattara is labeled ROY-ineligible
+  because he transferred from Diliman College before joining UP. Sources: [ABS-CBN on Gaye](https://www.abs-cbn.com/sports/09/07/17/players-to-look-out-for-in-uaap-season-80),
+  [Tiebreaker Times on Ouattara](https://tiebreakertimes.com.ph/tbt/uaap-clears-ups-ouattara-and-usts-akomo/94999),
+  [ABS-CBN on Gomez de Liaño's award](https://www.abs-cbn.com/sports/11/29/17/uaap-top-rookie-award-just-the-beginning-for-ups-juan-gomez-de-liao).
 
 ## Ids and names
 

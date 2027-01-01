@@ -501,7 +501,17 @@ function parseQuestion(question) {
   q.quarterTotal = /\b(?:totals?|career|history|all[- ]time|overall|combined|tenure|altogether|in a season|per season|by season|each season|season totals?)\b/.test(text) && !/\b(?:in a game|single game|one game)\b/.test(text);
   q.quarterBySeason = /\b(?:in a season|per season|by season|each season|season totals?)\b/.test(text);
   q.quarterNo = quarterWord ? ({ "1st": 1, first: 1, "2nd": 2, second: 2, "3rd": 3, third: 3, "4th": 4, fourth: 4 }[quarterWord[1]] || Number(quarterWord[2])) : 0;
+  // Career length: "played 5+ years", "5 or more seasons", "spent 3+ years in the UAAP"
+  q.careerYears = null;
+  const careerYearsMatch = text.match(/\b(?:played|spent|in|for)\s+(\d+)\+?\s*(?:years?|seasons?|szns?)\b/i);
+  if (careerYearsMatch && !q.people.length) {
+    const num = parseInt(careerYearsMatch[1]);
+    if (num >= 3 && num <= 15) {
+      q.careerYears = num;
+    }
+  }
   if (q.unavailable) q.intent = "unavailable";
+  else if (q.careerYears) q.intent = "careerLength";
   else if (q.quarterPoints) q.intent = "quarterPoints";
   else if (q.winPct) q.intent = "winPct";
   else if (q.streak && q.people.length <= 1 && !q.teamMode) q.intent = "streak";
@@ -1432,6 +1442,51 @@ function answerWinPct(q) {
   });
 }
 
+// "Players who played 5+ years", "spent 3+ seasons": career length across S77-S89
+function answerCareerLength(q) {
+  const yearsNeeded = q.careerYears || 5;
+  const byPerson = new Map();
+  const minSeason = 77, maxSeason = 89;
+  for (const season of SEARCH.seasons) {
+    if (season.number < minSeason || season.number > maxSeason) continue;
+    const s = SEARCH.seasons_data[season.key];
+    if (!s || !s.players) continue;
+    for (const p of s.players) {
+      if (!byPerson.has(p.id)) {
+        byPerson.set(p.id, { id: p.id, name: p.full_name, person: p.person, seasons: [], latest: p });
+      }
+      byPerson.get(p.id).seasons.push(season.number);
+      byPerson.get(p.id).latest = p;
+    }
+  }
+  const rows = [...byPerson.values()]
+    .filter((p) => p.seasons.length >= yearsNeeded)
+    .map((p) => {
+      const span = Math.max(...p.seasons) - Math.min(...p.seasons) + 1;
+      return { ...p, yearsActive: p.seasons.length, span, minSeason: Math.min(...p.seasons), maxSeason: Math.max(...p.seasons) };
+    })
+    .sort((a, b) => (b.yearsActive - a.yearsActive) || (b.span - a.span) || (a.minSeason - b.minSeason))
+    .slice(0, 50);
+  if (!rows.length) {
+    return answerCard({ headline: `No players with ${yearsNeeded}+ year UAAP careers (Seasons ${minSeason}–${maxSeason}) on file.` });
+  }
+  const best = rows[0];
+  const headline = `<strong>${rows.length} players</strong> played ${yearsNeeded}+ seasons in the UAAP (S${minSeason}–${maxSeason}), led by <a href="${playerUrl(best.latest)}">${esc(best.name)}</a> (${best.yearsActive} seasons, S${best.minSeason}–${best.maxSeason}).`;
+  const cols = [
+    { key: "rank", label: "#", render: (r, i) => i + 1 },
+    { key: "name", label: "Player", left: true, sticky: true, render: (r) => `<a href="${playerUrl(r.latest)}">${esc(r.name)}</a>` },
+    { key: "yearsActive", label: "Seasons" },
+    { key: "minSeason", label: "From", render: (r) => `S${r.minSeason}` },
+    { key: "maxSeason", label: "To", render: (r) => `S${r.maxSeason}` },
+    { key: "span", label: "Span" },
+  ];
+  return answerCard({
+    headline,
+    body: table("ask-career-length", cols, rows, { sortable: false, scrollLabel: "Players by career length" }),
+    related: ["Players who played 3+ years", "Players who played 4+ years", "Most career appearances"].slice(0, 3),
+  });
+}
+
 // "Lagat points per quarter", "ppg by quarter", "best 4th quarter ppg": scoring averages by quarter over the games with a breakdown
 // (regular season unless a stage is named, like the season PPG).
 function answerQuarterAverages(q, pool, sub, related) {
@@ -2188,6 +2243,7 @@ function answerFor(q) {
   switch (q.intent) {
     case "unavailable": return answerUnavailable(q);
     case "winPct": return answerWinPct(q);
+    case "careerLength": return answerCareerLength(q);
     case "quarterPoints": return answerQuarterPoints(q);
     case "streak": return answerStreak(q);
     case "seasonLine": return answerSeasonLine(q);

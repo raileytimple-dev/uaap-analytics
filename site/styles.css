@@ -907,6 +907,15 @@ div.award-player:hover { box-shadow: none; transform: none; }
 }
 .award-race-link:hover { text-decoration: underline; }
 .award-race-link .icon { width: 1em; height: 1em; }
+.eligibility-trigger { border: 0; cursor: pointer; font-family: inherit; white-space: nowrap; }
+.eligibility-trigger:hover { filter: brightness(1.15); }
+.eligibility-trigger:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.eligibility-dialog { width: min(520px, calc(100vw - 32px)); max-height: min(80vh, 700px); margin: auto; padding: 20px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--text); box-shadow: var(--shadow-md); }
+.eligibility-dialog::backdrop { background: rgb(0 0 0 / 60%); }
+.eligibility-dialog-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; }
+.eligibility-dialog-head h2 { margin: 0; }
+.eligibility-dialog-close { border: 0; background: transparent; color: var(--text); font-size: 24px; line-height: 1; cursor: pointer; }
+.eligibility-dialog p { line-height: 1.5; }
 .award-mythical > p { margin: 10px 16px 0; }
 .award-history-nav { margin: var(--s3) 0 var(--s5); }
 .award-history-entry { margin: var(--s5) 0; }

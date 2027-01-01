@@ -100,7 +100,7 @@ G55 was submitted again and confirmed as the already imported DLSU 89–63 Adams
 
 The verified schedule now enables first- and second-round splits, complete coverage-based statistical rankings and streaks. Regular-season statistics exclude the five playoff games; playoff statistics cover only G57–G61. Full team statistics are available for stages with complete game coverage. Official award selections remain authoritative; calculated SP retains its incomplete individual foul-record caveat.
 
-- G57 FEU's listed player plus/minus totals -40 instead of the expected -50 for its ten-point loss. The source values are preserved as a declared exception.
+- January 1, 2027: G54 and G57 were re-read in full against the owner's clearer images and nine typing errors fixed. G54: Suerte 2 blocks, Mendoza 2 steals, Neil Tolentino 1 steal, Gallego 2 offensive rebounds, Oczon 2 blocks. G57: Subido 0 fouls, Cansino 1 and Ando 0 blocks received, LJ Gonzales +1, so FEU's plus/minus now adds up to the expected -50. G54's Team line: UE 1 offensive rebound, NU 1 turnover.
 - G60 prints MOA as the venue. Contemporary Finals Game 1 reports confirm Smart Araneta Coliseum. The game record uses the confirmed venue and preserves the printed venue and correction note.
 - G30/G54 incomplete minutes, the G30 defensive-rebound inconsistency, the G32/G41 team free-throw discrepancies and prior printed counting-stat differences remain explicitly documented. Complete game coverage does not erase source-quality limitations. Unlisted players are not automatically marked DNP.
 - Finals MVP Thirdy Ravena is linked to his player profile and his two Finals box scores: 32 and 17 points, averaging 24.5. Official season MVP, ROY and Mythical Five selections are unchanged.

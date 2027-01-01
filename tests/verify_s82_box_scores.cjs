@@ -32,7 +32,7 @@ for (let id = 1; id <= 61; id++) {
     assert(rows.every(player => !player.dnp && player.seconds > 0));
     assert.equal(rows.reduce((sum, player) => sum + player.pts, 0), score);
     assert.equal(rows.reduce((sum, player) => sum + player.seconds, 0), [4,13,14,32,33].includes(id) ? 13500 : id === 30 && team === 'ADMU' ? 11410 : id === 54 ? (team === 'UE' ? 9752 : 11588) : 12000);
-    assert.equal(rows.reduce((sum, player) => sum + player.plus_minus, 0), id === 54 && team === 'NU' ? -6 : id === 57 && team === 'FEU' ? -40 : 5*(score - (team === game.team_a ? game.score_b : game.score_a)));
+    assert.equal(rows.reduce((sum, player) => sum + player.plus_minus, 0), id === 54 && team === 'NU' ? -6 : 5*(score - (team === game.team_a ? game.score_b : game.score_a)));
     for (const player of rows) {
       assert.equal(player.pts, 2*player.fg2m + 3*player.fg3m + player.ftm);
       if (id === 30 && team === 'ADMU' && player.player === 'P. Maagdenberg') {
@@ -113,7 +113,9 @@ assert(awards.includes('MVP race over time') && awards.includes('Statistical Poi
 assert(awards.includes('badge-rookie') && awards.includes('Official winner'));
 assert.deepEqual(JSON.parse(run('JSON.stringify(awardWinners(awardSet().mythical, awardRanking(awardSet().mythical)).map(p => p.id).sort())')),
   data.awards.mythical.map(p => p.id).sort());
-assert.equal(run('awardRanking(awardSet().rookie)[0].id'), data.awards.roy.id);
+// The rookie SP table keeps ineligible reviewed players visible with status tags, so the
+// race leader is the top *eligible* rookie, not necessarily the top raw SP row.
+assert.equal(run('awardRanking(awardSet().rookie).filter(p => awardEligibility(p.id, "roy")?.eligibility_status === "Eligible")[0].id'), data.awards.roy.id);
 assert.equal(run('isRookie({ id: "UST|R. Abando" }) || isRookie({ id: "UP|K. Paras" })'), false);
 assert(awards.includes('S. Chabi Yo') && awards.includes('M. Nonoy'));
 assert(awards.includes('Official awards'));

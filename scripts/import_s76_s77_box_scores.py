@@ -113,7 +113,7 @@ ID_OVERRIDES = {
 SEEDING = {"76": {57}, "77": {57, 58}, "78": set()}  # games 57+ that are seeding (extra) games
 FSA = {"76": ["UST|K. Abdul", "NU|E. Mbe", "FEU|A. Hargrove"],  # the owner's list (2026-12-31); no ADMU, DLSU or UP; Sewa (ADU) is in no sheet on file
        "77": ["UST|K. Abdul", "NU|A. Aroga", "FEU|A. Hargrove", "UE|C. Mammie"],
-       "78": ["ADMU|C. Ikeh", "ADU|P. Sarr", "FEU|P. Orizu", "NU|A. Aroga", "UST|K. Abdul"]}  # Kone (UP): no source found, for the owner
+       "78": ["ADMU|C. Ikeh", "ADU|P. Sarr", "FEU|P. Orizu", "NU|A. Aroga", "UP|C. Kone", "UST|K. Abdul"]}  # Kone: the owner, 2027-01-01
 LATER_SEASONS = ("79", "80", "81", "82", "84", "85")
 SOURCE_NOTE = ("Official UAAP game-statistics reports supplied by the user as screenshots "
                "(data/s{n}/*.jpg, typed in data/s{n}/source/raw/)")
@@ -344,7 +344,7 @@ def main():
         linked = {}
         for career in careers:
             for sid, pid in (career.get("ids") or {}).items():
-                if sid == season:
+                if sid == season and career.get("full_name"):  # entries without one keep the printed name
                     linked[pid] = career["full_name"]
         sheet_names, printed_names, jerseys = {}, {}, {}
         for r in records:

@@ -27,7 +27,7 @@ These are single numbers that cannot all be right. A photo of the official sheet
 | 82 | 54 (UE–NU) | UE minutes 162:32 (37:28 short), NU 193:08; NU plus-minus sums to −6 for a 2-point loss. |
 
 Plus-minus totals that do not equal five times the margin (a player's +/- is off somewhere; low priority, only
-matters for +/- leaders): Season 82 games 54 and 57 (FEU); Season 84 games 11 (both teams) and 28 (UE);
+matters for +/- leaders): Season 82 game 54 (NU; the sheet itself prints it that way); Season 84 games 11 (both teams) and 28 (UE);
 Season 85 game 43 (UST); Season 86 games 16 (NU) and 21 (FEU); Season 88 game 9 (UE). The Season 80 and 81
 official sheets have the same problem in 24 of 62 and 21 of 47 sheets respectively, in the printed totals themselves, so
 those can only be fixed from another source (play-by-play), not from the sheet.

@@ -1232,48 +1232,6 @@
       "printed_total": 15
     },
     {
-      "game_id": 54,
-      "team": "UE",
-      "field": "oreb",
-      "player_rows_plus_team": 12,
-      "printed_total": 13
-    },
-    {
-      "game_id": 54,
-      "team": "UE",
-      "field": "stl",
-      "player_rows_plus_team": 6,
-      "printed_total": 9
-    },
-    {
-      "game_id": 54,
-      "team": "UE",
-      "field": "blk",
-      "player_rows_plus_team": 4,
-      "printed_total": 3
-    },
-    {
-      "game_id": 54,
-      "team": "NU",
-      "field": "oreb",
-      "player_rows_plus_team": 13,
-      "printed_total": 14
-    },
-    {
-      "game_id": 54,
-      "team": "NU",
-      "field": "tov",
-      "player_rows_plus_team": 20,
-      "printed_total": 21
-    },
-    {
-      "game_id": 54,
-      "team": "NU",
-      "field": "blk",
-      "player_rows_plus_team": 5,
-      "printed_total": 7
-    },
-    {
       "game_id": 55,
       "team": "DLSU",
       "field": "reb",
@@ -1370,13 +1328,6 @@
       "field": "source_ofd",
       "player_rows_plus_team": 1,
       "printed_total": 0
-    },
-    {
-      "game_id": 57,
-      "team": "UST",
-      "field": "pf",
-      "player_rows_plus_team": 26,
-      "printed_total": 22
     },
     {
       "game_id": 57,
@@ -1664,15 +1615,6 @@
       "printed_total": -2,
       "expected_sum": -10,
       "note": "G54 NU's listed player plus/minus values sum to -6 rather than five times its -2 final margin (-10). The sheet also has incomplete minutes; the source values are retained."
-    },
-    {
-      "game_id": 57,
-      "team": "FEU",
-      "field": "plus_minus",
-      "player_rows_plus_team": -40,
-      "printed_total": -10,
-      "expected_sum": -50,
-      "note": "G57 FEU's listed player plus/minus values sum to -40 rather than five times its -10 final margin (-50). Printed player values are preserved without adjustment."
     }
   ],
   "documented_penalty_fouls": [

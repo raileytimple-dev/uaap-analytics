@@ -2098,5 +2098,113 @@
     "history_only": true,
     "source": "The owner confirmed one player (December 31, 2026): Season 77 UST #17 (printed Henri Subido), Seasons 79, 81 and 82 UST.",
     "full_name": "Renzo Subido"
+  },
+  {
+    "id": "FEU|H. Cani",
+    "full_name": "Hubert Cani",
+    "played": [
+      78,
+      80,
+      81,
+      82
+    ],
+    "ids": {
+      "78": "ADMU|H. Cani"
+    },
+    "history_only": true
+  },
+  {
+    "id": "ADU|J. Pingoy",
+    "full_name": "Jerie Pingoy",
+    "played": [
+      78,
+      80,
+      81
+    ],
+    "ids": {
+      "78": "ADMU|J. Pingoy"
+    },
+    "history_only": true
+  },
+  {
+    "id": "FEU|A. Tolentino",
+    "full_name": "Arvin Tolentino",
+    "played": [
+      77,
+      78,
+      80,
+      81
+    ],
+    "ids": {
+      "77": "ADMU|A. Tolentino",
+      "78": "ADMU|A. Tolentino"
+    },
+    "history_only": true
+  },
+  {
+    "id": "UE|J. Apacible",
+    "full_name": "John Apacible",
+    "played": [
+      77,
+      78,
+      82
+    ],
+    "ids": {
+      "77": "ADMU|J. Apacible",
+      "78": "ADMU|J. Apacible"
+    },
+    "history_only": true
+  },
+  {
+    "id": "UST|J. Sta Ana",
+    "full_name": "Jordan Sta Ana",
+    "played": [
+      78,
+      80
+    ],
+    "ids": {
+      "78": "UE|J. Sta Ana"
+    },
+    "history_only": true
+  },
+  {
+    "id": "UST|C. Garcia",
+    "played": [
+      77,
+      78,
+      80
+    ],
+    "ids": {
+      "77": "ADU|C. Garcia",
+      "78": "ADU|C. Garcia"
+    },
+    "history_only": true
+  },
+  {
+    "id": "DLSU|G. Capacio",
+    "played": [
+      76,
+      77,
+      78,
+      80,
+      81
+    ],
+    "ids": {
+      "76": "ADMU|G. Capacio",
+      "77": "ADMU|G. Capacio",
+      "78": "ADMU|G. Capacio"
+    },
+    "history_only": true
+  },
+  {
+    "id": "UST|C. Escalambre",
+    "played": [
+      78,
+      80
+    ],
+    "ids": {
+      "78": "ADU|J. Escalambre"
+    },
+    "history_only": true
   }
 ]

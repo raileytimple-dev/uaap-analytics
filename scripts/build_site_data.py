@@ -511,19 +511,22 @@ def player_records(pgs_stage, tg_stage):
             ],
         })
 
-    fouled_out = played.groupby(["team", "player"]).agg(
-        gp=("game_id", "nunique"),
-        value=("pf", lambda fouls: int((fouls >= 5).sum())),
-    ).reset_index()
-    fouled_out = fouled_out[
-        fouled_out.apply(
-            lambda r: (
-                r["gp"] >= math.ceil(team_gp.get(r["team"], 0) * MIN_GAMES_SHARE)
-                and r["value"] > 0
-            ),
-            axis=1,
-        )
-    ].sort_values(["value", "player"], ascending=[False, True]).head(10)
+    if played.empty:
+        fouled_out = pd.DataFrame(columns=["team", "player", "gp", "value"])
+    else:
+        fouled_out = played.groupby(["team", "player"]).agg(
+            gp=("game_id", "nunique"),
+            value=("pf", lambda fouls: int((fouls >= 5).sum())),
+        ).reset_index()
+        fouled_out = fouled_out[
+            fouled_out.apply(
+                lambda r: (
+                    r["gp"] >= math.ceil(team_gp.get(r["team"], 0) * MIN_GAMES_SHARE)
+                    and r["value"] > 0
+                ),
+                axis=1,
+            )
+        ].sort_values(["value", "player"], ascending=[False, True]).head(10)
     records.append({
         "key": "fouled_out",
         "label": "Most Fouled Out (5 fouls)",
@@ -563,9 +566,10 @@ def high_game_records(pgs_stage):
         key for key, gp in player_gp.items()
         if gp >= math.ceil(team_gp.get(key[0], 0) * MIN_GAMES_SHARE)
     }
-    played = played[
-        played.apply(lambda r: (r["team"], r["player"]) in qualified, axis=1)
-    ]
+    if not played.empty:
+        played = played[
+            played.apply(lambda r: (r["team"], r["player"]) in qualified, axis=1)
+        ]
 
     records = []
     for key, label in categories:
@@ -609,6 +613,8 @@ def game_score(row, game_minutes):
 
 
 def top_game_scores(pgs_stage):
+    if pgs_stage.empty:
+        return []
     # Published player minutes can add up to slightly less than the actual game length.
     # Round the larger team total to the nearest regulation or overtime length.
     team_minutes = pgs_stage.groupby(["game_id", "team"])["min"].sum()
@@ -622,9 +628,13 @@ def top_game_scores(pgs_stage):
         key for key, gp in player_gp.items()
         if gp >= math.ceil(team_gp.get(key[0], 0) * MIN_GAMES_SHARE)
     }
+    if played.empty:
+        return []
     played = played[
         played.apply(lambda r: (r["team"], r["player"]) in qualified, axis=1)
     ]
+    if played.empty:
+        return []
     played["game_minutes"] = played["game_id"].map(game_lengths)
     played["game_score"] = played.apply(lambda row: game_score(row, row["game_minutes"]), axis=1)
     played = played.dropna(subset=["game_score"]).sort_values(["game_score", "game_id", "team", "player"],
@@ -1596,15 +1606,45 @@ def build_season(key):
                 for row in stages[sid]["standings"]:
                     row["streak"] = None
             continue
+        players = player_stats(ps, tgs, fsa)
+        stage_incomplete = bool(missing_box_scores) and tgs["game_id"].isin(missing_box_scores).any()
         stages[sid] = {
             "standings": standings(tgs, ncaa),
             "teams": team_stats(ps, tgs),
-            "players": player_stats(ps, tgs, fsa),
+            "players": players,
             "player_records": player_records(ps, tgs),
             "high_game_records": high_game_records(ps),
             "top_game_scores": top_game_scores(ps),
             "closest_games": closest_games(results, sid),
         }
+        if stage_incomplete:
+            # Partial box-score coverage in an otherwise full season (Seasons 76-78):
+            # show averages, ranks and records from the uploaded games only, and
+            # qualify on 50% of each team's uploaded games (the limited-mode rule).
+            for player in players:
+                player["ranks"] = {}
+            covered = (tgs.merge(ps[["game_id", "team"]].drop_duplicates(), on=["game_id", "team"])
+                       if not ps.empty else tgs.iloc[0:0])
+            available = ({row["id"]: row for row in player_stats(ps, covered, fsa)}
+                         if not ps.empty else {})
+            covered_gp = covered.groupby("team").size().to_dict()
+            for player in players:
+                source = available.get(player["id"])
+                if source:
+                    player["available_ranks"] = source["ranks"]
+                    player["available_qualified"] = source["qualified"]
+                    player["available_team_gp"] = source["team_gp"]
+                else:
+                    player["available_ranks"] = {}
+                    player["available_qualified"] = False
+                    player["available_team_gp"] = covered_gp.get(player["team"], 0)
+            stages[sid].update(
+                stats_coverage={"available": int(covered["game_id"].nunique()),
+                                "total": int(tgs["game_id"].nunique()), "complete": False},
+                player_records=player_records(ps, covered) if not ps.empty else [],
+                high_game_records=high_game_records(ps) if not ps.empty else [],
+                top_game_scores=top_game_scores(ps) if not ps.empty else [],
+            )
 
     standings_source = None
     if uaap_seniors:
@@ -1851,6 +1891,8 @@ def build_season(key):
         "playoffs": bracket,
         "awards": awards,
         **({"award_disqualifications": config["award_disqualifications"]} if "award_disqualifications" in config else {}),
+        **({"award_eligibility": config["award_eligibility"]} if config.get("award_eligibility") else {}),
+        **({"award_eligibility_rules": config["award_eligibility_rules"]} if config.get("award_eligibility_rules") else {}),
         **({"rookie_eligibility": rookie_eligibility} if rookie_eligibility else {}),
         "rookie_candidates": rookie_candidates,
         "freshman_candidates": freshman_candidates,

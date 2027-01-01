@@ -128,7 +128,7 @@
   "academic_year": "2015–2016",
   "file": "s78.json",
   "complete": true,
-  "limited": true,
+  "limited": false,
   "champion": "FEU"
  },
  {
@@ -140,7 +140,7 @@
   "academic_year": "2014–2015",
   "file": "s77.json",
   "complete": true,
-  "limited": true,
+  "limited": false,
   "champion": "NU"
  },
  {
@@ -152,7 +152,7 @@
   "academic_year": "2013–2014",
   "file": "s76.json",
   "complete": true,
-  "limited": true,
+  "limited": false,
   "champion": "DLSU"
  },
  {

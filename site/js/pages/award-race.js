@@ -5,6 +5,16 @@
 // Mythical Team = top 5 overall. Everyone must meet the games-played rule.
 
 const isTwoAndThrough = (profile) => profile?.final_eligible_season?.label === "Two-and-through";
+const eligibilityOverridesKey = (data = DATA) => `rainalytics-award-eligibility-${data.meta.league}-${data.meta.season}`;
+function awardEligibilityRecords(data = DATA) {
+  const base = data.award_eligibility || [];
+  let overrides = {};
+  try { overrides = JSON.parse(localStorage.getItem(eligibilityOverridesKey(data)) || "{}"); } catch {}
+  return base.map((entry) => ({ ...entry, ...(overrides[`${entry.player_id}|${entry.award_type}`] || {}) }));
+}
+function awardEligibility(playerId, awardType = "roy", data = DATA) {
+  return awardEligibilityRecords(data).find((entry) => entry.player_id === playerId && entry.award_type === awardType);
+}
 // A rookie by the site's eligibility rules, in the given season (the one on screen by default).
 const isRookie = (p, data = DATA) => {
   const id = data.player_aliases?.[p.id] || p.id;
@@ -13,6 +23,7 @@ const isRookie = (p, data = DATA) => {
     return Boolean(entry && (entry.confirmed || !entry.evidence));
   }
   const profile = data.player_profiles?.[id];
+  if (data.award_eligibility?.length) return awardEligibility(id, "roy", data)?.eligibility_status === "Eligible";
   if (data.rookie_eligibility?.mode === "verified_high_school") {
     return data.rookie_candidates?.[id]?.confirmed === true
       && !data.rookie_eligibility.exclude?.includes(id);
@@ -50,8 +61,8 @@ const isLimited = () => Boolean(DATA.meta.limited);
 const hasBoxScoreStats = () => !isLimited() || Boolean(DATA.meta.box_score_archive);
 const partialBoxScoreStats = (stage = current.stage) => Boolean(DATA.stages[stage]?.stats_coverage
   && !DATA.stages[stage].stats_coverage.complete);
-const playerStatRanks = (player) => partialBoxScoreStats() && player.available_ranks ? player.available_ranks : player.ranks || {};
-const playerStatsQualified = (player) => partialBoxScoreStats() ? player.available_qualified : player.qualified;
+const playerStatRanks = (player, stage = current.stage) => partialBoxScoreStats(stage) && player.available_ranks ? player.available_ranks : player.ranks || {};
+const playerStatsQualified = (player, stage = current.stage) => partialBoxScoreStats(stage) ? Boolean(player.available_qualified) : player.qualified;
 // UAAP men's seasons from 84 on show the same coverage details as the Season 82 archive.
 const showsBoxScoreCoverage = () => Boolean(DATA.meta.box_score_archive)
   || (!isNcaa() && !isJuniors() && DATA.meta.season >= 84);
@@ -173,12 +184,18 @@ function awardSet() {
     mythical: AWARDS.mythical,
     fsa: { ...AWARDS.fsa, since: 87, who: "Highest-ranked foreign student-athlete · introduced in juniors in Season 87" },
   };
+  if (!isNcaa() && DATA.award_eligibility?.length) return {
+    ...AWARDS,
+    ...(DATA.meta.season <= 86 ? { mvp: { ...AWARDS.mvp, pick: () => true, who: "All players" } } : {}),
+    rookie: { ...AWARDS.rookie, pick: (p) => Boolean(awardEligibility(p.id, "roy")) || isRookie(p),
+      who: "First-season candidates; unresolved eligibility remains under review" },
+  };
   if (!isNcaa() && DATA.meta.season <= 86) return {
     ...AWARDS,
     mvp: { ...AWARDS.mvp, pick: () => true, who: "All players" },
     ...(DATA.rookie_eligibility?.mode === "verified_high_school"
       ? { rookie: { ...AWARDS.rookie, candidateKey: "rookie_candidates", officialKey: "roy", who: "Documented rookies straight from high school" } }
-      : DATA.rookie_eligibility ? { rookie: { ...AWARDS.rookie, who: "True freshmen from both eligible cohorts" } } : {}),
+      : DATA.rookie_eligibility ? { rookie: { ...AWARDS.rookie, who: DATA.rookie_eligibility.who || "True freshmen from both eligible cohorts" } } : {}),
   };
   if (!isNcaa()) return { ...AWARDS,
     ...(DATA.rookie_eligibility?.mode === "verified_high_school" ? {
@@ -208,7 +225,7 @@ function usesPublishedAwardSp() {
 
 function spRanking(pick, stage = current.stage) {
   const ranked = DATA.stages[stage].players
-    .filter((p) => p.qualified && p.sp !== null && pick(p))
+    .filter((p) => playerStatsQualified(p, stage) && p.sp !== null && pick(p))
     .map((p) => ({ ...p }))
     .sort((a, b) => b.sp - a.sp);
   ranked.forEach((p, i) => { p.awardRank = i && p.sp === ranked[i - 1].sp ? ranked[i - 1].awardRank : i + 1; });
@@ -225,14 +242,20 @@ function playerSpColumn() {
     rtNum(p.sp) + rankTag(playerStatRanks(p).sp) };
 }
 
-function awardDisqualification(id) {
-  return DATA.award_disqualifications?.[id];
+function awardDisqualification(id, awardKey = null) {
+  const entry = DATA.award_disqualifications?.[id];
+  return entry && (!entry.award || entry.award === awardKey || (Array.isArray(entry.award) && entry.award.includes(awardKey))) ? entry : null;
 }
 
 // Award winners in SP order.
 function awardWinners(award, ranked) {
   if (award.waiting) return [];
-  const eligible = ranked.filter((p) => !awardDisqualification(p.id));
+  const eligible = ranked.filter((p) => !awardDisqualification(p.id, award.key)
+    && !(award.key === "rookie" && awardEligibility(p.id, "roy")?.eligibility_status === "Ineligible"));
+  if (award.key === "rookie" && DATA.award_eligibility?.length) {
+    if (awardEligibilityRecords().some((entry) => entry.eligibility_status === "Unverified")) return [];
+    return eligible.filter((p) => awardEligibility(p.id, "roy")?.eligibility_status === "Eligible").slice(0, award.size);
+  }
   if (award.candidateKey) {
     const winner = DATA.awards?.[award.officialKey]?.id;
     if (winner) return ranked.filter((p) => p.id === winner);
@@ -261,9 +284,10 @@ function awardWinners(award, ranked) {
 }
 
 function awardDisqualificationBadge(p) {
-  const entry = awardDisqualification(p.id);
-  return entry ? ` <a class="status-tag status-blocked" href="${esc(entry.source)}"
-    title="${esc(entry.reason)}">Award ineligible</a>` : "";
+  const reviewed = awardView === "rookie" ? awardEligibility(p.id, "roy") : null;
+  if (reviewed?.eligibility_status === "Ineligible") return ` <button type="button" class="status-tag status-blocked eligibility-trigger" data-eligibility-id="${esc(p.id)}" data-eligibility-award="roy">ROY ineligible</button>`;
+  const entry = awardDisqualification(p.id, awardView);
+  return entry ? ` <button type="button" class="status-tag status-blocked eligibility-trigger" data-eligibility-id="${esc(p.id)}" data-eligibility-award="${esc(awardView)}">Award ineligible</button>` : "";
 }
 
 function awardPlayerLine(p) {
@@ -276,6 +300,7 @@ function awardPlayerLine(p) {
 
 function awardCard(key) {
   const award = awardSet()[key];
+  award.key = key;
   if (award.metric) {
     const lead = awardRanking(award)[0];
     return `<section class="card award-card"${lead ? ` data-team="${esc(lead.team)}"` : ""}>
@@ -304,7 +329,9 @@ function awardCard(key) {
         <span class="award-line">The UAAP first gave the Best FSA award in Season ${award.since}.
           ${pool[0] ? `Top FSA by SPs: ${esc(playerLabel(pool[0]))} (${esc(pool[0].team)}), ${rtNum(pool[0].sp)} SPs.` : ""}</span></div>`
     : award.waiting ? '<p class="muted small award-empty">Projected MVP appears once the semifinal field is set.</p>'
-    : !winners.length ? (award.candidateKey && pool.length ? '<p class="muted small award-empty">Eligibility needs confirmation. See the candidate list.</p>'
+    : !winners.length ? (award.key === "rookie" && DATA.award_eligibility?.length && pool.length
+      ? '<p class="muted small award-empty">Eligibility review is pending.</p>'
+    : award.candidateKey && pool.length ? '<p class="muted small award-empty">Eligibility needs confirmation. See the candidate list.</p>'
     : award.mustLeadOverall && pool.length ? notAwarded()
     : '<p class="muted small award-empty">No qualified players yet.</p>')
     : award.size === 1

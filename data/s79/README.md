@@ -12,6 +12,7 @@
 
 ## Corrections and judgment calls
 
+- Rookie of the Year eligibility followed the true-freshman rule, not simply first UAAP season. Jerrick Ahanmisi was ruled ineligible after taking an academic year before entering Adamson; Alvin Pasaol had prior college experience at Holy Cross of Davao College; and 23-year-old Robbie Manalang was not a direct high-school entrant. These players remain in the statistical race with an ROY-ineligible marker and remain eligible for other awards. Aljun Melecio was the published ROY. Sources are recorded in `season.json`.
 - Official game 50 (site game 56): UP 74, UST 69. The published archive had 75-69; the sheet, ABS-CBN and Inquirer say 74-69
   (Spin.ph prints 72-67).
 - Five totals include one bench or coach foul each, kept on the Team line: NU (game 40), DLSU (22), UST (43), ADU (32), FEU (51).
