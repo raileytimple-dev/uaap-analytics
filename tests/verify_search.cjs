@@ -366,18 +366,34 @@ for (const season of context.raw.seasons.filter((s) => s.has_players && s.stats_
   assert.match(text(answer('most sp accumulated 1st round')), /most 1st round SP accumulated/);
   assert.match(text(answer('Quiambao accumulated sp')), /Kevin Quiambao has accumulated [\d,]+ SP \([\d,]+ in the 1st round, [\d,]+ in the 2nd round/);
 
-  const span = new Map(); // person -> [first, last] season, UAAP men's regular season, Seasons 77-89
+  // seasons played: any box-score row, UAAP men's Seasons 76-89, across teams; a reserve year is a roster season with no games
+  const num = (key) => raw.seasons.find((s) => s.key === key);
+  const inRange = (m) => m.league === 'UAAP' && m.division === "Men's" && m.number >= 76 && m.number <= 89;
+  const played = new Map(); const reserve = new Map(); const named = new Map();
   for (const row of raw.players.rows) {
-    const meta = raw.seasons.find((s) => s.key === row[ix('season')]);
-    if (meta.league !== 'UAAP' || meta.division !== "Men's" || meta.number < 77 || meta.number > 89 || row[ix('stage')] === 'playoffs') continue;
-    const cur = span.get(row[ix('person')]) || [99, 0];
-    span.set(row[ix('person')], [Math.min(cur[0], meta.number), Math.max(cur[1], meta.number)]);
+    const m = num(row[ix('season')]); if (!inRange(m)) continue;
+    const id = row[ix('person')];
+    played.set(id, (played.get(id) || new Set()).add(m.number)); named.set(row[ix('name')], id);
   }
-  const spans = [...span.values()].map(([a, b]) => b - a + 1);
+  for (const [id, key] of raw.reserve.rows.map((r) => [r[0], r[1]])) {
+    const m = num(key); if (!played.has(id) || !inRange(m) || played.get(id).has(m.number)) continue;
+    reserve.set(id, (reserve.get(id) || new Set()).add(m.number));
+  }
+  const counts = [...played].map(([id, set]) => [set.size, set.size + (reserve.get(id)?.size || 0), !!reserve.get(id)?.size]);
+  const nPlayers = (re, n) => assert.match(text(answer(`players who played ${n}`)), re);
   assert.equal(parse('players who played 5+ years').intent, 'careerLength');
-  assert.match(text(answer('players who played 5+ years')), new RegExp(`${spans.filter((n) => n >= 5).length} players played 5\\+ seasons`));
-  assert.match(text(answer('players who played 1 season')), new RegExp(`${spans.filter((n) => n === 1).length} players played exactly 1 season`));
-  assert.match(text(answer('players who played 3 seasons')), new RegExp(`${spans.filter((n) => n === 3).length} players played exactly 3 seasons`));
+  nPlayers(new RegExp(`${counts.filter(([, total]) => total >= 5).length} players played 5\\+ seasons`), '5+ years');
+  for (const n of [1, 2, 3, 6]) {
+    const want = counts.filter(([p, total, hasReserve]) => p === n || (hasReserve && total === n)).length;
+    nPlayers(new RegExp(`${want} players? played exactly ${n} season`), `${n} season${n === 1 ? '' : 's'}`);
+  }
+  const seasonsOf = (fullName) => [...played.get(named.get(fullName))].sort((x, y) => x - y);
+  assert.deepEqual(seasonsOf('Tyrus Hill'), [80, 82]);            // Adamson, sat out a year, then La Salle: 2
+  assert.deepEqual(seasonsOf('Kurt Alfors Lojera'), [80, 82, 84]); // Adamson, then La Salle twice: 3
+  assert.equal(new Set([...named].filter(([n]) => /Tratt?er/.test(n)).map(([, id]) => id)).size, 1); // Trater = Tratter: one player
+  const bautista = named.get('Jorick Kyle A. Bautista');
+  assert.deepEqual([played.get(bautista).size, reserve.get(bautista).size], [5, 1]); // 5 played, 6 with the reserve year
+  assert.match(text(answer('players who played 6 seasons')), /Bautista/);
 }
 
 console.log('Verified search: leaders, stat synonyms, seasons and years, juniors and NCAA scope, fuzzy names, linked careers, comparisons, head-to-head, standings, champions, misses and typeahead, game highs, Finals, career totals, team records, shooting splits, stat lines, games played, career minutes, fouls, assist-to-turnover ratio, stage-stacked bars, made shots, streaks and season-average lines; ' + compared + ' season leader boards match the site.');

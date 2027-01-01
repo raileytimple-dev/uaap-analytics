@@ -162,6 +162,10 @@ function prepareSearchIndex(raw) {
     person.name = person.latest.name; // the newest season's spelling; every variant still matches
     person.surname = normalizeText(person.name).split(" ").filter((t) => !/^(jr|sr|ii|iii|iv)\.?$/.test(t)).at(-1);
   }
+  for (const row of raw.reserve?.rows || []) { // on a roster, in no box score (Seasons 84, 85, 89 list their reserves)
+    const person = people.get(row[0]);
+    if (person) (person.reserve ||= []).push({ season: row[1], team: row[2] });
+  }
   const aliasList = Object.entries(TEAM_ALIASES).flatMap(([code, names]) => names.map((name) => [normalizeText(name), code]))
     .sort((a, b) => b[0].length - a[0].length);
   return {
@@ -1449,50 +1453,63 @@ function answerWinPct(q) {
   });
 }
 
-// "Players who played 5+ years", "players who played 2 seasons": career length across S77-S89, by span (first to last season,
-// so a gap still counts: Webb S78-S84 is 7). "N" alone means a span of exactly N; "N+", "at least N" mean N or more.
+// "Players who played 5+ years", "players who played 2 seasons": the seasons a player actually appeared in a box score, Seasons 76-89,
+// across teams (a transfer is one player) and ignoring gaps: S80 and S84 is 2, Hill (ADU S80, DLSU S82) is 2, Lojera (ADU S80, DLSU S82 and S84) is 3.
+// A season on a roster without playing (a reserve year, where the roster lists reserves) is counted separately, so Bautista and Macalalag are
+// both 5 played and 6 with the reserve year. "N" alone means exactly N (played, or with the reserve year); "N+" or "at least N" means N or more.
 function answerCareerLength(q) {
   const yearsNeeded = q.careerYears || 5;
   const exact = !!q.careerExact;
-  const minSeason = 77, maxSeason = 89;
+  const minSeason = 76, maxSeason = 89;
+  const inRange = (key) => { const m = SEARCH.seasonByKey.get(key); return m && m.league === "UAAP" && m.division === "Men's" && m.number >= minSeason && m.number <= maxSeason; };
   const all = SEARCH.people
     .map((person) => {
-      const mine = person.rows.filter((r) => r.stage !== "playoffs" && Number(r.season) >= minSeason && Number(r.season) <= maxSeason && r.meta?.league === "UAAP" && r.meta?.division === "Men's");
+      const mine = person.rows.filter((r) => inRange(r.season));
       if (!mine.length) return null;
-      const seasons = [...new Set(mine.map((r) => Number(r.season)))];
-      const first = Math.min(...seasons), last = Math.max(...seasons);
-      const span = last - first + 1;
-      if (exact ? span !== yearsNeeded : span < yearsNeeded) return null;
-      const gp = mine.reduce((n, r) => n + (r.gp || 0), 0);
-      const pts = mine.reduce((n, r) => n + (r.pts_total || 0), 0);
-      const latest = [...mine].sort((x, y) => Number(y.season) - Number(x.season))[0];
-      return { id: person.id, name: person.name, latest, played: seasons.length, span, minSeason: first, maxSeason: last, gp, ppg: gp ? pts / gp : null,
-        crossed83: first < 83 && last > 83 };
+      const number = (key) => SEARCH.seasonByKey.get(key).number;
+      const played = [...new Set(mine.map((r) => number(r.season)))].sort((x, y) => x - y);
+      const reserve = [...new Set((person.reserve || []).filter((r) => inRange(r.season)).map((r) => number(r.season)))].filter((n) => !played.includes(n));
+      const total = played.length + reserve.length;
+      const matches = exact ? played.length === yearsNeeded || (reserve.length > 0 && total === yearsNeeded) : total >= yearsNeeded;
+      if (!matches) return null;
+      const regular = mine.filter((r) => r.stage !== "playoffs");
+      const gp = regular.reduce((n, r) => n + (r.gp || 0), 0);
+      const pts = regular.reduce((n, r) => n + (r.pts_total || 0), 0);
+      const bySeason = [...mine].sort((x, y) => number(x.season) - number(y.season));
+      const path = []; // teams in the order played, so a transfer reads ADU → DLSU
+      for (const r of bySeason) if (path.at(-1)?.team !== r.team) path.push({ team: r.team, season: r.season });
+      return { id: person.id, name: person.name, latest: bySeason.at(-1), played: played.length, reserve: reserve.length, total, path,
+        minSeason: played[0], maxSeason: played.at(-1), gp, ppg: gp ? pts / gp : null };
     })
     .filter(Boolean)
-    .sort((a, b) => (b.span - a.span) || (b.played - a.played) || (b.gp - a.gp) || (a.minSeason - b.minSeason));
+    .sort((a, b) => (b.played - a.played) || (b.total - a.total) || (b.gp - a.gp) || (a.minSeason - b.minSeason));
   const what = `${exact ? "exactly " : ""}${yearsNeeded}${exact ? "" : "+"} season${yearsNeeded === 1 && exact ? "" : "s"}`;
-  if (!all.length) {
-    return answerCard({ headline: `No players have a UAAP career span of ${esc(what)} (Seasons ${minSeason}–${maxSeason}) on file.` });
-  }
+  if (!all.length) return answerCard({ headline: `No players played ${esc(what)} in the UAAP (Seasons ${minSeason}–${maxSeason}) on file.` });
   const rows = all.slice(0, 100);
   const best = rows[0];
-  const headline = `<strong>${all.length} player${all.length === 1 ? "" : "s"}</strong> played ${esc(what)} in the UAAP (S${minSeason}–${maxSeason}), led by <a href="${playerUrl(best.latest)}">${esc(best.name)}</a> (${best.span === 1 ? `S${best.minSeason}` : `S${best.minSeason}–${best.maxSeason}, ${best.span} seasons`}${best.played !== best.span ? `, played in ${best.played}` : ""}).`;
+  const reserveNote = (r) => (r.reserve ? ` (+${r.reserve} reserve)` : "");
+  const headline = `<strong>${all.length} player${all.length === 1 ? "" : "s"}</strong> played ${esc(what)} in the UAAP (S${minSeason}–${maxSeason}), led by <a href="${playerUrl(best.latest)}">${esc(best.name)}</a> (${best.played} season${best.played === 1 ? "" : "s"}${reserveNote(best)}, ${best.minSeason === best.maxSeason ? `S${best.minSeason}` : `S${best.minSeason}–${best.maxSeason}`}).`;
+  const teams = (r) => r.path.map((x) => teamChip(x.team, x.season)).join(' <span class="muted">→</span> ');
   const cols = [
     { key: "rank", label: "#", render: (r, i) => i + 1 },
     { key: "name", label: "Player", left: true, sticky: true, render: (r) => `<a href="${playerUrl(r.latest)}">${esc(r.name)}</a>` },
-    { key: "span", label: "<strong>Span</strong>", render: (r) => `<strong>${r.span}</strong>` },
+    { key: "played", label: "<strong>Played</strong>", render: (r) => `<strong>${r.played}</strong>` },
+    { key: "reserve", label: "Reserve", render: (r) => (r.reserve ? `+${r.reserve}` : "—") },
     { key: "minSeason", label: "From", render: (r) => `S${r.minSeason}` },
     { key: "maxSeason", label: "To", render: (r) => `S${r.maxSeason}` },
-    { key: "played", label: "Played" },
+    { key: "team", label: "Teams", left: true, render: teams },
     { key: "gp", label: "GP" },
     { key: "ppg", label: "PPG", render: (r) => (r.ppg == null ? "—" : r.ppg.toFixed(1)) },
-    { key: "team", label: "Latest", render: (r) => teamChip(r.latest.team, r.latest.season) },
   ];
-  const sub = `Span = first season to last season on file, so a gap counts (Season 83 was not held${all.some((r) => r.crossed83) ? " and is counted in those spans" : ""}) · "Played" is the seasons with games · GP and PPG are regular season, Seasons ${minSeason}–${maxSeason}${all.length > rows.length ? ` · showing the top ${rows.length} of ${all.length}` : ""}`;
+  const reserveSeasons = [...new Set((SEARCH.people.flatMap((p) => p.reserve || [])).map((r) => SEARCH.seasonByKey.get(r.season)?.number))].filter(Boolean).sort((x, y) => x - y);
+  const partial = SEARCH.seasons.filter((s) => inRange(s.key) && s.stats_complete === false && s.coverage?.[1])
+    .map((s) => `Season ${s.number} has ${s.coverage[0]} of ${s.coverage[1]} elimination games`);
+  const sub = `Seasons with a box-score appearance, counted across teams (a transfer is one player) and skipping gaps or sit-out years · "Reserve" = a roster season with no games, only where the roster lists reserves (Seasons ${numberRanges(reserveSeasons)}) · GP and PPG are regular season`
+    + (partial.length ? ` · Box scores are incomplete: ${partial.join("; ")}, so a player's season there counts only if they appear in them` : "")
+    + (all.length > rows.length ? ` · showing the top ${rows.length} of ${all.length}` : "");
   return answerCard({
     headline, sub,
-    body: table("ask-career-length", cols, rows, { sortable: false, scrollLabel: "Players by career span" }),
+    body: table("ask-career-length", cols, rows, { sortable: false, scrollLabel: "Players by seasons played" }),
     related: ["Players who played 1 season", "Players who played 2 seasons", "Players who played 3 seasons", "Players who played 5+ years"].filter((r) => normalizeText(r) !== normalizeText(q.raw)).slice(0, 3),
   });
 }

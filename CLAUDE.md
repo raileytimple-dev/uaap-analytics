@@ -91,9 +91,16 @@ teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `streak`
   stacked-bar colors (`--chart-r1/-r2/-po`). New index fields `sp_reg`, `sp_r1`, `sp_r2`, `sp_po` (per player-season, from each stage's `totals.sp`, in
   `build_search_index.py`). The total is r1 + r2 + playoffs; Season 86's published season totals differ from its round sums by under 0.5%. UAAP only
   (the NCAA's PAV has no round totals); seasons with incomplete box scores (76-78) are left out and named. "SP" alone still gives the per-game boards.
-- `careerLength` intent: "players who played 1 season / 2 seasons / 5+ years", Seasons 77-89, by **span** (first to last season, so a gap counts:
-  Webb S78-S84 is 7 though he played in 5; Season 83 was not held and is counted in spans that cross it). "N" alone is exactly N, "N+" or "at least N" is N or more.
-  GP and PPG are summed over the player's regular-season rows.
+- `careerLength` intent: "players who played 1 season / 2 seasons / 5+ years", Seasons 76-89. It counts the seasons a player **appeared in a box score**,
+  across teams (a transfer is one player) and skipping gaps or sit-out years (the owner's rule, 2027-01-02): S80 plus S84 is 2; Hill (ADU S80, sat out,
+  DLSU S82) is 2; Lojera (ADU S80, DLSU S82 and S84) is 3; Phillips and Figueroa (S84-88) are 5. A **reserve** season is a roster season with no games,
+  shown apart ("5 played, +1 reserve"): Bautista (FEU) and Macalalag (DLSU) are on the Season 84 roster but played S85-89, so they match both 5 and 6.
+  Only Seasons 84, 85 and 89 rosters list reserves (`reserve` table in `search-index.json`, from profiles that are not in a box score, linked by the
+  profile's `history_ids`); Seasons 86-88 rosters list only players who played. "N" alone is exactly N (played, or with the reserve year); "N+" or "at least N" is N or more.
+  Seasons 76-78 have incomplete box scores, so a player's season there counts only if they appear in them (the answer says so).
+- Season 78's canonical name for `DLSU|A. Tratter` is now "Abu Tratter" (was "Abu Trater", the sheet's spelling; the README had already decided they are one
+  player): the index links an id across seasons only when the full names match, so Tratter was three players. Other same-team splits for the owner: Javillonar
+  ("Joeffrey" S76, "Jeoffrey" S78), Vito, Moralde, Asilum, Sheriff (another first name, same jersey), the two Rivero/Tolentino pairs listed in the Season 77-78 READMEs.
 - Rookie of the Year card (`award-race.js`): while a season's eligibility review has Unverified candidates the calculated pick is held, but the
   UAAP's official winner is now shown (labelled) instead of "Eligibility review is pending" (Seasons 77-89). `verify_award_eligibility_visible.cjs` expects that.
 
