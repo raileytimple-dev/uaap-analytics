@@ -85,6 +85,15 @@ teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `streak`
 
 ## Change log
 
+### 2027-01-02: Season 89 ROY fully reviewed (two statuses only); transfer and participation notes
+- Owner's instruction for Seasons 77-89: only Eligible or Ineligible on cards, researched per player with links, newest season first (one season per run). A player whose eligibility no source
+  establishes is **Ineligible with the missing evidence stated** (`no_evidence_of_direct_entry`, confidence low), not guessed Eligible. Findings live in `data/roy_research/s<N>.json`
+  (built by `scripts/build_roy_research_s89.py`) and are applied by `py -3.14 scripts/apply_roy_research.py <season>`; Ineligible players drop out of the candidate ranking.
+- Records may carry `transfer` ("Transferred in Season 88 from San Beda to UP.") and `participation_note` (sit-out year, residency, injury or clearance: stated apart, never treated as
+  ineligibility by itself). Both show in the eligibility dialog and on the player page's Awards section. The official ROY winner stays separate from the status.
+- Season 89: 20 Eligible, 35 Ineligible, 0 Unverified. `verify_award_eligibility_visible.cjs` holds the calculated pick only while a season still has Unverified records.
+  **Seasons 77-88 are still to do** (Season 88 next); they still carry Unverified records.
+
 ### 2027-01-02: green Eligible tags; Season 81 and 82 ROY research
 - Eligible ROY status is green (`.status-eligible`, tokens `--win`/`--win-soft`) in the Awards table and the eligibility dialog. Owner marked Season 80 Joson, Cullar and Flores Eligible
   (`owner_confirmed_eligible`); Gomez de Liano, Mallillin, Tibayan, Romero and Kwawukumey already were.

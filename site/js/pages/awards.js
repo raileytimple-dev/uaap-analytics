@@ -880,6 +880,8 @@ function bindAwardToggle() {
       <p class="small muted">${title}</p>
       ${isRoy ? `<p><span class="status-tag${entry.eligibility_status === "Ineligible" ? " status-blocked" : entry.eligibility_status === "Unverified" ? " status-pending" : entry.eligibility_status === "Eligible" ? " status-eligible" : ""}">${esc(entry.eligibility_status)}</span></p>` : ""}
       <p>${esc(explanation || "No explanation recorded.")}</p>
+      ${isRoy && entry.transfer ? `<p><strong>Transfer:</strong> ${esc(entry.transfer)}</p>` : ""}
+      ${isRoy && entry.participation_note ? `<p><strong>Participation:</strong> ${esc(entry.participation_note)}</p>` : ""}
       ${source ? `<p class="small"><a href="${esc(source)}" target="_blank" rel="noopener">${esc(entry.source_publication || entry.source_label || "Supporting source")}</a>${entry.rule_source_url ? ` · <a href="${esc(entry.rule_source_url)}" target="_blank" rel="noopener">Award rule</a>` : ""}</p>` : '<p class="small muted">No supporting source recorded.</p>'}`;
     dialog.querySelector(".eligibility-dialog-close").onclick = () => dialog.close();
     dialog.showModal();

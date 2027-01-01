@@ -27,9 +27,18 @@ for (const season of [77, 78, 79, 80, 81, 82, 84, 85, 86, 87, 88, 89]) {
   assert.match(html, /Unverified/.test(html) ? /Unverified/ : /status-eligible/);
   // Unresolved candidates hold the calculated pick; only the UAAP's official winner may be shown.
   const shown = JSON.parse(run('JSON.stringify(awardWinners({ ...awardSet().rookie, key: "rookie" }, awardRanking({ ...awardSet().rookie, key: "rookie" })).map((p) => p.id))'));
-  assert.deepEqual(shown, [context.fixture.awards.roy.id],
-    `Season ${season} shows only the official ROY while candidates are unresolved`);
-  assert.match(html, /Official winner · calculated race still under eligibility review/);
+  const unresolved = context.fixture.award_eligibility.some((entry) => entry.eligibility_status === 'Unverified');
+  assert.ok(context.fixture.award_eligibility.every((entry) => ['Eligible', 'Ineligible', 'Unverified'].includes(entry.eligibility_status)));
+  if (unresolved) {
+    assert.deepEqual(shown, [context.fixture.awards.roy.id],
+      `Season ${season} shows only the official ROY while candidates are unresolved`);
+    assert.match(html, /Official winner · calculated race still under eligibility review/);
+  } else {
+    // Fully reviewed season: the calculated pick comes from Eligible players only; the official winner is shown apart.
+    const eligibleIds = new Set(context.fixture.award_eligibility.filter((entry) => entry.eligibility_status === 'Eligible').map((entry) => entry.player_id));
+    assert.ok(shown.every((id) => eligibleIds.has(id)), `Season ${season} ROY pick is an Eligible player`);
+    assert.doesNotMatch(html, /under eligibility review/);
+  }
 }
 const decisions = [
   [77, 'ADMU|A. Tolentino', 'Eligible'],

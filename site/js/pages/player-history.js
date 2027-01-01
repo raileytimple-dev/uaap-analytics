@@ -275,7 +275,7 @@ function playerProfileAwards(rows, seasonData) {
           `<li>${key === "mvp" ? icon("star", "player-award-star") : ""}<a href="${href("awards/" + key, "season", row.seasonKey || String(row.season))}">${esc(label)}</a></li>`).join("")}
         ${(() => {
           const entry = royIneligibleRecord(row, seasonData);
-          return entry ? `<li><span class="status-tag status-blocked">ROY ineligible</span> <span class="small muted">${esc(entry.explanation || "")}</span></li>` : "";
+          return entry ? `<li><span class="status-tag status-blocked">ROY ineligible</span> <span class="small muted">${esc(entry.explanation || "")}${entry.transfer ? ` ${esc(entry.transfer)}` : ""}${entry.participation_note ? ` ${esc(entry.participation_note)}` : ""}</span></li>` : "";
         })()}
       </ul>
     </li>`).join("")}</ul>`;

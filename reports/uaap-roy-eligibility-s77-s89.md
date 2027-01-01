@@ -17,6 +17,6 @@ The site lists potential candidates from a first-year roster tag, first linked U
 | 86 | 52 | 1 | 12 | 39 | Previously seeded pilot reviews. |
 | 87 | 52 | 3 | 3 | 46 | Previously seeded reviews. |
 | 88 | 44 | 7 | 5 | 32 | Previously seeded reviews. |
-| 89 | 55 | 17 | 4 | 34 | Previously seeded reviews, including roster-only candidates. |
+| 89 | 55 | 20 | 35 | 0 | Fully reviewed 2027-01-02 (`data/roy_research/s89.json`): 34 players researched with links. Ineligible: one-and-dones with NCAA careers (Jumawan, Roberts, Kapihe, Vazquez, Sevilla), transfers (Payosing, Dimaculangan, Poyos, Ogana, Laconsay, Alao) and players already in a program earlier. 13 first-year-listed players with no source found for direct entry are Ineligible with the missing evidence stated. Official ROY Alas stays Eligible. |
 
-**Open work:** 443 of 607 review records remain Unverified. No one is marked Ineligible merely for failing to win or for an empty search. The static site keeps research records in season JSON; browser manual edits are local to that browser and should be reconciled into the source records before publication as verified history.
+**Open work:** 409 of 607 review records remain Unverified. No one is marked Ineligible merely for failing to win or for an empty search. The static site keeps research records in season JSON; browser manual edits are local to that browser and should be reconciled into the source records before publication as verified history.
