@@ -253,7 +253,11 @@ function awardWinners(award, ranked) {
   const eligible = ranked.filter((p) => !awardDisqualification(p.id, award.key)
     && !(award.key === "rookie" && awardEligibility(p.id, "roy")?.eligibility_status === "Ineligible"));
   if (award.key === "rookie" && DATA.award_eligibility?.length) {
-    if (awardEligibilityRecords().some((entry) => entry.eligibility_status === "Unverified")) return [];
+    if (awardEligibilityRecords().some((entry) => entry.eligibility_status === "Unverified")) {
+      // The calculated pick waits for the review, but the UAAP's official winner is a fact: keep showing it.
+      const official = DATA.awards?.roy?.id;
+      return official ? ranked.filter((p) => p.id === official).slice(0, 1) : [];
+    }
     return eligible.filter((p) => awardEligibility(p.id, "roy")?.eligibility_status === "Eligible").slice(0, award.size);
   }
   if (award.candidateKey) {
@@ -323,6 +327,8 @@ function awardCard(key) {
       <span class="award-line">No FSA tops the overall SP race. Top FSA: ${esc(playerLabel(top))} (${esc(top.team)}),
         ${rtNum(top.sp)} SPs, No. ${place} overall.</span></div>`;
   };
+  const officialRoyOnly = award.key === "rookie" && Boolean(DATA.award_eligibility?.length)
+    && awardEligibilityRecords().some((entry) => entry.eligibility_status === "Unverified");
   const notYet = award.since && DATA.meta.season < award.since;
   const body = notYet
     ? `<div class="award-winner"><strong class="muted">Not yet an award</strong>
@@ -342,6 +348,7 @@ function awardCard(key) {
           <span class="award-team">${esc(teamName(lead.team))}</span>
           <span class="award-sp-big"><strong>${rtNum(lead.sp)}</strong> ${rtPlural()}</span>
           <span class="award-line">${num(lead.pts)} PTS · ${num(lead.reb)} REB · ${num(lead.ast)} AST</span>
+          ${officialRoyOnly ? '<span class="award-line muted">Official winner · calculated race still under eligibility review</span>' : ""}
           <a class="icon-link small" href="${href("player/" + encodeURIComponent(lead.id), "season")}">Player page${icon("chevron-right")}</a>
         </div>`
       : `<ol class="award-list">${winners.map((p) => `<li>${awardPlayerLine(p)}</li>`).join("")}</ol>`;

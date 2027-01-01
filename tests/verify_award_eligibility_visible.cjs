@@ -24,8 +24,11 @@ for (const season of [77, 78, 79, 80, 81, 82, 84, 85, 86, 87, 88, 89]) {
   if (season !== 77) assert.match(html, /ROY ineligible/);
   assert.doesNotMatch(html, /eligibility-inline/);
   assert.match(html, /Unverified/);
-  assert.equal(run('awardWinners({ ...awardSet().rookie, key: "rookie" }, awardRanking({ ...awardSet().rookie, key: "rookie" })).length'), 0,
-    `Season ${season} cannot finalize ROY with unresolved candidates`);
+  // Unresolved candidates hold the calculated pick; only the UAAP's official winner may be shown.
+  const shown = JSON.parse(run('JSON.stringify(awardWinners({ ...awardSet().rookie, key: "rookie" }, awardRanking({ ...awardSet().rookie, key: "rookie" })).map((p) => p.id))'));
+  assert.deepEqual(shown, [context.fixture.awards.roy.id],
+    `Season ${season} shows only the official ROY while candidates are unresolved`);
+  assert.match(html, /Official winner · calculated race still under eligibility review/);
 }
 const decisions = [
   [77, 'ADMU|A. Tolentino', 'Eligible'],
