@@ -85,14 +85,14 @@ teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `streak`
 
 ## Change log
 
-### 2027-01-02: ROY review from the Pinoy Basketball Miscellany rosters, Seasons 77-84
+### 2027-01-02: ROY review from the Pinoy Basketball Miscellany rosters, Seasons 77-88
 - The owner found the blog's UAAP men's roster posts (`pinoybasketballmiscellany.blogspot.com/<year>/<month>/uaap-season-<N>-mens-basketball-rosters.html`, Seasons 64-88): each table has
   No, Player, Pos, Ht, **Yr** (year in school, `1f` = first-year foreigner) and **School** (high school plus "trans from ..."). `scripts/fetch_rosters.py` downloads them to `research/rosters/s<N>.json`
   (teams follow table order); `scripts/roster_roy_review.py <seasons> [--write]` reviews every still-Unverified ROY record against them: Yr 2+ is removed (second season or later), Yr 1 from a
   high school is Eligible, Yr 1 with a college transfer is Ineligible, and a blank school, a country only or an unclear "trans from" stays Unverified. Decided records are never changed.
-  Season 84 was done by hand from the same page. Unverified now: 77: 13, 78: 22, 79: 11, 80: 5, 81: 7, 82: 7, 84: 14.
+  Season 84 was done by hand from the same page. Seasons 85-88 got the same pass (roster findings replace any still-Unverified record, so rerunning `build_roy_research_s87/88/89.py` afterwards would undo them). Unverified now: 77: 13, 78: 22, 79: 11, 80: 5, 81: 7, 82: 7, 84: 14, 85: 14, 86: 10, 87: 9, 88: 8 (89: 13, no roster post yet).
 - Missing-player check (roster Yr 1 players with box-score games but no ROY record, Seasons 77-82, 84): none except two Season 77 transfers, Sargent and Tratter, now added as Ineligible. Season 80's
-  DLSU Gabe Capacio (Yr 1, Ateneo HS) has no record because the site joins him to Ateneo's Gwyne Capacio (Seasons 76-78); the roster shows two different players, so the join is the owner's to review.
+  DLSU Gabe Capacio (Yr 1, Ateneo HS) was missing because the site joined him to Ateneo's Gwyne Capacio (Seasons 76-78); the roster shows two different players, so the owner had the join removed (`uaap_careers.json`) and Gabe is now Eligible in Season 80. Season 88's Jolo Navarro stays Eligible (Spin.ph, juniors) although the roster says 'trans from CEU'; it does not say college or high school.
 - The blog's `Yr` is the blog's own count, not proof: a player whose Yr contradicts the box scores (Salim S81, Beltran S82) is not a rookie.
 
 ### 2027-01-02: Seasons 87-89 ROY researched; second-season players removed; transfer and participation notes

@@ -1183,6 +1183,21 @@
       "verification_date": "2027-01-02",
       "manual_override": false,
       "search_query": "\"Allen Toribio\" UAAP Season 80 UE Red Warriors Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
+    },
+    {
+      "player_id": "DLSU|G. Capacio",
+      "season": 80,
+      "award_type": "roy",
+      "eligibility_status": "Eligible",
+      "reason_code": "direct_from_high_school",
+      "explanation": "The Season 80 roster lists Gabrielle \"Gabe\" Capacio in year 1 from Ateneo HS, with no college or transfer noted. He is a different player from Ateneo's Gwayne Matthew Capacio (Seasons 76-78, DLS-Zobel), and the two are no longer joined.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 80 rosters)",
+      "evidence_excerpt": "Gabrielle Martin \"Gabe\" Capacio | F | 6-2 | 1 | Ateneo HS",
+      "verification_confidence": "medium",
+      "verification_date": "2027-01-02",
+      "manual_override": false,
+      "search_query": "\"Issa Seny Diouf Gaye\" UAAP Season 80 NU Bulldogs Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
     }
   ],
   "award_eligibility_rules": {

@@ -5,7 +5,7 @@ Usage: py -3.14 scripts/roster_roy_review.py 80 81 [--write]"""
 import json, re, sys, unicodedata
 from pathlib import Path
 ROOT = Path(__file__).parents[1]
-URL = {77: "2025/08", 78: "2025/09", 79: "2025/09", 80: "2025/09", 81: "2026/01", 82: "2026/01", 84: "2026/01", 85: "2026/02", 86: "2026/02", 87: "2026/02"}
+URL = {88: "2025/09", 77: "2025/08", 78: "2025/09", 79: "2025/09", 80: "2025/09", 81: "2026/01", 82: "2026/01", 84: "2026/01", 85: "2026/02", 86: "2026/02", 87: "2026/02"}
 COUNTRY = re.compile(r"^(Nigeria|Cameroon|Senegal|Mali|Italy|Congo|Australia|Autralia|New Zealand|Norway|Ghana|Sierra Leone|Benin|Guam|Greece|Germany|Japan|Korea|USA|US)\b", re.I)
 COLLEGE = re.compile(r"college|univ|\bu\.|\bu\b|tip\b|\buv\b|ust|\bue\b|feu|dlsu|de la salle|la salle|ateneo|\bup\b|\bnu\b|adamson|jru|ceu|\bsti\b|lyceum|fatima|emilio|perpetual|letran|san beda|benilde|state|\bcc\b|\(us\)|mapua|arellano|san sebastian|jose rizal|southwestern|highline|portland|miami|michigan|young harris|illinois|creighton|cal |wake forest|cebu|diliman|san carlos|maine|cypress|pomona|hancock|phoenix|deanza|valley city|trace|cit\b|rtu|lpu|ub\b|mindanao|davao", re.I)
 def norm(s):
@@ -44,7 +44,7 @@ def main():
         cfg = json.load(open(ROOT / f"data/s{season}/season.json", encoding="utf-8"))
         rpath = ROOT / f"data/roy_research/s{season}.json"
         res = json.load(open(rpath, encoding="utf-8")) if rpath.exists() else {"season": season, "reviewed": "2027-01-02", "records": [], "removed": {}}
-        done = {r["player_id"] for r in res["records"]} | set(res["removed"])
+        done = set(res["removed"])
         tally = {}; notfound = []; amb = []; conflicts = []
         for rec in cfg["award_eligibility"]:
             pid = rec["player_id"]; team = pid.split("|")[0]
@@ -58,6 +58,7 @@ def main():
                 continue
             tally[st] = tally.get(st, 0) + 1
             if not write: continue
+            res["records"] = [x for x in res["records"] if x["player_id"] != pid]
             if st == "Removed":
                 res["removed"][pid] = f"Roster year {m[0][5]} ({m[0][2]}): second season or later."
             else:

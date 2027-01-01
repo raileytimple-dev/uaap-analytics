@@ -3,18 +3,6 @@
   "reviewed": "2027-01-02",
   "records": [
     {
-      "player_id": "ADMU|D. Adili",
-      "eligibility_status": "Unverified",
-      "reason_code": "conflicting_sources",
-      "explanation": "Unverified: sources disagree on his route to Ateneo. One says he moved to Ateneo in 2024 after time at New Era University; another says he came up from Ateneo de Davao. Whether he had played college basketball is not settled.",
-      "source_url": "https://www.gmanetwork.com/news/sports/basketball/990691/who-was-divine-adili-ateneo-fsa-who-passed-in-drowning-incident/story/",
-      "source_publication": "GMA News",
-      "evidence_excerpt": "Unverified: sources disagree on his route to Ateneo. One says he moved to Ateneo in 2024 after time at New Era University; another says he came up from Ateneo de Davao. Whether he had played college basketball is not settled.",
-      "transfer": "Reported move to Ateneo in 2024 from New Era University (one source; another says Ateneo de Davao).",
-      "participation_note": "",
-      "verification_confidence": "medium"
-    },
-    {
       "player_id": "UE|T. Lagat",
       "eligibility_status": "Unverified",
       "reason_code": "awaiting_evidence",
@@ -22,18 +10,6 @@
       "source_url": "",
       "source_publication": "",
       "evidence_excerpt": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. The roster lists him as a first-year player.",
-      "transfer": "",
-      "participation_note": "",
-      "verification_confidence": "low"
-    },
-    {
-      "player_id": "UE|D. Despi",
-      "eligibility_status": "Unverified",
-      "reason_code": "awaiting_evidence",
-      "explanation": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. The roster lists him as unlisted.",
-      "source_url": "",
-      "source_publication": "",
-      "evidence_excerpt": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. The roster lists him as unlisted.",
       "transfer": "",
       "participation_note": "",
       "verification_confidence": "low"
@@ -99,18 +75,6 @@
       "verification_confidence": "medium"
     },
     {
-      "player_id": "UE|C. Cruz Dumont",
-      "eligibility_status": "Unverified",
-      "reason_code": "awaiting_evidence",
-      "explanation": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. The roster lists him as a first-year player.",
-      "source_url": "",
-      "source_publication": "",
-      "evidence_excerpt": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. The roster lists him as a first-year player.",
-      "transfer": "",
-      "participation_note": "",
-      "verification_confidence": "low"
-    },
-    {
       "player_id": "UP|M. Palanca",
       "eligibility_status": "Eligible",
       "reason_code": "direct_from_high_school",
@@ -121,18 +85,6 @@
       "transfer": "",
       "participation_note": "",
       "verification_confidence": "medium"
-    },
-    {
-      "player_id": "UE|M. Tanedo",
-      "eligibility_status": "Unverified",
-      "reason_code": "awaiting_evidence",
-      "explanation": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. The roster lists him as a first-year player.",
-      "source_url": "",
-      "source_publication": "",
-      "evidence_excerpt": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. The roster lists him as a first-year player.",
-      "transfer": "",
-      "participation_note": "",
-      "verification_confidence": "low"
     },
     {
       "player_id": "UP|M. Yniguez",
@@ -171,30 +123,6 @@
       "verification_confidence": "medium"
     },
     {
-      "player_id": "UE|J. Distrito",
-      "eligibility_status": "Unverified",
-      "reason_code": "awaiting_evidence",
-      "explanation": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. The roster lists him as unlisted.",
-      "source_url": "",
-      "source_publication": "",
-      "evidence_excerpt": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. The roster lists him as unlisted.",
-      "transfer": "",
-      "participation_note": "",
-      "verification_confidence": "low"
-    },
-    {
-      "player_id": "DLSU|G. Gomez",
-      "eligibility_status": "Unverified",
-      "reason_code": "awaiting_evidence",
-      "explanation": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. The roster lists him as a first-year player.",
-      "source_url": "",
-      "source_publication": "",
-      "evidence_excerpt": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. The roster lists him as a first-year player.",
-      "transfer": "",
-      "participation_note": "",
-      "verification_confidence": "low"
-    },
-    {
       "player_id": "ADMU|L. Fjellvang",
       "eligibility_status": "Unverified",
       "reason_code": "awaiting_evidence",
@@ -202,42 +130,6 @@
       "source_url": "",
       "source_publication": "",
       "evidence_excerpt": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. The roster lists him as unlisted.",
-      "transfer": "",
-      "participation_note": "",
-      "verification_confidence": "low"
-    },
-    {
-      "player_id": "DLSU|R. Melencio",
-      "eligibility_status": "Unverified",
-      "reason_code": "awaiting_evidence",
-      "explanation": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. The roster lists him as unlisted.",
-      "source_url": "",
-      "source_publication": "",
-      "evidence_excerpt": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. The roster lists him as unlisted.",
-      "transfer": "",
-      "participation_note": "",
-      "verification_confidence": "low"
-    },
-    {
-      "player_id": "UST|J. Sevilla",
-      "eligibility_status": "Unverified",
-      "reason_code": "awaiting_evidence",
-      "explanation": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. The roster lists him as a first-year player.",
-      "source_url": "",
-      "source_publication": "",
-      "evidence_excerpt": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. The roster lists him as a first-year player.",
-      "transfer": "",
-      "participation_note": "",
-      "verification_confidence": "low"
-    },
-    {
-      "player_id": "ADU|H. Demisana",
-      "eligibility_status": "Unverified",
-      "reason_code": "awaiting_evidence",
-      "explanation": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. The roster lists him as a first-year player.",
-      "source_url": "",
-      "source_publication": "",
-      "evidence_excerpt": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. The roster lists him as a first-year player.",
       "transfer": "",
       "participation_note": "",
       "verification_confidence": "low"
@@ -259,30 +151,6 @@
       "eligibility_status": "Unverified",
       "reason_code": "awaiting_evidence",
       "explanation": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. The roster lists him as unlisted.",
-      "source_url": "",
-      "source_publication": "",
-      "evidence_excerpt": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. The roster lists him as unlisted.",
-      "transfer": "",
-      "participation_note": "",
-      "verification_confidence": "low"
-    },
-    {
-      "player_id": "FEU|A. Macapagal",
-      "eligibility_status": "Unverified",
-      "reason_code": "awaiting_evidence",
-      "explanation": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. The roster lists him as a first-year player.",
-      "source_url": "",
-      "source_publication": "",
-      "evidence_excerpt": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. The roster lists him as a first-year player.",
-      "transfer": "",
-      "participation_note": "",
-      "verification_confidence": "low"
-    },
-    {
-      "player_id": "ADU|C. Ronzone",
-      "eligibility_status": "Unverified",
-      "reason_code": "awaiting_evidence",
-      "explanation": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. Adamson added 'Ronzone twins' for Season 87 (Manila Bulletin, January 2024); if he is one of them, Season 88 is his second season. Not confirmed.",
       "source_url": "",
       "source_publication": "",
       "evidence_excerpt": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. The roster lists him as unlisted.",
@@ -315,30 +183,6 @@
       "verification_confidence": "low"
     },
     {
-      "player_id": "DLSU|D. Dagdag",
-      "eligibility_status": "Unverified",
-      "reason_code": "awaiting_evidence",
-      "explanation": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. The roster lists him as unlisted.",
-      "source_url": "",
-      "source_publication": "",
-      "evidence_excerpt": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. The roster lists him as unlisted.",
-      "transfer": "",
-      "participation_note": "",
-      "verification_confidence": "low"
-    },
-    {
-      "player_id": "FEU|C. Amos",
-      "eligibility_status": "Unverified",
-      "reason_code": "awaiting_evidence",
-      "explanation": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. FEU reported acquiring Amos on July 23, 2025 (same report as Owens); his prior school is not stated.",
-      "source_url": "",
-      "source_publication": "",
-      "evidence_excerpt": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. The roster lists him as unlisted.",
-      "transfer": "",
-      "participation_note": "",
-      "verification_confidence": "low"
-    },
-    {
       "player_id": "NU|J. Navarro",
       "eligibility_status": "Eligible",
       "reason_code": "direct_from_high_school",
@@ -351,20 +195,143 @@
       "verification_confidence": "medium"
     },
     {
-      "player_id": "NU|V. Reyes",
+      "player_id": "ADMU|D. Adili",
       "eligibility_status": "Unverified",
       "reason_code": "awaiting_evidence",
-      "explanation": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. NU tapped Adamson junior champion Vince Reyes in April 2024 (Rappler), which may put him in NU's program since Season 87; the link to this player is not confirmed.",
-      "source_url": "",
-      "source_publication": "",
-      "evidence_excerpt": "Unverified: no source was found showing his prior school, high school graduation year or any college or Team B play, so direct entry from high school is neither shown nor ruled out. The roster lists him as a first-year player.",
+      "explanation": "Unverified: the roster shows year 1 and 'Nigeria / trans from New Era' without saying whether the earlier school was college or high school.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-88-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 88 rosters)",
+      "evidence_excerpt": "Unverified: the roster shows year 1 and 'Nigeria / trans from New Era' without saying whether the earlier school was college or high school.",
       "transfer": "",
       "participation_note": "",
-      "verification_confidence": "low"
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "UE|D. Despi",
+      "eligibility_status": "Eligible",
+      "reason_code": "direct_from_high_school",
+      "explanation": "The Season 88 roster lists year 1 from UE HS, with no college or transfer noted.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-88-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 88 rosters)",
+      "evidence_excerpt": "The Season 88 roster lists year 1 from UE HS, with no college or transfer noted.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "UE|C. Cruz Dumont",
+      "eligibility_status": "Unverified",
+      "reason_code": "awaiting_evidence",
+      "explanation": "Unverified: the roster shows year 1 and 'trans from Western Ontario (CAN)' without saying whether the earlier school was college or high school.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-88-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 88 rosters)",
+      "evidence_excerpt": "Unverified: the roster shows year 1 and 'trans from Western Ontario (CAN)' without saying whether the earlier school was college or high school.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "UE|M. Tanedo",
+      "eligibility_status": "Eligible",
+      "reason_code": "direct_from_high_school",
+      "explanation": "The Season 88 roster lists year 1 from West Nottingham Academy (MD), with no college or transfer noted.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-88-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 88 rosters)",
+      "evidence_excerpt": "The Season 88 roster lists year 1 from West Nottingham Academy (MD), with no college or transfer noted.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "UE|J. Distrito",
+      "eligibility_status": "Eligible",
+      "reason_code": "direct_from_high_school",
+      "explanation": "The Season 88 roster lists year 1 from Arellano HS, with no college or transfer noted.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-88-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 88 rosters)",
+      "evidence_excerpt": "The Season 88 roster lists year 1 from Arellano HS, with no college or transfer noted.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "DLSU|G. Gomez",
+      "eligibility_status": "Eligible",
+      "reason_code": "direct_from_high_school",
+      "explanation": "The Season 88 roster lists year 1 from DLSU-Greenhills, with no college or transfer noted.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-88-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 88 rosters)",
+      "evidence_excerpt": "The Season 88 roster lists year 1 from DLSU-Greenhills, with no college or transfer noted.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "DLSU|R. Melencio",
+      "eligibility_status": "Eligible",
+      "reason_code": "direct_from_high_school",
+      "explanation": "The Season 88 roster lists year 1 from DLSU-Zobel, with no college or transfer noted.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-88-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 88 rosters)",
+      "evidence_excerpt": "The Season 88 roster lists year 1 from DLSU-Zobel, with no college or transfer noted.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "UST|J. Sevilla",
+      "eligibility_status": "Eligible",
+      "reason_code": "direct_from_high_school",
+      "explanation": "The Season 88 roster lists year 1 from DLSU-Zobel, with no college or transfer noted.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-88-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 88 rosters)",
+      "evidence_excerpt": "The Season 88 roster lists year 1 from DLSU-Zobel, with no college or transfer noted.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "ADU|H. Demisana",
+      "eligibility_status": "Eligible",
+      "reason_code": "direct_from_high_school",
+      "explanation": "The Season 88 roster lists year 1 from UPIS, with no college or transfer noted.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-88-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 88 rosters)",
+      "evidence_excerpt": "The Season 88 roster lists year 1 from UPIS, with no college or transfer noted.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "DLSU|D. Dagdag",
+      "eligibility_status": "Eligible",
+      "reason_code": "direct_from_high_school",
+      "explanation": "The Season 88 roster lists year 1 from Xavier, with no college or transfer noted.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-88-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 88 rosters)",
+      "evidence_excerpt": "The Season 88 roster lists year 1 from Xavier, with no college or transfer noted.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "FEU|C. Amos",
+      "eligibility_status": "Ineligible",
+      "reason_code": "collegiate_transferee",
+      "explanation": "The Season 88 roster lists year 1 with 'Brisbane State HS (AUS) / trans from DLSU'.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-88-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 88 rosters)",
+      "evidence_excerpt": "The Season 88 roster lists year 1 with 'Brisbane State HS (AUS) / trans from DLSU'.",
+      "transfer": "Transferred in from DLSU (per the Season 88 roster).",
+      "participation_note": "",
+      "verification_confidence": "medium"
     }
   ],
   "removed": {
     "UP|J. Coronel": "Joined UP from La Salle Green Hills in 2023 (Rappler) and is on UP's Season 88 roster: in the program since Season 86.",
-    "ADU|L. Perez": "Roster lists him as a 4th-year player: Season 88 is not his first season."
+    "ADU|L. Perez": "Roster lists him as a 4th-year player: Season 88 is not his first season.",
+    "FEU|A. Macapagal": "Roster year 3 (Alcen Macapagal): second season or later.",
+    "ADU|C. Ronzone": "Roster year 2 (Cade Ronzone): second season or later.",
+    "NU|V. Reyes": "Roster year 2 (Vince Reyes): second season or later."
   }
 }
