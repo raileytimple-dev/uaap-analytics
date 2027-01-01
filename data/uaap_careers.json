@@ -2206,5 +2206,77 @@
       "78": "ADU|J. Escalambre"
     },
     "history_only": true
+  },
+  {
+    "id": "UP|C. Vito",
+    "played": [
+      77,
+      78,
+      79,
+      80,
+      81
+    ],
+    "ids": {
+      "77": "UP|A. Vito"
+    },
+    "history_only": true,
+    "note": "Same player: same team, surname and jersey, only the first name differs between seasons; the owner confirmed and asked for one name (January 2027).",
+    "full_name": "Christopher Vito"
+  },
+  {
+    "id": "UP|C. Moralde",
+    "played": [
+      77,
+      78,
+      79
+    ],
+    "ids": {
+      "77": "UP|D. Moralde"
+    },
+    "history_only": true,
+    "note": "Same player: same team, surname and jersey, only the first name differs between seasons; the owner confirmed and asked for one name (January 2027).",
+    "full_name": "Christian Moralde"
+  },
+  {
+    "id": "UP|R. Asilum",
+    "played": [
+      77,
+      78,
+      79
+    ],
+    "ids": {
+      "77": "UP|H. Asilum",
+      "78": "UP|H. Asilum"
+    },
+    "history_only": true,
+    "note": "Same player: same team, surname and jersey, only the first name differs between seasons; the owner confirmed and asked for one name (January 2027).",
+    "full_name": "Renzar Asilum"
+  },
+  {
+    "id": "UST|J. Sheriff",
+    "played": [
+      76,
+      77,
+      78,
+      79
+    ],
+    "ids": {
+      "76": "UST|S. Sheriff",
+      "77": "UST|S. Sheriff",
+      "78": "UST|S. Sheriff"
+    },
+    "history_only": true,
+    "note": "Same player: same team, surname and jersey, only the first name differs between seasons; the owner confirmed and asked for one name (January 2027). (Season 76 jersey #18, later #6.)",
+    "full_name": "Jon Sheriff"
+  },
+  {
+    "id": "NU|J. Javillonar",
+    "played": [
+      76,
+      78
+    ],
+    "history_only": true,
+    "note": "Same player: same team, surname and jersey, only the first name differs between seasons; the owner confirmed and asked for one name (January 2027).",
+    "full_name": "Jeoffrey Javillonar"
   }
 ]

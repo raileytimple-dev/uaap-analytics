@@ -4,12 +4,13 @@ Run after building the season site data. This never changes player statistics.
 Unknown eligibility stays Unverified, including an uncorroborated roster year.
 """
 import json
+import sys
 from pathlib import Path
 from urllib.parse import urlparse
 
 ROOT = Path(__file__).resolve().parents[1]
 TODAY = "2027-01-01"
-SEASONS = (77, 78, 79, 80, 81, 82, 84, 85)
+SEASONS = tuple(int(value) for value in sys.argv[1:]) or (77, 78, 79, 80, 81, 82, 84, 85)
 
 RULE = "https://www.dugout.ph/2015/11/caracut-takes-rookie-of-year-award.html"
 S84_RULE = "https://tiebreakertimes.com.ph/tbt/tamayo-abarrientos-phillips-figure-in-three-way-uaap-roy-race/237133"
@@ -76,6 +77,38 @@ DECISIONS = {
 }
 
 
+# Research supplied by the owner (January 2027) that names the publication but gives no link, so `source_url` stays empty and the
+# confidence is "medium". Tuple: status, reason code, explanation, publication ("+N" = N more sources the research did not name).
+# "Unverified" stays Unverified even when the note says "likely eligible".
+NO_LINK = {
+    80: {
+        "FEU|J. Parker": ("Ineligible", "previous_collegiate_experience", "Previously played collegiate basketball for Southwestern University in the CESAFI.", "Philstar"),
+        "UP|J. Manzo": ("Ineligible", "collegiate_transferee", "Transferred from the University of the Visayas in 2016 after playing collegiate basketball.", "Tiebreaker Times"),
+        "UE|M. Maloles": ("Ineligible", "previous_collegiate_experience", "Previously played for Rizal Technological University in the NAASCU in 2015.", "Servinio's Sports Etc. (+1 more source)"),
+        "NU|E. Joson": ("Unverified", "graduation_year_unconfirmed", "Previously attended Ateneo High School and Traill International School in Thailand. The exact high school graduation year remains unconfirmed; likely eligible.", "bleachersbrew.blogspot.com (+1 more source)"),
+        "ADMU|G. Mamuyac": ("Ineligible", "previous_team_b_experience", "Graduated from Ateneo High School in 2016 and spent one year with Ateneo Team B (Glory Be).", "Tiebreaker Times"),
+        "ADU|K. Lojera": ("Ineligible", "previous_collegiate_experience", "Previously played collegiate basketball for Foothill College in California, USA.", "Tiebreaker Times"),
+        "ADMU|T. Tio": ("Ineligible", "not_first_year_class", "Part of the 2016 recruiting class from Xavier School. Sat out Season 79 due to citizenship issues and was already a sophomore in Season 80.", "Tiebreaker Times"),
+        "ADU|T. Hill": ("Ineligible", "previous_collegiate_experience", "Previously played one year of collegiate basketball for De Anza College in California, USA.", "Tiebreaker Times"),
+        "NU|J. Bartlett": ("Ineligible", "residency_before_debut", "Joined NU in 2016 and underwent one year of residency before his Season 80 debut.", "Tiebreaker Times (+1 more source)"),
+        "FEU|R. Ramirez": ("Ineligible", "previous_collegiate_experience", "Previously enrolled at Humber College in Toronto, Canada, before transferring to the Philippines.", "Philstar"),
+        "ADMU|T. Mallillin": ("Eligible", "direct_from_high_school", "Recruited directly from La Salle Green Hills in 2017. Former NCAA Season 92 Juniors MVP.", "Tiebreaker Times (+1 more source)"),
+        "DLSU|C. Gonzales": ("Ineligible", "previous_collegiate_experience", "Previously played seven games for UE during UAAP Season 78 (2015) before transferring to DLSU.", "DLSU Green Archers"),
+        "ADMU|B. Andrade": ("Ineligible", "previous_team_b_experience", "Played for Ateneo Team B (Glory Be) in 2016 before joining the senior varsity roster in Season 80.", "SunStar (+1 more source)"),
+        "NU|J. Tibayan": ("Eligible", "direct_from_high_school", "Recruited directly from Chiang Kai Shek College's high school basketball program in 2017.", "Tiebreaker Times"),
+        "UE|C. Conner": ("Ineligible", "earlier_graduating_class", "Was already a high school senior at John F. Kennedy High School in Guam in January 2016, indicating that he belonged to an earlier graduating class.", "Guam Sports Network"),
+        "ADU|K. Zaldivar": ("Ineligible", "previous_collegiate_experience", "Former Adamson Baby Falcon who was already playing for Adamson's collegiate team in the 2016 Fr. Martin Cup.", "Philstar"),
+        # the research marks this one "verified" but its own reason says graduation year and prior college could not be confirmed
+        "UE|J. Cullar": ("Unverified", "graduation_year_unconfirmed", "Previously played club basketball in Italy, including for Tiber Basket Roma in 2015. His high school graduation year and previous college enrollment could not be confirmed.", "basketballtalents.blogspot.com"),
+        "UP|R. Ricafort": ("Ineligible", "previous_collegiate_experience", "Previously attended other colleges and completed one year of residency at UP. He was also involved in an age-eligibility dispute before being allowed to play through a court ruling.", "ABS-CBN Sports (+1 more source)"),
+        "UST|J. Soriano": ("Ineligible", "extended_hiatus_after_high_school", "Former UST Tiger Cubs captain who took a two-year hiatus to serve as a religious missionary before returning to collegiate basketball.", "VSports"),
+        "NU|T. Flores": ("Unverified", "graduation_year_unconfirmed", "Former UV Baby Lancer who was already associated with NU in March 2016. However, his graduation year and possible Team B stint could not be confirmed.", "The Freeman (+1 more source)"),
+        "UST|M. Romero": ("Eligible", "direct_from_high_school", "Played for the De La Salle Zobel Junior Archers in Season 79, including January 2017, before joining UST in Season 80.", "Dugout Philippines"),
+        "UST|G. Kwawukumey": ("Eligible", "direct_from_high_school", "Played high school basketball at Vaughan Secondary School in Canada, participated in the 2017 NBTC, and joined UST in July 2017.", "From Naismith to Nash (+2 more sources)"),
+    },
+}
+
+
 def read(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
@@ -90,6 +123,11 @@ prior_path = ROOT / "site/data/s76.json"
 if prior_path.exists():
     previous_ids.update(p["id"] for p in read(prior_path).get("stages", {}).get("season", {}).get("players", []))
 for season_no in SEASONS:
+    # a subset run (`... 80`) still needs every earlier season's players to tell newcomers from returners
+    for earlier in (77, 78, 79, 80, 81, 82, 84, 85):
+        earlier_path = ROOT / f"site/data/s{earlier}.json"
+        if earlier < season_no and earlier_path.exists():
+            previous_ids.update(p["id"] for p in read(earlier_path).get("stages", {}).get("season", {}).get("players", []))
     site = read(ROOT / f"site/data/s{season_no}.json")
     path = ROOT / f"data/s{season_no}/season.json"
     config = read(path)
@@ -144,6 +182,11 @@ for season_no in SEASONS:
             record.update(eligibility_status=status, reason_code=code, explanation=explanation,
                           source_url=url, source_publication=publication(url), evidence_excerpt=excerpt,
                           verification_confidence="high")
+        research = NO_LINK.get(season_no, {}).get(pid)
+        if research and not decision:
+            status, code, explanation, publication_name = research
+            record.update(eligibility_status=status, reason_code=code, explanation=explanation, source_url="",
+                          source_publication=publication_name, evidence_excerpt=explanation, verification_confidence="medium")
         old = original_reviews.get((pid, "roy"))
         if old and old.get("manual_override"):
             record.update(old)
