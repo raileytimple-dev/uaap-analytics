@@ -347,4 +347,37 @@ for (const season of context.raw.seasons.filter((s) => s.has_players && s.stats_
   }
 }
 
+// accumulated SP (added up, not per game) and career span, recounted from the raw index
+{
+  const raw = context.raw; const f = raw.players.fields; const ix = (n) => f.indexOf(n);
+  const complete = new Set(raw.seasons.filter((s) => s.league === 'UAAP' && s.division === "Men's" && s.has_players && s.stats_complete !== false).map((s) => s.key));
+  const total = new Map();
+  for (const row of raw.players.rows) {
+    if (!complete.has(row[ix('season')])) continue;
+    const unsplit = row[ix('sp_r1')] == null && row[ix('sp_r2')] == null ? row[ix('sp_reg')] || 0 : 0;
+    total.set(row[ix('person')], (total.get(row[ix('person')]) || 0) + (row[ix('sp_r1')] || 0) + (row[ix('sp_r2')] || 0) + (row[ix('sp_po')] || 0) + unsplit);
+  }
+  const top = Math.round(Math.max(...total.values())).toLocaleString('en-US');
+  assert.equal(parse('most sp accumulated').intent, 'spTotals');
+  assert.equal(parse('mvp race season 87').intent, 'leaders');
+  const html = answer('most sp accumulated');
+  assert.match(text(html), new RegExp(`has the most career SP accumulated .*: ${top} \\(`));
+  assert.match(html, /bar-seg is-r1/); assert.match(html, /bar-seg is-r2/); // the round colors
+  assert.match(text(answer('most sp accumulated 1st round')), /most 1st round SP accumulated/);
+  assert.match(text(answer('Quiambao accumulated sp')), /Kevin Quiambao has accumulated [\d,]+ SP \([\d,]+ in the 1st round, [\d,]+ in the 2nd round/);
+
+  const span = new Map(); // person -> [first, last] season, UAAP men's regular season, Seasons 77-89
+  for (const row of raw.players.rows) {
+    const meta = raw.seasons.find((s) => s.key === row[ix('season')]);
+    if (meta.league !== 'UAAP' || meta.division !== "Men's" || meta.number < 77 || meta.number > 89 || row[ix('stage')] === 'playoffs') continue;
+    const cur = span.get(row[ix('person')]) || [99, 0];
+    span.set(row[ix('person')], [Math.min(cur[0], meta.number), Math.max(cur[1], meta.number)]);
+  }
+  const spans = [...span.values()].map(([a, b]) => b - a + 1);
+  assert.equal(parse('players who played 5+ years').intent, 'careerLength');
+  assert.match(text(answer('players who played 5+ years')), new RegExp(`${spans.filter((n) => n >= 5).length} players played 5\\+ seasons`));
+  assert.match(text(answer('players who played 1 season')), new RegExp(`${spans.filter((n) => n === 1).length} players played exactly 1 season`));
+  assert.match(text(answer('players who played 3 seasons')), new RegExp(`${spans.filter((n) => n === 3).length} players played exactly 3 seasons`));
+}
+
 console.log('Verified search: leaders, stat synonyms, seasons and years, juniors and NCAA scope, fuzzy names, linked careers, comparisons, head-to-head, standings, champions, misses and typeahead, game highs, Finals, career totals, team records, shooting splits, stat lines, games played, career minutes, fouls, assist-to-turnover ratio, stage-stacked bars, made shots, streaks and season-average lines; ' + compared + ' season leader boards match the site.');

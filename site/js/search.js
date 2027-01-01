@@ -504,14 +504,20 @@ function parseQuestion(question) {
   // Career length: "played 5+ years", "5 or more seasons", "spent 3+ years in the UAAP"
   q.careerYears = null;
   const careerYearsMatch = text.match(/\b(?:played|spent|in|for)\s+(\d+)\+?\s*(?:years?|seasons?|szns?)\b/i);
-  if (careerYearsMatch && !q.people.length) {
+  if (careerYearsMatch && !q.people.length && !q.stat) {
     const num = parseInt(careerYearsMatch[1]);
-    if (num >= 2 && num <= 15) {
+    if (num >= 1 && num <= 15) {
       q.careerYears = num;
       q.careerExact = !/\+|\b(?:or more|at least|plus)\b/.test(text) && !/\b(?:at least|over|more than)\s+\d/.test(text);
     }
   }
+  // "most SP accumulated", "total SP in history", "career SP", "Quiambao accumulated SP": SP summed over games, split by round
+  q.spTotal = q.stat === "rating" && !q.teamMode && !q.split && !q.line && !q.streak && !q.quarterPoints
+    && /\b(?:accumulat\w*|cumulative|totals?|combined|altogether|tenure|career|sum)\b/.test(text)
+    && !/\b(?:per game|average|avg)\b/.test(text);
+  q.spBySeason = /\b(?:in a season|per season|by season|each season|single[- ]season|season totals?)\b/.test(text);
   if (q.unavailable) q.intent = "unavailable";
+  else if (q.spTotal) q.intent = "spTotals";
   else if (q.careerYears) q.intent = "careerLength";
   else if (q.quarterPoints) q.intent = "quarterPoints";
   else if (q.winPct) q.intent = "winPct";
@@ -1443,51 +1449,158 @@ function answerWinPct(q) {
   });
 }
 
-// "Players who played 5+ years", "spent 3+ seasons": career length across S77-S89
+// "Players who played 5+ years", "players who played 2 seasons": career length across S77-S89, by span (first to last season,
+// so a gap still counts: Webb S78-S84 is 7). "N" alone means a span of exactly N; "N+", "at least N" mean N or more.
 function answerCareerLength(q) {
   const yearsNeeded = q.careerYears || 5;
   const exact = !!q.careerExact;
   const minSeason = 77, maxSeason = 89;
-  const rows = SEARCH.people
+  const all = SEARCH.people
     .map((person) => {
       const mine = person.rows.filter((r) => r.stage !== "playoffs" && Number(r.season) >= minSeason && Number(r.season) <= maxSeason && r.meta?.league === "UAAP" && r.meta?.division === "Men's");
+      if (!mine.length) return null;
       const seasons = [...new Set(mine.map((r) => Number(r.season)))];
-      if (exact ? seasons.length !== yearsNeeded : seasons.length < yearsNeeded) return null;
+      const first = Math.min(...seasons), last = Math.max(...seasons);
+      const span = last - first + 1;
+      if (exact ? span !== yearsNeeded : span < yearsNeeded) return null;
       const gp = mine.reduce((n, r) => n + (r.gp || 0), 0);
       const pts = mine.reduce((n, r) => n + (r.pts_total || 0), 0);
-      const latest = [...mine].sort((a, b) => Number(b.season) - Number(a.season))[0];
-      return {
-        id: person.id, name: person.name, latest,
-        yearsActive: seasons.length, gp, ppg: gp ? pts / gp : null,
-        span: Math.max(...seasons) - Math.min(...seasons) + 1,
-        minSeason: Math.min(...seasons), maxSeason: Math.max(...seasons),
-      };
+      const latest = [...mine].sort((x, y) => Number(y.season) - Number(x.season))[0];
+      return { id: person.id, name: person.name, latest, played: seasons.length, span, minSeason: first, maxSeason: last, gp, ppg: gp ? pts / gp : null,
+        crossed83: first < 83 && last > 83 };
     })
     .filter(Boolean)
-    .sort((a, b) => (b.yearsActive - a.yearsActive) || (b.gp - a.gp) || (a.minSeason - b.minSeason))
-    .slice(0, 100);
-  if (!rows.length) {
-    return answerCard({ headline: `No players with ${yearsNeeded}+ year UAAP careers (Seasons ${minSeason}–${maxSeason}) on file.` });
+    .sort((a, b) => (b.span - a.span) || (b.played - a.played) || (b.gp - a.gp) || (a.minSeason - b.minSeason));
+  const what = `${exact ? "exactly " : ""}${yearsNeeded}${exact ? "" : "+"} season${yearsNeeded === 1 && exact ? "" : "s"}`;
+  if (!all.length) {
+    return answerCard({ headline: `No players have a UAAP career span of ${esc(what)} (Seasons ${minSeason}–${maxSeason}) on file.` });
   }
+  const rows = all.slice(0, 100);
   const best = rows[0];
-  const headline = `<strong>${rows.length} players</strong> played ${exact ? "exactly " : ""}${yearsNeeded}${exact ? "" : "+"} seasons in the UAAP (S${minSeason}–${maxSeason}), led by <a href="${playerUrl(best.latest)}">${esc(best.name)}</a> (${best.yearsActive} seasons, S${best.minSeason}–${best.maxSeason}).`;
+  const headline = `<strong>${all.length} player${all.length === 1 ? "" : "s"}</strong> played ${esc(what)} in the UAAP (S${minSeason}–${maxSeason}), led by <a href="${playerUrl(best.latest)}">${esc(best.name)}</a> (${best.span === 1 ? `S${best.minSeason}` : `S${best.minSeason}–${best.maxSeason}, ${best.span} seasons`}${best.played !== best.span ? `, played in ${best.played}` : ""}).`;
   const cols = [
     { key: "rank", label: "#", render: (r, i) => i + 1 },
     { key: "name", label: "Player", left: true, sticky: true, render: (r) => `<a href="${playerUrl(r.latest)}">${esc(r.name)}</a>` },
-    { key: "yearsActive", label: "Seasons" },
+    { key: "span", label: "<strong>Span</strong>", render: (r) => `<strong>${r.span}</strong>` },
     { key: "minSeason", label: "From", render: (r) => `S${r.minSeason}` },
     { key: "maxSeason", label: "To", render: (r) => `S${r.maxSeason}` },
-    { key: "span", label: "Span" },
+    { key: "played", label: "Played" },
     { key: "gp", label: "GP" },
     { key: "ppg", label: "PPG", render: (r) => (r.ppg == null ? "—" : r.ppg.toFixed(1)) },
     { key: "team", label: "Latest", render: (r) => teamChip(r.latest.team, r.latest.season) },
   ];
+  const sub = `Span = first season to last season on file, so a gap counts (Season 83 was not held${all.some((r) => r.crossed83) ? " and is counted in those spans" : ""}) · "Played" is the seasons with games · GP and PPG are regular season, Seasons ${minSeason}–${maxSeason}${all.length > rows.length ? ` · showing the top ${rows.length} of ${all.length}` : ""}`;
   return answerCard({
-    headline,
-    body: table("ask-career-length", cols, rows, { sortable: false, scrollLabel: "Players by career length" }),
-    related: ["Players who played 3+ years", "Players who played 4+ years", "Most career appearances"].slice(0, 3),
+    headline, sub,
+    body: table("ask-career-length", cols, rows, { sortable: false, scrollLabel: "Players by career span" }),
+    related: ["Players who played 1 season", "Players who played 2 seasons", "Players who played 3 seasons", "Players who played 5+ years"].filter((r) => normalizeText(r) !== normalizeText(q.raw)).slice(0, 3),
   });
 }
+
+// "Most SP accumulated", "total SP in history", "Quiambao career SP": Statistical Points added up (not per game), split into the
+// 1st round, 2nd round and playoffs so the stacked bars show where they were earned. Season rows come from the search index;
+// seasons whose box scores are incomplete are left out, as in the leader boards. UAAP only (the NCAA's PAV is not summed).
+function answerSpTotals(q) {
+  if (q.scope.league !== "UAAP") return answerUnknown(q, "Accumulated SP is a UAAP stat. The NCAA rates players by PAV per game, which has no round totals.");
+  if (q.stage === "finals" || q.stage === "semifinals") return answerUnknown(q, "SP totals are kept for the 1st round, 2nd round and playoffs as a whole, not for the Finals alone.");
+  const group = `${q.scope.league}|${q.scope.division}`;
+  let pool = SEARCH.seasons.filter((s) => groupOf(s) === group && s.has_players);
+  if (q.scope.explicit) pool = pool.filter((s) => q.scope.seasons.some((x) => x.key === s.key));
+  const left = pool.filter((s) => s.stats_complete === false);
+  const seasons = pool.filter((s) => s.stats_complete !== false);
+  if (!seasons.length) return answerUnknown(q, "That season has no complete box scores on file, so its SP cannot be added up.");
+  const keys = new Set(seasons.map((s) => s.key));
+  const want = { r1: !q.stage || q.stage === "regular" || q.stage === "r1", r2: !q.stage || q.stage === "regular" || q.stage === "r2", playoffs: !q.stage || q.stage === "playoffs" };
+  const bySeason = q.spBySeason || seasons.length === 1;
+  const perSeason = new Map(); // one entry per player and season; the career board rolls these up
+  const groups = perSeason;
+  for (const r of SEARCH.people.flatMap((person) => person.rows)) {
+    if (!keys.has(r.season)) continue;
+    const unsplit = r.sp_r1 == null && r.sp_r2 == null && r.sp_reg ? r.sp_reg : 0; // a season with no round split counts in the total only
+    const id = `${r.person}|${r.season}`;
+    const g = groups.get(id) || { person: r.person, name: r.name, latest: r, teams: new Set(), seasons: new Set(), r1: 0, r2: 0, playoffs: 0, other: 0, meta: r.meta };
+    g.r1 += want.r1 ? r.sp_r1 || 0 : 0;
+    g.r2 += want.r2 ? r.sp_r2 || 0 : 0;
+    g.playoffs += want.playoffs ? r.sp_po || 0 : 0;
+    g.other += !q.stage || q.stage === "regular" ? unsplit : 0;
+    g.teams.add(r.team); g.seasons.add(r.season);
+    if (seasonOrder(r.meta) > seasonOrder(g.latest.meta)) { g.latest = r; g.meta = r.meta; }
+    groups.set(id, g);
+  }
+  const person = q.people[0];
+  const seasonRows = [...perSeason.values()].map((g) => ({ ...g, team: g.latest.team, season: g.latest.season, value: g.r1 + g.r2 + g.playoffs + g.other })).filter((r) => r.value > 0);
+  const careers = new Map();
+  for (const r of seasonRows) {
+    const c = careers.get(r.person) || { ...r, teams: new Set(), seasons: new Set(), r1: 0, r2: 0, playoffs: 0, other: 0, value: 0 };
+    for (const k of ["r1", "r2", "playoffs", "other", "value"]) c[k] += r[k];
+    r.teams.forEach((t) => c.teams.add(t)); r.seasons.forEach((x) => c.seasons.add(x));
+    if (seasonOrder(r.meta) > seasonOrder(c.meta)) { c.latest = r.latest; c.meta = r.meta; c.team = r.team; c.season = r.season; }
+    careers.set(r.person, c);
+  }
+  const rows = (bySeason ? seasonRows : [...careers.values()])
+    .sort((a, b) => (q.ascending ? a.value - b.value : b.value - a.value) || a.name.localeCompare(b.name));
+  if (!rows.length) return answerUnknown(q);
+  const fmt = (v) => Math.round(v).toLocaleString("en-US");
+  const key = (stage, name) => `<i class="bar-key is-${stage}" aria-hidden="true"></i>${name}`;
+  const kind = q.stage ? esc(STAGE_TEXT[q.stage].replace(/^the /, "")) + " " : bySeason ? "" : "career ";
+  const sub = `Statistical Points added up over every game, not per game · <span class="bar-legend-inline">${key("r1", "1st round")} ${key("r2", "2nd round")} ${key("playoffs", "Playoffs")}</span>`
+    + ` · UAAP ${esc(numberRanges(seasons.map((s) => s.number)))}${left.length ? `; Season${left.length > 1 ? "s" : ""} ${esc(numberRanges(left.map((s) => s.number)))} left out (incomplete box scores)` : ""}`;
+  const partsOf = (r) => [["r1", r.r1], ["r2", r.r2], ["playoffs", r.playoffs]].map(([k, v]) => ({ key: k, value: v, display: fmt(v) }));
+  const colHead = (stage, name) => key(stage, name);
+  // "1,637 in the 1st round, 1,611 in the 2nd round, 531 in the playoffs": a named round leaves out the others
+  const splitText = (x) => [["1st round", x.r1, !q.stage || x.r1 > 0], ["2nd round", x.r2, !q.stage || x.r2 > 0], ["playoffs", x.playoffs, x.playoffs > 0]]
+    .filter(([, , show]) => show).map(([name, v]) => `${fmt(v)} in the ${name}`).join(", ");
+  const cell = (v) => (v ? fmt(v) : "—");
+  const related = ["Most SP accumulated in a season", "Most points in history", "Most games played", "Highest winning percentage minimum 10 games"];
+
+  if (person) {
+    const mine = seasonRows.filter((r) => r.person === person.id);
+    const all = careers.get(person.id);
+    if (!mine.length || !all) return answerUnknown(q, `${person.name} has no SP on file in that scope.`);
+    const rank = [...careers.values()].filter((c) => c.value > all.value).length + 1;
+    const cols = [
+      { key: "season", label: "Season", left: true, render: (r) => `<a href="${appearanceUrl(r.latest)}">${esc(seasonTag(r.meta))}</a>` },
+      { key: "team", label: "Team", left: true, render: (r) => teamChip(r.team, r.season) },
+      { key: "value", label: "<strong>Total SP</strong>", render: (r) => `<strong>${fmt(r.value)}</strong>` },
+      { key: "r1", label: colHead("r1", "1st round"), render: (r) => cell(r.r1) },
+      { key: "r2", label: colHead("r2", "2nd round"), render: (r) => cell(r.r2) },
+      { key: "playoffs", label: colHead("playoffs", "Playoffs"), render: (r) => cell(r.playoffs) },
+    ];
+    const bySeasonRows = [...mine].sort((a, b) => seasonOrder(a.meta) - seasonOrder(b.meta));
+    const split = splitText(all);
+    return answerCard({
+      headline: `<a href="${appearanceUrl(mine[0].latest)}">${esc(person.name)}</a> has accumulated <strong>${fmt(all.value)} SP</strong> (${esc(split)}), ${esc(ordinal(rank))} ${esc(spanTextSp(q, seasons))}.`,
+      sub, team: person.latest.team,
+      body: table("ask-sp-player", cols, bySeasonRows, { sortable: false, scrollLabel: "SP by season" }),
+      related: [`${person.name} career points`, ...related].slice(0, 4),
+    });
+  }
+
+  const best = rows[0];
+  const cols = [
+    { key: "rank", label: "#", render: (r, i) => i + 1 },
+    { key: "name", label: "Player", left: true, sticky: true, render: (r) => `<a href="${appearanceUrl(r.latest)}">${esc(r.name)}</a>` },
+    { key: "team", label: "Team", left: true, render: (r) => [...r.teams].map((t) => teamChip(t, r.season)).join(" ") },
+    { key: "season", label: bySeason ? "Season" : "Seasons", left: true, render: (r) => esc(bySeason ? seasonTag(r.meta) : seasonsText(r)) },
+    { key: "value", label: "<strong>Total SP</strong>", render: (r) => `<strong>${fmt(r.value)}</strong>` },
+    { key: "r1", label: colHead("r1", "1st round"), render: (r) => cell(r.r1) },
+    { key: "r2", label: colHead("r2", "2nd round"), render: (r) => cell(r.r2) },
+    { key: "playoffs", label: colHead("playoffs", "Playoffs"), render: (r) => cell(r.playoffs) },
+  ];
+  const split = splitText(best);
+  const when = bySeason ? (seasons.length === 1 ? `in ${esc(seasonTitle(seasons[0]))}` : `in a single season (${esc(seasonTag(best.meta))})`) : esc(spanTextSp(q, seasons));
+  return answerCard({
+    headline: `<a href="${appearanceUrl(best.latest)}">${esc(best.name)}</a> has the ${q.ascending ? "fewest" : "most"} ${kind}SP accumulated ${when}: <strong>${fmt(best.value)}</strong> (${esc(split)}).`,
+    sub, team: best.team,
+    links: [[appearanceUrl(best.latest), `${best.name} profile`]],
+    body: answerBars(rows, q.ascending, "SP accumulated", { name: (r) => `<a href="${appearanceUrl(r.latest)}">${esc(r.name)}</a>`,
+      detail: (r) => `${[...r.teams].join("/")} · ${bySeason ? seasonTag(r.meta) : seasonsText(r)}`, value: (r) => r.value, display: (r) => fmt(r.value),
+      parts: partsOf, unit: "SP" })
+      + table("ask-sp-totals", cols, rows.slice(0, 25), { sortable: false, scrollLabel: "SP accumulated" }),
+    related: related.slice(0, 4),
+  });
+}
+const spanTextSp = (q, seasons) => (q.scope.explicit && seasons.length === 1 ? `in ${seasonTitle(seasons[0])}` : `in UAAP history (Seasons ${numberRanges(seasons.map((s) => s.number))})`);
 
 // "Lagat points per quarter", "ppg by quarter", "best 4th quarter ppg": scoring averages by quarter over the games with a breakdown
 // (regular season unless a stage is named, like the season PPG).
@@ -2246,6 +2359,7 @@ function answerFor(q) {
     case "unavailable": return answerUnavailable(q);
     case "winPct": return answerWinPct(q);
     case "careerLength": return answerCareerLength(q);
+    case "spTotals": return answerSpTotals(q);
     case "quarterPoints": return answerQuarterPoints(q);
     case "streak": return answerStreak(q);
     case "seasonLine": return answerSeasonLine(q);

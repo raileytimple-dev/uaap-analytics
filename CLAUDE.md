@@ -85,6 +85,18 @@ teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `streak`
 
 ## Change log
 
+### 2027-01-02: accumulated SP and career span in search; official ROY shown
+- `spTotals` intent (`answerSpTotals()` in `search.js`): "most SP accumulated", "total SP in history", "most SP accumulated in a season",
+  "Quiambao accumulated sp", "most SP accumulated 1st round". SP is added up (not per game) and split into 1st round, 2nd round and playoffs with the
+  stacked-bar colors (`--chart-r1/-r2/-po`). New index fields `sp_reg`, `sp_r1`, `sp_r2`, `sp_po` (per player-season, from each stage's `totals.sp`, in
+  `build_search_index.py`). The total is r1 + r2 + playoffs; Season 86's published season totals differ from its round sums by under 0.5%. UAAP only
+  (the NCAA's PAV has no round totals); seasons with incomplete box scores (76-78) are left out and named. "SP" alone still gives the per-game boards.
+- `careerLength` intent: "players who played 1 season / 2 seasons / 5+ years", Seasons 77-89, by **span** (first to last season, so a gap counts:
+  Webb S78-S84 is 7 though he played in 5; Season 83 was not held and is counted in spans that cross it). "N" alone is exactly N, "N+" or "at least N" is N or more.
+  GP and PPG are summed over the player's regular-season rows.
+- Rookie of the Year card (`award-race.js`): while a season's eligibility review has Unverified candidates the calculated pick is held, but the
+  UAAP's official winner is now shown (labelled) instead of "Eligibility review is pending" (Seasons 77-89). `verify_award_eligibility_visible.cjs` expects that.
+
 ### 2027-01-01: MVP and rookie races for Seasons 76-80; partial coverage for 76-78
 - Seasons 76-78 are forced into the full Awards/Leaders UI (the earlier `limited = False` override) but were still missing the
   partial-season data the limited branch emits. The full-mode stage builder now sets `stats_coverage` (`available`/`total`/`complete`),
