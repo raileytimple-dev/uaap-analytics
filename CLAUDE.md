@@ -85,6 +85,16 @@ teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `streak`
 
 ## Change log
 
+### 2027-01-02: ROY review from the Pinoy Basketball Miscellany rosters, Seasons 77-84
+- The owner found the blog's UAAP men's roster posts (`pinoybasketballmiscellany.blogspot.com/<year>/<month>/uaap-season-<N>-mens-basketball-rosters.html`, Seasons 64-88): each table has
+  No, Player, Pos, Ht, **Yr** (year in school, `1f` = first-year foreigner) and **School** (high school plus "trans from ..."). `scripts/fetch_rosters.py` downloads them to `research/rosters/s<N>.json`
+  (teams follow table order); `scripts/roster_roy_review.py <seasons> [--write]` reviews every still-Unverified ROY record against them: Yr 2+ is removed (second season or later), Yr 1 from a
+  high school is Eligible, Yr 1 with a college transfer is Ineligible, and a blank school, a country only or an unclear "trans from" stays Unverified. Decided records are never changed.
+  Season 84 was done by hand from the same page. Unverified now: 77: 13, 78: 22, 79: 11, 80: 5, 81: 7, 82: 7, 84: 14.
+- Missing-player check (roster Yr 1 players with box-score games but no ROY record, Seasons 77-82, 84): none except two Season 77 transfers, Sargent and Tratter, now added as Ineligible. Season 80's
+  DLSU Gabe Capacio (Yr 1, Ateneo HS) has no record because the site joins him to Ateneo's Gwyne Capacio (Seasons 76-78); the roster shows two different players, so the join is the owner's to review.
+- The blog's `Yr` is the blog's own count, not proof: a player whose Yr contradicts the box scores (Salim S81, Beltran S82) is not a rookie.
+
 ### 2027-01-02: Seasons 87-89 ROY researched; second-season players removed; transfer and participation notes
 - Owner's instruction for Seasons 77-89: research every listed player with links, newest season first (one season per run: 89, 88, 87 done; **Seasons 77-86 mostly still to do** (Season 84 researched from the Pinoy Basketball Miscellany roster post (Yr and School columns: pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-84-mens-basketball-rosters.html; Seasons 85-87 and 78-82 have similar posts) and news; second-season players removed from 78, 79, 84, 85: Nalos, Moralde, Javillonar, Vito, Sheriff, Rivero, Asilum, Barrere, Santos, Herrera, Escandor, Mallilin, and six Season 85 players who played Season 84)). When the evidence is not clear the
   record stays **Unverified** with the missing evidence stated (`awaiting_evidence`, confidence low); Ineligible when a source shows prior college, a transfer or a one-and-done career.

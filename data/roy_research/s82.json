@@ -1,0 +1,201 @@
+{
+  "season": 82,
+  "reviewed": "2027-01-02",
+  "records": [
+    {
+      "player_id": "ADU|L. Douanga",
+      "eligibility_status": "Unverified",
+      "reason_code": "awaiting_evidence",
+      "explanation": "Unverified: the roster shows year 1 with school 'Congo', no high school named.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-82-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 82 rosters)",
+      "evidence_excerpt": "Unverified: the roster shows year 1 with school 'Congo', no high school named.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "FEU|P. Tchuente",
+      "eligibility_status": "Unverified",
+      "reason_code": "awaiting_evidence",
+      "explanation": "Unverified: the roster shows year 1 with school 'Cameroon', no high school named.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-82-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 82 rosters)",
+      "evidence_excerpt": "Unverified: the roster shows year 1 with school 'Cameroon', no high school named.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "ADMU|P. Maagdenberg",
+      "eligibility_status": "Unverified",
+      "reason_code": "awaiting_evidence",
+      "explanation": "Unverified: the roster shows year 1 with school 'New Zealand', no high school named.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-82-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 82 rosters)",
+      "evidence_excerpt": "Unverified: the roster shows year 1 with school 'New Zealand', no high school named.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "DLSU|J. Pado",
+      "eligibility_status": "Ineligible",
+      "reason_code": "collegiate_transferee",
+      "explanation": "The Season 82 roster lists year 1 with 'trans from Young Harris (US)'.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-82-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 82 rosters)",
+      "evidence_excerpt": "The Season 82 roster lists year 1 with 'trans from Young Harris (US)'.",
+      "transfer": "Transferred in from Young Harris (US) (per the Season 82 roster).",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "UE|J. Mendoza",
+      "eligibility_status": "Ineligible",
+      "reason_code": "collegiate_transferee",
+      "explanation": "The Season 82 roster lists year 1 with 'trans from JRU'.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-82-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 82 rosters)",
+      "evidence_excerpt": "The Season 82 roster lists year 1 with 'trans from JRU'.",
+      "transfer": "Transferred in from JRU (per the Season 82 roster).",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "ADMU|J. Credo",
+      "eligibility_status": "Eligible",
+      "reason_code": "direct_from_high_school",
+      "explanation": "The Season 82 roster lists year 1 from Ateneo HS, with no college or transfer noted.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-82-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 82 rosters)",
+      "evidence_excerpt": "The Season 82 roster lists year 1 from Ateneo HS, with no college or transfer noted.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "NU|M. Oczon",
+      "eligibility_status": "Eligible",
+      "reason_code": "direct_from_high_school",
+      "explanation": "The Season 82 roster lists year 1 from Chiang Kai Shek, with no college or transfer noted.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-82-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 82 rosters)",
+      "evidence_excerpt": "The Season 82 roster lists year 1 from Chiang Kai Shek, with no college or transfer noted.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "DLSU|R. Cu",
+      "eligibility_status": "Eligible",
+      "reason_code": "direct_from_high_school",
+      "explanation": "The Season 82 roster lists year 1 from Xavier HS, with no college or transfer noted.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-82-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 82 rosters)",
+      "evidence_excerpt": "The Season 82 roster lists year 1 from Xavier HS, with no college or transfer noted.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "DLSU|K. Meeker",
+      "eligibility_status": "Ineligible",
+      "reason_code": "collegiate_transferee",
+      "explanation": "The Season 82 roster lists year 1 with 'trans from Illinois State (US)'.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-82-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 82 rosters)",
+      "evidence_excerpt": "The Season 82 roster lists year 1 with 'trans from Illinois State (US)'.",
+      "transfer": "Transferred in from Illinois State (US) (per the Season 82 roster).",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "DLSU|D. Lim",
+      "eligibility_status": "Eligible",
+      "reason_code": "direct_from_high_school",
+      "explanation": "The Season 82 roster lists year 1 from Chiang Kai Shek, with no college or transfer noted.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-82-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 82 rosters)",
+      "evidence_excerpt": "The Season 82 roster lists year 1 from Chiang Kai Shek, with no college or transfer noted.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "ADU|A. Flowers",
+      "eligibility_status": "Eligible",
+      "reason_code": "direct_from_high_school",
+      "explanation": "The Season 82 roster lists year 1 from Niles West HS (IL), with no college or transfer noted.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-82-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 82 rosters)",
+      "evidence_excerpt": "The Season 82 roster lists year 1 from Niles West HS (IL), with no college or transfer noted.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "ADU|V. Orquez",
+      "eligibility_status": "Eligible",
+      "reason_code": "direct_from_high_school",
+      "explanation": "The Season 82 roster lists year 1 from Holy Trinity HS (CAN) / UC HS, with no college or transfer noted.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-82-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 82 rosters)",
+      "evidence_excerpt": "The Season 82 roster lists year 1 from Holy Trinity HS (CAN) / UC HS, with no college or transfer noted.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "UE|J. Natividad",
+      "eligibility_status": "Unverified",
+      "reason_code": "awaiting_evidence",
+      "explanation": "Unverified: the roster lists no year (school: -).",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-82-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 82 rosters)",
+      "evidence_excerpt": "Unverified: the roster lists no year (school: -).",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "UE|A. Sawat",
+      "eligibility_status": "Ineligible",
+      "reason_code": "collegiate_transferee",
+      "explanation": "The Season 82 roster lists year 1 with 'trans from Jose Rizal'.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-82-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 82 rosters)",
+      "evidence_excerpt": "The Season 82 roster lists year 1 with 'trans from Jose Rizal'.",
+      "transfer": "Transferred in from Jose Rizal (per the Season 82 roster).",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "NU|M. Mangayao",
+      "eligibility_status": "Ineligible",
+      "reason_code": "collegiate_transferee",
+      "explanation": "The Season 82 roster lists year 1 with 'Orcutt Academy (CA) / trans from Allan Hancock College (US)'.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-82-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 82 rosters)",
+      "evidence_excerpt": "The Season 82 roster lists year 1 with 'Orcutt Academy (CA) / trans from Allan Hancock College (US)'.",
+      "transfer": "Transferred in from Allan Hancock College (US) (per the Season 82 roster).",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "UE|K. Camacho",
+      "eligibility_status": "Unverified",
+      "reason_code": "awaiting_evidence",
+      "explanation": "Unverified: the roster lists no year (school: Arellano HS).",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-82-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 82 rosters)",
+      "evidence_excerpt": "Unverified: the roster lists no year (school: Arellano HS).",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    }
+  ],
+  "removed": {
+    "UP|J. Gob": "Roster year 2 (John Winfred \"Jboy\" Gob II): second season or later."
+  }
+}

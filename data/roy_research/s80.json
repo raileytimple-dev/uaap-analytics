@@ -1,0 +1,91 @@
+{
+  "season": 80,
+  "reviewed": "2027-01-02",
+  "records": [
+    {
+      "player_id": "DLSU|R. Tero",
+      "eligibility_status": "Unverified",
+      "reason_code": "awaiting_evidence",
+      "explanation": "Unverified: the roster shows year 1 and 'trans from St. Clare' without saying whether the earlier school was college or high school.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 80 rosters)",
+      "evidence_excerpt": "Unverified: the roster shows year 1 and 'trans from St. Clare' without saying whether the earlier school was college or high school.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "FEU|A. Stockton",
+      "eligibility_status": "Eligible",
+      "reason_code": "direct_from_high_school",
+      "explanation": "The Season 80 roster lists year 1 from Pacific HS (CA), with no college or transfer noted.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 80 rosters)",
+      "evidence_excerpt": "The Season 80 roster lists year 1 from Pacific HS (CA), with no college or transfer noted.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "UP|L. Battad",
+      "eligibility_status": "Unverified",
+      "reason_code": "awaiting_evidence",
+      "explanation": "Unverified: the roster shows year 1 with school '-', no high school named.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 80 rosters)",
+      "evidence_excerpt": "Unverified: the roster shows year 1 with school '-', no high school named.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "UE|Je. Cruz",
+      "eligibility_status": "Unverified",
+      "reason_code": "awaiting_evidence",
+      "explanation": "Unverified: the roster shows year 1 with school '-', no high school named.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 80 rosters)",
+      "evidence_excerpt": "Unverified: the roster shows year 1 with school '-', no high school named.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "ADU|L. Frias",
+      "eligibility_status": "Unverified",
+      "reason_code": "awaiting_evidence",
+      "explanation": "Unverified: the roster lists no year (school: -).",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 80 rosters)",
+      "evidence_excerpt": "Unverified: the roster lists no year (school: -).",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "UST|L. Lorenzana",
+      "eligibility_status": "Eligible",
+      "reason_code": "direct_from_high_school",
+      "explanation": "The Season 80 roster lists year 1 from UST HS, with no college or transfer noted.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 80 rosters)",
+      "evidence_excerpt": "The Season 80 roster lists year 1 from UST HS, with no college or transfer noted.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "UE|A. Toribio",
+      "eligibility_status": "Unverified",
+      "reason_code": "awaiting_evidence",
+      "explanation": "Unverified: the roster shows year 1 with school '-', no high school named.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2025/09/uaap-season-80-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 80 rosters)",
+      "evidence_excerpt": "Unverified: the roster shows year 1 with school '-', no high school named.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    }
+  ],
+  "removed": {}
+}

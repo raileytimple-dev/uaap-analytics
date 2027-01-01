@@ -1,0 +1,213 @@
+{
+  "season": 81,
+  "reviewed": "2027-01-02",
+  "records": [
+    {
+      "player_id": "NU|J. Clemente",
+      "eligibility_status": "Eligible",
+      "reason_code": "direct_from_high_school",
+      "explanation": "The Season 81 roster lists year 1 from NU HS, with no college or transfer noted.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-81-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 81 rosters)",
+      "evidence_excerpt": "The Season 81 roster lists year 1 from NU HS, with no college or transfer noted.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "ADU|J. Lastimosa",
+      "eligibility_status": "Eligible",
+      "reason_code": "direct_from_high_school",
+      "explanation": "The Season 81 roster lists year 1 from Negros Oriental HS, with no college or transfer noted.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-81-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 81 rosters)",
+      "evidence_excerpt": "The Season 81 roster lists year 1 from Negros Oriental HS, with no college or transfer noted.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "DLSU|F. Serrano",
+      "eligibility_status": "Eligible",
+      "reason_code": "direct_from_high_school",
+      "explanation": "The Season 81 roster lists year 1 from Admason HS, with no college or transfer noted.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-81-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 81 rosters)",
+      "evidence_excerpt": "The Season 81 roster lists year 1 from Admason HS, with no college or transfer noted.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "ADU|V. Magbuhos",
+      "eligibility_status": "Unverified",
+      "reason_code": "awaiting_evidence",
+      "explanation": "Unverified: the roster shows year 1 with school 'Italy', no high school named.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-81-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 81 rosters)",
+      "evidence_excerpt": "Unverified: the roster shows year 1 with school 'Italy', no high school named.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "DLSU|B. Bates",
+      "eligibility_status": "Unverified",
+      "reason_code": "awaiting_evidence",
+      "explanation": "Unverified: the roster shows year 1 with school 'Autralia', no high school named.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-81-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 81 rosters)",
+      "evidence_excerpt": "Unverified: the roster shows year 1 with school 'Autralia', no high school named.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "UST|G. Mahinay",
+      "eligibility_status": "Eligible",
+      "reason_code": "direct_from_high_school",
+      "explanation": "The Season 81 roster lists year 1 from San Beda HS, with no college or transfer noted.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-81-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 81 rosters)",
+      "evidence_excerpt": "The Season 81 roster lists year 1 from San Beda HS, with no college or transfer noted.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "DLSU|K. Samuel",
+      "eligibility_status": "Unverified",
+      "reason_code": "awaiting_evidence",
+      "explanation": "Unverified: the roster shows year 1 with school 'New Zealand', no high school named.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-81-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 81 rosters)",
+      "evidence_excerpt": "Unverified: the roster shows year 1 with school 'New Zealand', no high school named.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "DLSU|M. Corteza",
+      "eligibility_status": "Eligible",
+      "reason_code": "direct_from_high_school",
+      "explanation": "The Season 81 roster lists year 1 from Tay Tung HS, with no college or transfer noted.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-81-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 81 rosters)",
+      "evidence_excerpt": "The Season 81 roster lists year 1 from Tay Tung HS, with no college or transfer noted.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "UE|A. Beltran",
+      "eligibility_status": "Unverified",
+      "reason_code": "awaiting_evidence",
+      "explanation": "Unverified: the roster shows year 1 with school '-', no high school named.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-81-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 81 rosters)",
+      "evidence_excerpt": "Unverified: the roster shows year 1 with school '-', no high school named.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "UP|J. Spencer",
+      "eligibility_status": "Eligible",
+      "reason_code": "direct_from_high_school",
+      "explanation": "The Season 81 roster lists year 1 from Rovville Sports Academy (AUS), with no college or transfer noted.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-81-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 81 rosters)",
+      "evidence_excerpt": "The Season 81 roster lists year 1 from Rovville Sports Academy (AUS), with no college or transfer noted.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "FEU|C. Jopia",
+      "eligibility_status": "Eligible",
+      "reason_code": "direct_from_high_school",
+      "explanation": "The Season 81 roster lists year 1 from Rosemont Hills Montessori Academy, with no college or transfer noted.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-81-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 81 rosters)",
+      "evidence_excerpt": "The Season 81 roster lists year 1 from Rosemont Hills Montessori Academy, with no college or transfer noted.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "UST|J. Lagumen",
+      "eligibility_status": "Eligible",
+      "reason_code": "direct_from_high_school",
+      "explanation": "The Season 81 roster lists year 1 from San Beda HS, with no college or transfer noted.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-81-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 81 rosters)",
+      "evidence_excerpt": "The Season 81 roster lists year 1 from San Beda HS, with no college or transfer noted.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "UE|J. Antiporda",
+      "eligibility_status": "Eligible",
+      "reason_code": "direct_from_high_school",
+      "explanation": "The Season 81 roster lists year 1 from UNO-R HS / Adamson HS, with no college or transfer noted.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-81-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 81 rosters)",
+      "evidence_excerpt": "The Season 81 roster lists year 1 from UNO-R HS / Adamson HS, with no college or transfer noted.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "UE|J. Sobrevega",
+      "eligibility_status": "Unverified",
+      "reason_code": "awaiting_evidence",
+      "explanation": "Unverified: the roster shows year 1 and school 'trasn from St. La Salle', which is not clearly a high school.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-81-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 81 rosters)",
+      "evidence_excerpt": "Unverified: the roster shows year 1 and school 'trasn from St. La Salle', which is not clearly a high school.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "UST|D. Ando",
+      "eligibility_status": "Eligible",
+      "reason_code": "direct_from_high_school",
+      "explanation": "The Season 81 roster lists year 1 from San Jose-Recoletos HS, with no college or transfer noted.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-81-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 81 rosters)",
+      "evidence_excerpt": "The Season 81 roster lists year 1 from San Jose-Recoletos HS, with no college or transfer noted.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "ADU|W. Magbuhos",
+      "eligibility_status": "Unverified",
+      "reason_code": "awaiting_evidence",
+      "explanation": "Unverified: the roster shows year 1 with school 'Italy', no high school named.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-81-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 81 rosters)",
+      "evidence_excerpt": "Unverified: the roster shows year 1 with school 'Italy', no high school named.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    },
+    {
+      "player_id": "ADU|I. Maata",
+      "eligibility_status": "Eligible",
+      "reason_code": "direct_from_high_school",
+      "explanation": "The Season 81 roster lists year 1 from UV HS, with no college or transfer noted.",
+      "source_url": "https://pinoybasketballmiscellany.blogspot.com/2026/01/uaap-season-81-mens-basketball-rosters.html",
+      "source_publication": "Pinoy Basketball Miscellany (Season 81 rosters)",
+      "evidence_excerpt": "The Season 81 roster lists year 1 from UV HS, with no college or transfer noted.",
+      "transfer": "",
+      "participation_note": "",
+      "verification_confidence": "medium"
+    }
+  ],
+  "removed": {
+    "ADU|M. Macion": "Roster year 3 (Michael Macion): second season or later."
+  }
+}
