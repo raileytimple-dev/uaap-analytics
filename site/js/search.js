@@ -1476,6 +1476,9 @@ function answerCareerLength(q) {
     { key: "minSeason", label: "From", render: (r) => `S${r.minSeason}` },
     { key: "maxSeason", label: "To", render: (r) => `S${r.maxSeason}` },
     { key: "span", label: "Span" },
+    { key: "gp", label: "GP", render: (r) => r.latest.gp || "—" },
+    { key: "ppg", label: "PPG", render: (r) => r.latest.pts != null ? (r.latest.gp ? (r.latest.pts / r.latest.gp).toFixed(1) : "—") : "—" },
+    { key: "team", label: "Latest", render: (r) => `<a href="${teamUrl(r.latest.team, r.latest.season)}">${searchTeamName(r.latest.team, r.latest.season)}</a>` },
   ];
   return answerCard({
     headline,
