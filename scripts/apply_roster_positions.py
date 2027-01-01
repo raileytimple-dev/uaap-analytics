@@ -51,4 +51,5 @@ def main():
             u = f"https://pinoybasketballmiscellany.blogspot.com/{URL[season]}/uaap-season-{season}-mens-basketball-rosters.html"
             if u not in data["sources"]: data["sources"].append(u)
         json.dump(data, open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=2); open(path, "a").write("\n")
-main()
+if __name__ == "__main__":
+    main()

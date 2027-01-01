@@ -752,10 +752,13 @@ async function bindPlayerHistory(id) {
     awards.hidden = !markup;
   }
   const trend = playerTrendRows(rows, seasons);
+  const roster = await loadRosterHistory();
+  if (!panel.isConnected) return;
   panel.innerHTML = playerTrendMarkup(trend)
     + playerHistoryTable(rows, selected.meta.season)
     + (partial
       ? '<p class="small muted">Some seasons could not load. Reload the page to try again.</p>' : "")
+    + playerRosterMarkup(rows, seasons, roster)
     + playerRecordMarkup(rows, seasons)
     + playerQuarterMarkup(rows, seasons)
     + playerHighsMarkup(rows, seasons)

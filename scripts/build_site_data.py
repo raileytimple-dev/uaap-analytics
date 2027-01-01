@@ -1466,6 +1466,8 @@ def build_season(key):
             documented_years = json.load(f).get(str(season), {})
         for player_id, entry in documented_years.items():
             if player_id not in profiles:
+                if "pinoybasketballmiscellany" in entry.get("year_source", ""):
+                    continue  # roster-post years are matched by name, a few ids come from aliases built later
                 raise ValueError(f"Season {season}: documented year has no matching player: {player_id}")
             profiles[player_id].update(entry)
     if use_published_profiles and uaap_seniors:

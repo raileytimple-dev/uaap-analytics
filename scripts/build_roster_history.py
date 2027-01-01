@@ -66,3 +66,18 @@ for k, v in sorted(history.items(), key=lambda kv: (kv[1]["first_games_season"],
     L.append(f"| {v['name']} | {v['first_games_season']} | {e} | {'ok' if any(x['confidence']=='consistent' for x in v['earlier_rosters']) else 'check'} |")
 (ROOT / "reports/uaap-roster-history-s72-s89.md").write_text("\n".join(L) + "\n", encoding="utf-8")
 print(len(history), "players with earlier roster seasons;", n_ok, "consistent")
+
+# ---- site/data/roster-history.json: what the player page's "Roster history" section reads ----
+by_id = {}
+for s in [x for x in SEASONS if x >= 76]:
+    ids = {}
+    for r in rows:
+        if r["season"] == str(s): ids.setdefault(r["team"], set()).add(r["id"])
+    for rr in rosters[s]:
+        hits = [i for i in ids.get(rr["team"], []) if cand(i, rr["name"])]
+        if len(hits) == 1:
+            by_id.setdefault(str(s), {})[hits[0]] = [rr["no"], rr["pos"], rr["ht"], rr["yr"], rr["school"], rr["name"]]
+earlier = {k: [[e["season"], e["team"], e["no"], e["pos"], e["ht"], e["yr"], e["school"], e["name"], e["confidence"]] for e in v["earlier_rosters"]] for k, v in history.items()}
+json.dump({"note": "Pinoy Basketball Miscellany UAAP men's basketball roster posts; rows are [no, pos, ht, yr, school, name]; earlier rows [season, team, no, pos, ht, yr, school, name, match].",
+           "seasons": by_id, "earlier": earlier}, open(ROOT / "site/data/roster-history.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
+print("site/data/roster-history.json:", sum(len(v) for v in by_id.values()), "player-seasons,", len(earlier), "players with earlier rosters")
