@@ -506,8 +506,9 @@ function parseQuestion(question) {
   const careerYearsMatch = text.match(/\b(?:played|spent|in|for)\s+(\d+)\+?\s*(?:years?|seasons?|szns?)\b/i);
   if (careerYearsMatch && !q.people.length) {
     const num = parseInt(careerYearsMatch[1]);
-    if (num >= 3 && num <= 15) {
+    if (num >= 2 && num <= 15) {
       q.careerYears = num;
+      q.careerExact = !/\+|\b(?:or more|at least|plus)\b/.test(text) && !/\b(?:at least|over|more than)\s+\d/.test(text);
     }
   }
   if (q.unavailable) q.intent = "unavailable";
@@ -1445,30 +1446,31 @@ function answerWinPct(q) {
 // "Players who played 5+ years", "spent 3+ seasons": career length across S77-S89
 function answerCareerLength(q) {
   const yearsNeeded = q.careerYears || 5;
+  const exact = !!q.careerExact;
   const minSeason = 77, maxSeason = 89;
   const rows = SEARCH.people
     .map((person) => {
-      const seasons = person.rows
-        .filter((r) => r.season >= minSeason && r.season <= maxSeason)
-        .map((r) => r.season);
-      const uniqueSeasons = [...new Set(seasons)];
-      return uniqueSeasons.length >= yearsNeeded ? { person, uniqueSeasons } : null;
+      const mine = person.rows.filter((r) => r.stage !== "playoffs" && Number(r.season) >= minSeason && Number(r.season) <= maxSeason && r.meta?.league === "UAAP" && r.meta?.division === "Men's");
+      const seasons = [...new Set(mine.map((r) => Number(r.season)))];
+      if (exact ? seasons.length !== yearsNeeded : seasons.length < yearsNeeded) return null;
+      const gp = mine.reduce((n, r) => n + (r.gp || 0), 0);
+      const pts = mine.reduce((n, r) => n + (r.pts_total || 0), 0);
+      const latest = [...mine].sort((a, b) => Number(b.season) - Number(a.season))[0];
+      return {
+        id: person.id, name: person.name, latest,
+        yearsActive: seasons.length, gp, ppg: gp ? pts / gp : null,
+        span: Math.max(...seasons) - Math.min(...seasons) + 1,
+        minSeason: Math.min(...seasons), maxSeason: Math.max(...seasons),
+      };
     })
     .filter(Boolean)
-    .map(({ person, uniqueSeasons }) => ({
-      id: person.id, name: person.name, latest: person.latest,
-      yearsActive: uniqueSeasons.length,
-      span: Math.max(...uniqueSeasons) - Math.min(...uniqueSeasons) + 1,
-      minSeason: Math.min(...uniqueSeasons),
-      maxSeason: Math.max(...uniqueSeasons)
-    }))
-    .sort((a, b) => (b.yearsActive - a.yearsActive) || (b.span - a.span) || (a.minSeason - b.minSeason))
-    .slice(0, 50);
+    .sort((a, b) => (b.yearsActive - a.yearsActive) || (b.gp - a.gp) || (a.minSeason - b.minSeason))
+    .slice(0, 100);
   if (!rows.length) {
     return answerCard({ headline: `No players with ${yearsNeeded}+ year UAAP careers (Seasons ${minSeason}–${maxSeason}) on file.` });
   }
   const best = rows[0];
-  const headline = `<strong>${rows.length} players</strong> played ${yearsNeeded}+ seasons in the UAAP (S${minSeason}–${maxSeason}), led by <a href="${playerUrl(best.latest)}">${esc(best.name)}</a> (${best.yearsActive} seasons, S${best.minSeason}–${best.maxSeason}).`;
+  const headline = `<strong>${rows.length} players</strong> played ${exact ? "exactly " : ""}${yearsNeeded}${exact ? "" : "+"} seasons in the UAAP (S${minSeason}–${maxSeason}), led by <a href="${playerUrl(best.latest)}">${esc(best.name)}</a> (${best.yearsActive} seasons, S${best.minSeason}–${best.maxSeason}).`;
   const cols = [
     { key: "rank", label: "#", render: (r, i) => i + 1 },
     { key: "name", label: "Player", left: true, sticky: true, render: (r) => `<a href="${playerUrl(r.latest)}">${esc(r.name)}</a>` },
@@ -1476,9 +1478,9 @@ function answerCareerLength(q) {
     { key: "minSeason", label: "From", render: (r) => `S${r.minSeason}` },
     { key: "maxSeason", label: "To", render: (r) => `S${r.maxSeason}` },
     { key: "span", label: "Span" },
-    { key: "gp", label: "GP", render: (r) => r.latest.gp || "—" },
-    { key: "ppg", label: "PPG", render: (r) => r.latest.pts != null ? (r.latest.gp ? (r.latest.pts / r.latest.gp).toFixed(1) : "—") : "—" },
-    { key: "team", label: "Latest", render: (r) => `<a href="${teamUrl(r.latest.team, r.latest.season)}">${searchTeamName(r.latest.team, r.latest.season)}</a>` },
+    { key: "gp", label: "GP" },
+    { key: "ppg", label: "PPG", render: (r) => (r.ppg == null ? "—" : r.ppg.toFixed(1)) },
+    { key: "team", label: "Latest", render: (r) => teamChip(r.latest.team, r.latest.season) },
   ];
   return answerCard({
     headline,
