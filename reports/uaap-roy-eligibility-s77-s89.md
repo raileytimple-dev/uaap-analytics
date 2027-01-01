@@ -15,8 +15,8 @@ The site lists potential candidates from a first-year roster tag, first linked U
 | 84 | 71 | 7 | 6 | 58 | [Two freshman cohorts qualified; postgraduate players and collegiate transferees were excluded](https://tiebreakertimes.com.ph/tbt/tamayo-abarrientos-phillips-figure-in-three-way-uaap-roy-race/237133). Corrected the prior text that mistakenly included Chris Koon. |
 | 85 | 51 | 3 | 2 | 46 | [Quiambao beat Baclaan and Stevens in the reported ROY race](https://tiebreakertimes.com.ph/tbt/malick-diouf-becomes-fourth-fighting-maroon-crowned-mvp/258125). The exact post-pandemic cohort boundary needs further primary-source confirmation for other players. |
 | 86 | 52 | 1 | 12 | 39 | Previously seeded pilot reviews. |
-| 87 | 52 | 3 | 3 | 46 | Previously seeded reviews. |
-| 88 | 44 | 7 | 5 | 32 | Previously seeded reviews. |
-| 89 | 55 | 20 | 35 | 0 | Fully reviewed 2027-01-02 (`data/roy_research/s89.json`): 34 players researched with links. Ineligible: one-and-dones with NCAA careers (Jumawan, Roberts, Kapihe, Vazquez, Sevilla), transfers (Payosing, Dimaculangan, Poyos, Ogana, Laconsay, Alao) and players already in a program earlier. 13 first-year-listed players with no source found for direct entry are Ineligible with the missing evidence stated. Official ROY Alas stays Eligible. |
+| 87 | 51 | 9 | 8 | 34 | Reviewed 2027-01-02 (`data/roy_research/s87.json`): researched with links where found; players whose prior school could not be established are Unverified, with the missing evidence stated. |
+| 88 | 42 | 14 | 8 | 20 | Reviewed 2027-01-02 (`data/roy_research/s88.json`); unclear cases stay Unverified. |
+| 89 | 46 | 19 | 14 | 13 | Reviewed 2027-01-02 (`data/roy_research/s89.json`); players in a second or later season (Palanca, Sabroso, Cortez, Sharma, Edding, Alfanta and others) were removed from the list; unclear cases stay Unverified. |
 
-**Open work:** 409 of 607 review records remain Unverified. No one is marked Ineligible merely for failing to win or for an empty search. The static site keeps research records in season JSON; browser manual edits are local to that browser and should be reconciled into the source records before publication as verified history.
+**Open work:** 398 of 595 review records remain Unverified. No one is marked Ineligible merely for failing to win or for an empty search. The static site keeps research records in season JSON; browser manual edits are local to that browser and should be reconciled into the source records before publication as verified history.

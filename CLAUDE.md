@@ -85,14 +85,15 @@ teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `streak`
 
 ## Change log
 
-### 2027-01-02: Season 89 ROY fully reviewed (two statuses only); transfer and participation notes
-- Owner's instruction for Seasons 77-89: only Eligible or Ineligible on cards, researched per player with links, newest season first (one season per run). A player whose eligibility no source
-  establishes is **Ineligible with the missing evidence stated** (`no_evidence_of_direct_entry`, confidence low), not guessed Eligible. Findings live in `data/roy_research/s<N>.json`
-  (built by `scripts/build_roy_research_s89.py`) and are applied by `py -3.14 scripts/apply_roy_research.py <season>`; Ineligible players drop out of the candidate ranking.
-- Records may carry `transfer` ("Transferred in Season 88 from San Beda to UP.") and `participation_note` (sit-out year, residency, injury or clearance: stated apart, never treated as
-  ineligibility by itself). Both show in the eligibility dialog and on the player page's Awards section. The official ROY winner stays separate from the status.
-- Season 89: 20 Eligible, 35 Ineligible, 0 Unverified. `verify_award_eligibility_visible.cjs` holds the calculated pick only while a season still has Unverified records.
-  **Seasons 77-88 are still to do** (Season 88 next); they still carry Unverified records.
+### 2027-01-02: Seasons 87-89 ROY researched; second-season players removed; transfer and participation notes
+- Owner's instruction for Seasons 77-89: research every listed player with links, newest season first (one season per run: 89, 88, 87 done; **Seasons 77-86 still to do**). When the evidence is not clear the
+  record stays **Unverified** with the missing evidence stated (`awaiting_evidence`, confidence low); Ineligible when a source shows prior college, a transfer or a one-and-done career.
+- A player in a second or later season in the program is not a ROY candidate at all and is removed from the list (Gonzales S80; S89 Palanca, Sabroso, Cortez, Sharma, Edding, Alfanta, Mascarinas,
+  Serrano, De Luna; S88 Coronel, Perez; S87 Jimenez). Transfers and one-and-dones in their first UAAP season stay, marked Ineligible.
+- Findings live in `data/roy_research/s<N>.json` (built by `scripts/build_roy_research_s<N>.py`, with a `removed` map) and are applied by `py -3.14 scripts/apply_roy_research.py <season>`.
+  Records may carry `transfer` ("Transferred in Season 88 from San Beda to UP.") and `participation_note` (residency, sit-out year, injury or clearance, stated apart and never ineligibility by
+  itself), shown in the eligibility dialog and on the player page's Awards section. The official ROY winner stays separate from the status.
+- `verify_award_eligibility_visible.cjs` holds the calculated pick only while a season has Unverified records.
 
 ### 2027-01-02: green Eligible tags; Season 81 and 82 ROY research
 - Eligible ROY status is green (`.status-eligible`, tokens `--win`/`--win-soft`) in the Awards table and the eligibility dialog. Owner marked Season 80 Joson, Cullar and Flores Eligible
