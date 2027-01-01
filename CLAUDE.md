@@ -85,6 +85,13 @@ teams, stat, shooting split, stat line) and intent. Intents: `leaders`, `streak`
 
 ## Change log
 
+### 2027-01-02: roster positions for Seasons 76-88; Season 72-76 rosters stored
+- `data/uaap_positions.json` now has a position for almost every player of Seasons 76-82 and 84 (about 110-120 per season), taken from the roster posts by `scripts/apply_roster_positions.py`
+  (fills only gaps, never overwrites: 3 players in Seasons 76, 84 and 85 differ from the value already stored and keep it; a placeholder "-" is skipped). Season 83 was not held; Season 89 has no roster post.
+- `data/uaap_rosters/s<N>.json` holds the parsed roster tables for Seasons 72-82 and 84-88 (number, player, position, height, year, school; built by `scripts/build_roster_history.py` from `research/rosters/`, which
+  `scripts/fetch_rosters.py` downloads; Seasons 72-76 are the new ones). `data/uaap_roster_history.json` and `reports/uaap-roster-history-s72-s89.md` list the players with games from Season 76 on who were already on a
+  Season 72-76 roster (86 players, 63 with year-in-school that adds up; the blog's Yr column is noisy for the older seasons, so "check" rows need a human look). Nothing on the site reads them yet.
+
 ### 2027-01-02: ROY review from the Pinoy Basketball Miscellany rosters, Seasons 77-88
 - The owner found the blog's UAAP men's roster posts (`pinoybasketballmiscellany.blogspot.com/<year>/<month>/uaap-season-<N>-mens-basketball-rosters.html`, Seasons 64-88): each table has
   No, Player, Pos, Ht, **Yr** (year in school, `1f` = first-year foreigner) and **School** (high school plus "trans from ..."). `scripts/fetch_rosters.py` downloads them to `research/rosters/s<N>.json`

@@ -2,7 +2,7 @@
 import html, json, re, sys, urllib.request
 from pathlib import Path
 ROOT = Path(__file__).parents[1]
-URLS = {88: "2025/09", 77: "2025/08", 78: "2025/09", 79: "2025/09", 80: "2025/09", 81: "2026/01", 82: "2026/01", 84: "2026/01", 85: "2026/02", 86: "2026/02", 87: "2026/02"}
+URLS = {72: "2025/07", 73: "2025/07", 74: "2025/07", 75: "2025/07", 76: "2025/07", 88: "2025/09", 77: "2025/08", 78: "2025/09", 79: "2025/09", 80: "2025/09", 81: "2026/01", 82: "2026/01", 84: "2026/01", 85: "2026/02", 86: "2026/02", 87: "2026/02"}
 TEAM = re.compile(r"(ADAMSON|ATENEO|LA SALLE|DE LA SALLE|FAR EASTERN|NATIONAL UNIVERSITY|UNIVERSITY OF THE EAST|UNIVESITY OF THE PHIL|UNIVERSITY OF THE PHIL|SANTO TOMAS)", re.I)
 CODE = [("ADAMSON", "ADU"), ("ATENEO", "ADMU"), ("LA SALLE", "DLSU"), ("FAR EASTERN", "FEU"), ("NATIONAL", "NU"), ("EAST", "UE"), ("PHIL", "UP"), ("SANTO", "UST")]
 def code(t):

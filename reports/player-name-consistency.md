@@ -5,7 +5,7 @@ full names (nicknames, missing accents, typos copied from the official sheets). 
 every spelling and shows the newest one. To make a spelling consistent, correct it in
 `data/ncaa_player_names.json` (NCAA) or `data/uaap_player_names.json` (UAAP) and rebuild.
 
-30 players.
+29 players.
 
 | Newest name | Name by season |
 | --- | --- |
@@ -17,7 +17,6 @@ every spelling and shows the newest one. To make a spelling consistent, correct 
 | Daniel Celzo | ncaa100m SBU: Joe Celzo; ncaa101m SBU: Daniel Celzo |
 | Edward Ryan III | ncaa100m MU: Edward Ryan III; ncaa101m MU: Edward Ryan; ncaa102m MU: Edward Ryan III |
 | Gabriel Cometa | ncaa100m CSB: Gab Cometa; ncaa101m CSB: Gabriel Cometa |
-| Gabrielle Capacio | 76 ADMU: Gwayne Capacio; 77 ADMU: Gwayne Capacio; 78 ADMU: Gwayne Capacio; 80 DLSU: Gabrielle Capacio; 81 DLSU: Gabrielle Capacio |
 | Gyle Montaño | ncaa100m LPU: Gyle Montano; ncaa101m LPU: Gyle Montaño |
 | Iyon Pallingayan | ncaa100m LPU: Lyon Pallingayan; ncaa101m LPU: Lyon Pallingayan; ncaa102m LPU: Iyon Pallingayan |
 | Jacob Shanoda | ncaa101m EAC: Cris Shanoda; ncaa102m EAC: Jacob Shanoda |

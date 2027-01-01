@@ -1,0 +1,2795 @@
+{
+ "87|ADMU|K. Porter": {
+  "name": "Kristian Michael Porter",
+  "first_games_season": 87,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "ADMU",
+    "no": "14",
+    "name": "Kristoffer James \"Kris\" Porter",
+    "pos": "C/F",
+    "ht": "6-4",
+    "yr": "1",
+    "school": "Ateneo HS"
+   },
+   {
+    "season": 75,
+    "confidence": "check",
+    "team": "ADMU",
+    "no": "14",
+    "name": "Kristoffer James \"Kris\" Porter",
+    "pos": "C/F",
+    "ht": "6-4",
+    "yr": "1",
+    "school": "Ateneo HS"
+   }
+  ]
+ },
+ "78|UP|P. Desiderio": {
+  "name": "Paul Desiderio",
+  "first_games_season": 78,
+  "earlier_rosters": [
+   {
+    "season": 76,
+    "confidence": "check",
+    "team": "UP",
+    "no": "-",
+    "name": "Andres Paul Desiderio",
+    "pos": "G",
+    "ht": "6-1",
+    "yr": "1",
+    "school": "UV HS"
+   }
+  ]
+ },
+ "77|ADMU|A. Asistio": {
+  "name": "Antonio Asistio",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 76,
+    "confidence": "consistent",
+    "team": "ADMU",
+    "no": "6",
+    "name": "Antonio Rafael \"Anton\" Asistio",
+    "pos": "G",
+    "ht": "5-10",
+    "yr": "1",
+    "school": "Ateneo HS"
+   }
+  ]
+ },
+ "76|FEU|A. Inigo": {
+  "name": "Alejandrino Inigo",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "FEU",
+    "no": "18",
+    "name": "Alejandrino Antonio \"Achie\" Inigo Jr.",
+    "pos": "G",
+    "ht": "5-9",
+    "yr": "1",
+    "school": "Letran HS"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "FEU",
+    "no": "18",
+    "name": "Alejandrino Antonio \"Achie\" Inigo Jr.",
+    "pos": "G",
+    "ht": "5-9",
+    "yr": "1",
+    "school": "Letran HS"
+   }
+  ]
+ },
+ "81|UE|L. Guion": {
+  "name": "Leo Guion",
+  "first_games_season": 81,
+  "earlier_rosters": [
+   {
+    "season": 76,
+    "confidence": "check",
+    "team": "UE",
+    "no": "-",
+    "name": "Leo Guion",
+    "pos": "-",
+    "ht": "-",
+    "yr": "1",
+    "school": "-"
+   }
+  ]
+ },
+ "77|UE|M. Olayon": {
+  "name": "Mark Olayon",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "UE",
+    "no": "10",
+    "name": "Mark Anthony Olayon",
+    "pos": "F",
+    "ht": "6-2",
+    "yr": "1",
+    "school": "Cebu Eastern College"
+   },
+   {
+    "season": 75,
+    "confidence": "check",
+    "team": "UE",
+    "no": "10",
+    "name": "Mark Anthony Olayon",
+    "pos": "F",
+    "ht": "6-2",
+    "yr": "1",
+    "school": "Cebu Eastern College"
+   }
+  ]
+ },
+ "77|FEU|R. Dennison": {
+  "name": "Ron Dennison",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 76,
+    "confidence": "consistent",
+    "team": "FEU",
+    "no": "-",
+    "name": "Ron Marvis Dennison",
+    "pos": "G",
+    "ht": "6-0",
+    "yr": "1",
+    "school": "UV HS"
+   }
+  ]
+ },
+ "77|UST|J. Faundo": {
+  "name": "Jeepy Faundo",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 76,
+    "confidence": "consistent",
+    "team": "UST",
+    "no": "17",
+    "name": "Jeepy Faundo",
+    "pos": "C",
+    "ht": "6-6",
+    "yr": "1",
+    "school": "JRU HS"
+   }
+  ]
+ },
+ "77|ADMU|V. Tolentino": {
+  "name": "Vince Tolentino",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 76,
+    "confidence": "consistent",
+    "team": "ADMU",
+    "no": "14",
+    "name": "Manuel Vicente \"Vince\" Tolentino",
+    "pos": "F",
+    "ht": "6-3",
+    "yr": "1",
+    "school": "Vancouver College HS (CAN)"
+   }
+  ]
+ },
+ "77|ADU|D. Ochea": {
+  "name": "Dawn Ochea",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 76,
+    "confidence": "consistent",
+    "team": "ADU",
+    "no": "-",
+    "name": "Dawn Hynric Ochea",
+    "pos": "F",
+    "ht": "6-3",
+    "yr": "1",
+    "school": "SHS-Ateneo de Cebu"
+   }
+  ]
+ },
+ "77|ADMU|Kr. Porter": {
+  "name": "Kris Porter",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "ADMU",
+    "no": "14",
+    "name": "Kristoffer James \"Kris\" Porter",
+    "pos": "C/F",
+    "ht": "6-4",
+    "yr": "1",
+    "school": "Ateneo HS"
+   },
+   {
+    "season": 75,
+    "confidence": "check",
+    "team": "ADMU",
+    "no": "14",
+    "name": "Kristoffer James \"Kris\" Porter",
+    "pos": "C/F",
+    "ht": "6-4",
+    "yr": "1",
+    "school": "Ateneo HS"
+   }
+  ]
+ },
+ "77|UP|K. Lao": {
+  "name": "Kyles Lao",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 76,
+    "confidence": "consistent",
+    "team": "UP",
+    "no": "-",
+    "name": "Kyles Jefferson Lao",
+    "pos": "G",
+    "ht": "6-0",
+    "yr": "1",
+    "school": "Xavier"
+   }
+  ]
+ },
+ "79|UP|P. Romero": {
+  "name": "Paolo Romero",
+  "first_games_season": 79,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "UP",
+    "no": "19",
+    "name": "Paolo Luis Romero",
+    "pos": "F",
+    "ht": "6-3",
+    "yr": "2",
+    "school": "Ateneo HS"
+   },
+   {
+    "season": 74,
+    "confidence": "check",
+    "team": "UP",
+    "no": "-",
+    "name": "Paolo Luis Romero",
+    "pos": "F",
+    "ht": "6-3",
+    "yr": "1",
+    "school": "Ateneo HS"
+   },
+   {
+    "season": 75,
+    "confidence": "check",
+    "team": "UP",
+    "no": "19",
+    "name": "Paolo Luis Romero",
+    "pos": "F",
+    "ht": "6-3",
+    "yr": "2",
+    "school": "Ateneo HS"
+   }
+  ]
+ },
+ "77|UP|A. Harris": {
+  "name": "Andrew Harris",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 76,
+    "confidence": "consistent",
+    "team": "UP",
+    "no": "-",
+    "name": "Andrew Michael Harris",
+    "pos": "F",
+    "ht": "6-4",
+    "yr": "1",
+    "school": "-"
+   }
+  ]
+ },
+ "76|DLSU|J. Teng": {
+  "name": "Jeron Teng",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "DLSU",
+    "no": "21",
+    "name": "Jeron Alvin Teng",
+    "pos": "F",
+    "ht": "6-2",
+    "yr": "1",
+    "school": "Xavier"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "DLSU",
+    "no": "21",
+    "name": "Jeron Alvin Teng",
+    "pos": "F",
+    "ht": "6-2",
+    "yr": "1",
+    "school": "Xavier"
+   }
+  ]
+ },
+ "78|UP|J. Manuel": {
+  "name": "Jose Manuel",
+  "first_games_season": 78,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "UP",
+    "no": "6",
+    "name": "Jose Anton \"Jett\" Teodoso Manuel V",
+    "pos": "G",
+    "ht": "6-2",
+    "yr": "3",
+    "school": "Xavier"
+   },
+   {
+    "season": 74,
+    "confidence": "check",
+    "team": "UP",
+    "no": "-",
+    "name": "Jose Anton \"Jett\" Manuel",
+    "pos": "G",
+    "ht": "6-2",
+    "yr": "2",
+    "school": "Xavier"
+   },
+   {
+    "season": 75,
+    "confidence": "check",
+    "team": "UP",
+    "no": "6",
+    "name": "Jose Anton \"Jett\" Teodoso Manuel V",
+    "pos": "G",
+    "ht": "6-2",
+    "yr": "3",
+    "school": "Xavier"
+   }
+  ]
+ },
+ "77|UST|L. Vigil": {
+  "name": "Louie Vigil",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "UST",
+    "no": "18",
+    "name": "Louie Philippe Vigil",
+    "pos": "F",
+    "ht": "6-3",
+    "yr": "2",
+    "school": "JRU HS"
+   },
+   {
+    "season": 74,
+    "confidence": "check",
+    "team": "UST",
+    "no": "18",
+    "name": "Louie Philippe Vigil",
+    "pos": "F",
+    "ht": "6-3",
+    "yr": "1",
+    "school": "JRU HS"
+   },
+   {
+    "season": 75,
+    "confidence": "check",
+    "team": "UST",
+    "no": "18",
+    "name": "Louie Philippe Vigil",
+    "pos": "F",
+    "ht": "6-3",
+    "yr": "2",
+    "school": "JRU HS"
+   }
+  ]
+ },
+ "76|FEU|R. Jose": {
+  "name": "Raymar Jose",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "FEU",
+    "no": "11",
+    "name": "Raymar Jose",
+    "pos": "F",
+    "ht": "6-4",
+    "yr": "1",
+    "school": "Arellano HS"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "FEU",
+    "no": "11",
+    "name": "Raymar Jose",
+    "pos": "F",
+    "ht": "6-4",
+    "yr": "1",
+    "school": "Arellano HS"
+   }
+  ]
+ },
+ "77|NU|A. Aroga": {
+  "name": "Alfred Aroga",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 76,
+    "confidence": "consistent",
+    "team": "NU",
+    "no": "-",
+    "name": "Alfred Dong Aroga",
+    "pos": "C",
+    "ht": "6-7",
+    "yr": "1",
+    "school": "Cameroon"
+   }
+  ]
+ },
+ "76|DLSU|T. Torres": {
+  "name": "Thomas Torres",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "DLSU",
+    "no": "16",
+    "name": "Thomas Christopher Torres",
+    "pos": "G",
+    "ht": "5-10",
+    "yr": "1",
+    "school": "DLS-Greenhills"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "DLSU",
+    "no": "16",
+    "name": "Thomas Christopher Torres",
+    "pos": "G",
+    "ht": "5-10",
+    "yr": "1",
+    "school": "DLS-Greenhills"
+   }
+  ]
+ },
+ "76|UST|K. Lao": {
+  "name": "Kent Lao",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 74,
+    "confidence": "check",
+    "team": "UST",
+    "no": "19",
+    "name": "Kent Jefferson Lao",
+    "pos": "F",
+    "ht": "6-1",
+    "yr": "1",
+    "school": "St. Stephen's HS"
+   }
+  ]
+ },
+ "77|UE|R. De Leon": {
+  "name": "Ronnie De Leon",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 74,
+    "confidence": "check",
+    "team": "UE",
+    "no": "-",
+    "name": "Ronnie Roseom de Leon",
+    "pos": "C",
+    "ht": "6-6",
+    "yr": "1",
+    "school": "-"
+   }
+  ]
+ },
+ "77|ADMU|G. Babilonia": {
+  "name": "Gideon Babilonia",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "ADMU",
+    "no": "21",
+    "name": "Gideon Ira \"GBoy\" Babilonia",
+    "pos": "F/C",
+    "ht": "6-6",
+    "yr": "1",
+    "school": "San Beda HS"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "ADMU",
+    "no": "21",
+    "name": "Gideon Ira \"GBoy\" Babilonia",
+    "pos": "F/C",
+    "ht": "6-6",
+    "yr": "1",
+    "school": "San Beda HS"
+   },
+   {
+    "season": 76,
+    "confidence": "consistent",
+    "team": "ADMU",
+    "no": "18",
+    "name": "Gideon Ira \"GBoy\" Babilonia",
+    "pos": "C",
+    "ht": "6-6",
+    "yr": "2",
+    "school": "San Beda HS"
+   }
+  ]
+ },
+ "77|UP|H. Asilum": {
+  "name": "Renzar Asilum",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "UP",
+    "no": "14",
+    "name": "Renzar Henry Asilum",
+    "pos": "G",
+    "ht": "5-7",
+    "yr": "1",
+    "school": "SHS-Ateneo de Cebu"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "UP",
+    "no": "14",
+    "name": "Renzar Henry Asilum",
+    "pos": "G",
+    "ht": "5-7",
+    "yr": "1",
+    "school": "SHS-Ateneo de Cebu"
+   },
+   {
+    "season": 76,
+    "confidence": "consistent",
+    "team": "UP",
+    "no": "-",
+    "name": "Renzar Henry Asilum",
+    "pos": "G",
+    "ht": "5-7",
+    "yr": "2",
+    "school": "Ateneo de Cebu"
+   }
+  ]
+ },
+ "77|FEU|A. Denila": {
+  "name": "Augus Denila",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 76,
+    "confidence": "check",
+    "team": "FEU",
+    "no": "-",
+    "name": "August Vince Denila",
+    "pos": "G",
+    "ht": "6-3",
+    "yr": "1",
+    "school": "Ateneo de Iloilo"
+   }
+  ]
+ },
+ "76|ADMU|K. Ravena": {
+  "name": "Kiefer Ravena",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "ADMU",
+    "no": "15",
+    "name": "Kiefer Isaac Ravena",
+    "pos": "G",
+    "ht": "6-0",
+    "yr": "2",
+    "school": "Ateneo HS"
+   },
+   {
+    "season": 74,
+    "confidence": "consistent",
+    "team": "ADMU",
+    "no": "15",
+    "name": "Kiefer Isaac Ravena",
+    "pos": "G",
+    "ht": "6-0",
+    "yr": "1",
+    "school": "Ateneo HS"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "ADMU",
+    "no": "15",
+    "name": "Kiefer Isaac Ravena",
+    "pos": "G",
+    "ht": "6-0",
+    "yr": "2",
+    "school": "Ateneo HS"
+   }
+  ]
+ },
+ "76|UST|K. Ferrer": {
+  "name": "Kevin Ferrer",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "UST",
+    "no": "14",
+    "name": "Kevin Ferrer",
+    "pos": "F",
+    "ht": "6-4",
+    "yr": "2",
+    "school": "UST HS"
+   },
+   {
+    "season": 74,
+    "confidence": "consistent",
+    "team": "UST",
+    "no": "14",
+    "name": "Kevin Ferrer",
+    "pos": "F",
+    "ht": "6-4",
+    "yr": "1",
+    "school": "UST HS"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "UST",
+    "no": "14",
+    "name": "Kevin Ferrer",
+    "pos": "F",
+    "ht": "6-4",
+    "yr": "2",
+    "school": "UST HS"
+   }
+  ]
+ },
+ "76|UST|E. Daquioag": {
+  "name": "Ed Daquioag",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "UST",
+    "no": "6",
+    "name": "Ed Daquioag",
+    "pos": "G",
+    "ht": "6-0",
+    "yr": "2",
+    "school": "Rizal Tech"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "UST",
+    "no": "6",
+    "name": "Ed Daquioag",
+    "pos": "G",
+    "ht": "6-0",
+    "yr": "2",
+    "school": "Rizal Tech"
+   }
+  ]
+ },
+ "76|NU|J. Alolino": {
+  "name": "Angelo Alolino",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "NU",
+    "no": "4",
+    "name": "Joshua Angelo \"Gelo\" Alolino",
+    "pos": "G",
+    "ht": "6-0",
+    "yr": "2",
+    "school": "Perpetual HS"
+   },
+   {
+    "season": 74,
+    "confidence": "consistent",
+    "team": "NU",
+    "no": "-",
+    "name": "Joshua Angelo \"Gelo\" Alolino",
+    "pos": "G",
+    "ht": "6-0",
+    "yr": "1",
+    "school": "Perpetual HS"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "NU",
+    "no": "4",
+    "name": "Joshua Angelo \"Gelo\" Alolino",
+    "pos": "G",
+    "ht": "6-0",
+    "yr": "2",
+    "school": "Perpetual HS"
+   }
+  ]
+ },
+ "76|ADMU|V. Pessumal": {
+  "name": "Von Pessumal",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "ADMU",
+    "no": "19",
+    "name": "Von Rolfe Pessumal",
+    "pos": "G",
+    "ht": "6-2",
+    "yr": "2",
+    "school": "Ateneo HS"
+   },
+   {
+    "season": 74,
+    "confidence": "consistent",
+    "team": "ADMU",
+    "no": "19",
+    "name": "Von Rolfe Pessumal",
+    "pos": "G",
+    "ht": "6-2",
+    "yr": "1",
+    "school": "Ateneo HS"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "ADMU",
+    "no": "19",
+    "name": "Von Rolfe Pessumal",
+    "pos": "G",
+    "ht": "6-2",
+    "yr": "2",
+    "school": "Ateneo HS"
+   }
+  ]
+ },
+ "76|FEU|M. Belo": {
+  "name": "Mark Belo",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "FEU",
+    "no": "12",
+    "name": "Rey Mark Belo",
+    "pos": "F",
+    "ht": "6-3",
+    "yr": "1",
+    "school": "Saint Mary's Academy of Midsayap"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "FEU",
+    "no": "12",
+    "name": "Rey Mark Belo",
+    "pos": "F",
+    "ht": "6-3",
+    "yr": "1",
+    "school": "Saint Mary's Academy of Midsayap"
+   }
+  ]
+ },
+ "76|UST|K. Abdul": {
+  "name": "Karim Abdul",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "UST",
+    "no": "20",
+    "name": "Karim Abdul",
+    "pos": "C",
+    "ht": "6-6",
+    "yr": "2",
+    "school": "Santa Clara International Academy / Cameroon"
+   },
+   {
+    "season": 74,
+    "confidence": "consistent",
+    "team": "UST",
+    "no": "20",
+    "name": "Karim Abdul",
+    "pos": "C",
+    "ht": "6-6",
+    "yr": "1",
+    "school": "Santa Clara International Academy"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "UST",
+    "no": "20",
+    "name": "Karim Abdul",
+    "pos": "C",
+    "ht": "6-6",
+    "yr": "2",
+    "school": "Santa Clara International Academy / Cameroon"
+   }
+  ]
+ },
+ "77|UE|C. Javier": {
+  "name": "Chris Javier",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "UE",
+    "no": "11",
+    "name": "Christopher Joyce Javier",
+    "pos": "C",
+    "ht": "6-5",
+    "yr": "2",
+    "school": "San Beda HS"
+   },
+   {
+    "season": 74,
+    "confidence": "consistent",
+    "team": "UE",
+    "no": "-",
+    "name": "Christopher Joyce Javier",
+    "pos": "C",
+    "ht": "6-5",
+    "yr": "1",
+    "school": "San Beda HS"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "UE",
+    "no": "11",
+    "name": "Christopher Joyce Javier",
+    "pos": "C",
+    "ht": "6-5",
+    "yr": "2",
+    "school": "San Beda HS"
+   },
+   {
+    "season": 76,
+    "confidence": "consistent",
+    "team": "UE",
+    "no": "-",
+    "name": "Christopher Joyce Javier",
+    "pos": "F",
+    "ht": "6-5",
+    "yr": "3",
+    "school": "San Beda HS"
+   }
+  ]
+ },
+ "76|FEU|R. Pogoy": {
+  "name": "Roger Pogoy",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "FEU",
+    "no": "20",
+    "name": "Roger Ray Pogoy",
+    "pos": "F",
+    "ht": "6-3",
+    "yr": "2",
+    "school": "U. of Cebu (HS)"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "FEU",
+    "no": "20",
+    "name": "Roger Ray Pogoy",
+    "pos": "F",
+    "ht": "6-3",
+    "yr": "2",
+    "school": "U. of Cebu (HS)"
+   }
+  ]
+ },
+ "78|ADU|J. Garcia": {
+  "name": "Jerome Garcia",
+  "first_games_season": 78,
+  "earlier_rosters": [
+   {
+    "season": 76,
+    "confidence": "check",
+    "team": "ADU",
+    "no": "-",
+    "name": "Jerome Garcia",
+    "pos": "G",
+    "ht": "6-0",
+    "yr": "1",
+    "school": "Adamson HS"
+   }
+  ]
+ },
+ "77|FEU|Ru. Escoto": {
+  "name": "Russel Escoto",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "FEU",
+    "no": "17",
+    "name": "Russel Escoto",
+    "pos": "C",
+    "ht": "6-6",
+    "yr": "2",
+    "school": "FEU HS"
+   },
+   {
+    "season": 74,
+    "confidence": "check",
+    "team": "FEU",
+    "no": "-",
+    "name": "Russel Escoto",
+    "pos": "F",
+    "ht": "6-6",
+    "yr": "1",
+    "school": "FEU HS"
+   },
+   {
+    "season": 75,
+    "confidence": "check",
+    "team": "FEU",
+    "no": "17",
+    "name": "Russel Escoto",
+    "pos": "C",
+    "ht": "6-6",
+    "yr": "2",
+    "school": "FEU HS"
+   }
+  ]
+ },
+ "76|NU|K. Neypes": {
+  "name": "Kyle Neypes",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "NU",
+    "no": "16",
+    "name": "Kyle Drexler Neypes",
+    "pos": "F",
+    "ht": "6-4",
+    "yr": "2",
+    "school": "UST HS"
+   },
+   {
+    "season": 74,
+    "confidence": "consistent",
+    "team": "NU",
+    "no": "-",
+    "name": "Kyle Drexler Neypes",
+    "pos": "F",
+    "ht": "6-4",
+    "yr": "1",
+    "school": "UST HS"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "NU",
+    "no": "16",
+    "name": "Kyle Drexler Neypes",
+    "pos": "F",
+    "ht": "6-4",
+    "yr": "2",
+    "school": "UST HS"
+   }
+  ]
+ },
+ "77|NU|R. Celda": {
+  "name": "Reden Celda",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "NU",
+    "no": "13",
+    "name": "Reden Celda",
+    "pos": "G",
+    "ht": "6-0",
+    "yr": "3",
+    "school": "Agro Industrial Fdn. College"
+   },
+   {
+    "season": 74,
+    "confidence": "check",
+    "team": "NU",
+    "no": "-",
+    "name": "Reden Celda",
+    "pos": "G",
+    "ht": "6-0",
+    "yr": "1",
+    "school": "Agro Industrial Foundation College HS"
+   },
+   {
+    "season": 75,
+    "confidence": "check",
+    "team": "NU",
+    "no": "13",
+    "name": "Reden Celda",
+    "pos": "G",
+    "ht": "6-0",
+    "yr": "3",
+    "school": "Agro Industrial Fdn. College"
+   }
+  ]
+ },
+ "77|UP|R. Gallarza": {
+  "name": "Rey Gallarza",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "UP",
+    "no": "10",
+    "name": "Joseph Rey \"JR\" Gallarza",
+    "pos": "F/C",
+    "ht": "6-5",
+    "yr": "1",
+    "school": "St. John's College (CAN)"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "UP",
+    "no": "10",
+    "name": "Joseph Rey \"JR\" Gallarza",
+    "pos": "F/C",
+    "ht": "6-5",
+    "yr": "1",
+    "school": "St. John's College (CAN)"
+   },
+   {
+    "season": 76,
+    "confidence": "consistent",
+    "team": "UP",
+    "no": "-",
+    "name": "Joseph Rey \"JR\" Gallarza",
+    "pos": "F",
+    "ht": "6-5",
+    "yr": "2",
+    "school": "St. John's College (CAN)"
+   }
+  ]
+ },
+ "77|UP|M. Juruena": {
+  "name": "Mark Juruena",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 72,
+    "confidence": "check",
+    "team": "UP",
+    "no": "16",
+    "name": "Mark Kevin Juruena",
+    "pos": "F/C",
+    "ht": "6-4",
+    "yr": "1",
+    "school": "Adamson HS"
+   },
+   {
+    "season": 74,
+    "confidence": "check",
+    "team": "UP",
+    "no": "-",
+    "name": "Mark Kevin Juruena",
+    "pos": "F",
+    "ht": "6-4",
+    "yr": "",
+    "school": "Adamson HS"
+   }
+  ]
+ },
+ "78|UST|J. Suarez": {
+  "name": "Janus Suarez",
+  "first_games_season": 78,
+  "earlier_rosters": [
+   {
+    "season": 76,
+    "confidence": "check",
+    "team": "UP",
+    "no": "-",
+    "name": "Janus Kyle Suarez",
+    "pos": "-",
+    "ht": "-",
+    "yr": "-",
+    "school": "-"
+   }
+  ]
+ },
+ "77|ADU|C. Trollano": {
+  "name": "Celedonio Trollano",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "ADU",
+    "no": "16",
+    "name": "Celedonio \"Don\" Trollano Jr.",
+    "pos": "F",
+    "ht": "6-2",
+    "yr": "1",
+    "school": "trans from Trace College / trans from UE"
+   },
+   {
+    "season": 76,
+    "confidence": "consistent",
+    "team": "ADU",
+    "no": "-",
+    "name": "Celedonio Trollano Jr.",
+    "pos": "F",
+    "ht": "6-2",
+    "yr": "2",
+    "school": "trans from Trace College / trans from UE"
+   }
+  ]
+ },
+ "77|UE|P. Galanza": {
+  "name": "Pedrito Galanza",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "UE",
+    "no": "15",
+    "name": "Pedrito \"Bong\" Galanza Jr.",
+    "pos": "F",
+    "ht": "6-2",
+    "yr": "1",
+    "school": "trans from UM"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "UE",
+    "no": "15",
+    "name": "Pedrito \"Bong\" Galanza Jr.",
+    "pos": "F",
+    "ht": "6-2",
+    "yr": "1",
+    "school": "trans from UM"
+   },
+   {
+    "season": 76,
+    "confidence": "consistent",
+    "team": "UE",
+    "no": "-",
+    "name": "Pedrito \"Bong\" Galanza Jr.",
+    "pos": "F",
+    "ht": "6-1",
+    "yr": "2",
+    "school": "trans from UM"
+   }
+  ]
+ },
+ "77|UE|R. Sumang": {
+  "name": "Roi Sumang",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "UE",
+    "no": "6",
+    "name": "Shej Roi Sumang",
+    "pos": "G",
+    "ht": "5-8",
+    "yr": "2",
+    "school": "Letran HS"
+   },
+   {
+    "season": 74,
+    "confidence": "consistent",
+    "team": "UE",
+    "no": "-",
+    "name": "Shej Roi Sumang",
+    "pos": "G",
+    "ht": "5-8",
+    "yr": "1",
+    "school": "Letran HS"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "UE",
+    "no": "6",
+    "name": "Shej Roi Sumang",
+    "pos": "G",
+    "ht": "5-8",
+    "yr": "2",
+    "school": "Letran HS"
+   },
+   {
+    "season": 76,
+    "confidence": "consistent",
+    "team": "UE",
+    "no": "-",
+    "name": "Shej Roi Sumang",
+    "pos": "G",
+    "ht": "5-8",
+    "yr": "3",
+    "school": "Letran HS"
+   }
+  ]
+ },
+ "77|UP|M. Reyes": {
+  "name": "Miguel Reyes",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 72,
+    "confidence": "check",
+    "team": "UP",
+    "no": "9",
+    "name": "Miguel Antonio \"Mikee\" Reyes",
+    "pos": "G",
+    "ht": "5-9",
+    "yr": "1",
+    "school": "DLS-Greenhills"
+   },
+   {
+    "season": 76,
+    "confidence": "consistent",
+    "team": "UP",
+    "no": "-",
+    "name": "Miguel Antonio \"Mikee\" Reyes",
+    "pos": "G",
+    "ht": "5-9",
+    "yr": "3",
+    "school": "DLS-Greenhills"
+   }
+  ]
+ },
+ "77|ADU|J. Rios": {
+  "name": "Jansen Rios",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "consistent",
+    "team": "ADU",
+    "no": "11",
+    "name": "Jansen Rios",
+    "pos": "F",
+    "ht": "6-2",
+    "yr": "1",
+    "school": "Letran HS"
+   },
+   {
+    "season": 74,
+    "confidence": "consistent",
+    "team": "ADU",
+    "no": "11",
+    "name": "Jansen Rios",
+    "pos": "F",
+    "ht": "6-2",
+    "yr": "2",
+    "school": "Letran HS"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "ADU",
+    "no": "11",
+    "name": "Jansen Rios",
+    "pos": "F",
+    "ht": "6-2",
+    "yr": "3",
+    "school": "Letran HS"
+   },
+   {
+    "season": 76,
+    "confidence": "consistent",
+    "team": "ADU",
+    "no": "-",
+    "name": "Jansen Rios",
+    "pos": "F",
+    "ht": "6-2",
+    "yr": "4",
+    "school": "Letran HS"
+   }
+  ]
+ },
+ "76|DLSU|A. Vosotros": {
+  "name": "Almond Vosotros",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "DLSU",
+    "no": "17",
+    "name": "Almond Vosotros",
+    "pos": "G",
+    "ht": "5-10",
+    "yr": "3",
+    "school": "San Sebastian HS"
+   },
+   {
+    "season": 74,
+    "confidence": "consistent",
+    "team": "DLSU",
+    "no": "17",
+    "name": "Almond Vosotros",
+    "pos": "G",
+    "ht": "5-10",
+    "yr": "2",
+    "school": "San Sebastian HS"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "DLSU",
+    "no": "17",
+    "name": "Almond Vosotros",
+    "pos": "G",
+    "ht": "5-10",
+    "yr": "3",
+    "school": "San Sebastian HS"
+   }
+  ]
+ },
+ "76|UST|A. Mariano": {
+  "name": "Aljon Mariano",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 72,
+    "confidence": "check",
+    "team": "UST",
+    "no": "10",
+    "name": "Aljon Mariano",
+    "pos": "F",
+    "ht": "6-3",
+    "yr": "1",
+    "school": "San Beda HS"
+   },
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "UST",
+    "no": "31",
+    "name": "Aljon Mariano",
+    "pos": "F",
+    "ht": "6-3",
+    "yr": "3",
+    "school": "San Beda HS"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "UST",
+    "no": "31",
+    "name": "Aljon Mariano",
+    "pos": "F",
+    "ht": "6-3",
+    "yr": "3",
+    "school": "San Beda HS"
+   }
+  ]
+ },
+ "77|UE|C. Mammie": {
+  "name": "Charles Mammie",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 76,
+    "confidence": "consistent",
+    "team": "UE",
+    "no": "-",
+    "name": "Charles Mammie",
+    "pos": "C",
+    "ht": "6-8",
+    "yr": "1",
+    "school": "Sierra Leone"
+   }
+  ]
+ },
+ "76|NU|G. Khobuntin": {
+  "name": "Glenn Khobuntin",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "NU",
+    "no": "17",
+    "name": "Glenn Khobuntin",
+    "pos": "F",
+    "ht": "6-4",
+    "yr": "3",
+    "school": "Letran HS"
+   },
+   {
+    "season": 74,
+    "confidence": "consistent",
+    "team": "NU",
+    "no": "-",
+    "name": "Glenn Khobuntin",
+    "pos": "F",
+    "ht": "6-4",
+    "yr": "2",
+    "school": "Letran HS"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "NU",
+    "no": "17",
+    "name": "Glenn Khobuntin",
+    "pos": "F",
+    "ht": "6-4",
+    "yr": "3",
+    "school": "Letran HS"
+   }
+  ]
+ },
+ "76|ADMU|N. Elorde": {
+  "name": "Nico Elorde",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "ADMU",
+    "no": "4",
+    "name": "Juan Nicholas \"Nico\" Elorde",
+    "pos": "G",
+    "ht": "5-9",
+    "yr": "2",
+    "school": "De la Salle-Zobel / trans from DLSU"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "ADMU",
+    "no": "4",
+    "name": "Juan Nicholas \"Nico\" Elorde",
+    "pos": "G",
+    "ht": "5-9",
+    "yr": "2",
+    "school": "De la Salle-Zobel / trans from DLSU"
+   }
+  ]
+ },
+ "76|DLSU|A. Van Opstal": {
+  "name": "Arnold Van Opstal",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "DLSU",
+    "no": "7",
+    "name": "Arnold Raymund van Opstal",
+    "pos": "C",
+    "ht": "6-9",
+    "yr": "2",
+    "school": "DLS-Zobel"
+   },
+   {
+    "season": 74,
+    "confidence": "consistent",
+    "team": "DLSU",
+    "no": "7",
+    "name": "Arnold Raymund van Opstal",
+    "pos": "C",
+    "ht": "6-9",
+    "yr": "1",
+    "school": "DLS-Zobel"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "DLSU",
+    "no": "7",
+    "name": "Arnold Raymund van Opstal",
+    "pos": "C",
+    "ht": "6-9",
+    "yr": "2",
+    "school": "DLS-Zobel"
+   }
+  ]
+ },
+ "76|FEU|A. Hargrove": {
+  "name": "Anthony Hargrove",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "FEU",
+    "no": "15",
+    "name": "Anthony Hargrove Jr.",
+    "pos": "C",
+    "ht": "6-6",
+    "yr": "3",
+    "school": "St . Pius X HS (PA) / trans from TIP"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "FEU",
+    "no": "15",
+    "name": "Anthony Hargrove Jr.",
+    "pos": "C",
+    "ht": "6-6",
+    "yr": "3",
+    "school": "St . Pius X HS (PA) / trans from TIP"
+   }
+  ]
+ },
+ "76|DLSU|N. Torres": {
+  "name": "Norbert Torres",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "DLSU",
+    "no": "6",
+    "name": "Norberto  Brian \"Norbert\" Torres",
+    "pos": "C",
+    "ht": "6-6",
+    "yr": "2",
+    "school": "Blessed Mother Theresa Catholic Secondary School (CAN)"
+   },
+   {
+    "season": 74,
+    "confidence": "consistent",
+    "team": "DLSU",
+    "no": "6",
+    "name": "Norberto  Brian \"Norbert\" Torres",
+    "pos": "C",
+    "ht": "6-6",
+    "yr": "1",
+    "school": "Blessed Mother Theresa Catholic Secondary School (CAN)"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "DLSU",
+    "no": "6",
+    "name": "Norberto  Brian \"Norbert\" Torres",
+    "pos": "C",
+    "ht": "6-6",
+    "yr": "2",
+    "school": "Blessed Mother Theresa Catholic Secondary School (CAN)"
+   }
+  ]
+ },
+ "76|FEU|C. Cruz": {
+  "name": "Carl Cruz",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "FEU",
+    "no": "4",
+    "name": "Carl Bryan Cruz",
+    "pos": "F",
+    "ht": "6-3",
+    "yr": "3",
+    "school": "Faith Christian Academy"
+   },
+   {
+    "season": 74,
+    "confidence": "consistent",
+    "team": "FEU",
+    "no": "-",
+    "name": "Carl Bryan Cruz",
+    "pos": "F",
+    "ht": "6-4",
+    "yr": "2",
+    "school": "Faith Christian Academy"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "FEU",
+    "no": "4",
+    "name": "Carl Bryan Cruz",
+    "pos": "F",
+    "ht": "6-3",
+    "yr": "3",
+    "school": "Faith Christian Academy"
+   }
+  ]
+ },
+ "77|UE|D. Alberto": {
+  "name": "Dan Alberto",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "UE",
+    "no": "5",
+    "name": "Dan Irvin Alberto",
+    "pos": "G",
+    "ht": "5-10",
+    "yr": "1",
+    "school": "Divine Word Academy of Dagupan / trans from Fatima"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "UE",
+    "no": "5",
+    "name": "Dan Irvin Alberto",
+    "pos": "G",
+    "ht": "5-10",
+    "yr": "1",
+    "school": "Divine Word Academy of Dagupan / trans from Fatima"
+   },
+   {
+    "season": 76,
+    "confidence": "consistent",
+    "team": "UE",
+    "no": "-",
+    "name": "Dan Irvin Alberto",
+    "pos": "G",
+    "ht": "5-10",
+    "yr": "2",
+    "school": "Divine Word Academy of Dagupan / trans from Fatima"
+   }
+  ]
+ },
+ "77|UE|G. Jumao-as": {
+  "name": "Gino Jumao-as",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 76,
+    "confidence": "consistent",
+    "team": "UE",
+    "no": "-",
+    "name": "Gino Jumao-as",
+    "pos": "F",
+    "ht": "6-2",
+    "yr": "1",
+    "school": "Southern City Colleges - Zamboanga (HS)  / San Sebastian HS / trans from FEU"
+   }
+  ]
+ },
+ "77|ADU|R. Monteclaro": {
+  "name": "Ryan Monteclaro",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "consistent",
+    "team": "ADU",
+    "no": "7",
+    "name": "Ryan Christopher Monteclaro",
+    "pos": "G",
+    "ht": "5-7",
+    "yr": "1",
+    "school": "San Beda HS"
+   },
+   {
+    "season": 74,
+    "confidence": "consistent",
+    "team": "ADU",
+    "no": "7",
+    "name": "Ryan Christopher Monteclaro",
+    "pos": "G",
+    "ht": "5-7",
+    "yr": "2",
+    "school": "San Beda HS"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "ADU",
+    "no": "7",
+    "name": "Ryan Christopher Monteclaro",
+    "pos": "G",
+    "ht": "5-7",
+    "yr": "3",
+    "school": "San Beda HS"
+   },
+   {
+    "season": 76,
+    "confidence": "consistent",
+    "team": "ADU",
+    "no": "-",
+    "name": "Ryan Christopher Monteclaro",
+    "pos": "G",
+    "ht": "5-7",
+    "yr": "4",
+    "school": "San Beda HS"
+   }
+  ]
+ },
+ "77|UP|M. Gingerich": {
+  "name": "Moriah Gingerich",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 72,
+    "confidence": "check",
+    "team": "UP",
+    "no": "13",
+    "name": "Moriah Gingerich",
+    "pos": "F",
+    "ht": "6-1",
+    "yr": "1",
+    "school": "Faith Academy"
+   },
+   {
+    "season": 74,
+    "confidence": "check",
+    "team": "UP",
+    "no": "-",
+    "name": "Moriah Gingerich",
+    "pos": "F",
+    "ht": "6-1",
+    "yr": "3",
+    "school": "Faith Academy"
+   },
+   {
+    "season": 76,
+    "confidence": "consistent",
+    "team": "UP",
+    "no": "-",
+    "name": "Moriah Joel Gingerich",
+    "pos": "F",
+    "ht": "6-1",
+    "yr": "4",
+    "school": "Faith"
+   }
+  ]
+ },
+ "77|NU|J. Betayene": {
+  "name": "Joel Betayene",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "NU",
+    "no": "16",
+    "name": "Henri Joel Betayene",
+    "pos": "C",
+    "ht": "6-8",
+    "yr": "2",
+    "school": "Cameroon / trans from STI"
+   },
+   {
+    "season": 75,
+    "confidence": "check",
+    "team": "NU",
+    "no": "16",
+    "name": "Henri Joel Betayene",
+    "pos": "C",
+    "ht": "6-8",
+    "yr": "2",
+    "school": "Cameroon / trans from STI"
+   }
+  ]
+ },
+ "77|ADU|F. Donahue": {
+  "name": "Francis Donahue",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 72,
+    "confidence": "check",
+    "team": "NU",
+    "no": "-",
+    "name": "Francis Donahue",
+    "pos": "F",
+    "ht": "-",
+    "yr": "1",
+    "school": "-"
+   }
+  ]
+ },
+ "77|DLSU|Y. Andrada": {
+  "name": "Yutien Andrada",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 72,
+    "confidence": "check",
+    "team": "DLSU",
+    "no": "20",
+    "name": "Yutien Andrada",
+    "pos": "F",
+    "ht": "6-5",
+    "yr": "1",
+    "school": "San Sebastian HS"
+   },
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "DLSU",
+    "no": "20",
+    "name": "Yutien Andrada",
+    "pos": "F",
+    "ht": "6-5",
+    "yr": "4",
+    "school": "San Sebastian HS"
+   },
+   {
+    "season": 74,
+    "confidence": "check",
+    "team": "DLSU",
+    "no": "20",
+    "name": "Yutien Andrada",
+    "pos": "F",
+    "ht": "6-5",
+    "yr": "3",
+    "school": "San Sebastian HS"
+   },
+   {
+    "season": 75,
+    "confidence": "check",
+    "team": "DLSU",
+    "no": "20",
+    "name": "Yutien Andrada",
+    "pos": "F",
+    "ht": "6-5",
+    "yr": "4",
+    "school": "San Sebastian HS"
+   }
+  ]
+ },
+ "77|DLSU|R. Bolick": {
+  "name": "Robert Bolick",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 76,
+    "confidence": "consistent",
+    "team": "DLSU",
+    "no": "-",
+    "name": "Robert Lee Bolick Jr.",
+    "pos": "F",
+    "ht": "6-1",
+    "yr": "1",
+    "school": "DLS-Greenhills"
+   }
+  ]
+ },
+ "77|NU|T. Perez": {
+  "name": "Tristan Perez",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "NU",
+    "no": "10",
+    "name": "Tristan Perez",
+    "pos": "F",
+    "ht": "6-4",
+    "yr": "1",
+    "school": "Angeles University"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "NU",
+    "no": "10",
+    "name": "Tristan Perez",
+    "pos": "F",
+    "ht": "6-4",
+    "yr": "1",
+    "school": "Angeles University"
+   },
+   {
+    "season": 76,
+    "confidence": "consistent",
+    "team": "NU",
+    "no": "-",
+    "name": "Tristan Perez",
+    "pos": "F",
+    "ht": "6-4",
+    "yr": "2",
+    "school": "Angeles University"
+   }
+  ]
+ },
+ "76|UST|K. Lo": {
+  "name": "Kim Lo",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "UST",
+    "no": "5",
+    "name": "Kim Kaizen Lo",
+    "pos": "F",
+    "ht": "6-1",
+    "yr": "3",
+    "school": "Hope Christian"
+   },
+   {
+    "season": 74,
+    "confidence": "consistent",
+    "team": "UST",
+    "no": "5",
+    "name": "Kim Kaizen Lo",
+    "pos": "F",
+    "ht": "6-1",
+    "yr": "2",
+    "school": "St. Jude Catholic School"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "UST",
+    "no": "5",
+    "name": "Kim Kaizen Lo",
+    "pos": "F",
+    "ht": "6-1",
+    "yr": "3",
+    "school": "Hope Christian"
+   }
+  ]
+ },
+ "77|FEU|J. Lee Yu": {
+  "name": "Joel Lee Yu",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 76,
+    "confidence": "consistent",
+    "team": "FEU",
+    "no": "-",
+    "name": "Joel Christian Lee Yu",
+    "pos": "G",
+    "ht": "5-9",
+    "yr": "1",
+    "school": "FEU HS"
+   }
+  ]
+ },
+ "77|ADMU|I. Lim": {
+  "name": "Isaac Lim",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "ADMU",
+    "no": "11",
+    "name": "Isaac Jules Lim",
+    "pos": "G",
+    "ht": "5-6",
+    "yr": "1",
+    "school": "DLS-Zobel"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "ADMU",
+    "no": "11",
+    "name": "Isaac Jules Lim",
+    "pos": "G",
+    "ht": "5-6",
+    "yr": "1",
+    "school": "DLS-Zobel"
+   },
+   {
+    "season": 76,
+    "confidence": "consistent",
+    "team": "ADMU",
+    "no": "8",
+    "name": "Isaac Jules Lim",
+    "pos": "G",
+    "ht": "5-6",
+    "yr": "2",
+    "school": "DLS-Zobel"
+   }
+  ]
+ },
+ "77|UE|I. Hernandez": {
+  "name": "Ivan Hernandez",
+  "first_games_season": 77,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "UE",
+    "no": "17",
+    "name": "Ivan Jeric Hernandez",
+    "pos": "C",
+    "ht": "6-5",
+    "yr": "2",
+    "school": "UE HS"
+   },
+   {
+    "season": 75,
+    "confidence": "check",
+    "team": "UE",
+    "no": "17",
+    "name": "Ivan Jeric Hernandez",
+    "pos": "C",
+    "ht": "6-5",
+    "yr": "2",
+    "school": "UE HS"
+   },
+   {
+    "season": 76,
+    "confidence": "check",
+    "team": "UE",
+    "no": "-",
+    "name": "Ivan Jeric Hernandez",
+    "pos": "C",
+    "ht": "6-5",
+    "yr": "3",
+    "school": "UE HS"
+   }
+  ]
+ },
+ "76|UST|J. Teng": {
+  "name": "Jeric Teng",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 72,
+    "confidence": "consistent",
+    "team": "UST",
+    "no": "16",
+    "name": "Jeric Allen Teng",
+    "pos": "G",
+    "ht": "6-2",
+    "yr": "1",
+    "school": "Xavier School"
+   },
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "UST",
+    "no": "8",
+    "name": "Jeric Allen Teng",
+    "pos": "F",
+    "ht": "6-2",
+    "yr": "4",
+    "school": "Xavier"
+   },
+   {
+    "season": 74,
+    "confidence": "consistent",
+    "team": "UST",
+    "no": "16",
+    "name": "Jeric Allen Teng",
+    "pos": "F",
+    "ht": "6-2",
+    "yr": "3",
+    "school": "Xavier"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "UST",
+    "no": "8",
+    "name": "Jeric Allen Teng",
+    "pos": "F",
+    "ht": "6-2",
+    "yr": "4",
+    "school": "Xavier"
+   }
+  ]
+ },
+ "76|ADMU|R. Buenafe": {
+  "name": "Ryan Buenafe",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 72,
+    "confidence": "check",
+    "team": "ADMU",
+    "no": "13",
+    "name": "Ryan Clarence Buenafe",
+    "pos": "F",
+    "ht": "6-2",
+    "yr": "2",
+    "school": "San Sebastian HS"
+   },
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "ADMU",
+    "no": "13",
+    "name": "Ryan Clarence Buenafe",
+    "pos": "F",
+    "ht": "6-2",
+    "yr": "4",
+    "school": "San Sebastian HS"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "ADMU",
+    "no": "13",
+    "name": "Ryan Clarence Buenafe",
+    "pos": "F",
+    "ht": "6-2",
+    "yr": "4",
+    "school": "San Sebastian HS"
+   }
+  ]
+ },
+ "76|UST|C. Bautista": {
+  "name": "Clark Bautista",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 72,
+    "confidence": "check",
+    "team": "UST",
+    "no": "9",
+    "name": "Clark Daniel Bautista",
+    "pos": "G",
+    "ht": "5-9",
+    "yr": "2",
+    "school": "San Beda HS"
+   },
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "UST",
+    "no": "9",
+    "name": "Clark Daniel Bautista",
+    "pos": "G",
+    "ht": "5-10",
+    "yr": "4",
+    "school": "Benedectine"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "UST",
+    "no": "9",
+    "name": "Clark Daniel Bautista",
+    "pos": "G",
+    "ht": "5-10",
+    "yr": "4",
+    "school": "Benedectine"
+   }
+  ]
+ },
+ "76|ADMU|F. Golla": {
+  "name": "Frank Golla",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 72,
+    "confidence": "check",
+    "team": "ADMU",
+    "no": "21",
+    "name": "Frank Golla Jr.",
+    "pos": "C",
+    "ht": "6-4",
+    "yr": "1",
+    "school": "Ateneo HS"
+   },
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "ADMU",
+    "no": "21",
+    "name": "Frank Golla Jr.",
+    "pos": "F/C",
+    "ht": "6-4",
+    "yr": "4",
+    "school": "Ateneo HS"
+   },
+   {
+    "season": 74,
+    "confidence": "check",
+    "team": "ADMU",
+    "no": "21",
+    "name": "Frank Golla Jr.",
+    "pos": "C",
+    "ht": "6-4",
+    "yr": "3",
+    "school": "Ateneo HS"
+   },
+   {
+    "season": 75,
+    "confidence": "check",
+    "team": "ADMU",
+    "no": "21",
+    "name": "Frank Golla Jr.",
+    "pos": "F/C",
+    "ht": "6-4",
+    "yr": "4",
+    "school": "Ateneo HS"
+   }
+  ]
+ },
+ "76|ADMU|J. Erram": {
+  "name": "JP Erram",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "ADMU",
+    "no": "10",
+    "name": "John Paul \"JP\" Erram",
+    "pos": "C",
+    "ht": "6-7",
+    "yr": "4",
+    "school": "Pilgrim Christian College (HS) / trans from Xavier University-Ateneo de Cagayan"
+   },
+   {
+    "season": 74,
+    "confidence": "consistent",
+    "team": "ADMU",
+    "no": "10",
+    "name": "John Paul \"JP\" Erram",
+    "pos": "C",
+    "ht": "6-7",
+    "yr": "3",
+    "school": "Pilgrim Christian College (HS) / trans from Xavier University-Ateneo de Cagayan"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "ADMU",
+    "no": "10",
+    "name": "John Paul \"JP\" Erram",
+    "pos": "C",
+    "ht": "6-7",
+    "yr": "4",
+    "school": "Pilgrim Christian College (HS) / trans from Xavier University-Ateneo de Cagayan"
+   }
+  ]
+ },
+ "76|ADMU|J. Tiongson": {
+  "name": "Juami Tiongson",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 72,
+    "confidence": "consistent",
+    "team": "ADMU",
+    "no": "4",
+    "name": "Juan Miguel \"Juami\" Tiongson",
+    "pos": "G",
+    "ht": "5-10",
+    "yr": "1",
+    "school": "Ateneo HS"
+   },
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "ADMU",
+    "no": "5",
+    "name": "Juan Miguel \"Juami\" Tiongson",
+    "pos": "G",
+    "ht": "5-10",
+    "yr": "4",
+    "school": "Ateneo HS"
+   },
+   {
+    "season": 74,
+    "confidence": "consistent",
+    "team": "ADMU",
+    "no": "5",
+    "name": "Juan Miguel \"Juami\" Tiongson",
+    "pos": "G",
+    "ht": "5-10",
+    "yr": "3",
+    "school": "Ateneo HS"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "ADMU",
+    "no": "5",
+    "name": "Juan Miguel \"Juami\" Tiongson",
+    "pos": "G",
+    "ht": "5-10",
+    "yr": "4",
+    "school": "Ateneo HS"
+   }
+  ]
+ },
+ "76|NU|Bo. Parks": {
+  "name": "Bobby Ray Parks",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "NU",
+    "no": "15",
+    "name": "Bobby Ray Parks Jr.",
+    "pos": "G/F",
+    "ht": "6-4",
+    "yr": "2",
+    "school": "St. George HS (US)"
+   },
+   {
+    "season": 74,
+    "confidence": "consistent",
+    "team": "NU",
+    "no": "-",
+    "name": "Bobby Ray Parks",
+    "pos": "G/F",
+    "ht": "6-4",
+    "yr": "1",
+    "school": "St. George HS (US)"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "NU",
+    "no": "15",
+    "name": "Bobby Ray Parks Jr.",
+    "pos": "G/F",
+    "ht": "6-4",
+    "yr": "2",
+    "school": "St. George HS (US)"
+   }
+  ]
+ },
+ "76|FEU|T. Romeo": {
+  "name": "Terrence Romeo",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "FEU",
+    "no": "7",
+    "name": "Terrence Bill Romeo",
+    "pos": "G",
+    "ht": "5-11",
+    "yr": "3",
+    "school": "FEU HS"
+   },
+   {
+    "season": 74,
+    "confidence": "consistent",
+    "team": "FEU",
+    "no": "-",
+    "name": "Terrence Romeo",
+    "pos": "G",
+    "ht": "5-11",
+    "yr": "2",
+    "school": "FEU HS"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "FEU",
+    "no": "7",
+    "name": "Terrence Bill Romeo",
+    "pos": "G",
+    "ht": "5-11",
+    "yr": "3",
+    "school": "FEU HS"
+   }
+  ]
+ },
+ "76|FEU|R. Garcia": {
+  "name": "RR Garcia",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 72,
+    "confidence": "consistent",
+    "team": "FEU",
+    "no": "8",
+    "name": "Ryan Roose \"RR\" Garcia",
+    "pos": "G",
+    "ht": "5-11",
+    "yr": "1",
+    "school": "Southern City College"
+   },
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "FEU",
+    "no": "8",
+    "name": "Ryan Roose \"RR\" Garcia",
+    "pos": "G",
+    "ht": "5-11",
+    "yr": "4",
+    "school": "Southern City College"
+   },
+   {
+    "season": 74,
+    "confidence": "consistent",
+    "team": "FEU",
+    "no": "-",
+    "name": "Ryan Roose \"RR\" Garcia",
+    "pos": "G",
+    "ht": "5-11",
+    "yr": "3",
+    "school": "Southern City College"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "FEU",
+    "no": "8",
+    "name": "Ryan Roose \"RR\" Garcia",
+    "pos": "G",
+    "ht": "5-11",
+    "yr": "4",
+    "school": "Southern City College"
+   }
+  ]
+ },
+ "76|NU|E. Mbe": {
+  "name": "Emmanuel Mbe",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "NU",
+    "no": "14",
+    "name": "Emmanuel Mbe",
+    "pos": "C",
+    "ht": "6-7",
+    "yr": "4",
+    "school": "Cameroon"
+   },
+   {
+    "season": 74,
+    "confidence": "check",
+    "team": "NU",
+    "no": "-",
+    "name": "Emmanuel Mbe",
+    "pos": "C",
+    "ht": "6-7",
+    "yr": "",
+    "school": "Cameroon"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "NU",
+    "no": "14",
+    "name": "Emmanuel Mbe",
+    "pos": "C",
+    "ht": "6-7",
+    "yr": "4",
+    "school": "Cameroon"
+   }
+  ]
+ },
+ "76|FEU|G. Mendoza": {
+  "name": "Gryann Mendoza",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "FEU",
+    "no": "9",
+    "name": "Gryann Mendoza",
+    "pos": "G",
+    "ht": "6-1",
+    "yr": "4",
+    "school": "University of Mindanao"
+   },
+   {
+    "season": 74,
+    "confidence": "check",
+    "team": "FEU",
+    "no": "-",
+    "name": "Gryann Mendoza",
+    "pos": "F",
+    "ht": "6-2",
+    "yr": "2",
+    "school": "University of Mindanao"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "FEU",
+    "no": "9",
+    "name": "Gryann Mendoza",
+    "pos": "G",
+    "ht": "6-1",
+    "yr": "4",
+    "school": "University of Mindanao"
+   }
+  ]
+ },
+ "76|DLSU|L. Revilla": {
+  "name": "LA Revilla",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "DLSU",
+    "no": "12",
+    "name": "Luis Alfonso \"LA\" Revilla",
+    "pos": "G",
+    "ht": "5-7",
+    "yr": "3",
+    "school": "San Beda HS"
+   },
+   {
+    "season": 74,
+    "confidence": "consistent",
+    "team": "DLSU",
+    "no": "12",
+    "name": "Luis Alfonso \"LA\" Revilla",
+    "pos": "G",
+    "ht": "5-7",
+    "yr": "2",
+    "school": "San Beda HS"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "DLSU",
+    "no": "12",
+    "name": "Luis Alfonso \"LA\" Revilla",
+    "pos": "G",
+    "ht": "5-7",
+    "yr": "3",
+    "school": "San Beda HS"
+   }
+  ]
+ },
+ "76|NU|R. Rono": {
+  "name": "Robin Rono",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "NU",
+    "no": "19",
+    "name": "Robin Rono",
+    "pos": "G",
+    "ht": "5-11",
+    "yr": "2",
+    "school": "Pilar College"
+   },
+   {
+    "season": 74,
+    "confidence": "consistent",
+    "team": "NU",
+    "no": "-",
+    "name": "Robin Rono",
+    "pos": "G",
+    "ht": "6-0",
+    "yr": "1",
+    "school": "Pilar College"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "NU",
+    "no": "19",
+    "name": "Robin Rono",
+    "pos": "G",
+    "ht": "5-11",
+    "yr": "2",
+    "school": "Pilar College"
+   }
+  ]
+ },
+ "76|NU|D. Villamor": {
+  "name": "Dennice Villamor",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "NU",
+    "no": "18",
+    "name": "Lee Dennice Villamor",
+    "pos": "F",
+    "ht": "6-3",
+    "yr": "",
+    "school": "-"
+   },
+   {
+    "season": 74,
+    "confidence": "check",
+    "team": "NU",
+    "no": "-",
+    "name": "Lee Dennice Villamor",
+    "pos": "F",
+    "ht": "6-3",
+    "yr": "1",
+    "school": ""
+   },
+   {
+    "season": 75,
+    "confidence": "check",
+    "team": "NU",
+    "no": "18",
+    "name": "Lee Dennice Villamor",
+    "pos": "F",
+    "ht": "6-3",
+    "yr": "",
+    "school": "-"
+   }
+  ]
+ },
+ "76|DLSU|G. Reyes": {
+  "name": "Gab Reyes",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "DLSU",
+    "no": "22",
+    "name": "Gabriel Reyes",
+    "pos": "G",
+    "ht": "6-3",
+    "yr": "1",
+    "school": "DLS-Zobel"
+   },
+   {
+    "season": 75,
+    "confidence": "check",
+    "team": "DLSU",
+    "no": "22",
+    "name": "Gabriel Reyes",
+    "pos": "G",
+    "ht": "6-3",
+    "yr": "1",
+    "school": "DLS-Zobel"
+   }
+  ]
+ },
+ "76|DLSU|J. Tampus": {
+  "name": "Jarelan Tampus",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "check",
+    "team": "DLSU",
+    "no": "5",
+    "name": "Jarelan Tampus",
+    "pos": "G",
+    "ht": "5-11",
+    "yr": "3",
+    "school": "Letran HS"
+   },
+   {
+    "season": 74,
+    "confidence": "consistent",
+    "team": "DLSU",
+    "no": "22",
+    "name": "Jarelan Tampus",
+    "pos": "G",
+    "ht": "5-11",
+    "yr": "2",
+    "school": "Letran HS"
+   },
+   {
+    "season": 75,
+    "confidence": "consistent",
+    "team": "DLSU",
+    "no": "5",
+    "name": "Jarelan Tampus",
+    "pos": "G",
+    "ht": "5-11",
+    "yr": "3",
+    "school": "Letran HS"
+   }
+  ]
+ },
+ "76|FEU|C. Sentcheu": {
+  "name": "Christian Sentcheu",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 74,
+    "confidence": "consistent",
+    "team": "FEU",
+    "no": "-",
+    "name": "Christian Sentcheu",
+    "pos": "C",
+    "ht": "6-10",
+    "yr": "1",
+    "school": "Cameroon"
+   }
+  ]
+ },
+ "76|UST|R. Hainga": {
+  "name": "Roberto Hainga",
+  "first_games_season": 76,
+  "earlier_rosters": [
+   {
+    "season": 73,
+    "confidence": "consistent",
+    "team": "UST",
+    "no": "15",
+    "name": "Robert Hainga",
+    "pos": "C",
+    "ht": "6-7",
+    "yr": "1",
+    "school": "ICCS / trans from Perpetual"
+   },
+   {
+    "season": 75,
+    "confidence": "check",
+    "team": "UST",
+    "no": "15",
+    "name": "Robert Hainga",
+    "pos": "C",
+    "ht": "6-7",
+    "yr": "1",
+    "school": "ICCS / trans from Perpetual"
+   }
+  ]
+ }
+}

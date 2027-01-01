@@ -1,0 +1,1149 @@
+{
+ "season": 75,
+ "source": "https://pinoybasketballmiscellany.blogspot.com/ (UAAP Season 75 men's basketball rosters)",
+ "players": [
+  {
+   "team": "ADU",
+   "no": "4",
+   "name": "Michael Angelo Agustin",
+   "pos": "F",
+   "ht": "6-1",
+   "yr": "4",
+   "school": "Chistian Values School"
+  },
+  {
+   "team": "ADU",
+   "no": "5",
+   "name": "Gian Llyod Abrigo",
+   "pos": "F",
+   "ht": "6-1",
+   "yr": "1",
+   "school": "-"
+  },
+  {
+   "team": "ADU",
+   "no": "6",
+   "name": "Alexander \"Alex\" Nuyles",
+   "pos": "F",
+   "ht": "6-2",
+   "yr": "5",
+   "school": "Dominican School of Camalig, Albay"
+  },
+  {
+   "team": "ADU",
+   "no": "7",
+   "name": "Ryan Christopher Monteclaro",
+   "pos": "G",
+   "ht": "5-7",
+   "yr": "3",
+   "school": "San Beda HS"
+  },
+  {
+   "team": "ADU",
+   "no": "8",
+   "name": "Ar-Raouf Julkipli",
+   "pos": "G",
+   "ht": "5-10",
+   "yr": "3",
+   "school": "Southern City Colleges"
+  },
+  {
+   "team": "ADU",
+   "no": "9",
+   "name": "Jericho Xavier Cruz",
+   "pos": "G",
+   "ht": "6-1",
+   "yr": "1",
+   "school": "Marianas HS, Saipan / trans from RTU"
+  },
+  {
+   "team": "ADU",
+   "no": "10",
+   "name": "Roider Ross Cabrera",
+   "pos": "F",
+   "ht": "6-4",
+   "yr": "4",
+   "school": "EAC HS"
+  },
+  {
+   "team": "ADU",
+   "no": "11",
+   "name": "Jansen Rios",
+   "pos": "F",
+   "ht": "6-2",
+   "yr": "3",
+   "school": "Letran HS"
+  },
+  {
+   "team": "ADU",
+   "no": "12",
+   "name": "Harry Petilos",
+   "pos": "F",
+   "ht": "6-2",
+   "yr": "4",
+   "school": "Biliran National Agricultural College"
+  },
+  {
+   "team": "ADU",
+   "no": "13",
+   "name": "Eric James Camson",
+   "pos": "F",
+   "ht": "6-4",
+   "yr": "4",
+   "school": "Gov. F. Leviste Memorial National HS Lemery, Batangas"
+  },
+  {
+   "team": "ADU",
+   "no": "14",
+   "name": "James Justin Deans",
+   "pos": "G",
+   "ht": "5-8",
+   "yr": "1",
+   "school": "USA"
+  },
+  {
+   "team": "ADU",
+   "no": "15",
+   "name": "Jeffrey Olalia",
+   "pos": "G",
+   "ht": "6-2",
+   "yr": "4f",
+   "school": "Adamson HS"
+  },
+  {
+   "team": "ADU",
+   "no": "16",
+   "name": "Celedonio \"Don\" Trollano Jr.",
+   "pos": "F",
+   "ht": "6-2",
+   "yr": "1",
+   "school": "trans from Trace College / trans from UE"
+  },
+  {
+   "team": "ADU",
+   "no": "17",
+   "name": "John Rodney Brondial",
+   "pos": "C",
+   "ht": "6-5",
+   "yr": "2",
+   "school": "Quezon City Academy"
+  },
+  {
+   "team": "ADU",
+   "no": "19",
+   "name": "Eric Matthew Cabigas",
+   "pos": "F",
+   "ht": "6-3",
+   "yr": "1",
+   "school": "trans from Ateneo de Davao"
+  },
+  {
+   "team": "ADU",
+   "no": "20",
+   "name": "Allen Etrone",
+   "pos": "G",
+   "ht": "6-1",
+   "yr": "3",
+   "school": "Holy Child School of Davao"
+  },
+  {
+   "team": "ADMU",
+   "no": "4",
+   "name": "Juan Nicholas \"Nico\" Elorde",
+   "pos": "G",
+   "ht": "5-9",
+   "yr": "2",
+   "school": "De la Salle-Zobel / trans from DLSU"
+  },
+  {
+   "team": "ADMU",
+   "no": "5",
+   "name": "Juan Miguel \"Juami\" Tiongson",
+   "pos": "G",
+   "ht": "5-10",
+   "yr": "4",
+   "school": "Ateneo HS"
+  },
+  {
+   "team": "ADMU",
+   "no": "7",
+   "name": "Luis Lorenzo \"Tonino\"  Gonzaga ©",
+   "pos": "G",
+   "ht": "6-0",
+   "yr": "4",
+   "school": "Ateneo HS"
+  },
+  {
+   "team": "ADMU",
+   "no": "8",
+   "name": "Nicolas Raymond \"Nico\" Salva ©",
+   "pos": "F",
+   "ht": "6-4",
+   "yr": "5",
+   "school": "San Beda HS"
+  },
+  {
+   "team": "ADMU",
+   "no": "10",
+   "name": "John Paul \"JP\" Erram",
+   "pos": "C",
+   "ht": "6-7",
+   "yr": "4",
+   "school": "Pilgrim Christian College (HS) / trans from Xavier University-Ateneo de Cagayan"
+  },
+  {
+   "team": "ADMU",
+   "no": "11",
+   "name": "Isaac Jules Lim",
+   "pos": "G",
+   "ht": "5-6",
+   "yr": "1",
+   "school": "DLS-Zobel"
+  },
+  {
+   "team": "ADMU",
+   "no": "12",
+   "name": "Gwyne Matthew Capacio",
+   "pos": "F",
+   "ht": "6-2",
+   "yr": "2",
+   "school": "DLS-Zobel"
+  },
+  {
+   "team": "ADMU",
+   "no": "13",
+   "name": "Ryan Clarence Buenafe",
+   "pos": "F",
+   "ht": "6-2",
+   "yr": "4",
+   "school": "San Sebastian HS"
+  },
+  {
+   "team": "ADMU",
+   "no": "14",
+   "name": "Kristoffer James \"Kris\" Porter",
+   "pos": "C/F",
+   "ht": "6-4",
+   "yr": "1",
+   "school": "Ateneo HS"
+  },
+  {
+   "team": "ADMU",
+   "no": "15",
+   "name": "Kiefer Isaac Ravena",
+   "pos": "G",
+   "ht": "6-0",
+   "yr": "2",
+   "school": "Ateneo HS"
+  },
+  {
+   "team": "ADMU",
+   "no": "17",
+   "name": "Christopher Lou \"Oping\" Sumalinog",
+   "pos": "F",
+   "ht": "6-3",
+   "yr": "5",
+   "school": "Don Bosco-Cebu"
+  },
+  {
+   "team": "ADMU",
+   "no": "18",
+   "name": "Justin Shaun Chua ©",
+   "pos": "C",
+   "ht": "6-5",
+   "yr": "5",
+   "school": "Chiang Kai Shek"
+  },
+  {
+   "team": "ADMU",
+   "no": "19",
+   "name": "Von Rolfe Pessumal",
+   "pos": "G",
+   "ht": "6-2",
+   "yr": "2",
+   "school": "Ateneo HS"
+  },
+  {
+   "team": "ADMU",
+   "no": "20",
+   "name": "Gregory William \"Greg\" Slaughter",
+   "pos": "C",
+   "ht": "7-0",
+   "yr": "5",
+   "school": "Massaponax HS / trans from UV"
+  },
+  {
+   "team": "ADMU",
+   "no": "21",
+   "name": "Frank Golla Jr.",
+   "pos": "F/C",
+   "ht": "6-4",
+   "yr": "4",
+   "school": "Ateneo HS"
+  },
+  {
+   "team": "ADMU",
+   "no": "21",
+   "name": "Gideon Ira \"GBoy\" Babilonia",
+   "pos": "F/C",
+   "ht": "6-6",
+   "yr": "1",
+   "school": "San Beda HS"
+  },
+  {
+   "team": "DLSU",
+   "no": "5",
+   "name": "Jarelan Tampus",
+   "pos": "G",
+   "ht": "5-11",
+   "yr": "3",
+   "school": "Letran HS"
+  },
+  {
+   "team": "DLSU",
+   "no": "6",
+   "name": "Norberto  Brian \"Norbert\" Torres",
+   "pos": "C",
+   "ht": "6-6",
+   "yr": "2",
+   "school": "Blessed Mother Theresa Catholic Secondary School (CAN)"
+  },
+  {
+   "team": "DLSU",
+   "no": "7",
+   "name": "Arnold Raymund van Opstal",
+   "pos": "C",
+   "ht": "6-9",
+   "yr": "2",
+   "school": "DLS-Zobel"
+  },
+  {
+   "team": "DLSU",
+   "no": "8",
+   "name": "Mark Jovet Mendoza",
+   "pos": "F",
+   "ht": "6-4",
+   "yr": "5",
+   "school": "NU HS"
+  },
+  {
+   "team": "DLSU",
+   "no": "9",
+   "name": "Jed Bryan Manguera",
+   "pos": "G",
+   "ht": "6-0",
+   "yr": "2",
+   "school": "DLS-Zobel"
+  },
+  {
+   "team": "DLSU",
+   "no": "10",
+   "name": "Joshua David Webb",
+   "pos": "F",
+   "ht": "6-2",
+   "yr": "5",
+   "school": "DLS-Zobel"
+  },
+  {
+   "team": "DLSU",
+   "no": "11",
+   "name": "Luis Alfonso \"Luigi\" dela Paz",
+   "pos": "G",
+   "ht": "5-11",
+   "yr": "3",
+   "school": "DLS-Zobel"
+  },
+  {
+   "team": "DLSU",
+   "no": "12",
+   "name": "Luis Alfonso \"LA\" Revilla",
+   "pos": "G",
+   "ht": "5-7",
+   "yr": "3",
+   "school": "San Beda HS"
+  },
+  {
+   "team": "DLSU",
+   "no": "15",
+   "name": "Mark Jayven \"Mac\" Tallo",
+   "pos": "G",
+   "ht": "6-0",
+   "yr": "1",
+   "school": "Cebu Eastern College"
+  },
+  {
+   "team": "DLSU",
+   "no": "16",
+   "name": "Thomas Christopher Torres",
+   "pos": "G",
+   "ht": "5-10",
+   "yr": "1",
+   "school": "DLS-Greenhills"
+  },
+  {
+   "team": "DLSU",
+   "no": "17",
+   "name": "Almond Vosotros",
+   "pos": "G",
+   "ht": "5-10",
+   "yr": "3",
+   "school": "San Sebastian HS"
+  },
+  {
+   "team": "DLSU",
+   "no": "18",
+   "name": "Philip \"Papot\" Paredes",
+   "pos": "C",
+   "ht": "6-6",
+   "yr": "3",
+   "school": "Reedley"
+  },
+  {
+   "team": "DLSU",
+   "no": "19",
+   "name": "Alfonzo \"Fonso\" Gotladera",
+   "pos": "C",
+   "ht": "6-4",
+   "yr": "2",
+   "school": "San Beda HS"
+  },
+  {
+   "team": "DLSU",
+   "no": "20",
+   "name": "Yutien Andrada",
+   "pos": "F",
+   "ht": "6-5",
+   "yr": "4",
+   "school": "San Sebastian HS"
+  },
+  {
+   "team": "DLSU",
+   "no": "21",
+   "name": "Jeron Alvin Teng",
+   "pos": "F",
+   "ht": "6-2",
+   "yr": "1",
+   "school": "Xavier"
+  },
+  {
+   "team": "DLSU",
+   "no": "22",
+   "name": "Gabriel Reyes",
+   "pos": "G",
+   "ht": "6-3",
+   "yr": "1",
+   "school": "DLS-Zobel"
+  },
+  {
+   "team": "FEU",
+   "no": "4",
+   "name": "Carl Bryan Cruz",
+   "pos": "F",
+   "ht": "6-3",
+   "yr": "3",
+   "school": "Faith Christian Academy"
+  },
+  {
+   "team": "FEU",
+   "no": "5",
+   "name": "Patrick Jolas Guerrero",
+   "pos": "F",
+   "ht": "6-3",
+   "yr": "3",
+   "school": "FEU HS"
+  },
+  {
+   "team": "FEU",
+   "no": "6",
+   "name": "Mark Anthony Bringas",
+   "pos": "F",
+   "ht": "6-3",
+   "yr": "4",
+   "school": "San Sebastian HS / trans from San Sebastian"
+  },
+  {
+   "team": "FEU",
+   "no": "7",
+   "name": "Terrence Bill Romeo",
+   "pos": "G",
+   "ht": "5-11",
+   "yr": "3",
+   "school": "FEU HS"
+  },
+  {
+   "team": "FEU",
+   "no": "8",
+   "name": "Ryan Roose \"RR\" Garcia",
+   "pos": "G",
+   "ht": "5-11",
+   "yr": "4",
+   "school": "Southern City College"
+  },
+  {
+   "team": "FEU",
+   "no": "9",
+   "name": "Gryann Mendoza",
+   "pos": "G",
+   "ht": "6-1",
+   "yr": "4",
+   "school": "University of Mindanao"
+  },
+  {
+   "team": "FEU",
+   "no": "10",
+   "name": "John Clarence Foronda",
+   "pos": "C",
+   "ht": "6-5",
+   "yr": "3",
+   "school": "Letran HS / tran from Letran"
+  },
+  {
+   "team": "FEU",
+   "no": "11",
+   "name": "Raymar Jose",
+   "pos": "F",
+   "ht": "6-4",
+   "yr": "1",
+   "school": "Arellano HS"
+  },
+  {
+   "team": "FEU",
+   "no": "12",
+   "name": "Rey Mark Belo",
+   "pos": "F",
+   "ht": "6-3",
+   "yr": "1",
+   "school": "Saint Mary's Academy of Midsayap"
+  },
+  {
+   "team": "FEU",
+   "no": "13",
+   "name": "Cris Michael Tolomia",
+   "pos": "G",
+   "ht": "5-11",
+   "yr": "2",
+   "school": "FEU HS"
+  },
+  {
+   "team": "FEU",
+   "no": "15",
+   "name": "Anthony Hargrove Jr.",
+   "pos": "C",
+   "ht": "6-6",
+   "yr": "3",
+   "school": "St . Pius X HS (PA) / trans from TIP"
+  },
+  {
+   "team": "FEU",
+   "no": "16",
+   "name": "Arvie Bringas",
+   "pos": "F",
+   "ht": "6-4",
+   "yr": "1",
+   "school": "San Sebastian HS / trans from DLSU"
+  },
+  {
+   "team": "FEU",
+   "no": "17",
+   "name": "Russel Escoto",
+   "pos": "C",
+   "ht": "6-6",
+   "yr": "2",
+   "school": "FEU HS"
+  },
+  {
+   "team": "FEU",
+   "no": "18",
+   "name": "Alejandrino Antonio \"Achie\" Inigo Jr.",
+   "pos": "G",
+   "ht": "5-9",
+   "yr": "1",
+   "school": "Letran HS"
+  },
+  {
+   "team": "FEU",
+   "no": "20",
+   "name": "Roger Ray Pogoy",
+   "pos": "F",
+   "ht": "6-3",
+   "yr": "2",
+   "school": "U. of Cebu (HS)"
+  },
+  {
+   "team": "FEU",
+   "no": "21",
+   "name": "Christian Sentheu",
+   "pos": "C",
+   "ht": "6-10",
+   "yr": "2",
+   "school": "Cameroon"
+  },
+  {
+   "team": "NU",
+   "no": "4",
+   "name": "Joshua Angelo \"Gelo\" Alolino",
+   "pos": "G",
+   "ht": "6-0",
+   "yr": "2",
+   "school": "Perpetual HS"
+  },
+  {
+   "team": "NU",
+   "no": "5",
+   "name": "Jeffrey \"Jeff\" Javillonar",
+   "pos": "F",
+   "ht": "6-3",
+   "yr": "3",
+   "school": "trans from RTU"
+  },
+  {
+   "team": "NU",
+   "no": "7",
+   "name": "Jul-ashri Ignacio",
+   "pos": "G",
+   "ht": "6-1",
+   "yr": "3",
+   "school": "Southern City Colleges"
+  },
+  {
+   "team": "NU",
+   "no": "9",
+   "name": "Ajeet Singh",
+   "pos": "G",
+   "ht": "6-1",
+   "yr": "4",
+   "school": "St. Joseph School Iloilo"
+  },
+  {
+   "team": "NU",
+   "no": "9",
+   "name": "Mark Joel de Guzman",
+   "pos": "F",
+   "ht": "6-0",
+   "yr": "1",
+   "school": "La Salle-Greenhills / trans from St. Benilde"
+  },
+  {
+   "team": "NU",
+   "no": "10",
+   "name": "Tristan Perez",
+   "pos": "F",
+   "ht": "6-4",
+   "yr": "1",
+   "school": "Angeles University"
+  },
+  {
+   "team": "NU",
+   "no": "11",
+   "name": "Cedrick Labing-isa",
+   "pos": "G",
+   "ht": "5-8",
+   "yr": "2",
+   "school": "UST HS"
+  },
+  {
+   "team": "NU",
+   "no": "12",
+   "name": "Spencer John Eman",
+   "pos": "C",
+   "ht": "6-7",
+   "yr": "2",
+   "school": "trans from TIP"
+  },
+  {
+   "team": "NU",
+   "no": "13",
+   "name": "Reden Celda",
+   "pos": "G",
+   "ht": "6-0",
+   "yr": "3",
+   "school": "Agro Industrial Fdn. College"
+  },
+  {
+   "team": "NU",
+   "no": "14",
+   "name": "Emmanuel Mbe",
+   "pos": "C",
+   "ht": "6-7",
+   "yr": "4",
+   "school": "Cameroon"
+  },
+  {
+   "team": "NU",
+   "no": "15",
+   "name": "Bobby Ray Parks Jr.",
+   "pos": "G/F",
+   "ht": "6-4",
+   "yr": "2",
+   "school": "St. George HS (US)"
+  },
+  {
+   "team": "NU",
+   "no": "16",
+   "name": "Kyle Drexler Neypes",
+   "pos": "F",
+   "ht": "6-4",
+   "yr": "2",
+   "school": "UST HS"
+  },
+  {
+   "team": "NU",
+   "no": "16",
+   "name": "Henri Joel Betayene",
+   "pos": "C",
+   "ht": "6-8",
+   "yr": "2",
+   "school": "Cameroon / trans from STI"
+  },
+  {
+   "team": "NU",
+   "no": "17",
+   "name": "Glenn Khobuntin",
+   "pos": "F",
+   "ht": "6-4",
+   "yr": "3",
+   "school": "Letran HS"
+  },
+  {
+   "team": "NU",
+   "no": "18",
+   "name": "Lee Dennice Villamor",
+   "pos": "F",
+   "ht": "6-3",
+   "yr": "",
+   "school": "-"
+  },
+  {
+   "team": "NU",
+   "no": "19",
+   "name": "Robin Rono",
+   "pos": "G",
+   "ht": "5-11",
+   "yr": "2",
+   "school": "Pilar College"
+  },
+  {
+   "team": "UE",
+   "no": "4",
+   "name": "John Paul Mena",
+   "pos": "F",
+   "ht": "6-2",
+   "yr": "1",
+   "school": "Mapua HS"
+  },
+  {
+   "team": "UE",
+   "no": "5",
+   "name": "Dan Irvin Alberto",
+   "pos": "G",
+   "ht": "5-10",
+   "yr": "1",
+   "school": "Divine Word Academy of Dagupan / trans from Fatima"
+  },
+  {
+   "team": "UE",
+   "no": "6",
+   "name": "Shej Roi Sumang",
+   "pos": "G",
+   "ht": "5-8",
+   "yr": "2",
+   "school": "Letran HS"
+  },
+  {
+   "team": "UE",
+   "no": "7",
+   "name": "Roy Vincent Villarias",
+   "pos": "G",
+   "ht": "5-10",
+   "yr": "1",
+   "school": "Eastern College"
+  },
+  {
+   "team": "UE",
+   "no": "8",
+   "name": "Jhon Rey Sumido",
+   "pos": "G",
+   "ht": "6-3",
+   "yr": "4",
+   "school": "Iloilo Central Commercial HS"
+  },
+  {
+   "team": "UE",
+   "no": "9",
+   "name": "Adrian Santos",
+   "pos": "F",
+   "ht": "6-3",
+   "yr": "3",
+   "school": "UE HS"
+  },
+  {
+   "team": "UE",
+   "no": "10",
+   "name": "Mark Anthony Olayon",
+   "pos": "F",
+   "ht": "6-2",
+   "yr": "1",
+   "school": "Cebu Eastern College"
+  },
+  {
+   "team": "UE",
+   "no": "11",
+   "name": "Christopher Joyce Javier",
+   "pos": "C",
+   "ht": "6-5",
+   "yr": "2",
+   "school": "San Beda HS"
+  },
+  {
+   "team": "UE",
+   "no": "12",
+   "name": "Erwin Duran",
+   "pos": "F",
+   "ht": "6-3",
+   "yr": "5",
+   "school": "UE HS"
+  },
+  {
+   "team": "UE",
+   "no": "13",
+   "name": "John Carlo Duncil",
+   "pos": "G",
+   "ht": "5-7",
+   "yr": "2",
+   "school": "UE HS"
+  },
+  {
+   "team": "UE",
+   "no": "15",
+   "name": "Pedrito \"Bong\" Galanza Jr.",
+   "pos": "F",
+   "ht": "6-2",
+   "yr": "1",
+   "school": "trans from UM"
+  },
+  {
+   "team": "UE",
+   "no": "16",
+   "name": "Samuel Razon",
+   "pos": "C",
+   "ht": "6-5",
+   "yr": "4f",
+   "school": "trans from Informatics"
+  },
+  {
+   "team": "UE",
+   "no": "17",
+   "name": "Ivan Jeric Hernandez",
+   "pos": "C",
+   "ht": "6-5",
+   "yr": "2",
+   "school": "UE HS"
+  },
+  {
+   "team": "UE",
+   "no": "18",
+   "name": "Ian Carlo Valdez",
+   "pos": "G",
+   "ht": "6-0",
+   "yr": "1",
+   "school": "Mapua HS"
+  },
+  {
+   "team": "UE",
+   "no": "20",
+   "name": "Gene Belleze",
+   "pos": "G",
+   "ht": "6-0",
+   "yr": "1f",
+   "school": "San Beda HS"
+  },
+  {
+   "team": "UE",
+   "no": "21",
+   "name": "Jairold Flores",
+   "pos": "F",
+   "ht": "6-3",
+   "yr": "1",
+   "school": "Iloilo Central Commercial HS"
+  },
+  {
+   "team": "UP",
+   "no": "4",
+   "name": "Michael Joseph \"Mike\" Gamboa",
+   "pos": "G",
+   "ht": "5-6",
+   "yr": "5",
+   "school": "Ateneo HS"
+  },
+  {
+   "team": "UP",
+   "no": "5",
+   "name": "Robby Victorio Wierzba",
+   "pos": "G/F",
+   "ht": "6-2",
+   "yr": "3f",
+   "school": "Terra Nova HS (CA)"
+  },
+  {
+   "team": "UP",
+   "no": "6",
+   "name": "Jose Anton \"Jett\" Teodoso Manuel V",
+   "pos": "G",
+   "ht": "6-2",
+   "yr": "3",
+   "school": "Xavier"
+  },
+  {
+   "team": "UP",
+   "no": "7",
+   "name": "Ifeanyi \"Alinko\" Mbah",
+   "pos": "C",
+   "ht": "6-9",
+   "yr": "2",
+   "school": "Bosworth Internatinal (Nigeria)"
+  },
+  {
+   "team": "UP",
+   "no": "8",
+   "name": "Dionisio \"Diony\" Hipolito",
+   "pos": "F/C",
+   "ht": "6-2",
+   "yr": "5",
+   "school": "Claret School"
+  },
+  {
+   "team": "UP",
+   "no": "10",
+   "name": "Joseph Rey \"JR\" Gallarza",
+   "pos": "F/C",
+   "ht": "6-5",
+   "yr": "1",
+   "school": "St. John's College (CAN)"
+  },
+  {
+   "team": "UP",
+   "no": "11",
+   "name": "Mark Anthony Lopez",
+   "pos": "G/F",
+   "ht": "6-0",
+   "yr": "5",
+   "school": "FEU HS"
+  },
+  {
+   "team": "UP",
+   "no": "12",
+   "name": "Alvin Padilla",
+   "pos": "F",
+   "ht": "6-2",
+   "yr": "3f",
+   "school": "San Beda HS / trans from San Beda"
+  },
+  {
+   "team": "UP",
+   "no": "13",
+   "name": "Raul Soyud",
+   "pos": "C",
+   "ht": "6-5",
+   "yr": "1",
+   "school": "trans from West Negros University"
+  },
+  {
+   "team": "UP",
+   "no": "14",
+   "name": "Renzar Henry Asilum",
+   "pos": "G",
+   "ht": "5-7",
+   "yr": "1",
+   "school": "SHS-Ateneo de Cebu"
+  },
+  {
+   "team": "UP",
+   "no": "17",
+   "name": "Angelo \"Jelo\" Montecastro",
+   "pos": "G",
+   "ht": "6-1",
+   "yr": "5",
+   "school": "San Beda HS"
+  },
+  {
+   "team": "UP",
+   "no": "18",
+   "name": "Matthew Chris Ball",
+   "pos": "C",
+   "ht": "6-5",
+   "yr": "1",
+   "school": "Canyon HS (CA)"
+  },
+  {
+   "team": "UP",
+   "no": "19",
+   "name": "Paolo Luis Romero",
+   "pos": "F",
+   "ht": "6-3",
+   "yr": "2",
+   "school": "Ateneo HS"
+  },
+  {
+   "team": "UP",
+   "no": "20",
+   "name": "Julius Paul Wong",
+   "pos": "G",
+   "ht": "6-1",
+   "yr": "4f",
+   "school": "Letran HS"
+  },
+  {
+   "team": "UP",
+   "no": "21",
+   "name": "Michael Jeffrey \"Mike\" Silungan",
+   "pos": "F/C",
+   "ht": "6-3",
+   "yr": "3f",
+   "school": "Conant HS (IL) / trans from Harper College (US)"
+  },
+  {
+   "team": "UST",
+   "no": "5",
+   "name": "Kim Kaizen Lo",
+   "pos": "F",
+   "ht": "6-1",
+   "yr": "3",
+   "school": "Hope Christian"
+  },
+  {
+   "team": "UST",
+   "no": "6",
+   "name": "Ed Daquioag",
+   "pos": "G",
+   "ht": "6-0",
+   "yr": "2",
+   "school": "Rizal Tech"
+  },
+  {
+   "team": "UST",
+   "no": "7",
+   "name": "Jeric Marco Fortuna ©",
+   "pos": "G",
+   "ht": "5-8",
+   "yr": "5",
+   "school": "DLS-Zobel"
+  },
+  {
+   "team": "UST",
+   "no": "8",
+   "name": "Carmelo Afuang",
+   "pos": "F",
+   "ht": "6-4",
+   "yr": "5",
+   "school": "San Beda HS"
+  },
+  {
+   "team": "UST",
+   "no": "8",
+   "name": "Jeric Allen Teng",
+   "pos": "F",
+   "ht": "6-2",
+   "yr": "4",
+   "school": "Xavier"
+  },
+  {
+   "team": "UST",
+   "no": "9",
+   "name": "Clark Daniel Bautista",
+   "pos": "G",
+   "ht": "5-10",
+   "yr": "4",
+   "school": "Benedectine"
+  },
+  {
+   "team": "UST",
+   "no": "11",
+   "name": "Robin Allan Tan",
+   "pos": "G",
+   "ht": "5-7",
+   "yr": "2",
+   "school": "Xavier"
+  },
+  {
+   "team": "UST",
+   "no": "12",
+   "name": "Janrey Garrido",
+   "pos": "G",
+   "ht": "5-6",
+   "yr": "1",
+   "school": "Hope Christian"
+  },
+  {
+   "team": "UST",
+   "no": "13",
+   "name": "Paulo Lorenzo Pe",
+   "pos": "C",
+   "ht": "6-4",
+   "yr": "3",
+   "school": "Xavier / Ateneo HS"
+  },
+  {
+   "team": "UST",
+   "no": "14",
+   "name": "Kevin Ferrer",
+   "pos": "F",
+   "ht": "6-4",
+   "yr": "2",
+   "school": "UST HS"
+  },
+  {
+   "team": "UST",
+   "no": "15",
+   "name": "Robert Hainga",
+   "pos": "C",
+   "ht": "6-7",
+   "yr": "1",
+   "school": "ICCS / trans from Perpetual"
+  },
+  {
+   "team": "UST",
+   "no": "17",
+   "name": "Christian Errol Villar",
+   "pos": "F",
+   "ht": "6-3",
+   "yr": "1",
+   "school": "Hope Christian"
+  },
+  {
+   "team": "UST",
+   "no": "18",
+   "name": "Louie Philippe Vigil",
+   "pos": "F",
+   "ht": "6-3",
+   "yr": "2",
+   "school": "JRU HS"
+  },
+  {
+   "team": "UST",
+   "no": "19",
+   "name": "Kenneth Mamaril",
+   "pos": "C",
+   "ht": "6-5",
+   "yr": "2",
+   "school": "San Sebastian HS"
+  },
+  {
+   "team": "UST",
+   "no": "20",
+   "name": "Karim Abdul",
+   "pos": "C",
+   "ht": "6-6",
+   "yr": "2",
+   "school": "Santa Clara International Academy / Cameroon"
+  },
+  {
+   "team": "UST",
+   "no": "31",
+   "name": "Aljon Mariano",
+   "pos": "F",
+   "ht": "6-3",
+   "yr": "3",
+   "school": "San Beda HS"
+  }
+ ]
+}
