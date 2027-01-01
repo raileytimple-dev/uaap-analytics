@@ -5,36 +5,59 @@ full names (nicknames, missing accents, typos copied from the official sheets). 
 every spelling and shows the newest one. To make a spelling consistent, correct it in
 `data/ncaa_player_names.json` (NCAA) or `data/uaap_player_names.json` (UAAP) and rebuild.
 
-29 players.
+52 players.
 
 | Newest name | Name by season |
 | --- | --- |
 | Aidan Pena | ncaa101j LPU: Aidan Peña; ncaa102j LPU: Aidan Pena |
 | Alaine Cajucom | ncaa100m CSB: Joseph Cajucom; ncaa101m CSB: Josh Cajucom; ncaa102m CSB: Alaine Cajucom |
 | Anfernee Estacio | ncaa100m SBU: Penny Estacio; ncaa101m SBU: Anfernee Estacio; ncaa102m SBU: Anfernee Estacio |
+| Angelo Alolino | 76 NU: Joshua Angelo Alolino; 77 NU: Angelo Alolino; 78 NU: Angelo Alolino |
+| Ar-raouf Julkipli | 75 ADU: Ar-Raouf Julkipli; 76 ADU: Ar-raouf Julkipli |
 | Axl Manuel | ncaa100m UPHSD: Axl Jon Manuel; ncaa102m LPU: Axl Manuel |
 | Carlos Escalambre | 78 ADU: Jose Carlo Escalambre; 80 UST: Carlos Escalambre |
+| Clark Bautista | 72 UST: Clark Daniel Bautista; 73 UST: Clark Daniel Bautista; 75 UST: Clark Daniel Bautista; 76 UST: Clark Bautista |
 | Daniel Celzo | ncaa100m SBU: Joe Celzo; ncaa101m SBU: Daniel Celzo |
 | Edward Ryan III | ncaa100m MU: Edward Ryan III; ncaa101m MU: Edward Ryan; ncaa102m MU: Edward Ryan III |
+| Frank Golla | 72 ADMU: Frank Golla Jr.; 73 ADMU: Frank Golla Jr.; 74 ADMU: Frank Golla Jr.; 75 ADMU: Frank Golla Jr.; 76 ADMU: Frank Golla |
 | Gabriel Cometa | ncaa100m CSB: Gab Cometa; ncaa101m CSB: Gabriel Cometa |
+| Gwayne Capacio | 73 ADMU: Gwyne Matthew Capacio; 74 ADMU: Gwyne Matthew Capacio; 75 ADMU: Gwyne Matthew Capacio; 76 ADMU: Gwayne Capacio; 77 ADMU: Gwayne Capacio; 78 ADMU: Gwayne Capacio |
 | Gyle Montaño | ncaa100m LPU: Gyle Montano; ncaa101m LPU: Gyle Montaño |
 | Iyon Pallingayan | ncaa100m LPU: Lyon Pallingayan; ncaa101m LPU: Lyon Pallingayan; ncaa102m LPU: Iyon Pallingayan |
+| JP Erram | 73 ADMU: John Paul "JP" Erram; 74 ADMU: John Paul "JP" Erram; 75 ADMU: John Paul "JP" Erram; 76 ADMU: JP Erram |
 | Jacob Shanoda | ncaa101m EAC: Cris Shanoda; ncaa102m EAC: Jacob Shanoda |
 | Jay Garupil | ncaa101m JRU: Stephen Garupil; ncaa102m JRU: Jay Garupil |
+| Jeoffrey Javillonar | 76 NU: Jeffrey Javillonar; 78 NU: Jeoffrey Javillonar |
+| Jeric Marco Fortuna © | 72 UST: Jeric Marco Fortuna; 73 UST: Jeric Marco Fortuna Â©; 74 UST: Jeric Marco Fortuna ©; 75 UST: Jeric Marco Fortuna © |
+| Jeric Teng | 72 UST: Jeric Allen Teng; 73 UST: Jeric Allen Teng; 74 UST: Jeric Allen Teng; 75 UST: Jeric Allen Teng; 76 UST: Jeric Teng |
+| Jerick Canada © | 72 ADU: Jerick Canada; 73 ADU: Jerick Canada; 74 ADU: Jerick Canada © |
 | John Bonzalida | ncaa100m SBU: JC Bonzalida; ncaa101m SBU: John Bonzalida; ncaa102m SBU: John Bonzalida |
 | John Boral | ncaa100m UPHSD: JP Boral; ncaa101m UPHSD: John Boral |
 | John Recto | ncaa100m MU: JC Recto; ncaa101m MU: John Recto |
 | John Sajonia | ncaa100m SBU: Bryan Sajonia; ncaa101m SBU: John Sajonia |
 | Jose Eusebio | ncaa100m CSB: Anton Eusebio; ncaa101m CSB: Jose Eusebio |
 | Joshua Moralejo | ncaa100m LPU: Neil Moralejo; ncaa101m LPU: Joshua Moralejo |
+| Juami Tiongson | 73 ADMU: Juan Miguel "Juami" Tiongson; 74 ADMU: Juan Miguel "Juami" Tiongson; 75 ADMU: Juan Miguel "Juami" Tiongson; 76 ADMU: Juami Tiongson |
+| Jul-ashri Ignacio | 73 NU: Jul-ashri Ignacio; 74 NU: Jul-Ashri Ignacio; 75 NU: Jul-ashri Ignacio |
+| Justin Shaun Chua © | 72 ADMU: Justin Shaun Chua; 73 ADMU: Justin Shaun Chua Â©; 74 ADMU: Justin Shaun Chua; 75 ADMU: Justin Shaun Chua © |
+| Kent Lao | 74 UST: Kent Jefferson Lao; 76 UST: Kent Lao; 77 UST: Kent Lao; 78 UST: Kent Lao; 79 UST: Kent Lao |
+| Kiefer Ravena | 74 ADMU: Kiefer Isaac Ravena; 75 ADMU: Kiefer Isaac Ravena; 76 ADMU: Kiefer Ravena; 77 ADMU: Kiefer Ravena; 78 ADMU: Kiefer Ravena |
+| Kim Lo | 73 UST: Kim Kaizen Lo; 74 UST: Kim Kaizen Lo; 75 UST: Kim Kaizen Lo; 76 UST: Kim Lo; 77 UST: Kim Lo |
 | King Vinoya | ncaa100m AU: Maverick Vinoya; ncaa101m AU: KIng Vinoya; ncaa102m AU: King Vinoya |
 | Leonardo Velasco | ncaa100m SSCR: Leonardo Velasco; ncaa101m SSCR: Leo Velasco; ncaa102m SSCR: Leonardo Velasco |
+| Luis Lorenzo "Tonino" Gonzaga © | 72 ADMU: Luis Lorenzo "Tonino" Gonzaga; 73 ADMU: Luis Lorenzo "Tonino" Gonzaga Â©; 74 ADMU: Luis Lorenzo "Tonino" Gonzaga; 75 ADMU: Luis Lorenzo "Tonino" Gonzaga © |
 | Mac Jacob | ncaa100m EAC: Mac Chester Jacob; ncaa101m EAC: Mac Jacob |
 | Marc Cuenco | ncaa100m MU: Marc Cyrus Cuenco; ncaa101m MU: Marc Cuenco; ncaa102m MU: Marc Cuenco |
+| Matt Salem | 76 DLSU: Matthew David "Matt" Salem; 77 DLSU: Matt Salem; 79 NU: Matt Salem; 80 NU: Matt Salem |
 | Nath Fuentes | ncaa101m LPU: Nathaniel Fuentes; ncaa102m LPU: Nath Fuentes |
+| Nicolas Raymond "Nico" Salva © | 72 ADMU: Nicolas Raymond "Nico" Salva; 73 ADMU: Nicolas Raymond "Nico" Salva Â©; 74 ADMU: Nicolas Raymond "Nico" Salva; 75 ADMU: Nicolas Raymond "Nico" Salva © |
 | Niel Castor | ncaa101m SSCR: Oneil Castor; ncaa102m SSCR: Niel Castor |
 | Paeng Are | ncaa100m SSCR: Rafael Are; ncaa101m SSCR: Paeng Are |
+| Paolo Pe | 73 UST: Paulo Lorenzo Pe; 75 UST: Paulo Lorenzo Pe; 76 UST: Paolo Pe; 77 UST: Paolo Pe |
 | Rafael Jalbuena | ncaa100m SBU: Zane Jalbuena; ncaa101m SBU: Rafael Jalbuena; ncaa102m SBU: Rafael Jalbuena |
 | Rey Maglupay | ncaa101m UPHSD: Ray Maglupay; ncaa102m UPHSD: Rey Maglupay |
+| Ryan Buenafe | 72 ADMU: Ryan Clarence Buenafe; 73 ADMU: Ryan Clarence Buenafe; 75 ADMU: Ryan Clarence Buenafe; 76 ADMU: Ryan Buenafe |
 | Sanlea Penaverde | ncaa101m JRU: Sanlea Peñaverde; ncaa102m JRU: Sanlea Penaverde |
+| Simon David Atkins © | 72 DLSU: Simon David Atkins; 74 DLSU: Simon David Atkins © |
 | Simon Penafiel | ncaa100m LPU: Simon Penafiel; ncaa101m LPU: Simon Peñafiel; ncaa102m LPU: Simon Penafiel |
+| Von Pessumal | 73 ADMU: Von Rolfe Pessumal; 74 ADMU: Von Rolfe Pessumal; 75 ADMU: Von Rolfe Pessumal; 76 ADMU: Von Pessumal; 77 ADMU: Von Pessumal; 78 ADMU: Von Pessumal |

@@ -36,7 +36,6 @@ const UAAP_SEASONS_NOT_HELD = [83];
 
 function timelineYears(rows, verifiedDebut, excludedSeasons = []) {
   const excluded = new Set(excludedSeasons);
-  const yearsBetween = (debut, season) => season - debut + 1 - [...excluded].filter((n) => n >= debut && n <= season).length;
   const debutFrom = (season, year) => {  // the season whose count to `season` is `year`
     let debut = season;
     for (let counted = 1; counted < year; ) if (!excluded.has(--debut)) counted++;
@@ -49,9 +48,19 @@ function timelineYears(rows, verifiedDebut, excludedSeasons = []) {
     const year = row.year?.match(/^(\d+)(?:st|nd|rd|th) (?:year|UAAP season)$/);
     return year ? debutFrom(row.season, Number(year[1])) : undefined;
   }).find((debut) => debut && debut <= firstRecorded);
-  const debut = verifiedDebut ?? listedDebut ?? firstRecorded;
+  // The first recorded UAAP appearance is the reliable baseline. Roster year
+  // labels can be stale or refer to a different academic track; using them as
+  // the debut made some careers display impossible 7th-year labels. Explicit
+  // reviewed debut overrides remain authoritative.
+  const debut = verifiedDebut ?? firstRecorded ?? listedDebut;
+  // Count actual documented competition seasons, rather than calendar gaps.
+  // Roster-only, redshirt, injury, illness, and residency seasons therefore
+  // remain visible without inflating a player's year level.
+  const countedSeasons = new Set(rows.filter((row) => row.competed)
+    .map((row) => row.season).filter((season) => !excluded.has(season)));
   for (const row of rows) {
-    const year = debut ? yearsBetween(debut, row.season) : 0;
+    const year = debut ? Math.min(6, [...countedSeasons]
+      .filter((season) => season >= debut && season <= row.season).length) : 0;
     if (year < 1 || (!row.competed && !row.documentedSeason)) {
       row.year = undefined;
       continue;
@@ -143,7 +152,10 @@ function playerHistoryRows(id, profile, seasons) {
   const played = careerProfile?.competition_seasons || [];
   const transfers = careerProfile?.transfer_deductions || {};
   const seasonNumbers = [...new Set([...statsBySeason.keys(), ...Object.keys(notes).map(Number)])];
-  const rows = seasonNumbers.filter((season) => season >= FIRST_PLAYER_HISTORY_SEASON || statsBySeason.get(season)?.meta.box_score_archive).sort((a, b) => b - a).flatMap((season) => {
+  const rows = seasonNumbers.filter((season) => season >= FIRST_PLAYER_HISTORY_SEASON
+    || statsBySeason.get(season)?.meta.box_score_archive
+    || (statsBySeason.get(season)?.published_roster && historyIds[season]))
+    .sort((a, b) => b - a).flatMap((season) => {
     const data = statsBySeason.get(season);
     const archived = season === FIRST_PLAYER_HISTORY_SEASON && roster;
     const note = notes[season] || (archived ? {

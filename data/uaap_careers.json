@@ -1264,8 +1264,6 @@
     "id": "UP|R. Rivero",
     "full_name": "Ricci Paolo Rivero",
     "played": [
-      77,
-      78,
       79,
       80,
       82,
@@ -1274,11 +1272,24 @@
     "ids": {
       "79": "DLSU|Ri. Rivero",
       "80": "DLSU|Ri. Rivero",
+      "82": "UP|R. Rivero"
+    },
+    "history_only": true,
+    "note": "Ricci Paolo Rivero's first UAAP senior season is Season 79; he played DLSU in Seasons 79-80 and UP in Season 82."
+  },
+  {
+    "id": "DLSU|P. Rivero",
+    "full_name": "Paolo Rivero",
+    "played": [
+      77,
+      78
+    ],
+    "ids": {
       "77": "DLSU|P. Rivero",
       "78": "DLSU|P. Rivero"
     },
     "history_only": true,
-    "note": "Ricci Paolo Rivero: Season 77-78 sheets print Paolo Rivero (DLSU); owner confirmed one player (January 2027)."
+    "note": "Separate Paolo Rivero, listed on the Season 77 and 78 DLSU rosters; do not merge with Ricci Rivero, whose senior UAAP debut was Season 79."
   },
   {
     "id": "UP|N. Webb",

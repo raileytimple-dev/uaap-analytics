@@ -1166,13 +1166,13 @@ def apply_canonical_uaap_names(season, profiles):
     path = os.path.join(DATA_ROOT, "uaap_player_names.json")
     with open(path, encoding="utf-8") as f:
         names = json.load(f).get(str(season), {})
-    missing = sorted(player_id for player_id in profiles if player_id not in names)
-    if missing:
-        raise ValueError(
-            f"Season {season}: canonical names missing for {', '.join(missing)}"
-        )
     for player_id, profile in profiles.items():
-        profile["full_name"] = names[player_id]
+        # Historical roster imports may contain players that never appear in
+        # the box-score-derived canonical-name map. Keep the roster's sourced
+        # full name for those cards rather than dropping the player or
+        # fabricating an abbreviation.
+        if player_id in names:
+            profile["full_name"] = names[player_id]
 
 
 def apply_canonical_ncaa_names(key, profiles, pgs):
@@ -1305,6 +1305,53 @@ def build_published_standings(info, config):
     regular_games=[dict(game) for game in config.get('published_regular_games',[])]
     games.extend(regular_games)
     expected_regular_games=sum(row['gp'] or 0 for row in rows)//2
+    # Historical seasons before the box-score archive still need browsable
+    # player cards.  These rows are roster metadata only: no statistical
+    # values are fabricated and they are kept out of statistical rankings.
+    published_players = config.get("published_players", [])
+    published_profiles = {}
+    published_rows = []
+    published_stats = {row.get("id"): row for row in config.get("published_player_stats", [])}
+    for listed in published_players:
+        team = listed["team"]
+        short = listed.get("short_name") or listed.get("player") or listed["name"]
+        player_id = listed.get("id") or f"{team}|{short}"
+        listed_year = listed.get("year")
+        if isinstance(listed_year, str) and listed_year.isdigit():
+            listed_year = ordinal_year(int(listed_year))
+        elif isinstance(listed_year, int):
+            listed_year = ordinal_year(listed_year)
+        published_profiles[player_id] = {
+            "full_name": listed.get("name") or listed.get("full_name") or short,
+            "position": listed.get("position"),
+            "year": listed_year,
+            "roster_status": listed.get("status", "Listed on the published roster"),
+            "roster_source": listed.get("source"),
+            "history_ids": listed.get("history_ids", {}),
+        }
+        # A zero-game row is deliberately non-qualified and has null stats.
+        # It lets the historical card/ROY review render without changing any
+        # original statistical records or ranking values.
+        published_row = {
+            "id": player_id, "player": short, "team": team, "jersey": listed.get("jersey"),
+            "gp": 0, "gs": 0, "team_gp": 0, "qualified": False,
+            "available_qualified": False, "available_team_gp": 0,
+            "sp": None, "ranks": {}, "available_ranks": {}, "roster_only": True,
+        }
+        if player_id in published_stats:
+            published_row.update(published_stats[player_id])
+            published_row["player"] = short
+            published_row["team"] = team
+            published_row["roster_only"] = False
+            published_row["published_stats"] = True
+        published_rows.append(published_row)
+    eligibility = config.get("award_eligibility")
+    eligibility_rules = config.get("award_eligibility_rules")
+    if not eligibility:
+        review_path = os.path.join(DATA_ROOT, info["folder"], "award_eligibility.json")
+        if os.path.exists(review_path):
+            with open(review_path, encoding="utf-8") as f:
+                eligibility = json.load(f)
     data = dict(
         meta=dict(season=info['season'], key=info['key'], league=info['league'], division=info['division'],
                   title=f"UAAP {season_label(info)} Men's Basketball", academic_year=academic_year(info), complete=True, limited=True,
@@ -1319,10 +1366,15 @@ def build_published_standings(info, config):
                   player_cats={k:v[0] for k,v in PLAYER_CATS.items()},
                   team_cats={k:dict(label=v[0],higher_better=v[1]) for k,v in TEAM_CATS.items()},
                   rules={}, source='Published historical UAAP standings', sources=config['sources'],note=config['note']),
-        teams=info['teams'], official={'head_to_head':config.get('published_head_to_head',{})}, player_profiles={}, games=games, playoffs=playoffs,
-        stages=dict(season=dict(standings=rows,players=[],teams=[],closest_games=[])),
+        teams=info['teams'], official={'head_to_head':config.get('published_head_to_head',{})}, player_profiles=published_profiles, games=games, playoffs=playoffs,
+        **({"published_roster": config["published_roster"]} if config.get("published_roster") else {}),
+        stages=dict(season=dict(standings=rows,players=published_rows,teams=[],closest_games=[])),
         awards=config['awards'], rookie_candidates={},freshman_candidates={},player_of_the_week=[],
-        player_of_the_week_source=None,box_scores={},logs={})
+        player_of_the_week_source=None,box_scores={},logs={},
+        **({"award_eligibility": eligibility} if eligibility else {}),
+        **({"award_eligibility_rules": eligibility_rules} if eligibility_rules else {}))
+    if eligibility:
+        data["rookie_candidates"] = {row["player_id"]: row for row in eligibility if row.get("award_type") == "roy"}
     data['stages']['season']['closest_games']=closest_games(games,'season')
     if regular_games:
         team_games=[]
@@ -1395,9 +1447,13 @@ def build_season(key):
     config = {}
     config_path = os.path.join(DATA, "season.json")
     if os.path.exists(config_path):
-        with open(config_path, encoding="utf-8") as f:
+        with open(config_path, encoding="utf-8-sig") as f:
             config = json.load(f)
     if config.get('published_standings'):
+        roster_path = os.path.join(DATA, "roster.json")
+        if os.path.exists(roster_path):
+            with open(roster_path, encoding="utf-8-sig") as f:
+                config["published_roster"] = json.load(f)
         build_published_standings(info, config)
         return
     if ncaa:
@@ -1405,7 +1461,7 @@ def build_season(key):
     roster_path = os.path.join(DATA, "roster.json")
     published_roster = None
     if os.path.exists(roster_path):
-        with open(roster_path, encoding="utf-8") as f:
+        with open(roster_path, encoding="utf-8-sig") as f:
             published_roster = json.load(f)
     rounds = tuple(config.get("rounds", [7, 7]))
     archive_source = config.get("box_score_source")
@@ -1649,6 +1705,60 @@ def build_season(key):
             )
 
     standings_source = None
+    # Add roster-only historical cards when a season's archived box scores do
+    # not contain every published roster player (notably Seasons 76 and the
+    # published-standings seasons 72–75).  These rows never enter rankings.
+    for listed in config.get("published_players", []):
+        team = listed["team"]
+        short = listed.get("short_name") or listed.get("player") or listed["name"]
+        player_id = listed.get("id") or f"{team}|{short}"
+        existing_row = next((row for row in stages.get("season", {}).get("players", [])
+                             if row.get("id") == player_id), None)
+        if existing_row is not None:
+            # Published season tables fill gaps in sparse historical box-score
+            # archives. Preserve the original row before using the published
+            # values for the visible season card.
+            stat_row = next((row for row in config.get("published_player_stats", [])
+                             if row.get("id") == player_id), None)
+            if stat_row:
+                existing_row["box_score_stats"] = {
+                    key: value for key, value in existing_row.items()
+                    if key in {"gp", "gs", "min", "pts", "reb", "ast", "stl", "blk", "tov",
+                               "fgm", "fga", "fg_pct", "fg3m", "fg3a", "fg3_pct", "ftm", "fta", "ft_pct"}
+                }
+                existing_row.update(stat_row)
+                existing_row["player"] = short
+                existing_row["team"] = team
+                existing_row["published_stats"] = True
+                existing_row["roster_only"] = False
+            continue
+        listed_year = listed.get("year")
+        if isinstance(listed_year, str) and listed_year.isdigit():
+            listed_year = ordinal_year(int(listed_year))
+        elif isinstance(listed_year, int):
+            listed_year = ordinal_year(listed_year)
+        profiles.setdefault(player_id, {}).update({
+            "full_name": listed.get("name") or listed.get("full_name") or short,
+            "position": listed.get("position"), "year": listed_year,
+            "roster_status": listed.get("status", "Listed on the published roster"),
+            "roster_source": listed.get("source"),
+            "history_ids": listed.get("history_ids", {}),
+        })
+        published_row = {
+            "id": player_id, "player": short, "team": team,
+            "jersey": listed.get("jersey"), "gp": 0, "gs": 0, "team_gp": 0,
+            "qualified": False, "available_qualified": False,
+            "available_team_gp": 0, "sp": None, "ranks": {},
+            "available_ranks": {}, "roster_only": True,
+        }
+        stat_row = next((row for row in config.get("published_player_stats", []) if row.get("id") == player_id), None)
+        if stat_row:
+            published_row.update(stat_row)
+            published_row["player"] = short
+            published_row["team"] = team
+            published_row["roster_only"] = False
+            published_row["published_stats"] = True
+        stages.setdefault("season", {}).setdefault("players", []).append(published_row)
     if uaap_seniors:
         stages['season']['standings'] = published_seed_order(stages['season']['standings'], config)
         snapshot = config.get('official_elimination_order', [])

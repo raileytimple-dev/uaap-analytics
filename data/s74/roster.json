@@ -1,0 +1,1925 @@
+﻿{
+    "source":  "https://pinoybasketballmiscellany.blogspot.com/2025/07/uaap-season-74-mens-basketball-rosters.html",
+    "source_label":  "Pinoy Basketball Miscellany published roster",
+    "teams":  {
+                  "ADU":  [
+                              {
+                                  "short_name":  "M. Agustin",
+                                  "name":  "Michael Angelo Agustin",
+                                  "position":  "F",
+                                  "height":  "6-1",
+                                  "year":  "3",
+                                  "school":  "-",
+                                  "jersey":  "4",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "74":  "ADU|M. Agustin",
+                                                      "75":  "ADU|M. Agustin",
+                                                      "76":  "ADU|M. Agustin"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "L. Alvarez",
+                                  "name":  "Lester Andrew Alvarez",
+                                  "position":  "G",
+                                  "height":  "5-9",
+                                  "year":  "5",
+                                  "school":  "Letran HS",
+                                  "jersey":  "5",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "72":  "ADU|L. Alvarez",
+                                                      "73":  "ADU|L. Alvarez",
+                                                      "74":  "ADU|L. Alvarez"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "A. Nuyles",
+                                  "name":  "Alexander \"Alex\" Nuyles",
+                                  "position":  "F",
+                                  "height":  "6-2",
+                                  "year":  "4",
+                                  "school":  "Sominican School of Camalig, Albay",
+                                  "jersey":  "6",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "72":  "ADU|A. Nuyles",
+                                                      "73":  "ADU|A. Nuyles",
+                                                      "74":  "ADU|A. Nuyles",
+                                                      "75":  "ADU|A. Nuyles"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "R. Monteclaro",
+                                  "name":  "Ryan Christopher Monteclaro",
+                                  "position":  "G",
+                                  "height":  "5-7",
+                                  "year":  "2",
+                                  "school":  "San Beda HS",
+                                  "jersey":  "7",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "73":  "ADU|R. Monteclaro",
+                                                      "74":  "ADU|R. Monteclaro",
+                                                      "75":  "ADU|R. Monteclaro",
+                                                      "76":  "ADU|R. Monteclaro"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "J. Canada",
+                                  "name":  "Jerick Canada ©",
+                                  "position":  "G",
+                                  "height":  "5-8",
+                                  "year":  "5",
+                                  "school":  "Don Bosco-Cebu",
+                                  "jersey":  "8",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "72":  "ADU|J. Canada",
+                                                      "73":  "ADU|J. Canada",
+                                                      "74":  "ADU|J. Canada"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "G. Manuel",
+                                  "name":  "Genesis Manuel",
+                                  "position":  "F",
+                                  "height":  "6-3",
+                                  "year":  "1",
+                                  "school":  "UST HS",
+                                  "jersey":  "9",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "74":  "ADU|G. Manuel"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "R. Cabrera",
+                                  "name":  "Roider Ross Cabrera",
+                                  "position":  "F",
+                                  "height":  "6-4",
+                                  "year":  "3",
+                                  "school":  "EAC HS",
+                                  "jersey":  "10",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "72":  "ADU|R. Cabrera",
+                                                      "73":  "ADU|R. Cabrera",
+                                                      "74":  "ADU|R. Cabrera",
+                                                      "75":  "ADU|R. Cabrera",
+                                                      "76":  "ADU|R. Cabrera"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "J. Rios",
+                                  "name":  "Jansen Rios",
+                                  "position":  "F",
+                                  "height":  "6-2",
+                                  "year":  "2",
+                                  "school":  "Letran HS",
+                                  "jersey":  "11",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "73":  "ADU|J. Rios",
+                                                      "74":  "ADU|J. Rios",
+                                                      "75":  "ADU|J. Rios",
+                                                      "76":  "ADU|J. Rios"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "H. Petilos",
+                                  "name":  "Harry Petilos",
+                                  "position":  "F",
+                                  "height":  "6-2",
+                                  "year":  "3",
+                                  "school":  "Biliran National Agricultural College",
+                                  "jersey":  "12",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "74":  "ADU|H. Petilos",
+                                                      "75":  "ADU|H. Petilos",
+                                                      "76":  "ADU|H. Petilos"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "E. Camson",
+                                  "name":  "Eric James Camson",
+                                  "position":  "F",
+                                  "height":  "6-4",
+                                  "year":  "3",
+                                  "school":  "Gov. F. Leviste Memorial National HS Lemery, Batangas",
+                                  "jersey":  "13",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "73":  "ADU|E. Camson",
+                                                      "74":  "ADU|E. Camson",
+                                                      "75":  "ADU|E. Camson"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "J. Colina",
+                                  "name":  "Jan Julius Colina",
+                                  "position":  "F",
+                                  "height":  "6-3",
+                                  "year":  "4",
+                                  "school":  "U. of Cebu HS",
+                                  "jersey":  "14",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "72":  "ADU|J. Colina",
+                                                      "73":  "ADU|J. Colina",
+                                                      "74":  "ADU|J. Colina"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "L. Manyara",
+                                  "name":  "Lionel Manyara",
+                                  "position":  "C",
+                                  "height":  "6-6",
+                                  "year":  "2",
+                                  "school":  "Kenya",
+                                  "jersey":  "15",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "74":  "ADU|L. Manyara"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "J. Brondial",
+                                  "name":  "John Rodney Brondial",
+                                  "position":  "C",
+                                  "height":  "6-5",
+                                  "year":  "2",
+                                  "school":  "Quezon City Academy",
+                                  "jersey":  "17",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "73":  "ADU|J. Brondial",
+                                                      "74":  "ADU|J. Brondial",
+                                                      "75":  "ADU|J. Brondial",
+                                                      "76":  "ADU|J. Brondial"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "J. Olalia",
+                                  "name":  "Jeffrey \"Jeff\" Olalia",
+                                  "position":  "F",
+                                  "height":  "6-2",
+                                  "year":  "2",
+                                  "school":  "Adamson HS",
+                                  "jersey":  "18",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "73":  "ADU|J. Olalia",
+                                                      "74":  "ADU|J. Olalia"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "J. Lozada",
+                                  "name":  "Janus Lozada",
+                                  "position":  "F",
+                                  "height":  "6-3",
+                                  "year":  "5",
+                                  "school":  "",
+                                  "jersey":  "-",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "72":  "ADU|J. Lozada",
+                                                      "73":  "ADU|J. Lozada",
+                                                      "74":  "ADU|J. Lozada"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "A. Etrone",
+                                  "name":  "Allen Etrone",
+                                  "position":  "G",
+                                  "height":  "6-1",
+                                  "year":  "2",
+                                  "school":  "",
+                                  "jersey":  "-",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "73":  "ADU|A. Etrone",
+                                                      "74":  "ADU|A. Etrone",
+                                                      "75":  "ADU|A. Etrone"
+                                                  }
+                              }
+                          ],
+                  "ADMU":  [
+                               {
+                                   "short_name":  "P. Siarot",
+                                   "name":  "Paul John Siarot",
+                                   "position":  "F",
+                                   "height":  "6-4",
+                                   "year":  "2",
+                                   "school":  "Pilgrim Christian College",
+                                   "jersey":  "3",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "74":  "ADMU|P. Siarot"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "J. Tiongson",
+                                   "name":  "Juan Miguel \"Juami\" Tiongson",
+                                   "position":  "G",
+                                   "height":  "5-10",
+                                   "year":  "3",
+                                   "school":  "Ateneo HS",
+                                   "jersey":  "5",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "73":  "ADMU|J. Tiongson",
+                                                       "74":  "ADMU|J. Tiongson",
+                                                       "75":  "ADMU|J. Tiongson",
+                                                       "76":  "ADMU|J. Tiongson"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "E. Monfort",
+                                   "name":  "Emmanuel \"Emman\" Monfort",
+                                   "position":  "G",
+                                   "height":  "5-6",
+                                   "year":  "5",
+                                   "school":  "Ateneo de Iloilo",
+                                   "jersey":  "6",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "72":  "ADMU|E. Monfort",
+                                                       "74":  "ADMU|E. Monfort"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "L. Gonzaga",
+                                   "name":  "Luis Lorenzo \"Tonino\" Gonzaga",
+                                   "position":  "G",
+                                   "height":  "6-0",
+                                   "year":  "4",
+                                   "school":  "Ateneo HS",
+                                   "jersey":  "7",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "72":  "ADMU|L. Gonzaga",
+                                                       "73":  "ADMU|L. Gonzaga",
+                                                       "74":  "ADMU|L. Gonzaga",
+                                                       "75":  "ADMU|L. Gonzaga"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "R. Austria",
+                                   "name":  "Raymond Leonard \"Bacon\" Austria",
+                                   "position":  "G/F",
+                                   "height":  "6-1",
+                                   "year":  "5",
+                                   "school":  "Ateneo HS",
+                                   "jersey":  "8",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "72":  "ADMU|R. Austria",
+                                                       "74":  "ADMU|R. Austria"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "J. Erram",
+                                   "name":  "John Paul \"JP\" Erram",
+                                   "position":  "C",
+                                   "height":  "6-7",
+                                   "year":  "3",
+                                   "school":  "Pilgrim Christian College (HS) / trans from Xavier University-Ateneo de Cagayan",
+                                   "jersey":  "10",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "73":  "ADMU|J. Erram",
+                                                       "74":  "ADMU|J. Erram",
+                                                       "75":  "ADMU|J. Erram",
+                                                       "76":  "ADMU|J. Erram"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "G. Capacio",
+                                   "name":  "Gwyne Matthew Capacio",
+                                   "position":  "F",
+                                   "height":  "6-2",
+                                   "year":  "1",
+                                   "school":  "DLS-Zobel",
+                                   "jersey":  "11",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "73":  "ADMU|G. Capacio",
+                                                       "74":  "ADMU|G. Capacio",
+                                                       "75":  "ADMU|G. Capacio",
+                                                       "76":  "ADMU|G. Capacio"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "J. Long",
+                                   "name":  "Jeffrey Kirk Long",
+                                   "position":  "G/F",
+                                   "height":  "6-1",
+                                   "year":  "5",
+                                   "school":  "Faith Academy",
+                                   "jersey":  "12",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "72":  "ADMU|J. Long",
+                                                       "74":  "ADMU|J. Long"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "N. Salva",
+                                   "name":  "Nicolas Raymond \"Nico\" Salva",
+                                   "position":  "F",
+                                   "height":  "6-4",
+                                   "year":  "4",
+                                   "school":  "San Beda HS",
+                                   "jersey":  "14",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "72":  "ADMU|N. Salva",
+                                                       "73":  "ADMU|N. Salva",
+                                                       "74":  "ADMU|N. Salva",
+                                                       "75":  "ADMU|N. Salva"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "K. Ravena",
+                                   "name":  "Kiefer Isaac Ravena",
+                                   "position":  "G",
+                                   "height":  "6-0",
+                                   "year":  "1",
+                                   "school":  "Ateneo HS",
+                                   "jersey":  "15",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "74":  "ADMU|K. Ravena",
+                                                       "75":  "ADMU|K. Ravena",
+                                                       "76":  "ADMU|K. Ravena"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "M. Tallo",
+                                   "name":  "Mark Jayven \"Mac\" Tallo",
+                                   "position":  "G",
+                                   "height":  "5-11",
+                                   "year":  "1",
+                                   "school":  "Cebu Eastern College",
+                                   "jersey":  "16",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "73":  "DLSU|M. Tallo",
+                                                       "74":  "ADMU|M. Tallo",
+                                                       "75":  "DLSU|M. Tallo"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "C. Sumalinog",
+                                   "name":  "Christopher Lou \"Oping\" Sumalinog",
+                                   "position":  "F",
+                                   "height":  "6-3",
+                                   "year":  "4",
+                                   "school":  "Don Bosco-Cebu",
+                                   "jersey":  "17",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "72":  "ADMU|C. Sumalinog",
+                                                       "73":  "ADMU|C. Sumalinog",
+                                                       "74":  "ADMU|C. Sumalinog",
+                                                       "75":  "ADMU|C. Sumalinog"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "J. Chua",
+                                   "name":  "Justin Shaun Chua",
+                                   "position":  "C",
+                                   "height":  "6-5",
+                                   "year":  "4",
+                                   "school":  "Chiang Kai Shek",
+                                   "jersey":  "18",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "72":  "ADMU|J. Chua",
+                                                       "73":  "ADMU|J. Chua",
+                                                       "74":  "ADMU|J. Chua",
+                                                       "75":  "ADMU|J. Chua"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "V. Pessumal",
+                                   "name":  "Von Rolfe Pessumal",
+                                   "position":  "G",
+                                   "height":  "6-2",
+                                   "year":  "1",
+                                   "school":  "Ateneo HS",
+                                   "jersey":  "19",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "73":  "ADMU|V. Pessumal",
+                                                       "74":  "ADMU|V. Pessumal",
+                                                       "75":  "ADMU|V. Pessumal",
+                                                       "76":  "ADMU|V. Pessumal"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "G. Slaughter",
+                                   "name":  "Gregory William \"Greg\" Slaughter",
+                                   "position":  "C",
+                                   "height":  "7-0",
+                                   "year":  "4",
+                                   "school":  "Massaponax HS / trans from UV",
+                                   "jersey":  "20",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "73":  "ADMU|G. Slaughter",
+                                                       "74":  "ADMU|G. Slaughter",
+                                                       "75":  "ADMU|G. Slaughter"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "F. Golla",
+                                   "name":  "Frank Golla Jr.",
+                                   "position":  "C",
+                                   "height":  "6-4",
+                                   "year":  "3",
+                                   "school":  "Ateneo HS",
+                                   "jersey":  "21",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "72":  "ADMU|F. Golla",
+                                                       "73":  "ADMU|F. Golla",
+                                                       "74":  "ADMU|F. Golla",
+                                                       "75":  "ADMU|F. Golla",
+                                                       "76":  "ADMU|F. Golla"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "B. Cipriano",
+                                   "name":  "Bon Jovi Cipriano",
+                                   "position":  "G",
+                                   "height":  "5-9",
+                                   "year":  "1",
+                                   "school":  "JRU HS",
+                                   "jersey":  "-",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "74":  "ADMU|B. Cipriano"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "J. Estrada",
+                                   "name":  "Jeric Estrada",
+                                   "position":  "C",
+                                   "height":  "6-5",
+                                   "year":  "2",
+                                   "school":  "San Sebastian HS",
+                                   "jersey":  "-",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "74":  "ADMU|J. Estrada"
+                                                   }
+                               }
+                           ],
+                  "DLSU":  [
+                               {
+                                   "short_name":  "A. Villanueva",
+                                   "name":  "Alvin Joseph \"Maui\" Villanueva",
+                                   "position":  "F",
+                                   "height":  "6-3",
+                                   "year":  "4",
+                                   "school":  "UP HS",
+                                   "jersey":  "4",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "72":  "DLSU|A. Villanueva",
+                                                       "74":  "DLSU|A. Villanueva"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "N. Torres",
+                                   "name":  "Norberto Brian \"Norbert\" Torres",
+                                   "position":  "C",
+                                   "height":  "6-6",
+                                   "year":  "1",
+                                   "school":  "Blessed Mother Theresa Catholic Secondary School (CAN)",
+                                   "jersey":  "6",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "73":  "DLSU|N. Torres",
+                                                       "74":  "DLSU|N. Torres",
+                                                       "75":  "DLSU|N. Torres",
+                                                       "76":  "DLSU|N. Torres"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "A. Opstal",
+                                   "name":  "Arnold Raymund van Opstal",
+                                   "position":  "C",
+                                   "height":  "6-9",
+                                   "year":  "1",
+                                   "school":  "DLS-Zobel",
+                                   "jersey":  "7",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "73":  "DLSU|A. Opstal",
+                                                       "74":  "DLSU|A. Opstal",
+                                                       "75":  "DLSU|A. Opstal"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "M. Mendoza",
+                                   "name":  "Mark Jovet Mendoza",
+                                   "position":  "F",
+                                   "height":  "6-4",
+                                   "year":  "4",
+                                   "school":  "NU HS",
+                                   "jersey":  "8",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "72":  "DLSU|M. Mendoza",
+                                                       "73":  "DLSU|M. Mendoza",
+                                                       "74":  "DLSU|M. Mendoza",
+                                                       "75":  "DLSU|M. Mendoza"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "R. Sara",
+                                   "name":  "Roldan \"Dan\" Sara",
+                                   "position":  "G",
+                                   "height":  "5-9",
+                                   "year":  "1",
+                                   "school":  "San Beda HS",
+                                   "jersey":  "9",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "74":  "DLSU|R. Sara"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "J. Webb",
+                                   "name":  "Joshua David Webb",
+                                   "position":  "F",
+                                   "height":  "6-2",
+                                   "year":  "4",
+                                   "school":  "DLS-Zobel",
+                                   "jersey":  "10",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "72":  "DLSU|J. Webb",
+                                                       "73":  "DLSU|J. Webb",
+                                                       "74":  "DLSU|J. Webb",
+                                                       "75":  "DLSU|J. Webb"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "M. Reyes",
+                                   "name":  "Martin John Reyes",
+                                   "position":  "F",
+                                   "height":  "6-3",
+                                   "year":  "2",
+                                   "school":  "DLS-Greenhills",
+                                   "jersey":  "11",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "74":  "DLSU|M. Reyes"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "L. Revilla",
+                                   "name":  "Luis Alfonso \"LA\" Revilla",
+                                   "position":  "G",
+                                   "height":  "5-7",
+                                   "year":  "2",
+                                   "school":  "San Beda HS",
+                                   "jersey":  "12",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "73":  "DLSU|L. Revilla",
+                                                       "74":  "DLSU|L. Revilla",
+                                                       "75":  "DLSU|L. Revilla",
+                                                       "76":  "DLSU|L. Revilla"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "A. Gotladera",
+                                   "name":  "Alfonzo \"Fonso\" Gotladera",
+                                   "position":  "C",
+                                   "height":  "6-4",
+                                   "year":  "1",
+                                   "school":  "San Beda HS",
+                                   "jersey":  "15",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "73":  "DLSU|A. Gotladera",
+                                                       "74":  "DLSU|A. Gotladera",
+                                                       "75":  "DLSU|A. Gotladera"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "S. Marata",
+                                   "name":  "Samuel Joseph Marata",
+                                   "position":  "F",
+                                   "height":  "6-2",
+                                   "year":  "3",
+                                   "school":  "Reedley / UP HS",
+                                   "jersey":  "16",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "74":  "DLSU|S. Marata"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "A. Vosotros",
+                                   "name":  "Almond Vosotros",
+                                   "position":  "G",
+                                   "height":  "5-10",
+                                   "year":  "2",
+                                   "school":  "San Sebastian HS",
+                                   "jersey":  "17",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "73":  "DLSU|A. Vosotros",
+                                                       "74":  "DLSU|A. Vosotros",
+                                                       "75":  "DLSU|A. Vosotros",
+                                                       "76":  "DLSU|A. Vosotros"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "P. Paredes",
+                                   "name":  "Philip \"Papot\" Paredes",
+                                   "position":  "C",
+                                   "height":  "6-6",
+                                   "year":  "2",
+                                   "school":  "Reedley",
+                                   "jersey":  "18",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "73":  "DLSU|P. Paredes",
+                                                       "74":  "DLSU|P. Paredes",
+                                                       "75":  "DLSU|P. Paredes"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "S. Atkins",
+                                   "name":  "Simon David Atkins ©",
+                                   "position":  "G",
+                                   "height":  "6-0",
+                                   "year":  "6?",
+                                   "school":  "DLS-Zobel",
+                                   "jersey":  "19",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "72":  "DLSU|S. Atkins",
+                                                       "74":  "DLSU|S. Atkins"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "Y. Andrada",
+                                   "name":  "Yutien Andrada",
+                                   "position":  "F",
+                                   "height":  "6-5",
+                                   "year":  "3",
+                                   "school":  "San Sebastian HS",
+                                   "jersey":  "20",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "72":  "DLSU|Y. Andrada",
+                                                       "73":  "DLSU|Y. Andrada",
+                                                       "74":  "DLSU|Y. Andrada",
+                                                       "75":  "DLSU|Y. Andrada"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "L. Paz",
+                                   "name":  "Luis Alfonso \"Luigi\" dela Paz",
+                                   "position":  "G",
+                                   "height":  "5-11",
+                                   "year":  "2",
+                                   "school":  "DLS-Zobel",
+                                   "jersey":  "21",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "73":  "DLSU|L. Paz",
+                                                       "74":  "DLSU|L. Paz",
+                                                       "75":  "DLSU|L. Paz"
+                                                   }
+                               },
+                               {
+                                   "short_name":  "J. Tampus",
+                                   "name":  "Jarelan Tampus",
+                                   "position":  "G",
+                                   "height":  "5-11",
+                                   "year":  "2",
+                                   "school":  "Letran HS",
+                                   "jersey":  "22",
+                                   "status":  "Listed on the published roster",
+                                   "history_ids":  {
+                                                       "73":  "DLSU|J. Tampus",
+                                                       "74":  "DLSU|J. Tampus",
+                                                       "75":  "DLSU|J. Tampus",
+                                                       "76":  "DLSU|J. Tampus"
+                                                   }
+                               }
+                           ],
+                  "FEU":  [
+                              {
+                                  "short_name":  "M. Bringas",
+                                  "name":  "Mark Anthony Bringas",
+                                  "position":  "F",
+                                  "height":  "6-3",
+                                  "year":  "2",
+                                  "school":  "San Sebastian HS / trans from San Sebastian",
+                                  "jersey":  "-",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "73":  "FEU|M. Bringas",
+                                                      "74":  "FEU|M. Bringas",
+                                                      "75":  "FEU|M. Bringas"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "J. Cawaling",
+                                  "name":  "JR Cawaling",
+                                  "position":  "F",
+                                  "height":  "6-4",
+                                  "year":  "5",
+                                  "school":  "",
+                                  "jersey":  "-",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "72":  "FEU|J. Cawaling",
+                                                      "74":  "FEU|J. Cawaling"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "C. Cruz",
+                                  "name":  "Carl Bryan Cruz",
+                                  "position":  "F",
+                                  "height":  "6-4",
+                                  "year":  "2",
+                                  "school":  "Faith Christian Academy",
+                                  "jersey":  "-",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "73":  "FEU|C. Cruz",
+                                                      "74":  "FEU|C. Cruz",
+                                                      "75":  "FEU|C. Cruz",
+                                                      "76":  "FEU|C. Cruz"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "R. Escoto",
+                                  "name":  "Russel Escoto",
+                                  "position":  "F",
+                                  "height":  "6-6",
+                                  "year":  "1",
+                                  "school":  "FEU HS",
+                                  "jersey":  "-",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "73":  "FEU|R. Escoto",
+                                                      "74":  "FEU|R. Escoto",
+                                                      "75":  "FEU|R. Escoto"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "C. Exciminiano",
+                                  "name":  "Christopher \"Ping\" Exciminiano",
+                                  "position":  "G",
+                                  "height":  "5-11",
+                                  "year":  "3",
+                                  "school":  "-",
+                                  "jersey":  "-",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "72":  "FEU|C. Exciminiano",
+                                                      "74":  "FEU|C. Exciminiano"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "A. Fabian",
+                                  "name":  "A. Fabian",
+                                  "position":  "G",
+                                  "height":  "-",
+                                  "year":  "1",
+                                  "school":  "-",
+                                  "jersey":  "-",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "74":  "FEU|A. Fabian"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "J. Foronda",
+                                  "name":  "John Clarence Foronda",
+                                  "position":  "C",
+                                  "height":  "6-5",
+                                  "year":  "2",
+                                  "school":  "Letran HS / trans from Letran",
+                                  "jersey":  "-",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "73":  "FEU|J. Foronda",
+                                                      "74":  "FEU|J. Foronda",
+                                                      "75":  "FEU|J. Foronda"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "R. Garcia",
+                                  "name":  "Ryan Roose \"RR\" Garcia",
+                                  "position":  "G",
+                                  "height":  "5-11",
+                                  "year":  "3",
+                                  "school":  "Southern City College",
+                                  "jersey":  "-",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "72":  "FEU|R. Garcia",
+                                                      "73":  "FEU|R. Garcia",
+                                                      "74":  "FEU|R. Garcia",
+                                                      "75":  "FEU|R. Garcia",
+                                                      "76":  "FEU|R. Garcia"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "J. Guerrero",
+                                  "name":  "Jolas Guerrero",
+                                  "position":  "F",
+                                  "height":  "6-3",
+                                  "year":  "3",
+                                  "school":  "",
+                                  "jersey":  "-",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "72":  "FEU|J. Guerrero",
+                                                      "74":  "FEU|J. Guerrero"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "J. Knuttel",
+                                  "name":  "Jen Dieter \"Jens\" Knuttel",
+                                  "position":  "G",
+                                  "height":  "5-11",
+                                  "year":  "5",
+                                  "school":  "Ateneo de Zamboanga HS / FEU HS",
+                                  "jersey":  "-",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "72":  "FEU|J. Knuttel",
+                                                      "74":  "FEU|J. Knuttel"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "G. Mendoza",
+                                  "name":  "Gryann Mendoza",
+                                  "position":  "F",
+                                  "height":  "6-2",
+                                  "year":  "2",
+                                  "school":  "University of Mindanao",
+                                  "jersey":  "-",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "73":  "FEU|G. Mendoza",
+                                                      "74":  "FEU|G. Mendoza",
+                                                      "75":  "FEU|G. Mendoza",
+                                                      "76":  "FEU|G. Mendoza"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "P. Noundou",
+                                  "name":  "Pipo Noundou",
+                                  "position":  "C",
+                                  "height":  "6-6",
+                                  "year":  "3",
+                                  "school":  "Cameroon",
+                                  "jersey":  "-",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "72":  "FEU|P. Noundou",
+                                                      "74":  "FEU|P. Noundou"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "P. Pogoy",
+                                  "name":  "Poger Pogoy",
+                                  "position":  "F",
+                                  "height":  "6-2",
+                                  "year":  "1",
+                                  "school":  "U. of Cebu (HS)",
+                                  "jersey":  "-",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "74":  "FEU|P. Pogoy"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "J. Ramos",
+                                  "name":  "John Aldrech Ramos",
+                                  "position":  "C",
+                                  "height":  "6-6",
+                                  "year":  "5",
+                                  "school":  "Olivarez College (HS)",
+                                  "jersey":  "-",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "72":  "FEU|J. Ramos",
+                                                      "74":  "FEU|J. Ramos"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "T. Romeo",
+                                  "name":  "Terrence Romeo",
+                                  "position":  "G",
+                                  "height":  "5-11",
+                                  "year":  "2",
+                                  "school":  "FEU HS",
+                                  "jersey":  "-",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "74":  "FEU|T. Romeo"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "C. Sentcheu",
+                                  "name":  "Christian Sentcheu",
+                                  "position":  "C",
+                                  "height":  "6-10",
+                                  "year":  "1",
+                                  "school":  "Cameroon",
+                                  "jersey":  "-",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "74":  "FEU|C. Sentcheu",
+                                                      "76":  "FEU|C. Sentcheu"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "C. Tolomia",
+                                  "name":  "Cris Michael Tolomia",
+                                  "position":  "G",
+                                  "height":  "5-11",
+                                  "year":  "1",
+                                  "school":  "FEU",
+                                  "jersey":  "-",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "73":  "FEU|C. Tolomia",
+                                                      "74":  "FEU|C. Tolomia",
+                                                      "75":  "FEU|C. Tolomia",
+                                                      "76":  "FEU|C. Tolomia"
+                                                  }
+                              }
+                          ],
+                  "NU":  [
+                             {
+                                 "short_name":  "J. Alolino",
+                                 "name":  "Joshua Angelo \"Gelo\" Alolino",
+                                 "position":  "G",
+                                 "height":  "6-0",
+                                 "year":  "1",
+                                 "school":  "Perpetual HS",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "73":  "NU|J. Alolino",
+                                                     "74":  "NU|J. Alolino",
+                                                     "75":  "NU|J. Alolino"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "R. Celda",
+                                 "name":  "Reden Celda",
+                                 "position":  "G",
+                                 "height":  "6-0",
+                                 "year":  "1",
+                                 "school":  "Agro Industrial Foundation College HS",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "73":  "NU|R. Celda",
+                                                     "74":  "NU|R. Celda",
+                                                     "75":  "NU|R. Celda"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "R. Celiz",
+                                 "name":  "Robby Celiz",
+                                 "position":  "F",
+                                 "height":  "6-4",
+                                 "year":  "1",
+                                 "school":  "-",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "74":  "NU|R. Celiz"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "S. Eman",
+                                 "name":  "Spencer John Eman",
+                                 "position":  "C",
+                                 "height":  "6-7",
+                                 "year":  "1",
+                                 "school":  "trans from TIP",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "73":  "NU|S. Eman",
+                                                     "74":  "NU|S. Eman",
+                                                     "75":  "NU|S. Eman"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "J. Ignacio",
+                                 "name":  "Jul-Ashri Ignacio",
+                                 "position":  "G",
+                                 "height":  "6-1",
+                                 "year":  "2",
+                                 "school":  "Southern City Colleges",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "73":  "NU|J. Ignacio",
+                                                     "74":  "NU|J. Ignacio",
+                                                     "75":  "NU|J. Ignacio"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "J. Javillonar",
+                                 "name":  "Jeffrey \"Jeff\" Javillonar",
+                                 "position":  "F",
+                                 "height":  "6-3",
+                                 "year":  "2",
+                                 "school":  "trans from RTU",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "73":  "NU|J. Javillonar",
+                                                     "74":  "NU|J. Javillonar",
+                                                     "75":  "NU|J. Javillonar"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "G. Khobuntin",
+                                 "name":  "Glenn Khobuntin",
+                                 "position":  "F",
+                                 "height":  "6-4",
+                                 "year":  "2",
+                                 "school":  "Letran HS",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "73":  "NU|G. Khobuntin",
+                                                     "74":  "NU|G. Khobuntin",
+                                                     "75":  "NU|G. Khobuntin",
+                                                     "76":  "NU|G. Khobuntin"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "C. Labing-isa",
+                                 "name":  "Cedrick Labing-isa",
+                                 "position":  "G",
+                                 "height":  "5-8",
+                                 "year":  "1",
+                                 "school":  "UST HS",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "73":  "NU|C. Labing-isa",
+                                                     "74":  "NU|C. Labing-isa",
+                                                     "75":  "NU|C. Labing-isa",
+                                                     "76":  "NU|C. Labing-isa"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "M. Magat",
+                                 "name":  "Marion Evan Magat",
+                                 "position":  "F",
+                                 "height":  "6-7",
+                                 "year":  "4",
+                                 "school":  "-",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "72":  "NU|M. Magat",
+                                                     "74":  "NU|M. Magat"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "E. Mbe",
+                                 "name":  "Emmanuel Mbe",
+                                 "position":  "C",
+                                 "height":  "6-7",
+                                 "year":  "",
+                                 "school":  "Cameroon",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "73":  "NU|E. Mbe",
+                                                     "74":  "NU|E. Mbe",
+                                                     "75":  "NU|E. Mbe",
+                                                     "76":  "NU|E. Mbe"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "K. Neypes",
+                                 "name":  "Kyle Drexler Neypes",
+                                 "position":  "F",
+                                 "height":  "6-4",
+                                 "year":  "1",
+                                 "school":  "UST HS",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "73":  "NU|K. Neypes",
+                                                     "74":  "NU|K. Neypes",
+                                                     "75":  "NU|K. Neypes",
+                                                     "76":  "NU|K. Neypes"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "B. Parks",
+                                 "name":  "Bobby Ray Parks",
+                                 "position":  "G/F",
+                                 "height":  "6-4",
+                                 "year":  "1",
+                                 "school":  "St. George HS (US)",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "74":  "NU|B. Parks",
+                                                     "76":  "NU|B. Parks"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "R. Rono",
+                                 "name":  "Robin Rono",
+                                 "position":  "G",
+                                 "height":  "6-0",
+                                 "year":  "1",
+                                 "school":  "Pilar College",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "73":  "NU|R. Rono",
+                                                     "74":  "NU|R. Rono",
+                                                     "75":  "NU|R. Rono",
+                                                     "76":  "NU|R. Rono"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "A. Singh",
+                                 "name":  "Ajeet Singh",
+                                 "position":  "G",
+                                 "height":  "6-1",
+                                 "year":  "3",
+                                 "school":  "St. Joseph School Iloilo",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "72":  "NU|A. Singh",
+                                                     "73":  "NU|A. Singh",
+                                                     "74":  "NU|A. Singh",
+                                                     "75":  "NU|A. Singh"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "J. Terso",
+                                 "name":  "Joseph Terso",
+                                 "position":  "G",
+                                 "height":  "5-10",
+                                 "year":  "4",
+                                 "school":  "",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "72":  "NU|J. Terso",
+                                                     "74":  "NU|J. Terso"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "L. Villamor",
+                                 "name":  "Lee Dennice Villamor",
+                                 "position":  "F",
+                                 "height":  "6-3",
+                                 "year":  "1",
+                                 "school":  "",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "73":  "NU|L. Villamor",
+                                                     "74":  "NU|L. Villamor",
+                                                     "75":  "NU|L. Villamor",
+                                                     "76":  "NU|L. Villamor"
+                                                 }
+                             }
+                         ],
+                  "UE":  [
+                             {
+                                 "short_name":  "J. Noble",
+                                 "name":  "John Michael Noble",
+                                 "position":  "F",
+                                 "height":  "6-3",
+                                 "year":  "4",
+                                 "school":  "-",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "72":  "UE|J. Noble",
+                                                     "74":  "UE|J. Noble",
+                                                     "76":  "UE|J. Noble"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "J. Flores",
+                                 "name":  "Jairold Flores",
+                                 "position":  "F",
+                                 "height":  "6-3",
+                                 "year":  "3",
+                                 "school":  "Iloilo Central Commercial HS",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "72":  "UE|J. Flores",
+                                                     "73":  "UE|J. Flores",
+                                                     "74":  "UE|J. Flores",
+                                                     "75":  "UE|J. Flores",
+                                                     "76":  "UE|J. Flores"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "P. Zamar",
+                                 "name":  "Paul Christian Zamar",
+                                 "position":  "G",
+                                 "height":  "5-11",
+                                 "year":  "4",
+                                 "school":  "-",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "72":  "UE|P. Zamar",
+                                                     "74":  "UE|P. Zamar"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "J. Sumido",
+                                 "name":  "Jhon Rey Sumido",
+                                 "position":  "G",
+                                 "height":  "6-3",
+                                 "year":  "3",
+                                 "school":  "Iloilo Central Commercial HS",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "72":  "UE|J. Sumido",
+                                                     "73":  "UE|J. Sumido",
+                                                     "74":  "UE|J. Sumido",
+                                                     "75":  "UE|J. Sumido",
+                                                     "76":  "UE|J. Sumido"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "E. Enguio",
+                                 "name":  "Ebrahim Enguio",
+                                 "position":  "G",
+                                 "height":  "6-1",
+                                 "year":  "1",
+                                 "school":  "trans from Lyceum",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "74":  "UE|E. Enguio"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "A. Santos",
+                                 "name":  "Adrian Santos",
+                                 "position":  "F",
+                                 "height":  "6-4",
+                                 "year":  "2",
+                                 "school":  "UE HS",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "73":  "UE|A. Santos",
+                                                     "74":  "UE|A. Santos",
+                                                     "75":  "UE|A. Santos",
+                                                     "76":  "UE|A. Santos"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "L. Casajeros",
+                                 "name":  "Lord Howier Casajeros",
+                                 "position":  "F",
+                                 "height":  "6-1",
+                                 "year":  "2",
+                                 "school":  "-",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "74":  "UE|L. Casajeros",
+                                                     "76":  "UE|L. Casajeros"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "L. Tagarda",
+                                 "name":  "Lucas Tagarda",
+                                 "position":  "G",
+                                 "height":  "5-10",
+                                 "year":  "4",
+                                 "school":  "-",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "72":  "UE|L. Tagarda",
+                                                     "74":  "UE|L. Tagarda"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "E. Duran",
+                                 "name":  "Erwin Duran",
+                                 "position":  "F",
+                                 "height":  "6-3",
+                                 "year":  "4",
+                                 "school":  "UE HS",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "72":  "UE|E. Duran",
+                                                     "73":  "UE|E. Duran",
+                                                     "74":  "UE|E. Duran",
+                                                     "75":  "UE|E. Duran"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "B. Zosa",
+                                 "name":  "Benjamin Zosa",
+                                 "position":  "-",
+                                 "height":  "-",
+                                 "year":  "1",
+                                 "school":  "-",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "74":  "UE|B. Zosa"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "V. Chavez",
+                                 "name":  "Von Ardie Chavez",
+                                 "position":  "-",
+                                 "height":  "-",
+                                 "year":  "1",
+                                 "school":  "-",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "74":  "UE|V. Chavez"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "C. Javier",
+                                 "name":  "Christopher Joyce Javier",
+                                 "position":  "C",
+                                 "height":  "6-5",
+                                 "year":  "1",
+                                 "school":  "San Beda HS",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "73":  "UE|C. Javier",
+                                                     "74":  "UE|C. Javier",
+                                                     "75":  "UE|C. Javier",
+                                                     "76":  "UE|C. Javier"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "S. Sumang",
+                                 "name":  "Shej Roi Sumang",
+                                 "position":  "G",
+                                 "height":  "5-8",
+                                 "year":  "1",
+                                 "school":  "Letran HS",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "73":  "UE|S. Sumang",
+                                                     "74":  "UE|S. Sumang",
+                                                     "75":  "UE|S. Sumang",
+                                                     "76":  "UE|S. Sumang"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "J. Montelibano",
+                                 "name":  "Joseph Montelibano",
+                                 "position":  "-",
+                                 "height":  "-",
+                                 "year":  "1",
+                                 "school":  "-",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "74":  "UE|J. Montelibano"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "R. Leon",
+                                 "name":  "Ronnie Roseom de Leon",
+                                 "position":  "C",
+                                 "height":  "6-6",
+                                 "year":  "1",
+                                 "school":  "-",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "74":  "UE|R. Leon"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "J. Sabangan",
+                                 "name":  "JessMar Sabangan",
+                                 "position":  "-",
+                                 "height":  "-",
+                                 "year":  "1",
+                                 "school":  "-",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "74":  "UE|J. Sabangan"
+                                                 }
+                             }
+                         ],
+                  "UP":  [
+                             {
+                                 "short_name":  "V. Evangelista",
+                                 "name":  "Vergel Evangelista",
+                                 "position":  "C",
+                                 "height":  "6-5",
+                                 "year":  "2",
+                                 "school":  "-",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "74":  "UP|V. Evangelista"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "D. Fortu",
+                                 "name":  "Don Carlo Fortu",
+                                 "position":  "G",
+                                 "height":  "6-0",
+                                 "year":  "2",
+                                 "school":  "-",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "74":  "UP|D. Fortu"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "M. Gamboa",
+                                 "name":  "Michael Joseph \"Mike\" Gamboa",
+                                 "position":  "G",
+                                 "height":  "5-6",
+                                 "year":  "4",
+                                 "school":  "Ateneo HS",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "72":  "UP|M. Gamboa",
+                                                     "73":  "UP|M. Gamboa",
+                                                     "74":  "UP|M. Gamboa",
+                                                     "75":  "UP|M. Gamboa"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "M. Gingerich",
+                                 "name":  "Moriah Gingerich",
+                                 "position":  "F",
+                                 "height":  "6-1",
+                                 "year":  "3",
+                                 "school":  "Faith Academy",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "72":  "UP|M. Gingerich",
+                                                     "74":  "UP|M. Gingerich"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "C. Gomez",
+                                 "name":  "Carlo Gomez",
+                                 "position":  "F",
+                                 "height":  "6-4",
+                                 "year":  "3",
+                                 "school":  "-",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "72":  "UP|C. Gomez",
+                                                     "74":  "UP|C. Gomez"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "M. Juruena",
+                                 "name":  "Mark Kevin Juruena",
+                                 "position":  "F",
+                                 "height":  "6-4",
+                                 "year":  "",
+                                 "school":  "Adamson HS",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "72":  "UP|M. Juruena",
+                                                     "74":  "UP|M. Juruena"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "F. Maniego",
+                                 "name":  "Francis Miguel \"Miggy\" Maniego",
+                                 "position":  "G",
+                                 "height":  "5-11",
+                                 "year":  "5",
+                                 "school":  "Ateneo HS",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "72":  "UP|F. Maniego",
+                                                     "74":  "UP|F. Maniego"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "J. Manuel",
+                                 "name":  "Jose Anton \"Jett\" Manuel",
+                                 "position":  "G",
+                                 "height":  "6-2",
+                                 "year":  "2",
+                                 "school":  "Xavier",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "74":  "UP|J. Manuel"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "I. Mbah",
+                                 "name":  "Ifeanyi \"Alinko\" Mbah",
+                                 "position":  "C",
+                                 "height":  "6-9",
+                                 "year":  "1",
+                                 "school":  "Nigeria",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "73":  "UP|I. Mbah",
+                                                     "74":  "UP|I. Mbah",
+                                                     "75":  "UP|I. Mbah"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "A. Montecastro",
+                                 "name":  "Angelo \"Jelo\" Montecastro",
+                                 "position":  "G",
+                                 "height":  "6-2",
+                                 "year":  "1",
+                                 "school":  "San Beda HS",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "73":  "UP|A. Montecastro",
+                                                     "74":  "UP|A. Montecastro",
+                                                     "75":  "UP|A. Montecastro"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "M. Pascual",
+                                 "name":  "Martin Pascual",
+                                 "position":  "F",
+                                 "height":  "6-5",
+                                 "year":  "1",
+                                 "school":  "Ateneo HS",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "74":  "UP|M. Pascual"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "P. Romero",
+                                 "name":  "Paolo Luis Romero",
+                                 "position":  "F",
+                                 "height":  "6-3",
+                                 "year":  "1",
+                                 "school":  "Ateneo HS",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "73":  "UP|P. Romero",
+                                                     "74":  "UP|P. Romero",
+                                                     "75":  "UP|P. Romero"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "M. Silungan",
+                                 "name":  "Michael Jeffrey \"Mike\" Silungan",
+                                 "position":  "G/F",
+                                 "height":  "6-3",
+                                 "year":  "2",
+                                 "school":  "Conant HS (IL) / trans from Harper College (US)",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "73":  "UP|M. Silungan",
+                                                     "74":  "UP|M. Silungan",
+                                                     "75":  "UP|M. Silungan"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "R. Wierzba",
+                                 "name":  "Robby Victorio Wierzba",
+                                 "position":  "F",
+                                 "height":  "6-2",
+                                 "year":  "1",
+                                 "school":  "Terra Nova HS (CA)",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "73":  "UP|R. Wierzba",
+                                                     "74":  "UP|R. Wierzba",
+                                                     "75":  "UP|R. Wierzba"
+                                                 }
+                             },
+                             {
+                                 "short_name":  "J. Wong",
+                                 "name":  "Julius Wong",
+                                 "position":  "G/F",
+                                 "height":  "6-1",
+                                 "year":  "2",
+                                 "school":  "Letran HS",
+                                 "jersey":  "-",
+                                 "status":  "Listed on the published roster",
+                                 "history_ids":  {
+                                                     "74":  "UP|J. Wong"
+                                                 }
+                             }
+                         ],
+                  "UST":  [
+                              {
+                                  "short_name":  "R. Javier",
+                                  "name":  "Ron Kristoffer Javier",
+                                  "position":  "F",
+                                  "height":  "6-1",
+                                  "year":  "1",
+                                  "school":  "UST HS",
+                                  "jersey":  "4",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "74":  "UST|R. Javier"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "K. Lo",
+                                  "name":  "Kim Kaizen Lo",
+                                  "position":  "F",
+                                  "height":  "6-1",
+                                  "year":  "2",
+                                  "school":  "St. Jude Catholic School",
+                                  "jersey":  "5",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "73":  "UST|K. Lo",
+                                                      "74":  "UST|K. Lo",
+                                                      "75":  "UST|K. Lo",
+                                                      "76":  "UST|K. Lo"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "S. Sheriff",
+                                  "name":  "Sheak Jamil Sheriff Jr.",
+                                  "position":  "G",
+                                  "height":  "5-7",
+                                  "year":  "1",
+                                  "school":  "Loyola Catholic Secondary School",
+                                  "jersey":  "6",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "74":  "UST|S. Sheriff"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "J. Fortuna",
+                                  "name":  "Jeric Marco Fortuna ©",
+                                  "position":  "G",
+                                  "height":  "5-7",
+                                  "year":  "4",
+                                  "school":  "DLS-Zobel",
+                                  "jersey":  "7",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "72":  "UST|J. Fortuna",
+                                                      "73":  "UST|J. Fortuna",
+                                                      "74":  "UST|J. Fortuna",
+                                                      "75":  "UST|J. Fortuna"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "C. Afuang",
+                                  "name":  "Carmelo Afuang",
+                                  "position":  "F",
+                                  "height":  "6-4",
+                                  "year":  "4",
+                                  "school":  "San Beda HS",
+                                  "jersey":  "8",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "72":  "UST|C. Afuang",
+                                                      "73":  "UST|C. Afuang",
+                                                      "74":  "UST|C. Afuang",
+                                                      "75":  "UST|C. Afuang"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "A. Ungria",
+                                  "name":  "Aljohn Ungria",
+                                  "position":  "F",
+                                  "height":  "6-1",
+                                  "year":  "2",
+                                  "school":  "Colegio de San Lorenzo",
+                                  "jersey":  "10",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "74":  "UST|A. Ungria"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "R. Tan",
+                                  "name":  "Robin Allen Tan",
+                                  "position":  "G",
+                                  "height":  "5-7",
+                                  "year":  "1",
+                                  "school":  "Xavier",
+                                  "jersey":  "11",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "74":  "UST|R. Tan"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "C. Camus",
+                                  "name":  "Christopher \"Chris\" Camus",
+                                  "position":  "F",
+                                  "height":  "6-4",
+                                  "year":  "5",
+                                  "school":  "Sunny Hills HS (CA)",
+                                  "jersey":  "12",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "72":  "UST|C. Camus",
+                                                      "74":  "UST|C. Camus"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "P. Le",
+                                  "name":  "Paulo Le",
+                                  "position":  "C",
+                                  "height":  "6-4",
+                                  "year":  "2",
+                                  "school":  "Xavier / Ateneo HS",
+                                  "jersey":  "13",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "74":  "UST|P. Le"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "K. Ferrer",
+                                  "name":  "Kevin Ferrer",
+                                  "position":  "F",
+                                  "height":  "6-4",
+                                  "year":  "1",
+                                  "school":  "UST HS",
+                                  "jersey":  "14",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "73":  "UST|K. Ferrer",
+                                                      "74":  "UST|K. Ferrer",
+                                                      "75":  "UST|K. Ferrer",
+                                                      "76":  "UST|K. Ferrer"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "J. Teng",
+                                  "name":  "Jeric Allen Teng",
+                                  "position":  "F",
+                                  "height":  "6-2",
+                                  "year":  "3",
+                                  "school":  "Xavier",
+                                  "jersey":  "16",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "72":  "UST|J. Teng",
+                                                      "73":  "UST|J. Teng",
+                                                      "74":  "UST|J. Teng",
+                                                      "75":  "UST|J. Teng",
+                                                      "76":  "UST|J. Teng"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "E. Aytona",
+                                  "name":  "Eduardo Aytona Jr.",
+                                  "position":  "G",
+                                  "height":  "5-10",
+                                  "year":  "3",
+                                  "school":  "UST HS",
+                                  "jersey":  "17",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "72":  "UST|E. Aytona",
+                                                      "74":  "UST|E. Aytona"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "L. Vigil",
+                                  "name":  "Louie Philippe Vigil",
+                                  "position":  "F",
+                                  "height":  "6-3",
+                                  "year":  "1",
+                                  "school":  "JRU HS",
+                                  "jersey":  "18",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "73":  "UST|L. Vigil",
+                                                      "74":  "UST|L. Vigil",
+                                                      "75":  "UST|L. Vigil"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "K. Lao",
+                                  "name":  "Kent Jefferson Lao",
+                                  "position":  "F",
+                                  "height":  "6-1",
+                                  "year":  "1",
+                                  "school":  "St. Stephen\u0027s HS",
+                                  "jersey":  "19",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "74":  "UST|K. Lao",
+                                                      "76":  "UST|K. Lao"
+                                                  }
+                              },
+                              {
+                                  "short_name":  "K. Abdul",
+                                  "name":  "Karim Abdul",
+                                  "position":  "C",
+                                  "height":  "6-6",
+                                  "year":  "1",
+                                  "school":  "Santa Clara International Academy",
+                                  "jersey":  "20",
+                                  "status":  "Listed on the published roster",
+                                  "history_ids":  {
+                                                      "74":  "UST|K. Abdul",
+                                                      "75":  "UST|K. Abdul",
+                                                      "76":  "UST|K. Abdul"
+                                                  }
+                              }
+                          ]
+              }
+}

@@ -209,10 +209,22 @@ function dnpRoster(tableId, rows, showTeam = true) {
 
 function pagePlayersLimited() {
   const roster = DATA.published_roster;
+  // Published historical seasons (72–75) have roster/ROY metadata but no
+  // box-score archive. Keep the "no stats" notice while still exposing those
+  // player cards instead of treating the season as an empty player list.
+  const rosterOnly = (DATA.stages?.season?.players || []).filter((p) => p.roster_only || p.gp === 0);
+  const rosterOnlyTable = !roster && rosterOnly.length ? `<h2>Published roster entries</h2>
+    <p class="muted small">These cards contain roster and award metadata only; no statistical values are available for this season.</p>
+    ${table("historical-roster", [
+      { key: "player", label: "Player", left: true, render: (p) => playerLink(p) },
+      { key: "team", label: "Team", left: true, render: (p) => teamLink(p.team) },
+      { key: "position", label: "Position", render: (p) => esc(p.position || DATA.player_profiles?.[p.id]?.position || "—") },
+    ], rosterOnly, { sortable: false, scrollLabel: "Published roster entries" })}` : "";
   return `
     <h1>${seasonName()} ${roster ? "Rosters" : "Players"}</h1>
     ${missingBirthdaysLink()}
     ${roster ? publishedRosterTable(roster) : limitedNotice("Player stats need box scores, which aren't available for this season.")}
+    ${rosterOnlyTable}
     ${DATA.meta.box_score_archive ? `<div class="action-row">
       <a class="chip-link" href="${href("players", "season")}">Player stats${icon("chevron-right", "chip-chevron")}</a>
     </div>

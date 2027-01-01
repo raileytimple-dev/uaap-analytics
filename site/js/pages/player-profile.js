@@ -259,7 +259,8 @@ function playerSummaryLine(player, p) {
   const best = ["pts", "reb", "ast", "stl", "blk"].filter((key) => ranks[key] && ranks[key] <= 10)
     .sort((a, b) => ranks[a] - ranks[b])[0];
   const words = { pts: "scoring", reb: "rebounding", ast: "assists", stl: "steals", blk: "blocks" };
-  return `<p class="player-summary">${esc(fullName(p))} ${current.stage === "playoffs" ? "is averaging" : "averaged"}
+  const displayName = fullName(p) || p?.player || p?.short_name || "This player";
+  return `<p class="player-summary">${esc(displayName)} ${current.stage === "playoffs" ? "is averaging" : "averaged"}
     <strong>${num(player.pts)}</strong> points, <strong>${num(player.reb)}</strong> rebounds and <strong>${num(player.ast)}</strong> assists
     in ${player.gp} ${player.gp === 1 ? "game" : "games"} for ${esc(teamName(player.team))} during the ${esc(isNcaa() ? `NCAA Season ${DATA.meta.season}` : `Season ${DATA.meta.season}`)} ${esc(/^[A-Z][a-z]/.test(stageLabel(current.stage)) && !/Final|Group/.test(stageLabel(current.stage)) ? stageLabel(current.stage).toLowerCase() : stageLabel(current.stage))}${best
     ? `, ${ordinal(ranks[best])} in the league in ${words[best]}` : ""}.</p>`;
@@ -277,12 +278,30 @@ function playerStatTiles(player, boxScoreArchive) {
     </div>`).join("")}</div>`;
 }
 
+function historicalRosterTimeline(id, p, profile) {
+  const rosterRow = DATA.stages?.season?.players?.find((row) => row.id === id);
+  if (!rosterRow?.roster_only) return "";
+  const seasonLabel = seasonName();
+  const year = profile?.year || "—";
+  const cols = [
+    ["SEASON", seasonLabel], ["PLAYER", playerLabel(p)], ["TEAM", teamName(p.team)],
+    ["TIMELINE YEAR", year], ["GP", "—"], ["GS", "—"], ["MIN", "—"],
+    ["PTS", "—"], ["REB", "—"], ["AST", "—"], ["STL", "—"], ["BLK", "—"], ["TO", "—"],
+  ];
+  return `<section class="historical-player-timeline" aria-labelledby="historical-timeline-heading">
+    <h2 id="historical-timeline-heading">Season timeline</h2>
+    <p class="muted small">Roster metadata is available for this season; player box-score statistics were not published in the archive.</p>
+    <div class="table-wrap"><table><thead><tr>${cols.map(([label]) => `<th>${esc(label)}</th>`).join("")}</tr></thead>
+      <tbody><tr>${cols.map(([label, value]) => `<td${label === "PLAYER" ? ' class="left"' : ""}>${esc(value)}</td>`).join("")}</tr></tbody></table></div>
+  </section>`;
+}
+
 function pagePlayer(id) {
   if (!hasBoxScoreStats() && !DATA.published_roster) return pagePlayersLimited();
   const splits = stageIds().map((sid) => {
     const p = DATA.stages[sid].players.find((x) => x.id === id);
     return p ? { ...p, stageId: sid } : null;
-  }).filter(Boolean);
+  }).filter((p) => p && !p.roster_only);
   const profiles = DATA.player_profiles || {};
   const profile = Object.hasOwn(profiles, id) ? profiles[id] : null;
   if (!splits.length && !profile) return `<p>Player not found.</p>`;
@@ -292,7 +311,8 @@ function pagePlayer(id) {
   const year = playerSeasonStanding({ id }).label;
   const eligibility = profile?.transfer_eligibility;
   const birth = playerBirthDetails(id);
-  const history = DATA.meta.season >= (isNcaa() ? 100 : FIRST_PLAYER_HISTORY_SEASON) || boxScoreArchive ? `
+  const hasLinkedRosterHistory = Object.keys(profile?.history_ids || {}).length > 1;
+  const history = DATA.meta.season >= (isNcaa() ? 100 : FIRST_PLAYER_HISTORY_SEASON) || boxScoreArchive || hasLinkedRosterHistory ? `
     <h2>Season history</h2>
     <p class="muted small">Regular-season averages and shooting percentages. Timeline year includes documented sit-out years. Season played counts years with game appearances when the full history is known.</p>
     <div id="player-season-history" aria-busy="true"><p class="muted small">Loading season history…</p></div>
@@ -321,8 +341,10 @@ function pagePlayer(id) {
 
   if (!isNcaa() && !splits.length) {
     const status = uaapRosterStatus(p.id);
+    const displayName = fullName(p) || p?.player || p?.short_name || "This player";
     return `${header}
-      <p class="muted">${status.label !== "Unverified" ? rosterStatusMarkup(status) + ". " : ""}No appearances recorded in the ${seasonName()} box scores.${boxScoreArchive
+      ${historicalRosterTimeline(id, p, profile)}
+      <p class="muted">${esc(displayName)} is listed on ${esc(teamName(p.team))}'s published roster for the ${esc(seasonName())} regular season. ${status.label !== "Unverified" ? rosterStatusMarkup(status) + ". " : ""}No appearances recorded in the ${seasonName()} box scores.${boxScoreArchive
         ? ` ${esc(boxScoreCoverage(DATA, p.team))}.` : ""}</p>
       ${profile?.note ? `<p class="muted">${esc(profile.note)}</p>` : ""}
       ${history}
@@ -351,6 +373,7 @@ function pagePlayer(id) {
 
   return `${header}
     ${statsCoverageNotice()}
+    ${summaryPlayer.published_stats && summaryPlayer.source ? `<p class="muted small">Published season statistics sourced from <a href="${esc(summaryPlayer.source)}">Wikipedia’s UST team page</a>.</p>` : ""}
     ${playerSummaryLine(summaryPlayer, p)}
     ${playerStatTiles(summaryPlayer, boxScoreArchive)}
     ${history}
