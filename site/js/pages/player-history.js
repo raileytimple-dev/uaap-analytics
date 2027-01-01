@@ -256,8 +256,15 @@ function ncaaPlayerHistoryRows(id, profile, seasons) {
   return timelineYears(rows, documentedDebut.length ? Math.min(...documentedDebut) : undefined);
 }
 
-function playerProfileAwards(rows) {
-  const seasons = rows.filter((row) => row.champion || row.honors.length);
+// A reviewed Rookie of the Year record that says Ineligible, for one season row (null when none).
+function royIneligibleRecord(row, seasonData) {
+  const data = (seasonData || []).find((d) => d.meta.season === row.season);
+  return (data?.award_eligibility || []).find((entry) => entry.award_type === "roy"
+    && entry.player_id === row.id && entry.eligibility_status === "Ineligible") || null;
+}
+
+function playerProfileAwards(rows, seasonData) {
+  const seasons = rows.filter((row) => row.champion || row.honors.length || royIneligibleRecord(row, seasonData));
   if (!seasons.length) return "";
   return `<h2 id="player-awards-title">Awards</h2>
     <ul class="player-award-seasons">${seasons.map((row) => `<li>
@@ -266,6 +273,10 @@ function playerProfileAwards(rows) {
         ${row.champion ? `<li>${icon("trophy", "history-champion")} <a href="${href("awards/champion", "season", row.seasonKey || String(row.season))}">Champion</a></li>` : ""}
         ${row.honors.map(({ key, label }) =>
           `<li>${key === "mvp" ? icon("star", "player-award-star") : ""}<a href="${href("awards/" + key, "season", row.seasonKey || String(row.season))}">${esc(label)}</a></li>`).join("")}
+        ${(() => {
+          const entry = royIneligibleRecord(row, seasonData);
+          return entry ? `<li><span class="status-tag status-blocked">ROY ineligible</span> <span class="small muted">${esc(entry.explanation || "")}</span></li>` : "";
+        })()}
       </ul>
     </li>`).join("")}</ul>`;
 }
@@ -736,7 +747,7 @@ async function bindPlayerHistory(id) {
     if (text) { yearField.textContent = text; yearField.classList.remove("is-unknown"); }
   }
   if (awards) {
-    const markup = playerProfileAwards(rows);
+    const markup = playerProfileAwards(rows, seasons);
     awards.innerHTML = markup;
     awards.hidden = !markup;
   }
