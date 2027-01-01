@@ -93,7 +93,6 @@ NO_LINK = {
         "NU|J. Bartlett": ("Ineligible", "residency_before_debut", "Joined NU in 2016 and underwent one year of residency before his Season 80 debut.", "Tiebreaker Times (+1 more source)"),
         "FEU|R. Ramirez": ("Ineligible", "previous_collegiate_experience", "Previously enrolled at Humber College in Toronto, Canada, before transferring to the Philippines.", "Philstar"),
         "ADMU|T. Mallillin": ("Eligible", "direct_from_high_school", "Recruited directly from La Salle Green Hills in 2017. Former NCAA Season 92 Juniors MVP.", "Tiebreaker Times (+1 more source)"),
-        "DLSU|C. Gonzales": ("Ineligible", "previous_collegiate_experience", "Previously played seven games for UE during UAAP Season 78 (2015) before transferring to DLSU.", "DLSU Green Archers"),
         "ADMU|B. Andrade": ("Ineligible", "previous_team_b_experience", "Played for Ateneo Team B (Glory Be) in 2016 before joining the senior varsity roster in Season 80.", "SunStar (+1 more source)"),
         "NU|J. Tibayan": ("Eligible", "direct_from_high_school", "Recruited directly from Chiang Kai Shek College's high school basketball program in 2017.", "Tiebreaker Times"),
         "UE|C. Conner": ("Ineligible", "earlier_graduating_class", "Was already a high school senior at John F. Kennedy High School in Guam in January 2016, indicating that he belonged to an earlier graduating class.", "Guam Sports Network"),

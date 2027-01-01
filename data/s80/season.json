@@ -945,21 +945,6 @@
       "search_query": "\"John Troy Mallilin\" UAAP Season 80 Ateneo Blue Eagles Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
     },
     {
-      "player_id": "DLSU|C. Gonzales",
-      "season": 80,
-      "award_type": "roy",
-      "eligibility_status": "Ineligible",
-      "reason_code": "previous_collegiate_experience",
-      "explanation": "Previously played seven games for UE during UAAP Season 78 (2015) before transferring to DLSU.",
-      "source_url": "",
-      "source_publication": "DLSU Green Archers",
-      "evidence_excerpt": "Previously played seven games for UE during UAAP Season 78 (2015) before transferring to DLSU.",
-      "verification_confidence": "medium",
-      "verification_date": "2027-01-01",
-      "manual_override": false,
-      "search_query": "\"Christian Gonzales\" UAAP Season 80 De La Salle Green Archers Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
-    },
-    {
       "player_id": "ADMU|B. Andrade",
       "season": 80,
       "award_type": "roy",
@@ -1005,21 +990,6 @@
       "search_query": "\"Chris Conner\" UAAP Season 80 UE Red Warriors Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
     },
     {
-      "player_id": "ADU|K. Zaldivar",
-      "season": 80,
-      "award_type": "roy",
-      "eligibility_status": "Ineligible",
-      "reason_code": "previous_collegiate_experience",
-      "explanation": "Former Adamson Baby Falcon who was already playing for Adamson's collegiate team in the 2016 Fr. Martin Cup.",
-      "source_url": "",
-      "source_publication": "Philstar",
-      "evidence_excerpt": "Former Adamson Baby Falcon who was already playing for Adamson's collegiate team in the 2016 Fr. Martin Cup.",
-      "verification_confidence": "medium",
-      "verification_date": "2027-01-01",
-      "manual_override": false,
-      "search_query": "\"Keith Howell \"Pong\" Zaldivar\" UAAP Season 80 Adamson Soaring Falcons Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
-    },
-    {
       "player_id": "FEU|A. Stockton",
       "season": 80,
       "award_type": "roy",
@@ -1033,6 +1003,21 @@
       "verification_date": "2027-01-01",
       "manual_override": false,
       "search_query": "\"Alec Stockton\" UAAP Season 80 FEU Tamaraws Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
+    },
+    {
+      "player_id": "ADU|K. Zaldivar",
+      "season": 80,
+      "award_type": "roy",
+      "eligibility_status": "Ineligible",
+      "reason_code": "previous_collegiate_experience",
+      "explanation": "Former Adamson Baby Falcon who was already playing for Adamson's collegiate team in the 2016 Fr. Martin Cup.",
+      "source_url": "",
+      "source_publication": "Philstar",
+      "evidence_excerpt": "Former Adamson Baby Falcon who was already playing for Adamson's collegiate team in the 2016 Fr. Martin Cup.",
+      "verification_confidence": "medium",
+      "verification_date": "2027-01-01",
+      "manual_override": false,
+      "search_query": "\"Keith Howell \"Pong\" Zaldivar\" UAAP Season 80 Adamson Soaring Falcons Rookie of the Year eligibility freshman transfer previous college Team B suspension residency"
     },
     {
       "player_id": "UE|J. Cullar",
