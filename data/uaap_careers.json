@@ -2125,9 +2125,23 @@
       82
     ],
     "ids": {
-      "78": "ADMU|H. Cani"
+      "78": "ADMU|H. Cani",
+      "80": "FEU|H. Cani",
+      "81": "FEU|H. Cani",
+      "82": "FEU|H. Cani"
     },
-    "history_only": true
+    "transfers": {
+      "79": {
+        "from": "ADMU",
+        "to": "FEU",
+        "team": "FEU",
+        "deducted": 1,
+        "transfer_season": 80,
+        "reason": "Transferred in Season 80 from ADMU to FEU after being dropped by Ateneo for falling short of internal grade requirements; Season 79 was residency.",
+        "source": "https://www.philstar.com/sports/2016/06/30/1598091/two-eagles-dropped-move-feu/amp"
+      }
+    },
+    "history_only": false
   },
   {
     "id": "ADU|J. Pingoy",
@@ -2138,9 +2152,29 @@
       81
     ],
     "ids": {
-      "78": "ADMU|J. Pingoy"
+      "78": "ADMU|J. Pingoy",
+      "80": "ADU|J. Pingoy",
+      "81": "ADU|J. Pingoy"
     },
-    "history_only": true
+    "transfers": {
+      "79": {
+        "from": "ADMU",
+        "to": "ADU",
+        "team": "ADU",
+        "deducted": 1,
+        "transfer_season": 80,
+        "reason": "Transferred in Season 80 from ADMU to ADU after leaving Ateneo in Season 79; Season 79 was a residency/transition year.",
+        "source": "https://tiebreakertimes.com.ph/tbt/jerie-pingoy-getting-ready-for-pba-draft"
+      }
+    },
+    "season_notes": {
+      "82": {
+        "team": "ADU",
+        "text": "Sat out Season 82 after deciding not to use his final UAAP playing year.",
+        "source": "https://qa.philstar.com/sports/2019/01/31/1889710/adamsons-pingoy-black-skip-final-playing-year-uaap"
+      }
+    },
+    "history_only": false
   },
   {
     "id": "FEU|A. Tolentino",
@@ -2153,9 +2187,22 @@
     ],
     "ids": {
       "77": "ADMU|A. Tolentino",
-      "78": "ADMU|A. Tolentino"
+      "78": "ADMU|A. Tolentino",
+      "80": "FEU|A. Tolentino",
+      "81": "FEU|A. Tolentino"
     },
-    "history_only": true
+    "transfers": {
+      "79": {
+        "from": "ADMU",
+        "to": "FEU",
+        "team": "FEU",
+        "deducted": 1,
+        "transfer_season": 80,
+        "reason": "Transferred in Season 80 from ADMU to FEU after failing Ateneo's academic requirements; Season 79 was residency.",
+        "source": "https://sports.inquirer.net/329051/feu-forward-tolentino-has-emotional-uaap-farewell-vs-former-school"
+      }
+    },
+    "history_only": false
   },
   {
     "id": "UE|J. Apacible",
@@ -2167,9 +2214,37 @@
     ],
     "ids": {
       "77": "ADMU|J. Apacible",
-      "78": "ADMU|J. Apacible"
+      "78": "ADMU|J. Apacible",
+      "82": "UE|J. Apacible"
     },
-    "history_only": true
+    "movements": {
+      "82": {
+        "from": "ADMU",
+        "to": "UE",
+        "reason": "Transferred to UE after leaving Ateneo; his Ateneo stint ended after suspension and academic dismissal.",
+        "source": "https://www.esquiremag.ph/life/sports/uaap-season-82-mens-basketball-tournament-guide-a2314-20190830"
+      }
+    },
+    "timeline_excluded_seasons": [79, 80, 81],
+    "source": "https://www.esquiremag.ph/life/sports/uaap-season-82-mens-basketball-tournament-guide-a2314-20190830",
+    "notes": {
+      "79": {
+        "team": "ADMU",
+        "text": "No UAAP appearance recorded while away from the Ateneo lineup before his later transfer.",
+        "source": "https://www.esquiremag.ph/life/sports/uaap-season-82-mens-basketball-tournament-guide-a2314-20190830"
+      },
+      "80": {
+        "team": "ADMU",
+        "text": "No UAAP appearance recorded while away from the Ateneo lineup before his later transfer.",
+        "source": "https://www.esquiremag.ph/life/sports/uaap-season-82-mens-basketball-tournament-guide-a2314-20190830"
+      },
+      "81": {
+        "team": "ADMU",
+        "text": "No UAAP appearance recorded while away from the Ateneo lineup before his later transfer.",
+        "source": "https://www.esquiremag.ph/life/sports/uaap-season-82-mens-basketball-tournament-guide-a2314-20190830"
+      }
+    },
+    "history_only": false
   },
   {
     "id": "UST|J. Sta Ana",
@@ -2333,5 +2408,25 @@
     "history_only": true,
     "note": "Same NU #4: printed Joshua in Season 76, Angelo in Seasons 77-78; Same player (owner confirmed, January 2027); one name, the later season's.",
     "full_name": "Angelo Alolino"
+  },
+  {
+    "id": "ADMU|T. Ravena",
+    "full_name": "Thirdy Ravena",
+    "played": [79, 80, 81, 82],
+    "ids": {
+      "79": "ADMU|T. Ravena",
+      "80": "ADMU|T. Ravena",
+      "81": "ADMU|T. Ravena",
+      "82": "ADMU|T. Ravena"
+    },
+    "timeline_excluded_seasons": [78],
+    "source": "https://www.philstar.com/sports/2020/08/27/2038213/thirdy-ravena-bids-shine-japan/amp",
+    "notes": {
+      "78": {
+        "team": "ADMU",
+        "text": "Sat out UAAP Season 78 because of academic probation/deficiency before returning in Season 79.",
+        "source": "https://www.philstar.com/sports/2020/08/27/2038213/thirdy-ravena-bids-shine-japan/amp"
+      }
+    }
   }
 ]

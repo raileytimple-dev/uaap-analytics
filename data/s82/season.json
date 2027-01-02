@@ -171,6 +171,23 @@
   "box_score_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)",
   "rating_note": "Season 82 uses single-weight assists and steals. Calculated SP uses the uploaded regular-season box scores; sourced individual penalty fouls are applied where known, but foul coverage is incomplete. Some values differ slightly from the published season figures.",
   "profile_overrides": {
+    "UE|J. Apacible": {
+      "season_notes": {
+        "82": {
+          "team": "UE",
+          "text": "Transferred in Season 82 from Ateneo to UE after leaving Ateneo; his Ateneo stint ended after suspension and academic dismissal.",
+          "source": "https://www.esquiremag.ph/life/sports/uaap-season-82-mens-basketball-tournament-guide-a2314-20190830"
+        }
+      },
+      "career_movements": {
+        "82": {
+          "from": "ADMU",
+          "to": "UE",
+          "reason": "Transferred after leaving Ateneo; his Ateneo stint ended after suspension and academic dismissal.",
+          "source": "https://www.esquiremag.ph/life/sports/uaap-season-82-mens-basketball-tournament-guide-a2314-20190830"
+        }
+      }
+    },
     "UST|R. Abando": {
       "full_name": "Rhenz Abando",
       "full_name_source": "User-uploaded UAAP Season 82 Official Game Statistics sheets, games 1-61 (chronological IDs; printed labels retained)"

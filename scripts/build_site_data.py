@@ -998,10 +998,12 @@ def apply_career_timelines(season, profiles, pgs):
                 "source": career["source"],
             }
         transfers = career.get("transfers", {})
+        if transfers:
+            profile["career_movements"] = {**profile.get("career_movements", {}), **transfers}
         for gap, transfer in transfers.items():
             if int(gap) in played:
                 raise ValueError(f"Season {gap}: transfer residency overlaps an appearance for {career['id']}")
-            notes.setdefault(gap, {"team": transfer["team"], "text": "Sat out for transfer residency",
+            notes.setdefault(gap, {"team": transfer["team"], "text": transfer.get("reason", "Sat out for transfer residency"),
                                    "source": transfer["source"]})
         if transfers:
             limit = career.get("eligibility_limit", 5)
@@ -1017,6 +1019,15 @@ def apply_career_timelines(season, profiles, pgs):
                 }
         for gap, note in career.get("notes", {}).items():
             notes.setdefault(gap, {"source": career["source"], **note})
+        movements = career.get("movements", {})
+        for movement_season, movement in movements.items():
+            notes.setdefault(movement_season, {
+                "team": movement.get("to", ids.get(movement_season, career["id"]).split("|", 1)[0]),
+                "text": movement.get("reason", f"Transferred from {movement.get('from', 'another UAAP school')}"),
+                "source": movement.get("source", career.get("source")),
+            })
+        if movements:
+            profile["career_movements"] = {**profile.get("career_movements", {}), **movements}
         for n, note in notes.items():
             if int(n) >= debut:
                 notes[n] = {**note, "year": timeline_year(int(n))}
@@ -1328,6 +1339,8 @@ def build_published_standings(info, config):
             "roster_status": listed.get("status", "Listed on the published roster"),
             "roster_source": listed.get("source"),
             "history_ids": listed.get("history_ids", {}),
+            "season_notes": listed.get("season_notes", {}),
+            "timeline_excluded_seasons": listed.get("timeline_excluded_seasons", []),
         }
         # A zero-game row is deliberately non-qualified and has null stats.
         # It lets the historical card/ROY review render without changing any
@@ -1542,7 +1555,10 @@ def build_season(key):
                 if career.get("full_name"):
                     profile["full_name"] = career["full_name"]
                 profile["history_ids"] = {**profile.get("history_ids", {}), **ids}
-    if not use_published_profiles and uaap_seniors:
+    # Apply reviewed cross-season movement metadata to both box-score and
+    # published-profile seasons so transfer/absence notes are not lost on
+    # historically imported cards.
+    if uaap_seniors and not (use_published_profiles and season < 76):
         apply_career_timelines(season, profiles, pgs)
     if not use_published_profiles:
         for player_id, listed in roster_profiles.items():

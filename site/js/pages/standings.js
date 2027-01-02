@@ -2,6 +2,13 @@
 
 // ---------- pages ----------
 
+function cleanStandingsText(value, fallback = "—") {
+  const text = value == null ? "" : String(value);
+  // A few imported historical snapshots contain a UTF-8 dash decoded as
+  // Latin-1 more than once (Ãƒ..., Â..., etc.). Never expose that artifact.
+  return /[ÃÂâ]/.test(text) ? fallback : text;
+}
+
 function standingsHeader(latest) {
   const league = DATA.meta.league || "UAAP";
   const title = `${stageLabel(current.stage)} Standings`;
@@ -24,6 +31,10 @@ function standingsHeader(latest) {
 
 function pageStandings() {
   const st = DATA.stages[current.stage];
+  const seasonNumber = Number(DATA.meta.season);
+  // Seasons 72–76 use the published historical table format, including the
+  // published qualification field.
+  const legacyUaapStandings = !isNcaa() && [72, 73, 74, 75, 76].includes(seasonNumber);
   const cols = [
     { key: "rank", label: "#", sort: false },
     { key: "team", label: "Team", left: true, sort: false,
@@ -31,7 +42,7 @@ function pageStandings() {
     { key: "w", label: "W", sort: false, render: (r) => num(r.w, 0) },
     { key: "l", label: "L", sort: false, render: (r) => num(r.l, 0) },
     { key: "pct", label: "PCT", sort: false, render: (r) => Number.isFinite(r.pct) ? r.pct.toFixed(3).replace(/^0/, "") : "?" },
-    { key: "gb", label: "GB", sort: false },
+    { key: "gb", label: "GB", sort: false, render: (r) => esc(cleanStandingsText(r.gb)) },
   ];
   if (current.stage === "season" && stageIds().includes("r1")) {
     const rec = (sid, team) => {
@@ -48,10 +59,10 @@ function pageStandings() {
     }
     if (st.standings.some((row) => row.qualification)) {
       cols.push({ key: "qualification", label: "Qualification", left: true, sort: false,
-        render: (row) => row.qualification ? esc(row.qualification) : "—" });
+        render: (row) => esc(cleanStandingsText(row.qualification)) });
     }
   }
-  if (!DATA.meta.standings_snapshot || st.standings.every((row) => Number.isFinite(row.pf) && Number.isFinite(row.pa))) cols.push(
+  if (legacyUaapStandings || !DATA.meta.standings_snapshot || st.standings.every((row) => Number.isFinite(row.pf) && Number.isFinite(row.pa))) cols.push(
     { key: "pf", label: "PPG", sort: false, render: (r) => num(r.pf) },
     { key: "pa", label: "OPP PPG", sort: false, render: (r) => num(r.pa) },
     { key: "diff", label: "DIFF", sort: false, render: (r) => signed(r.diff) },
